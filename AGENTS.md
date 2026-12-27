@@ -86,7 +86,7 @@ python3 tools/originals.py setup <mod>
 ```
 It downloads the exact jar from Modrinth, or tells you which file to put into `jars/`. Read what it lists as "not included".
 The jar named in `<mod>/ORIGINALS.json` is the one the folder was made from. If `mods.lock.json` names another version, the pack's version is the goal: note the differences in `FULL.md`.
-Some mods cannot be built from the shared repository yet; its README lists them. Choose another one, or work on their rules and tests.
+A few mods have known gaps or are not shared (no licence stated); the README of the code repository lists them. Many folders continue someone else's community port: keep its `LICENSE`, notices and authors' names.
 
 **Step 4: build before you change anything**, so you know what was broken already:
 ```sh
