@@ -97,7 +97,7 @@ For each row, choose the **least powerful home** that can express it:
 ## 4. Task cards
 
 Split the mapped rows into cards in `<port_dir>/TASKS.md` using
-[agents/task-card-template.md](../agents/task-card-template.md). Rules:
+[agents/task-card-template.md](older/task-card-template.md). Rules:
 
 - One card ≈ one slice ≈ 1–4 rows ≈ something a workhorse model can finish in one session.
 - Every card names: rows (B-ids), exact Horizon items to use (found in step 3), files to touch, test names, expected

@@ -112,7 +112,7 @@ Star facts: 60 direct ingredients in 27 mods, 54 exist here; missing: extendedcr
   - **00:31 build opened in a fresh sky world: the spawn island stands** (7673 blocks, player on it, empty void around it). Picture: ~/horizon/shots/sky2.png
   - drop test in this build: basic_table, ultimate_table, salvaging_table, barrel all 7 for 7
   - open on the island: 96 blocks left out, all Chipped (our package carries only part of the original's blocks, e.g. dark_oak_crate, flowering_dark_oak_log, woven_spruce_trapdoor; cherry_birch_leaves has a blockstate but no block); the four RFTools screens show a home-made picture (bars), compare with the original
-- **2026-12-26 06:30: helper on the human's PC** (Qwen4, benchmark passed, one at a time, PC-HELPER.md). First: excessive_utilities, grid power and resonator
+- **2026-12-26 06:30: helper on the human's PC** (Qwen4, benchmark passed, one at a time). First: excessive_utilities, grid power and resonator
 - excessive_utilities | PC helper 6af1f1b | grid power, resonator: read by the lead, 9 faults with 22 green tests (cleanup inverted: one dead mill deletes the living; unloaded chunk = mill lost; upgrade slot taken for a display) | sent back, not in the game
 - excessive_utilities | PC helper 137148d | all 9 faults repaired, read by the lead | in build star12
 - oritech | PC helper, running: windows of the processing machines

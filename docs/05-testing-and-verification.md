@@ -94,7 +94,7 @@ Give the reviewer **only** `PORT.md` and the code, not the builder's reasoning. 
 4. **Upkeep:** native-route use and its reason; unnamed magic numbers; duplicated logic; leftovers.
 
 Findings go in the port's `NOTES.md` with file:line. Bugs found → `tracker/BUGS.md`. Things left for later → the
-Debt table in `PORT.md`, with what goes wrong if nobody returns. Use [agents/review-checklist.md](../agents/review-checklist.md).
+Debt table in `PORT.md`, with what goes wrong if nobody returns. Use [agents/review-checklist.md](older/review-checklist.md).
 
 ## Data-tier harness (oracle vs port)
 

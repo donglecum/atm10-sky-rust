@@ -2,7 +2,7 @@
 
 The player decided: no more "it is in the pack". Go through the mods family by family until each behaves **exactly as in Java ATM10: looks, function, hotkeys, menus, display**. Your message names your family. Order: the mods in your message, first one first; finish one before you touch the next.
 
-Read first, in this order: `agents/briefs/common.md`, `AGENTS.md`, `agents/briefs/full/BRIEF.md`, `agents/briefs/full/LOOKS.md`, `agents/briefs/full/MENUS-OPEN.md`, `docs/08-troubleshooting.md`. All are in `$REPO`. Where they differ, this file wins.
+**[AGENTS.md](../../../AGENTS.md) comes first and wins where this file differs.** Then `LOOKS.md`, `MENUS-OPEN.md` here and `docs/08-troubleshooting.md`.
 
 ## Rules that are never bent
 - **Never open, unpack, list the contents of, decompile, search or quote `.class`, `.java` or `.kt` files of a Minecraft mod, and do not look at a mod's source on the web.** From a jar take only `assets/` and `data/`. What a machine does you learn from its guide book, lang file, data, configs, wiki pages and our measurements in `tracker/java/`.

@@ -2,7 +2,9 @@
 
 Rebuilding the mods of **All the Mods 10: To the Sky** (a Minecraft 1.21.1 NeoForge pack) for
 **[Horizon](https://github.com/horizon-rust/horizon)**, Minecraft: Java Edition rewritten in Rust.
-The goal: the whole pack, playable from the first sieve to the ATM Star, looking and behaving like the original.
+The goal: the whole pack, playable from the first sieve to the ATM Star, as an **exact 1:1 copy: same function, same appearance**.
+
+**Every mod counts, not a selection:** the pack has **337 files**, and **247 of them are mods a player can notice**. All 247 must become 1:1 copies. Code exists for 224, 23 are not started, **none is finished yet**. Full list: [tracker/MODS.md](tracker/MODS.md).
 
 **This repository** holds the guides, rules, tools, progress and issues. The mod code is in a separate private
 repository for invited helpers. **No original mod files are here.**
@@ -16,7 +18,7 @@ repository for invited helpers. **No original mod files are here.**
 
 ## Helping out
 
-1. Read [CONTRIBUTING.md](CONTRIBUTING.md), then [AGENTS.md](AGENTS.md).
+1. Read [CONTRIBUTING.md](CONTRIBUTING.md). Agents follow [AGENTS.md](AGENTS.md), step by step.
 2. Take an open [issue](../../issues): comment that you have it, so nobody does it twice.
 3. Work by pull request.
 
@@ -29,6 +31,8 @@ numbers and pictures.
 | | |
 |---|---|
 | Rules for 1:1 work, and every mistake already made | [agents/briefs/full/ONE-TO-ONE.md](agents/briefs/full/ONE-TO-ONE.md) |
+| Every mod, its state and issue | [tracker/MODS.md](tracker/MODS.md) |
+| Official docs of each mod | [tracker/REFERENCES.md](tracker/REFERENCES.md) |
 | Building a new mod | [agents/briefs/full/NEW-SKY-MOD.md](agents/briefs/full/NEW-SKY-MOD.md) |
 | Decisions | [tracker/DECISIONS.md](tracker/DECISIONS.md) |
 | Numbers measured in the original | [tracker/java](tracker/java) |

@@ -93,7 +93,7 @@ cargo horizon-mod check target/horizon-mod/hello_port.hmod
 ```
 
 Then copy the `.hmod` into an instance's `horizon-mods/` folder, add `mod.hello_port:true` to `horizon-mods.txt`,
-start a throwaway world, and see it work. Record the result in `tracker/JOURNAL.md`.
+start a throwaway world, and see it work. Record the result in the issue.
 
 **Done 2026-12-17:** `C:\dev\hzn\hello_port` built (first wasm build ≈4 min; later builds are fast). The standard
 test instance is **Port Test** (`horizon-launcher instance create "Port Test"`), game folder
