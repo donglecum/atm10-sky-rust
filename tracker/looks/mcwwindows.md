@@ -1,0 +1,34 @@
+# mcwwindows: looks against the original's files
+
+## no blockstate (18)
+crimson_four_window
+crimson_plank_four_window
+crimson_plank_window
+crimson_plank_window2
+crimson_window
+crimson_window2
+stripped_crimson_log_four_window
+stripped_crimson_log_window
+stripped_crimson_log_window2
+stripped_warped_log_four_window
+stripped_warped_log_window
+stripped_warped_log_window2
+warped_four_window
+warped_plank_four_window
+warped_plank_window
+warped_plank_window2
+warped_window
+warped_window2
+
+## no item model (11)
+stripped_acacia_window
+stripped_birch_window
+stripped_cherry_window
+stripped_crimson_window
+stripped_dark_oak_window
+stripped_jungle_window
+stripped_mangrove_window
+stripped_oak_window
+stripped_spruce_window
+stripped_warped_window
+window_bar

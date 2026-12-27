@@ -1,0 +1,264 @@
+{
+ "rftoolsbase:information_screen": {
+  "id": "rftoolsbase:information_screen",
+  "state": "Block{rftoolsbase:information_screen}[facing=north]",
+  "block_entity": "rftoolsbase:information_screen",
+  "menu": null
+ },
+ "rftoolsbase:machine_infuser": {
+  "id": "rftoolsbase:machine_infuser",
+  "state": "Block{rftoolsbase:machine_infuser}[facing=north]",
+  "block_entity": "rftoolsbase:machine_infuser",
+  "energy": {
+   "any": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   },
+   "down": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   },
+   "up": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   },
+   "north": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   },
+   "south": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   },
+   "west": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   },
+   "east": {
+    "max": 60000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 600
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "rftoolsbase:machine_infuser",
+  "slots": [
+   [
+    64.0,
+    24.0
+   ],
+   [
+    118.0,
+    24.0
+   ],
+   [
+    10.0,
+    70.0
+   ],
+   [
+    28.0,
+    70.0
+   ],
+   [
+    46.0,
+    70.0
+   ],
+   [
+    64.0,
+    70.0
+   ],
+   [
+    82.0,
+    70.0
+   ],
+   [
+    100.0,
+    70.0
+   ],
+   [
+    118.0,
+    70.0
+   ],
+   [
+    136.0,
+    70.0
+   ],
+   [
+    154.0,
+    70.0
+   ],
+   [
+    10.0,
+    88.0
+   ],
+   [
+    28.0,
+    88.0
+   ],
+   [
+    46.0,
+    88.0
+   ],
+   [
+    64.0,
+    88.0
+   ],
+   [
+    82.0,
+    88.0
+   ],
+   [
+    100.0,
+    88.0
+   ],
+   [
+    118.0,
+    88.0
+   ],
+   [
+    136.0,
+    88.0
+   ],
+   [
+    154.0,
+    88.0
+   ],
+   [
+    10.0,
+    106.0
+   ],
+   [
+    28.0,
+    106.0
+   ],
+   [
+    46.0,
+    106.0
+   ],
+   [
+    64.0,
+    106.0
+   ],
+   [
+    82.0,
+    106.0
+   ],
+   [
+    100.0,
+    106.0
+   ],
+   [
+    118.0,
+    106.0
+   ],
+   [
+    136.0,
+    106.0
+   ],
+   [
+    154.0,
+    106.0
+   ],
+   [
+    10.0,
+    128.0
+   ],
+   [
+    28.0,
+    128.0
+   ],
+   [
+    46.0,
+    128.0
+   ],
+   [
+    64.0,
+    128.0
+   ],
+   [
+    82.0,
+    128.0
+   ],
+   [
+    100.0,
+    128.0
+   ],
+   [
+    118.0,
+    128.0
+   ],
+   [
+    136.0,
+    128.0
+   ],
+   [
+    154.0,
+    128.0
+   ]
+  ],
+  "player_slots": []
+ }
+}

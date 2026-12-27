@@ -1,0 +1,6 @@
+#!/bin/bash
+# only-into-pack "<mod folder> [<mod folder>...]" [world]: only these mods into the pack (what else waits in pending stays there), build, open the world, count drawn vertices
+P="$REPO"; O=~/horizon/work/onlypack; rm -rf $O; mkdir -p $O; I=~/.local/share/horizon/instances/atm10-next
+for d in $1; do python3 "$P/scripts/server/pack-mod.py" "$P/mods-src/$d" $O || exit 1; done
+for f in $O/*.hmod; do n=$(basename $f); [ -f $I/horizon-native-mods/$n ] || { echo "$n is not installed under that name"; exit 1; }; cp $f $I/horizon-native-mods/; done
+NOINSTALL=1 HORIZON_COUNT_DRAWN=~/horizon/work/drawn.txt exec ~/horizon/bin/world-check ${2:-NORMAL1}

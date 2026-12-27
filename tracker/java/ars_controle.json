@@ -1,0 +1,67 @@
+{
+ "ars_controle:scroll_holder": {
+  "id": "ars_controle:scroll_holder",
+  "state": "Block{ars_controle:scroll_holder}[facing=up,has_scroll=false]",
+  "block_entity": "ars_controle:scroll_holder",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_controle:scryers_linkage": {
+  "id": "ars_controle:scryers_linkage",
+  "state": "Block{ars_controle:scryers_linkage}",
+  "block_entity": "ars_controle:scryers_linkage",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_controle:warping_spell_prism": {
+  "id": "ars_controle:warping_spell_prism",
+  "state": "Block{ars_controle:warping_spell_prism}",
+  "block_entity": "ars_controle:warping_spell_prism",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

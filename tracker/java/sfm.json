@@ -1,0 +1,303 @@
+{
+ "sfm:buffer": {
+  "id": "sfm:buffer",
+  "state": "Block{sfm:buffer}[resource=item]",
+  "block_entity": "sfm:buffer",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   }
+  },
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "sfm:cable_facade": {
+  "id": "sfm:cable_facade",
+  "state": "Block{sfm:cable_facade}[facade_transparency=opaque,level=0]",
+  "block_entity": "sfm:cable_facade"
+ },
+ "sfm:fancy_cable_facade": {
+  "id": "sfm:fancy_cable_facade",
+  "state": "Block{sfm:fancy_cable_facade}[down=false,east=false,facade_transparency=translucent,level=0,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "sfm:fancy_cable_facade"
+ },
+ "sfm:manager": {
+  "id": "sfm:manager",
+  "state": "Block{sfm:manager}[triggered=false]",
+  "block_entity": "sfm:manager",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "sfm:printing_press": {
+  "id": "sfm:printing_press",
+  "state": "Block{sfm:printing_press}",
+  "block_entity": "sfm:printing_press",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     99.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "sfm:tough_cable_facade": {
+  "id": "sfm:tough_cable_facade",
+  "state": "Block{sfm:tough_cable_facade}[facade_transparency=opaque,level=0]",
+  "block_entity": "sfm:tough_cable_facade"
+ },
+ "sfm:tough_fancy_cable_facade": {
+  "id": "sfm:tough_fancy_cable_facade",
+  "state": "Block{sfm:tough_fancy_cable_facade}[down=false,east=false,facade_transparency=translucent,level=0,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "sfm:tough_fancy_cable_facade"
+ },
+ "sfm:tunnelled_cable": {
+  "id": "sfm:tunnelled_cable",
+  "state": "Block{sfm:tunnelled_cable}",
+  "block_entity": "sfm:tunnelled_cable"
+ },
+ "sfm:tunnelled_cable_facade": {
+  "id": "sfm:tunnelled_cable_facade",
+  "state": "Block{sfm:tunnelled_cable_facade}[facade_transparency=opaque,level=0]",
+  "block_entity": "sfm:tunnelled_cable_facade"
+ },
+ "sfm:tunnelled_fancy_cable": {
+  "id": "sfm:tunnelled_fancy_cable",
+  "state": "Block{sfm:tunnelled_fancy_cable}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "sfm:tunnelled_fancy_cable"
+ },
+ "sfm:tunnelled_fancy_cable_facade": {
+  "id": "sfm:tunnelled_fancy_cable_facade",
+  "state": "Block{sfm:tunnelled_fancy_cable_facade}[down=false,east=false,facade_transparency=translucent,level=0,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "sfm:tunnelled_fancy_cable_facade"
+ },
+ "sfm:tunnelled_manager": {
+  "id": "sfm:tunnelled_manager",
+  "state": "Block{sfm:tunnelled_manager}[triggered=false]",
+  "block_entity": "sfm:tunnelled_manager"
+ },
+ "sfm:water_tank": {
+  "id": "sfm:water_tank",
+  "state": "Block{sfm:water_tank}[in_water=false]",
+  "block_entity": "sfm:water_tank",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ }
+}

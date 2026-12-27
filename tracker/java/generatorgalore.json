@@ -1,0 +1,3734 @@
+{
+ "generatorgalore:copper_generator": {
+  "id": "generatorgalore:copper_generator",
+  "state": "Block{generatorgalore:copper_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:copper_generator",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:copper_generator_8x": {
+  "id": "generatorgalore:copper_generator_8x",
+  "state": "Block{generatorgalore:copper_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:copper_generator",
+  "energy": {
+   "any": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:culinary_generator": {
+  "id": "generatorgalore:culinary_generator",
+  "state": "Block{generatorgalore:culinary_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:culinary_generator",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:culinary_generator_64x": {
+  "id": "generatorgalore:culinary_generator_64x",
+  "state": "Block{generatorgalore:culinary_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:culinary_generator",
+  "energy": {
+   "any": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:culinary_generator_8x": {
+  "id": "generatorgalore:culinary_generator_8x",
+  "state": "Block{generatorgalore:culinary_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:culinary_generator",
+  "energy": {
+   "any": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:diamond_generator": {
+  "id": "generatorgalore:diamond_generator",
+  "state": "Block{generatorgalore:diamond_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:diamond_generator",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:diamond_generator_8x": {
+  "id": "generatorgalore:diamond_generator_8x",
+  "state": "Block{generatorgalore:diamond_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:diamond_generator",
+  "energy": {
+   "any": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:emerald_generator": {
+  "id": "generatorgalore:emerald_generator",
+  "state": "Block{generatorgalore:emerald_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:emerald_generator",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:emerald_generator_8x": {
+  "id": "generatorgalore:emerald_generator_8x",
+  "state": "Block{generatorgalore:emerald_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:emerald_generator",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:enchantment_generator": {
+  "id": "generatorgalore:enchantment_generator",
+  "state": "Block{generatorgalore:enchantment_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:enchantment_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:enchantment_generator_64x": {
+  "id": "generatorgalore:enchantment_generator_64x",
+  "state": "Block{generatorgalore:enchantment_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:enchantment_generator",
+  "energy": {
+   "any": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:enchantment_generator_8x": {
+  "id": "generatorgalore:enchantment_generator_8x",
+  "state": "Block{generatorgalore:enchantment_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:enchantment_generator",
+  "energy": {
+   "any": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:ender_generator": {
+  "id": "generatorgalore:ender_generator",
+  "state": "Block{generatorgalore:ender_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:ender_generator",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:ender_generator_64x": {
+  "id": "generatorgalore:ender_generator_64x",
+  "state": "Block{generatorgalore:ender_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:ender_generator",
+  "energy": {
+   "any": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:ender_generator_8x": {
+  "id": "generatorgalore:ender_generator_8x",
+  "state": "Block{generatorgalore:ender_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:ender_generator",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:gold_generator": {
+  "id": "generatorgalore:gold_generator",
+  "state": "Block{generatorgalore:gold_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:gold_generator",
+  "energy": {
+   "any": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 30000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:gold_generator_8x": {
+  "id": "generatorgalore:gold_generator_8x",
+  "state": "Block{generatorgalore:gold_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:gold_generator",
+  "energy": {
+   "any": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 240000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:halitosis_generator": {
+  "id": "generatorgalore:halitosis_generator",
+  "state": "Block{generatorgalore:halitosis_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:halitosis_generator",
+  "energy": {
+   "any": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:halitosis_generator_64x": {
+  "id": "generatorgalore:halitosis_generator_64x",
+  "state": "Block{generatorgalore:halitosis_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:halitosis_generator",
+  "energy": {
+   "any": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:halitosis_generator_8x": {
+  "id": "generatorgalore:halitosis_generator_8x",
+  "state": "Block{generatorgalore:halitosis_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:halitosis_generator",
+  "energy": {
+   "any": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:honey_generator": {
+  "id": "generatorgalore:honey_generator",
+  "state": "Block{generatorgalore:honey_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:honey_generator",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  }
+ },
+ "generatorgalore:honey_generator_64x": {
+  "id": "generatorgalore:honey_generator_64x",
+  "state": "Block{generatorgalore:honey_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:honey_generator",
+  "energy": {
+   "any": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  }
+ },
+ "generatorgalore:honey_generator_8x": {
+  "id": "generatorgalore:honey_generator_8x",
+  "state": "Block{generatorgalore:honey_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:honey_generator",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  }
+ },
+ "generatorgalore:iron_generator": {
+  "id": "generatorgalore:iron_generator",
+  "state": "Block{generatorgalore:iron_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:iron_generator",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:iron_generator_8x": {
+  "id": "generatorgalore:iron_generator_8x",
+  "state": "Block{generatorgalore:iron_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:iron_generator",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:magmatic_generator": {
+  "id": "generatorgalore:magmatic_generator",
+  "state": "Block{generatorgalore:magmatic_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:magmatic_generator",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  }
+ },
+ "generatorgalore:magmatic_generator_64x": {
+  "id": "generatorgalore:magmatic_generator_64x",
+  "state": "Block{generatorgalore:magmatic_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:magmatic_generator",
+  "energy": {
+   "any": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 32000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  }
+ },
+ "generatorgalore:magmatic_generator_8x": {
+  "id": "generatorgalore:magmatic_generator_8x",
+  "state": "Block{generatorgalore:magmatic_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:magmatic_generator",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  }
+ },
+ "generatorgalore:netherite_generator": {
+  "id": "generatorgalore:netherite_generator",
+  "state": "Block{generatorgalore:netherite_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:netherite_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:netherite_generator_64x": {
+  "id": "generatorgalore:netherite_generator_64x",
+  "state": "Block{generatorgalore:netherite_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:netherite_generator",
+  "energy": {
+   "any": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 64000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:netherite_generator_8x": {
+  "id": "generatorgalore:netherite_generator_8x",
+  "state": "Block{generatorgalore:netherite_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:netherite_generator",
+  "energy": {
+   "any": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 8000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:netherstar_generator": {
+  "id": "generatorgalore:netherstar_generator",
+  "state": "Block{generatorgalore:netherstar_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:netherstar_generator",
+  "energy": {
+   "any": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 9800000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:netherstar_generator_64x": {
+  "id": "generatorgalore:netherstar_generator_64x",
+  "state": "Block{generatorgalore:netherstar_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:netherstar_generator",
+  "energy": {
+   "any": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 627200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:netherstar_generator_8x": {
+  "id": "generatorgalore:netherstar_generator_8x",
+  "state": "Block{generatorgalore:netherstar_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:netherstar_generator",
+  "energy": {
+   "any": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 78400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:obsidian_generator": {
+  "id": "generatorgalore:obsidian_generator",
+  "state": "Block{generatorgalore:obsidian_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:obsidian_generator",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:obsidian_generator_8x": {
+  "id": "generatorgalore:obsidian_generator_8x",
+  "state": "Block{generatorgalore:obsidian_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:obsidian_generator",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:potion_generator": {
+  "id": "generatorgalore:potion_generator",
+  "state": "Block{generatorgalore:potion_generator}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:potion_generator",
+  "energy": {
+   "any": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 250000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:potion_generator_64x": {
+  "id": "generatorgalore:potion_generator_64x",
+  "state": "Block{generatorgalore:potion_generator_64x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:potion_generator",
+  "energy": {
+   "any": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "generatorgalore:potion_generator_8x": {
+  "id": "generatorgalore:potion_generator_8x",
+  "state": "Block{generatorgalore:potion_generator_8x}[facing=north,lit=false]",
+  "block_entity": "generatorgalore:potion_generator",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,384 @@
+{
+ "apothic_enchanting:apothic_enchanting_table": {
+  "id": "apothic_enchanting:apothic_enchanting_table",
+  "state": "Block{apothic_enchanting:apothic_enchanting_table}",
+  "block_entity": "minecraft:enchanting_table",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "apothic_enchanting:enchanting_table",
+  "slots": [
+   [
+    15.0,
+    47.0
+   ],
+   [
+    35.0,
+    47.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    115.0
+   ],
+   [
+    152.0,
+    173.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "apothic_enchanting:ender_library": {
+  "id": "apothic_enchanting:ender_library",
+  "state": "Block{apothic_enchanting:ender_library}[facing=north]",
+  "block_entity": "apothic_enchanting:ender_library",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "apothic_enchanting:library",
+  "slots": [
+   [
+    142.0,
+    77.0
+   ],
+   [
+    142.0,
+    106.0
+   ],
+   [
+    142.0,
+    18.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "apothic_enchanting:filtering_shelf": {
+  "id": "apothic_enchanting:filtering_shelf",
+  "state": "Block{apothic_enchanting:filtering_shelf}[facing=north,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false]",
+  "block_entity": "apothic_enchanting:filtering_shelf",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "apothic_enchanting:library": {
+  "id": "apothic_enchanting:library",
+  "state": "Block{apothic_enchanting:library}[facing=north]",
+  "block_entity": "apothic_enchanting:library",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "apothic_enchanting:library",
+  "slots": [
+   [
+    142.0,
+    77.0
+   ],
+   [
+    142.0,
+    106.0
+   ],
+   [
+    142.0,
+    18.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "apothic_enchanting:raven_enchanting_table": {
+  "id": "apothic_enchanting:raven_enchanting_table",
+  "state": "Block{apothic_enchanting:raven_enchanting_table}",
+  "block_entity": "minecraft:enchanting_table",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "apothic_enchanting:raven_enchanting_table",
+  "slots": [
+   [
+    15.0,
+    47.0
+   ],
+   [
+    35.0,
+    47.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    115.0
+   ],
+   [
+    152.0,
+    173.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

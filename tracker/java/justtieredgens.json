@@ -1,0 +1,1541 @@
+{
+ "justtieredgens:blazegold_coal_generator": {
+  "id": "justtieredgens:blazegold_coal_generator",
+  "state": "Block{justtieredgens:blazegold_coal_generator}",
+  "block_entity": "justtieredgens:blazegold_coal_generator",
+  "energy": {
+   "any": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justtieredgens:blazegold_coal_generator",
+  "slots": [
+   [
+    80.0,
+    13.0
+   ],
+   [
+    8.0,
+    84.0
+   ],
+   [
+    26.0,
+    84.0
+   ],
+   [
+    44.0,
+    84.0
+   ],
+   [
+    62.0,
+    84.0
+   ],
+   [
+    80.0,
+    84.0
+   ],
+   [
+    98.0,
+    84.0
+   ],
+   [
+    116.0,
+    84.0
+   ],
+   [
+    134.0,
+    84.0
+   ],
+   [
+    152.0,
+    84.0
+   ],
+   [
+    8.0,
+    102.0
+   ],
+   [
+    26.0,
+    102.0
+   ],
+   [
+    44.0,
+    102.0
+   ],
+   [
+    62.0,
+    102.0
+   ],
+   [
+    80.0,
+    102.0
+   ],
+   [
+    98.0,
+    102.0
+   ],
+   [
+    116.0,
+    102.0
+   ],
+   [
+    134.0,
+    102.0
+   ],
+   [
+    152.0,
+    102.0
+   ],
+   [
+    8.0,
+    120.0
+   ],
+   [
+    26.0,
+    120.0
+   ],
+   [
+    44.0,
+    120.0
+   ],
+   [
+    62.0,
+    120.0
+   ],
+   [
+    80.0,
+    120.0
+   ],
+   [
+    98.0,
+    120.0
+   ],
+   [
+    116.0,
+    120.0
+   ],
+   [
+    134.0,
+    120.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   [
+    8.0,
+    142.0
+   ],
+   [
+    26.0,
+    142.0
+   ],
+   [
+    44.0,
+    142.0
+   ],
+   [
+    62.0,
+    142.0
+   ],
+   [
+    80.0,
+    142.0
+   ],
+   [
+    98.0,
+    142.0
+   ],
+   [
+    116.0,
+    142.0
+   ],
+   [
+    134.0,
+    142.0
+   ],
+   [
+    152.0,
+    142.0
+   ]
+  ],
+  "player_slots": []
+ },
+ "justtieredgens:blazegold_fuel_generator": {
+  "id": "justtieredgens:blazegold_fuel_generator",
+  "state": "Block{justtieredgens:blazegold_fuel_generator}",
+  "block_entity": "justtieredgens:blazegold_fuel_generator",
+  "energy": {
+   "any": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 8000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justtieredgens:blazegold_fuel_generator",
+  "slots": [
+   [
+    80.0,
+    13.0
+   ],
+   [
+    8.0,
+    84.0
+   ],
+   [
+    26.0,
+    84.0
+   ],
+   [
+    44.0,
+    84.0
+   ],
+   [
+    62.0,
+    84.0
+   ],
+   [
+    80.0,
+    84.0
+   ],
+   [
+    98.0,
+    84.0
+   ],
+   [
+    116.0,
+    84.0
+   ],
+   [
+    134.0,
+    84.0
+   ],
+   [
+    152.0,
+    84.0
+   ],
+   [
+    8.0,
+    102.0
+   ],
+   [
+    26.0,
+    102.0
+   ],
+   [
+    44.0,
+    102.0
+   ],
+   [
+    62.0,
+    102.0
+   ],
+   [
+    80.0,
+    102.0
+   ],
+   [
+    98.0,
+    102.0
+   ],
+   [
+    116.0,
+    102.0
+   ],
+   [
+    134.0,
+    102.0
+   ],
+   [
+    152.0,
+    102.0
+   ],
+   [
+    8.0,
+    120.0
+   ],
+   [
+    26.0,
+    120.0
+   ],
+   [
+    44.0,
+    120.0
+   ],
+   [
+    62.0,
+    120.0
+   ],
+   [
+    80.0,
+    120.0
+   ],
+   [
+    98.0,
+    120.0
+   ],
+   [
+    116.0,
+    120.0
+   ],
+   [
+    134.0,
+    120.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   [
+    8.0,
+    142.0
+   ],
+   [
+    26.0,
+    142.0
+   ],
+   [
+    44.0,
+    142.0
+   ],
+   [
+    62.0,
+    142.0
+   ],
+   [
+    80.0,
+    142.0
+   ],
+   [
+    98.0,
+    142.0
+   ],
+   [
+    116.0,
+    142.0
+   ],
+   [
+    134.0,
+    142.0
+   ],
+   [
+    152.0,
+    142.0
+   ]
+  ],
+  "player_slots": []
+ },
+ "justtieredgens:celestigem_coal_generator": {
+  "id": "justtieredgens:celestigem_coal_generator",
+  "state": "Block{justtieredgens:celestigem_coal_generator}",
+  "block_entity": "justtieredgens:celestigem_coal_generator",
+  "energy": {
+   "any": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justtieredgens:celestigem_coal_generator",
+  "slots": [
+   [
+    80.0,
+    13.0
+   ],
+   [
+    8.0,
+    84.0
+   ],
+   [
+    26.0,
+    84.0
+   ],
+   [
+    44.0,
+    84.0
+   ],
+   [
+    62.0,
+    84.0
+   ],
+   [
+    80.0,
+    84.0
+   ],
+   [
+    98.0,
+    84.0
+   ],
+   [
+    116.0,
+    84.0
+   ],
+   [
+    134.0,
+    84.0
+   ],
+   [
+    152.0,
+    84.0
+   ],
+   [
+    8.0,
+    102.0
+   ],
+   [
+    26.0,
+    102.0
+   ],
+   [
+    44.0,
+    102.0
+   ],
+   [
+    62.0,
+    102.0
+   ],
+   [
+    80.0,
+    102.0
+   ],
+   [
+    98.0,
+    102.0
+   ],
+   [
+    116.0,
+    102.0
+   ],
+   [
+    134.0,
+    102.0
+   ],
+   [
+    152.0,
+    102.0
+   ],
+   [
+    8.0,
+    120.0
+   ],
+   [
+    26.0,
+    120.0
+   ],
+   [
+    44.0,
+    120.0
+   ],
+   [
+    62.0,
+    120.0
+   ],
+   [
+    80.0,
+    120.0
+   ],
+   [
+    98.0,
+    120.0
+   ],
+   [
+    116.0,
+    120.0
+   ],
+   [
+    134.0,
+    120.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   [
+    8.0,
+    142.0
+   ],
+   [
+    26.0,
+    142.0
+   ],
+   [
+    44.0,
+    142.0
+   ],
+   [
+    62.0,
+    142.0
+   ],
+   [
+    80.0,
+    142.0
+   ],
+   [
+    98.0,
+    142.0
+   ],
+   [
+    116.0,
+    142.0
+   ],
+   [
+    134.0,
+    142.0
+   ],
+   [
+    152.0,
+    142.0
+   ]
+  ],
+  "player_slots": []
+ },
+ "justtieredgens:celestigem_fuel_generator": {
+  "id": "justtieredgens:celestigem_fuel_generator",
+  "state": "Block{justtieredgens:celestigem_fuel_generator}",
+  "block_entity": "justtieredgens:celestigem_fuel_generator",
+  "energy": {
+   "any": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 32000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justtieredgens:celestigem_fuel_generator",
+  "slots": [
+   [
+    80.0,
+    13.0
+   ],
+   [
+    8.0,
+    84.0
+   ],
+   [
+    26.0,
+    84.0
+   ],
+   [
+    44.0,
+    84.0
+   ],
+   [
+    62.0,
+    84.0
+   ],
+   [
+    80.0,
+    84.0
+   ],
+   [
+    98.0,
+    84.0
+   ],
+   [
+    116.0,
+    84.0
+   ],
+   [
+    134.0,
+    84.0
+   ],
+   [
+    152.0,
+    84.0
+   ],
+   [
+    8.0,
+    102.0
+   ],
+   [
+    26.0,
+    102.0
+   ],
+   [
+    44.0,
+    102.0
+   ],
+   [
+    62.0,
+    102.0
+   ],
+   [
+    80.0,
+    102.0
+   ],
+   [
+    98.0,
+    102.0
+   ],
+   [
+    116.0,
+    102.0
+   ],
+   [
+    134.0,
+    102.0
+   ],
+   [
+    152.0,
+    102.0
+   ],
+   [
+    8.0,
+    120.0
+   ],
+   [
+    26.0,
+    120.0
+   ],
+   [
+    44.0,
+    120.0
+   ],
+   [
+    62.0,
+    120.0
+   ],
+   [
+    80.0,
+    120.0
+   ],
+   [
+    98.0,
+    120.0
+   ],
+   [
+    116.0,
+    120.0
+   ],
+   [
+    134.0,
+    120.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   [
+    8.0,
+    142.0
+   ],
+   [
+    26.0,
+    142.0
+   ],
+   [
+    44.0,
+    142.0
+   ],
+   [
+    62.0,
+    142.0
+   ],
+   [
+    80.0,
+    142.0
+   ],
+   [
+    98.0,
+    142.0
+   ],
+   [
+    116.0,
+    142.0
+   ],
+   [
+    134.0,
+    142.0
+   ],
+   [
+    152.0,
+    142.0
+   ]
+  ],
+  "player_slots": []
+ },
+ "justtieredgens:eclipse_alloy_coal_generator": {
+  "id": "justtieredgens:eclipse_alloy_coal_generator",
+  "state": "Block{justtieredgens:eclipse_alloy_coal_generator}",
+  "block_entity": "justtieredgens:eclipse_alloy_coal_generator",
+  "energy": {
+   "any": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justtieredgens:eclipse_alloy_coal_generator",
+  "slots": [
+   [
+    80.0,
+    13.0
+   ],
+   [
+    8.0,
+    84.0
+   ],
+   [
+    26.0,
+    84.0
+   ],
+   [
+    44.0,
+    84.0
+   ],
+   [
+    62.0,
+    84.0
+   ],
+   [
+    80.0,
+    84.0
+   ],
+   [
+    98.0,
+    84.0
+   ],
+   [
+    116.0,
+    84.0
+   ],
+   [
+    134.0,
+    84.0
+   ],
+   [
+    152.0,
+    84.0
+   ],
+   [
+    8.0,
+    102.0
+   ],
+   [
+    26.0,
+    102.0
+   ],
+   [
+    44.0,
+    102.0
+   ],
+   [
+    62.0,
+    102.0
+   ],
+   [
+    80.0,
+    102.0
+   ],
+   [
+    98.0,
+    102.0
+   ],
+   [
+    116.0,
+    102.0
+   ],
+   [
+    134.0,
+    102.0
+   ],
+   [
+    152.0,
+    102.0
+   ],
+   [
+    8.0,
+    120.0
+   ],
+   [
+    26.0,
+    120.0
+   ],
+   [
+    44.0,
+    120.0
+   ],
+   [
+    62.0,
+    120.0
+   ],
+   [
+    80.0,
+    120.0
+   ],
+   [
+    98.0,
+    120.0
+   ],
+   [
+    116.0,
+    120.0
+   ],
+   [
+    134.0,
+    120.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   [
+    8.0,
+    142.0
+   ],
+   [
+    26.0,
+    142.0
+   ],
+   [
+    44.0,
+    142.0
+   ],
+   [
+    62.0,
+    142.0
+   ],
+   [
+    80.0,
+    142.0
+   ],
+   [
+    98.0,
+    142.0
+   ],
+   [
+    116.0,
+    142.0
+   ],
+   [
+    134.0,
+    142.0
+   ],
+   [
+    152.0,
+    142.0
+   ]
+  ],
+  "player_slots": []
+ },
+ "justtieredgens:eclipse_alloy_fuel_generator": {
+  "id": "justtieredgens:eclipse_alloy_fuel_generator",
+  "state": "Block{justtieredgens:eclipse_alloy_fuel_generator}",
+  "block_entity": "justtieredgens:eclipse_alloy_fuel_generator",
+  "energy": {
+   "any": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 128000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justtieredgens:eclipse_alloy_fuel_generator",
+  "slots": [
+   [
+    80.0,
+    13.0
+   ],
+   [
+    8.0,
+    84.0
+   ],
+   [
+    26.0,
+    84.0
+   ],
+   [
+    44.0,
+    84.0
+   ],
+   [
+    62.0,
+    84.0
+   ],
+   [
+    80.0,
+    84.0
+   ],
+   [
+    98.0,
+    84.0
+   ],
+   [
+    116.0,
+    84.0
+   ],
+   [
+    134.0,
+    84.0
+   ],
+   [
+    152.0,
+    84.0
+   ],
+   [
+    8.0,
+    102.0
+   ],
+   [
+    26.0,
+    102.0
+   ],
+   [
+    44.0,
+    102.0
+   ],
+   [
+    62.0,
+    102.0
+   ],
+   [
+    80.0,
+    102.0
+   ],
+   [
+    98.0,
+    102.0
+   ],
+   [
+    116.0,
+    102.0
+   ],
+   [
+    134.0,
+    102.0
+   ],
+   [
+    152.0,
+    102.0
+   ],
+   [
+    8.0,
+    120.0
+   ],
+   [
+    26.0,
+    120.0
+   ],
+   [
+    44.0,
+    120.0
+   ],
+   [
+    62.0,
+    120.0
+   ],
+   [
+    80.0,
+    120.0
+   ],
+   [
+    98.0,
+    120.0
+   ],
+   [
+    116.0,
+    120.0
+   ],
+   [
+    134.0,
+    120.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   [
+    8.0,
+    142.0
+   ],
+   [
+    26.0,
+    142.0
+   ],
+   [
+    44.0,
+    142.0
+   ],
+   [
+    62.0,
+    142.0
+   ],
+   [
+    80.0,
+    142.0
+   ],
+   [
+    98.0,
+    142.0
+   ],
+   [
+    116.0,
+    142.0
+   ],
+   [
+    134.0,
+    142.0
+   ],
+   [
+    152.0,
+    142.0
+   ]
+  ],
+  "player_slots": []
+ }
+}

@@ -1,0 +1,5 @@
+#!/bin/bash
+# star-look: our-look over the star mods in the running game, then the sheets original | ours
+export HZ_PIN=4d72ee1; cd ~
+for m in ${@:-powah justdirethings actuallyadditions oritech forbidden_arcanus rftoolsutility hostilenetworks xnet ironfurnaces industrialforegoing megacells advanced_ae mysticalagriculture draconicevolution reliquary enderio occultism ars_nouveau productivebees}; do
+echo "== $m $(date +%H:%M)"; ~/horizon/bin/our-look "^$m:" 2>&1 | tail -3; pgrep -x horizon-client >/dev/null || { echo "GAME GONE at $m"; exit 1; }; done; ~/horizon/bin/look-sheets

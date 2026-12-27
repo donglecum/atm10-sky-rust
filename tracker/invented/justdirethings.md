@@ -1,0 +1,161 @@
+# justdirethings: recipes standard ATM10 does not have
+
+## differs (105)
+- `data/justdirethings/recipe/blazegold_axe-leafbreaker.json` -> justdirethings:blazegold_axe; ours [["null"], ["blazegold_axe"], ["upgrade_leafbreaker"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_axe-smelter.json` -> justdirethings:blazegold_axe; ours [["null"], ["blazegold_axe"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_axe-treefeller.json` -> justdirethings:blazegold_axe; ours [["null"], ["blazegold_axe"], ["upgrade_treefeller"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_boots-groundstomp.json` -> justdirethings:blazegold_boots; ours [["null"], ["blazegold_boots"], ["upgrade_groundstomp"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_boots-jumpboost.json` -> justdirethings:blazegold_boots; ours [["null"], ["blazegold_boots"], ["upgrade_jumpboost"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_boots-stepheight.json` -> justdirethings:blazegold_boots; ours [["null"], ["blazegold_boots"], ["upgrade_stepheight"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_chestplate-extinguish.json` -> justdirethings:blazegold_chestplate; ours [["null"], ["blazegold_chestplate"], ["upgrade_extinguish"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_chestplate-invulnerability.json` -> justdirethings:blazegold_chestplate; ours [["null"], ["blazegold_chestplate"], ["upgrade_invulnerability"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_helmet-mindfog.json` -> justdirethings:blazegold_helmet; ours [["null"], ["blazegold_helmet"], ["upgrade_mindfog"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_helmet-stupefy.json` -> justdirethings:blazegold_helmet; ours [["null"], ["blazegold_helmet"], ["upgrade_stupefy"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_hoe-hammer.json` -> justdirethings:blazegold_hoe; ours [["null"], ["blazegold_hoe"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_leggings-runspeed.json` -> justdirethings:blazegold_leggings; ours [["null"], ["blazegold_leggings"], ["upgrade_runspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_leggings-swimspeed.json` -> justdirethings:blazegold_leggings; ours [["null"], ["blazegold_leggings"], ["upgrade_swimspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_leggings-walkspeed.json` -> justdirethings:blazegold_leggings; ours [["null"], ["blazegold_leggings"], ["upgrade_walkspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_shovel-hammer.json` -> justdirethings:blazegold_shovel; ours [["null"], ["blazegold_shovel"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_shovel-lawnmower.json` -> justdirethings:blazegold_shovel; ours [["null"], ["blazegold_shovel"], ["upgrade_lawnmower"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_shovel-skysweeper.json` -> justdirethings:blazegold_shovel; ours [["null"], ["blazegold_shovel"], ["upgrade_skysweeper"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_shovel-smelter.json` -> justdirethings:blazegold_shovel; ours [["null"], ["blazegold_shovel"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_sword-cauterizewounds.json` -> justdirethings:blazegold_sword; ours [["null"], ["blazegold_sword"], ["upgrade_cauterizewounds"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_sword-mobscanner.json` -> justdirethings:blazegold_sword; ours [["null"], ["blazegold_sword"], ["upgrade_mobscanner"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_sword-smoker.json` -> justdirethings:blazegold_sword; ours [["null"], ["blazegold_sword"], ["upgrade_smoker"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_blazegold-potionarrow.json` -> justdirethings:bow_blazegold; ours [["null"], ["bow_blazegold"], ["upgrade_potionarrow"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_blazegold-splash.json` -> justdirethings:bow_blazegold; ours [["null"], ["bow_blazegold"], ["upgrade_splash"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_celestigem-homing.json` -> justdirethings:bow_celestigem; ours [["null"], ["bow_celestigem"], ["upgrade_homing"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_celestigem-lingering.json` -> justdirethings:bow_celestigem; ours [["null"], ["bow_celestigem"], ["upgrade_lingering"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_celestigem-potionarrow.json` -> justdirethings:bow_celestigem; ours [["null"], ["bow_celestigem"], ["upgrade_potionarrow"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_celestigem-splash.json` -> justdirethings:bow_celestigem; ours [["null"], ["bow_celestigem"], ["upgrade_splash"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_eclipsealloy-epicarrow.json` -> justdirethings:bow_eclipsealloy; ours [["null"], ["bow_eclipsealloy"], ["upgrade_epicarrow"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_eclipsealloy-homing.json` -> justdirethings:bow_eclipsealloy; ours [["null"], ["bow_eclipsealloy"], ["upgrade_homing"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_eclipsealloy-lingering.json` -> justdirethings:bow_eclipsealloy; ours [["null"], ["bow_eclipsealloy"], ["upgrade_lingering"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_eclipsealloy-phase.json` -> justdirethings:bow_eclipsealloy; ours [["null"], ["bow_eclipsealloy"], ["upgrade_phase"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_eclipsealloy-potionarrow.json` -> justdirethings:bow_eclipsealloy; ours [["null"], ["bow_eclipsealloy"], ["upgrade_potionarrow"]]; original: craft, smith
+- `data/justdirethings/recipe/bow_eclipsealloy-splash.json` -> justdirethings:bow_eclipsealloy; ours [["null"], ["bow_eclipsealloy"], ["upgrade_splash"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_boots-groundstomp.json` -> justdirethings:celestigem_boots; ours [["null"], ["celestigem_boots"], ["upgrade_groundstomp"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_boots-jumpboost.json` -> justdirethings:celestigem_boots; ours [["null"], ["celestigem_boots"], ["upgrade_jumpboost"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_boots-negatefalldamage.json` -> justdirethings:celestigem_boots; ours [["null"], ["celestigem_boots"], ["upgrade_negatefalldamage"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_boots-stepheight.json` -> justdirethings:celestigem_boots; ours [["null"], ["celestigem_boots"], ["upgrade_stepheight"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_chestplate-elytra.json` -> justdirethings:celestigem_chestplate; ours [["null"], ["celestigem_chestplate"], ["upgrade_elytra"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_chestplate-extinguish.json` -> justdirethings:celestigem_chestplate; ours [["null"], ["celestigem_chestplate"], ["upgrade_extinguish"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_chestplate-invulnerability.json` -> justdirethings:celestigem_chestplate; ours [["null"], ["celestigem_chestplate"], ["upgrade_invulnerability"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_helmet-mindfog.json` -> justdirethings:celestigem_helmet; ours [["null"], ["celestigem_helmet"], ["upgrade_mindfog"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_helmet-nightvision.json` -> justdirethings:celestigem_helmet; ours [["null"], ["celestigem_helmet"], ["upgrade_nightvision"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_helmet-stupefy.json` -> justdirethings:celestigem_helmet; ours [["null"], ["celestigem_helmet"], ["upgrade_stupefy"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_helmet-waterbreathing.json` -> justdirethings:celestigem_helmet; ours [["null"], ["celestigem_helmet"], ["upgrade_waterbreathing"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_hoe-dropteleport.json` -> justdirethings:celestigem_hoe; ours [["null"], ["celestigem_hoe"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_hoe-hammer.json` -> justdirethings:celestigem_hoe; ours [["null"], ["celestigem_hoe"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_leggings-decoy.json` -> justdirethings:celestigem_leggings; ours [["null"], ["celestigem_leggings"], ["upgrade_decoy"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_leggings-runspeed.json` -> justdirethings:celestigem_leggings; ours [["null"], ["celestigem_leggings"], ["upgrade_runspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_leggings-swimspeed.json` -> justdirethings:celestigem_leggings; ours [["null"], ["celestigem_leggings"], ["upgrade_swimspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_leggings-walkspeed.json` -> justdirethings:celestigem_leggings; ours [["null"], ["celestigem_leggings"], ["upgrade_walkspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_sword-cauterizewounds.json` -> justdirethings:celestigem_sword; ours [["null"], ["celestigem_sword"], ["upgrade_cauterizewounds"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_sword-dropteleport.json` -> justdirethings:celestigem_sword; ours [["null"], ["celestigem_sword"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_sword-mobscanner.json` -> justdirethings:celestigem_sword; ours [["null"], ["celestigem_sword"], ["upgrade_mobscanner"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_sword-smoker.json` -> justdirethings:celestigem_sword; ours [["null"], ["celestigem_sword"], ["upgrade_smoker"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_axe-dropteleport.json` -> justdirethings:eclipsealloy_axe; ours [["null"], ["eclipsealloy_axe"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_axe-instabreak.json` -> justdirethings:eclipsealloy_axe; ours [["null"], ["eclipsealloy_axe"], ["upgrade_instabreak"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_axe-leafbreaker.json` -> justdirethings:eclipsealloy_axe; ours [["null"], ["eclipsealloy_axe"], ["upgrade_leafbreaker"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_axe-smelter.json` -> justdirethings:eclipsealloy_axe; ours [["null"], ["eclipsealloy_axe"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_axe-treefeller.json` -> justdirethings:eclipsealloy_axe; ours [["null"], ["eclipsealloy_axe"], ["upgrade_treefeller"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_boots-earthquake.json` -> justdirethings:eclipsealloy_boots; ours [["null"], ["eclipsealloy_boots"], ["upgrade_earthquake"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_boots-groundstomp.json` -> justdirethings:eclipsealloy_boots; ours [["null"], ["eclipsealloy_boots"], ["upgrade_groundstomp"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_boots-jumpboost.json` -> justdirethings:eclipsealloy_boots; ours [["null"], ["eclipsealloy_boots"], ["upgrade_jumpboost"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_boots-negatefalldamage.json` -> justdirethings:eclipsealloy_boots; ours [["null"], ["eclipsealloy_boots"], ["upgrade_negatefalldamage"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_boots-stepheight.json` -> justdirethings:eclipsealloy_boots; ours [["null"], ["eclipsealloy_boots"], ["upgrade_stepheight"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-deathprotection.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_deathprotection"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-elytra.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_elytra"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-extinguish.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_extinguish"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-flight.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_flight"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-invulnerability.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_invulnerability"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-lavaimmunity.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_lavaimmunity"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_chestplate-time_protection.json` -> justdirethings:eclipsealloy_chestplate; ours [["null"], ["eclipsealloy_chestplate"], ["upgrade_time_protection"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_helmet-debuffremover.json` -> justdirethings:eclipsealloy_helmet; ours [["null"], ["eclipsealloy_helmet"], ["upgrade_debuffremover"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_helmet-mindfog.json` -> justdirethings:eclipsealloy_helmet; ours [["null"], ["eclipsealloy_helmet"], ["upgrade_mindfog"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_helmet-nightvision.json` -> justdirethings:eclipsealloy_helmet; ours [["null"], ["eclipsealloy_helmet"], ["upgrade_nightvision"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_helmet-noai.json` -> justdirethings:eclipsealloy_helmet; ours [["null"], ["eclipsealloy_helmet"], ["upgrade_noai"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_helmet-stupefy.json` -> justdirethings:eclipsealloy_helmet; ours [["null"], ["eclipsealloy_helmet"], ["upgrade_stupefy"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_helmet-waterbreathing.json` -> justdirethings:eclipsealloy_helmet; ours [["null"], ["eclipsealloy_helmet"], ["upgrade_waterbreathing"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_hoe-dropteleport.json` -> justdirethings:eclipsealloy_hoe; ours [["null"], ["eclipsealloy_hoe"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_hoe-hammer.json` -> justdirethings:eclipsealloy_hoe; ours [["null"], ["eclipsealloy_hoe"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_leggings-decoy.json` -> justdirethings:eclipsealloy_leggings; ours [["null"], ["eclipsealloy_leggings"], ["upgrade_decoy"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_leggings-phase.json` -> justdirethings:eclipsealloy_leggings; ours [["null"], ["eclipsealloy_leggings"], ["upgrade_phase"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_leggings-runspeed.json` -> justdirethings:eclipsealloy_leggings; ours [["null"], ["eclipsealloy_leggings"], ["upgrade_runspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_leggings-swimspeed.json` -> justdirethings:eclipsealloy_leggings; ours [["null"], ["eclipsealloy_leggings"], ["upgrade_swimspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_leggings-walkspeed.json` -> justdirethings:eclipsealloy_leggings; ours [["null"], ["eclipsealloy_leggings"], ["upgrade_walkspeed"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-dropteleport.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_dropteleport"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-hammer.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_hammer"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-instabreak.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_instabreak"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-lawnmower.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_lawnmower"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-leafbreaker.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_leafbreaker"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-oreminer.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_oreminer"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-orexray.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_orexray"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-skysweeper.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_skysweeper"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-smelter.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_smelter"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel-treefeller.json` -> justdirethings:eclipsealloy_paxel; ours [["null"], ["eclipsealloy_paxel"], ["upgrade_treefeller"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_paxel.json` -> justdirethings:eclipsealloy_paxel; ours [["eclipsealloy_pickaxe"], ["eclipsealloy_axe"], ["eclipsealloy_shovel"]]; original: justdirethings:paxel, smith
+- `data/justdirethings/recipe/eclipsealloy_shovel-dropteleport.json` -> justdirethings:eclipsealloy_shovel; ours [["null"], ["eclipsealloy_shovel"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_shovel-hammer.json` -> justdirethings:eclipsealloy_shovel; ours [["null"], ["eclipsealloy_shovel"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_shovel-instabreak.json` -> justdirethings:eclipsealloy_shovel; ours [["null"], ["eclipsealloy_shovel"], ["upgrade_instabreak"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_shovel-lawnmower.json` -> justdirethings:eclipsealloy_shovel; ours [["null"], ["eclipsealloy_shovel"], ["upgrade_lawnmower"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_shovel-skysweeper.json` -> justdirethings:eclipsealloy_shovel; ours [["null"], ["eclipsealloy_shovel"], ["upgrade_skysweeper"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_shovel-smelter.json` -> justdirethings:eclipsealloy_shovel; ours [["null"], ["eclipsealloy_shovel"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_sword-cauterizewounds.json` -> justdirethings:eclipsealloy_sword; ours [["null"], ["eclipsealloy_sword"], ["upgrade_cauterizewounds"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_sword-dropteleport.json` -> justdirethings:eclipsealloy_sword; ours [["null"], ["eclipsealloy_sword"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_sword-glowing.json` -> justdirethings:eclipsealloy_sword; ours [["null"], ["eclipsealloy_sword"], ["upgrade_glowing"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_sword-smoker.json` -> justdirethings:eclipsealloy_sword; ours [["null"], ["eclipsealloy_sword"], ["upgrade_smoker"]]; original: craft, smith
+
+## kubejs (35)
+- `data/justdirethings/recipe/blazegold_pickaxe-hammer.json` -> justdirethings:blazegold_pickaxe; ours [["null"], ["blazegold_pickaxe"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_pickaxe-oreminer.json` -> justdirethings:blazegold_pickaxe; ours [["null"], ["blazegold_pickaxe"], ["upgrade_oreminer"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_pickaxe-orescanner.json` -> justdirethings:blazegold_pickaxe; ours [["null"], ["blazegold_pickaxe"], ["upgrade_orescanner"]]; original: craft, smith
+- `data/justdirethings/recipe/blazegold_pickaxe-smelter.json` -> justdirethings:blazegold_pickaxe; ours [["null"], ["blazegold_pickaxe"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_axe-dropteleport.json` -> justdirethings:celestigem_axe; ours [["null"], ["celestigem_axe"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_axe-leafbreaker.json` -> justdirethings:celestigem_axe; ours [["null"], ["celestigem_axe"], ["upgrade_leafbreaker"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_axe-smelter.json` -> justdirethings:celestigem_axe; ours [["null"], ["celestigem_axe"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_axe-treefeller.json` -> justdirethings:celestigem_axe; ours [["null"], ["celestigem_axe"], ["upgrade_treefeller"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_paxel-dropteleport.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_dropteleport"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-hammer.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_hammer"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-lawnmower.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_lawnmower"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-leafbreaker.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_leafbreaker"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-oreminer.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_oreminer"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-orescanner.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_orescanner"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-skysweeper.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_skysweeper"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-smelter.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_smelter"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel-treefeller.json` -> justdirethings:celestigem_paxel; ours [["null"], ["celestigem_paxel"], ["upgrade_treefeller"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_paxel.json` -> justdirethings:celestigem_paxel; ours [["celestigem_pickaxe"], ["celestigem_axe"], ["celestigem_shovel"]]; original: justdirethings:paxel
+- `data/justdirethings/recipe/celestigem_pickaxe-dropteleport.json` -> justdirethings:celestigem_pickaxe; ours [["null"], ["celestigem_pickaxe"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_pickaxe-hammer.json` -> justdirethings:celestigem_pickaxe; ours [["null"], ["celestigem_pickaxe"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_pickaxe-oreminer.json` -> justdirethings:celestigem_pickaxe; ours [["null"], ["celestigem_pickaxe"], ["upgrade_oreminer"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_pickaxe-orescanner.json` -> justdirethings:celestigem_pickaxe; ours [["null"], ["celestigem_pickaxe"], ["upgrade_orescanner"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_pickaxe-smelter.json` -> justdirethings:celestigem_pickaxe; ours [["null"], ["celestigem_pickaxe"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_shovel-dropteleport.json` -> justdirethings:celestigem_shovel; ours [["null"], ["celestigem_shovel"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_shovel-hammer.json` -> justdirethings:celestigem_shovel; ours [["null"], ["celestigem_shovel"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_shovel-lawnmower.json` -> justdirethings:celestigem_shovel; ours [["null"], ["celestigem_shovel"], ["upgrade_lawnmower"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_shovel-skysweeper.json` -> justdirethings:celestigem_shovel; ours [["null"], ["celestigem_shovel"], ["upgrade_skysweeper"]]; original: craft, smith
+- `data/justdirethings/recipe/celestigem_shovel-smelter.json` -> justdirethings:celestigem_shovel; ours [["null"], ["celestigem_shovel"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_pickaxe-dropteleport.json` -> justdirethings:eclipsealloy_pickaxe; ours [["null"], ["eclipsealloy_pickaxe"], ["upgrade_dropteleport"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_pickaxe-hammer.json` -> justdirethings:eclipsealloy_pickaxe; ours [["null"], ["eclipsealloy_pickaxe"], ["upgrade_hammer"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_pickaxe-instabreak.json` -> justdirethings:eclipsealloy_pickaxe; ours [["null"], ["eclipsealloy_pickaxe"], ["upgrade_instabreak"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_pickaxe-oreminer.json` -> justdirethings:eclipsealloy_pickaxe; ours [["null"], ["eclipsealloy_pickaxe"], ["upgrade_oreminer"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_pickaxe-orexray.json` -> justdirethings:eclipsealloy_pickaxe; ours [["null"], ["eclipsealloy_pickaxe"], ["upgrade_orexray"]]; original: craft, smith
+- `data/justdirethings/recipe/eclipsealloy_pickaxe-smelter.json` -> justdirethings:eclipsealloy_pickaxe; ours [["null"], ["eclipsealloy_pickaxe"], ["upgrade_smelter"]]; original: craft, smith
+- `data/justdirethings/recipe/upgrade_orexray.json` -> justdirethings:upgrade_orexray; ours [[["calibrated_sculk_sensor"], 2], [["sculk_shrieker"], 2], [["unobtainium_ingot"], 4], [["upgrade_blank"], 1]]; original: craft
+
+## shortcut (14)
+- `data/justdirethings/recipe/bow_ferricore-potionarrow.json` -> justdirethings:bow_ferricore; ours [["null"], ["bow_ferricore"], ["upgrade_potionarrow"]]; original: craft
+- `data/justdirethings/recipe/ferricore_axe-leafbreaker.json` -> justdirethings:ferricore_axe; ours [["null"], ["ferricore_axe"], ["upgrade_leafbreaker"]]; original: craft
+- `data/justdirethings/recipe/ferricore_axe-treefeller.json` -> justdirethings:ferricore_axe; ours [["null"], ["ferricore_axe"], ["upgrade_treefeller"]]; original: craft
+- `data/justdirethings/recipe/ferricore_boots-jumpboost.json` -> justdirethings:ferricore_boots; ours [["null"], ["ferricore_boots"], ["upgrade_jumpboost"]]; original: craft
+- `data/justdirethings/recipe/ferricore_boots-stepheight.json` -> justdirethings:ferricore_boots; ours [["null"], ["ferricore_boots"], ["upgrade_stepheight"]]; original: craft
+- `data/justdirethings/recipe/ferricore_chestplate-invulnerability.json` -> justdirethings:ferricore_chestplate; ours [["null"], ["ferricore_chestplate"], ["upgrade_invulnerability"]]; original: craft
+- `data/justdirethings/recipe/ferricore_helmet-mindfog.json` -> justdirethings:ferricore_helmet; ours [["null"], ["ferricore_helmet"], ["upgrade_mindfog"]]; original: craft
+- `data/justdirethings/recipe/ferricore_leggings-runspeed.json` -> justdirethings:ferricore_leggings; ours [["null"], ["ferricore_leggings"], ["upgrade_runspeed"]]; original: craft
+- `data/justdirethings/recipe/ferricore_leggings-walkspeed.json` -> justdirethings:ferricore_leggings; ours [["null"], ["ferricore_leggings"], ["upgrade_walkspeed"]]; original: craft
+- `data/justdirethings/recipe/ferricore_pickaxe-oreminer.json` -> justdirethings:ferricore_pickaxe; ours [["null"], ["ferricore_pickaxe"], ["upgrade_oreminer"]]; original: craft
+- `data/justdirethings/recipe/ferricore_pickaxe-orescanner.json` -> justdirethings:ferricore_pickaxe; ours [["null"], ["ferricore_pickaxe"], ["upgrade_orescanner"]]; original: craft
+- `data/justdirethings/recipe/ferricore_shovel-lawnmower.json` -> justdirethings:ferricore_shovel; ours [["null"], ["ferricore_shovel"], ["upgrade_lawnmower"]]; original: craft
+- `data/justdirethings/recipe/ferricore_shovel-skysweeper.json` -> justdirethings:ferricore_shovel; ours [["null"], ["ferricore_shovel"], ["upgrade_skysweeper"]]; original: craft
+- `data/justdirethings/recipe/ferricore_sword-mobscanner.json` -> justdirethings:ferricore_sword; ours [["null"], ["ferricore_sword"], ["upgrade_mobscanner"]]; original: craft

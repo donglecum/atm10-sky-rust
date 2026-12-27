@@ -1,0 +1,99 @@
+{
+ "industrialforegoingsouls:soul_laser_base": {
+  "id": "industrialforegoingsouls:soul_laser_base",
+  "state": "Block{industrialforegoingsouls:soul_laser_base}",
+  "block_entity": "industrialforegoingsouls:soul_laser_base",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "industrialforegoingsouls:soul_network_pipe": {
+  "id": "industrialforegoingsouls:soul_network_pipe",
+  "state": "Block{industrialforegoingsouls:soul_network_pipe}[down=no,east=no,north=no,south=no,up=no,waterlogged=false,west=no]",
+  "block_entity": "industrialforegoingsouls:soul_network_pipe"
+ },
+ "industrialforegoingsouls:soul_surge": {
+  "id": "industrialforegoingsouls:soul_surge",
+  "state": "Block{industrialforegoingsouls:soul_surge}[down=true,east=true,enabled=true,facing=down,top=false,up=true,waterlogged=false,west=true]",
+  "block_entity": "industrialforegoingsouls:soul_surge"
+ }
+}

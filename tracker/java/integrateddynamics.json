@@ -1,0 +1,1447 @@
+{
+ "integrateddynamics:cable": {
+  "id": "integrateddynamics:cable",
+  "state": "Block{integrateddynamics:cable}[ticking=true,waterlogged=false]",
+  "block_entity": "integrateddynamics:multipart_ticking",
+  "menu": null
+ },
+ "integrateddynamics:coal_generator": {
+  "id": "integrateddynamics:coal_generator",
+  "state": "Block{integrateddynamics:coal_generator}[facing=north,lit=false]",
+  "block_entity": "integrateddynamics:coal_generator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:coal_generator",
+  "slots": [
+   [
+    80,
+    11
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    104
+   ],
+   [
+    152,
+    82
+   ],
+   36
+  ]
+ },
+ "integrateddynamics:delay": {
+  "id": "integrateddynamics:delay",
+  "state": "Block{integrateddynamics:delay}[facing=north]",
+  "block_entity": "integrateddynamics:delay",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:delay",
+  "slots": [
+   [
+    81,
+    25
+   ],
+   [
+    56,
+    78
+   ],
+   [
+    104,
+    78
+   ]
+  ],
+  "player_slots": [
+   [
+    9,
+    203
+   ],
+   [
+    153,
+    181
+   ],
+   36
+  ]
+ },
+ "integrateddynamics:drying_basin": {
+  "id": "integrateddynamics:drying_basin",
+  "state": "Block{integrateddynamics:drying_basin}",
+  "block_entity": "integrateddynamics:drying_basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "integrateddynamics:energy_battery": {
+  "id": "integrateddynamics:energy_battery",
+  "state": "Block{integrateddynamics:energy_battery}",
+  "block_entity": "integrateddynamics:energy_battery",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   }
+  },
+  "menu": null
+ },
+ "integrateddynamics:energy_battery_creative": {
+  "id": "integrateddynamics:energy_battery_creative",
+  "state": "Block{integrateddynamics:energy_battery_creative}",
+  "block_entity": "integrateddynamics:energy_battery",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "integrateddynamics:materializer": {
+  "id": "integrateddynamics:materializer",
+  "state": "Block{integrateddynamics:materializer}[facing=north]",
+  "block_entity": "integrateddynamics:materializer",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:materializer",
+  "slots": [
+   [
+    81,
+    25
+   ],
+   [
+    56,
+    78
+   ],
+   [
+    104,
+    78
+   ]
+  ],
+  "player_slots": [
+   [
+    9,
+    165
+   ],
+   [
+    153,
+    143
+   ],
+   36
+  ]
+ },
+ "integrateddynamics:mechanical_drying_basin": {
+  "id": "integrateddynamics:mechanical_drying_basin",
+  "state": "Block{integrateddynamics:mechanical_drying_basin}[lit=false]",
+  "block_entity": "integrateddynamics:mechanical_drying_basin",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    100000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:mechanical_drying_basin",
+  "slots": [
+   [
+    54,
+    37
+   ],
+   [
+    108,
+    29
+   ],
+   [
+    126,
+    29
+   ],
+   [
+    108,
+    47
+   ],
+   [
+    126,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    144
+   ],
+   [
+    152,
+    122
+   ],
+   36
+  ]
+ },
+ "integrateddynamics:mechanical_squeezer": {
+  "id": "integrateddynamics:mechanical_squeezer",
+  "state": "Block{integrateddynamics:mechanical_squeezer}[lit=false]",
+  "block_entity": "integrateddynamics:mechanical_squeezer",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100000
+   }
+  },
+  "fluid": {
+   "any": [
+    100000.0
+   ],
+   "down": [
+    100000.0
+   ],
+   "up": [
+    100000.0
+   ],
+   "north": [
+    100000.0
+   ],
+   "south": [
+    100000.0
+   ],
+   "west": [
+    100000.0
+   ],
+   "east": [
+    100000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:mechanical_squeezer",
+  "slots": [
+   [
+    44,
+    37
+   ],
+   [
+    98,
+    29
+   ],
+   [
+    116,
+    29
+   ],
+   [
+    98,
+    47
+   ],
+   [
+    116,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    144
+   ],
+   [
+    152,
+    122
+   ],
+   36
+  ]
+ },
+ "integrateddynamics:proxy": {
+  "id": "integrateddynamics:proxy",
+  "state": "Block{integrateddynamics:proxy}[facing=north]",
+  "block_entity": "integrateddynamics:proxy",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:proxy",
+  "slots": [
+   [
+    81,
+    25
+   ],
+   [
+    56,
+    78
+   ],
+   [
+    104,
+    78
+   ]
+  ],
+  "player_slots": [
+   [
+    9,
+    165
+   ],
+   [
+    153,
+    143
+   ],
+   36
+  ]
+ },
+ "integrateddynamics:squeezer": {
+  "id": "integrateddynamics:squeezer",
+  "state": "Block{integrateddynamics:squeezer}[axis=x,height=1]",
+  "block_entity": "integrateddynamics:squeezer",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "integrateddynamics:variablestore": {
+  "id": "integrateddynamics:variablestore",
+  "state": "Block{integrateddynamics:variablestore}[facing=north]",
+  "block_entity": "integrateddynamics:variable_store",
+  "items": {
+   "any": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 45,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "integrateddynamics:variablestore",
+  "slots": [
+   [
+    8,
+    18
+   ],
+   [
+    26,
+    18
+   ],
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    98,
+    18
+   ],
+   [
+    116,
+    18
+   ],
+   [
+    134,
+    18
+   ],
+   [
+    152,
+    18
+   ],
+   [
+    8,
+    36
+   ],
+   [
+    26,
+    36
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    98,
+    36
+   ],
+   [
+    116,
+    36
+   ],
+   [
+    134,
+    36
+   ],
+   [
+    152,
+    36
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    72
+   ],
+   [
+    26,
+    72
+   ],
+   [
+    44,
+    72
+   ],
+   [
+    62,
+    72
+   ],
+   [
+    80,
+    72
+   ],
+   [
+    98,
+    72
+   ],
+   [
+    116,
+    72
+   ],
+   [
+    134,
+    72
+   ],
+   [
+    152,
+    72
+   ],
+   [
+    8,
+    90
+   ],
+   [
+    26,
+    90
+   ],
+   [
+    44,
+    90
+   ],
+   [
+    62,
+    90
+   ],
+   [
+    80,
+    90
+   ],
+   [
+    98,
+    90
+   ],
+   [
+    116,
+    90
+   ],
+   [
+    134,
+    90
+   ],
+   [
+    152,
+    90
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    179
+   ],
+   [
+    152,
+    157
+   ],
+   36
+  ]
+ }
+}

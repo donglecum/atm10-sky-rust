@@ -1,0 +1,8 @@
+{
+ "camol:camo_configurator": {
+  "id": "camol:camo_configurator",
+  "state": "Block{camol:camo_configurator}",
+  "block_entity": "camol:camo_configurator",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

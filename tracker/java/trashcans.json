@@ -1,0 +1,244 @@
+{
+ "trashcans:energy_trash_can": {
+  "id": "trashcans:energy_trash_can",
+  "state": "Block{trashcans:energy_trash_can}[waterlogged=false]",
+  "block_entity": "trashcans:energy_trash_can_tile",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   }
+  }
+ },
+ "trashcans:item_trash_can": {
+  "id": "trashcans:item_trash_can",
+  "state": "Block{trashcans:item_trash_can}[waterlogged=false]",
+  "block_entity": "trashcans:item_trash_can_tile",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  }
+ },
+ "trashcans:liquid_trash_can": {
+  "id": "trashcans:liquid_trash_can",
+  "state": "Block{trashcans:liquid_trash_can}[waterlogged=false]",
+  "block_entity": "trashcans:liquid_trash_can_tile",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  }
+ },
+ "trashcans:ultimate_trash_can": {
+  "id": "trashcans:ultimate_trash_can",
+  "state": "Block{trashcans:ultimate_trash_can}[waterlogged=false]",
+  "block_entity": "trashcans:ultimate_trash_can_tile",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   }
+  },
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  }
+ }
+}

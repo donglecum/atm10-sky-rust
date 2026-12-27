@@ -1,0 +1,3330 @@
+{
+ "ae2:16k_crafting_storage": {
+  "id": "ae2:16k_crafting_storage",
+  "state": "CraftingUnitBlock[16k_crafting_storage][formed=true,powered=false]",
+  "block_entity": "ae2:crafting_storage",
+  "menu": null
+ },
+ "ae2:1k_crafting_storage": {
+  "id": "ae2:1k_crafting_storage",
+  "state": "CraftingUnitBlock[1k_crafting_storage][formed=true,powered=false]",
+  "block_entity": "ae2:crafting_storage",
+  "menu": null
+ },
+ "ae2:256k_crafting_storage": {
+  "id": "ae2:256k_crafting_storage",
+  "state": "CraftingUnitBlock[256k_crafting_storage][formed=true,powered=false]",
+  "block_entity": "ae2:crafting_storage",
+  "menu": null
+ },
+ "ae2:4k_crafting_storage": {
+  "id": "ae2:4k_crafting_storage",
+  "state": "CraftingUnitBlock[4k_crafting_storage][formed=true,powered=false]",
+  "block_entity": "ae2:crafting_storage",
+  "menu": null
+ },
+ "ae2:64k_crafting_storage": {
+  "id": "ae2:64k_crafting_storage",
+  "state": "CraftingUnitBlock[64k_crafting_storage][formed=true,powered=false]",
+  "block_entity": "ae2:crafting_storage",
+  "menu": null
+ },
+ "ae2:cable_bus": {
+  "id": "ae2:cable_bus",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "ae2:cell_workbench": {
+  "id": "ae2:cell_workbench",
+  "state": "CellWorkbenchBlock[cell_workbench][facing=north,spin=0]",
+  "block_entity": "ae2:cell_workbench",
+  "menu": "ae2:cellworkbench",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:charger": {
+  "id": "ae2:charger",
+  "state": "ChargerBlock[charger][facing=north,spin=0]",
+  "block_entity": "ae2:charger",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "up": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "south": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "west": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "east": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   }
+  },
+  "menu": null
+ },
+ "ae2:chest": {
+  "id": "ae2:chest",
+  "state": "MEChestBlock[chest][facing=north,lights_on=false,spin=0]",
+  "block_entity": "ae2:chest",
+  "energy": {
+   "any": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:me_chest",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:condenser": {
+  "id": "ae2:condenser",
+  "state": "CondenserBlock[condenser]",
+  "block_entity": "ae2:condenser",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:condenser",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:controller": {
+  "id": "ae2:controller",
+  "state": "ControllerBlock[controller][state=offline,type=block]",
+  "block_entity": "ae2:controller",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   },
+   "down": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   },
+   "up": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   },
+   "north": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16050
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "ae2:controller_networkstatus",
+  "slots": [],
+  "player_slots": []
+ },
+ "ae2:crafting_accelerator": {
+  "id": "ae2:crafting_accelerator",
+  "state": "CraftingUnitBlock[crafting_accelerator][formed=false,powered=false]",
+  "block_entity": "ae2:crafting_unit",
+  "menu": null
+ },
+ "ae2:crafting_monitor": {
+  "id": "ae2:crafting_monitor",
+  "state": "CraftingMonitorBlock[crafting_monitor][facing=north,formed=false,powered=false,spin=0]",
+  "block_entity": "ae2:crafting_monitor",
+  "menu": null
+ },
+ "ae2:crafting_unit": {
+  "id": "ae2:crafting_unit",
+  "state": "CraftingUnitBlock[crafting_unit][formed=false,powered=false]",
+  "block_entity": "ae2:crafting_unit",
+  "menu": null
+ },
+ "ae2:crank": {
+  "id": "ae2:crank",
+  "state": "CrankBlock[crank][facing=north]",
+  "block_entity": "ae2:crank",
+  "menu": null
+ },
+ "ae2:creative_energy_cell": {
+  "id": "ae2:creative_energy_cell",
+  "state": "CreativeEnergyCellBlock[creative_energy_cell]",
+  "block_entity": "ae2:creative_energy_cell",
+  "menu": null
+ },
+ "ae2:crystal_resonance_generator": {
+  "id": "ae2:crystal_resonance_generator",
+  "state": "CrystalResonanceGeneratorBlock[crystal_resonance_generator][facing=north,waterlogged=false]",
+  "block_entity": "ae2:crystal_resonance_generator",
+  "menu": null
+ },
+ "ae2:dense_energy_cell": {
+  "id": "ae2:dense_energy_cell",
+  "state": "EnergyCellBlock[dense_energy_cell][fullness=0]",
+  "block_entity": "ae2:dense_energy_cell",
+  "menu": null
+ },
+ "ae2:drive": {
+  "id": "ae2:drive",
+  "state": "DriveBlock[drive][facing=north,spin=0]",
+  "block_entity": "ae2:drive",
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "ae2:drive",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:energy_acceptor": {
+  "id": "ae2:energy_acceptor",
+  "state": "EnergyAcceptorBlock[energy_acceptor]",
+  "block_entity": "ae2:energy_acceptor",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": null
+ },
+ "ae2:energy_cell": {
+  "id": "ae2:energy_cell",
+  "state": "EnergyCellBlock[energy_cell][fullness=0]",
+  "block_entity": "ae2:energy_cell",
+  "menu": null
+ },
+ "ae2:growth_accelerator": {
+  "id": "ae2:growth_accelerator",
+  "state": "GrowthAcceleratorBlock[growth_accelerator][facing=north,powered=false]",
+  "block_entity": "ae2:growth_accelerator",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "south": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   }
+  },
+  "menu": null
+ },
+ "ae2:inscriber": {
+  "id": "ae2:inscriber",
+  "state": "InscriberBlock[inscriber][facing=north,spin=0,waterlogged=false]",
+  "block_entity": "ae2:inscriber",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "up": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "south": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "west": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   },
+   "east": {
+    "max": 3200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3200
+   }
+  },
+  "menu": "ae2:inscriber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:interface": {
+  "id": "ae2:interface",
+  "state": "InterfaceBlock[interface]",
+  "block_entity": "ae2:interface",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "up": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "north": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "south": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "west": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "east": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "ae2:interface",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:io_port": {
+  "id": "ae2:io_port",
+  "state": "IOPortBlock[io_port][facing=north,powered=false,spin=0]",
+  "block_entity": "ae2:io_port",
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:ioport",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:light_detector": {
+  "id": "ae2:light_detector",
+  "state": "LightDetectorBlock[light_detector][facing=up,odd=false,waterlogged=false]",
+  "block_entity": "ae2:light_detector",
+  "menu": null
+ },
+ "ae2:molecular_assembler": {
+  "id": "ae2:molecular_assembler",
+  "state": "MolecularAssemblerBlock[molecular_assembler][powered=false]",
+  "block_entity": "ae2:molecular_assembler",
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "ae2:molecular_assembler",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:mysterious_cube": {
+  "id": "ae2:mysterious_cube",
+  "state": "MysteriousCubeBlock[mysterious_cube]",
+  "block_entity": "ae2:mysterious_cube",
+  "menu": null
+ },
+ "ae2:paint": {
+  "id": "ae2:paint",
+  "state": "PaintSplotchesBlock[paint][facing=north,light_level=0]",
+  "block_entity": "ae2:paint",
+  "menu": null
+ },
+ "ae2:pattern_provider": {
+  "id": "ae2:pattern_provider",
+  "state": "PatternProviderBlock[pattern_provider][push_direction=all]",
+  "block_entity": "ae2:pattern_provider",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "up": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "north": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "south": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "west": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "east": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "ae2:pattern_provider",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:quantum_link": {
+  "id": "ae2:quantum_link",
+  "state": "QuantumLinkChamberBlock[quantum_link][formed=false,waterlogged=false]",
+  "block_entity": "ae2:quantum_ring",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "ae2:qnb",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:quantum_ring": {
+  "id": "ae2:quantum_ring",
+  "state": "QuantumRingBlock[quantum_ring][formed=false,waterlogged=false]",
+  "block_entity": "ae2:quantum_ring",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "ae2:sky_stone_chest": {
+  "id": "ae2:sky_stone_chest",
+  "state": "SkyChestBlock[sky_stone_chest][facing=north,waterlogged=false]",
+  "block_entity": "ae2:sky_chest",
+  "items": {
+   "any": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:skychest",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:sky_stone_tank": {
+  "id": "ae2:sky_stone_tank",
+  "state": "SkyStoneTankBlock[sky_stone_tank]",
+  "block_entity": "ae2:sky_tank",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "ae2:smooth_sky_stone_chest": {
+  "id": "ae2:smooth_sky_stone_chest",
+  "state": "SkyChestBlock[smooth_sky_stone_chest][facing=north,waterlogged=false]",
+  "block_entity": "ae2:sky_chest",
+  "items": {
+   "any": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 36,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:skychest",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:spatial_anchor": {
+  "id": "ae2:spatial_anchor",
+  "state": "SpatialAnchorBlock[spatial_anchor][facing=north,powered=false]",
+  "block_entity": "ae2:spatial_anchor",
+  "menu": "ae2:spatialanchor",
+  "slots": [],
+  "player_slots": []
+ },
+ "ae2:spatial_io_port": {
+  "id": "ae2:spatial_io_port",
+  "state": "SpatialIOPortBlock[spatial_io_port][facing=north,powered=false,spin=0]",
+  "block_entity": "ae2:spatial_io_port",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:spatialioport",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:spatial_pylon": {
+  "id": "ae2:spatial_pylon",
+  "state": "SpatialPylonBlock[spatial_pylon][powered_on=false]",
+  "block_entity": "ae2:spatial_pylon",
+  "menu": null
+ },
+ "ae2:vibration_chamber": {
+  "id": "ae2:vibration_chamber",
+  "state": "VibrationChamberBlock[vibration_chamber][active=false,facing=north,spin=0]",
+  "block_entity": "ae2:vibration_chamber",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:vibrationchamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "ae2:wireless_access_point": {
+  "id": "ae2:wireless_access_point",
+  "state": "WirelessAccessPointBlock[wireless_access_point][facing=north,state=off,waterlogged=false]",
+  "block_entity": "ae2:wireless_access_point",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "ae2:wireless_access_point",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ }
+}

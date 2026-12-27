@@ -1,0 +1,63 @@
+{
+ "mininggadgets:modificationtable": {
+  "id": "mininggadgets:modificationtable",
+  "state": "Block{mininggadgets:modificationtable}[facing=north]",
+  "block_entity": "mininggadgets:modificationtable",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "mininggadgets:renderblock": {
+  "id": "mininggadgets:renderblock",
+  "state": "Block{mininggadgets:renderblock}",
+  "block_entity": "mininggadgets:renderblock"
+ }
+}

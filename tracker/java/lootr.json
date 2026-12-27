@@ -1,0 +1,42 @@
+{
+ "lootr:decorated_pot": {
+  "id": "lootr:decorated_pot",
+  "state": "Block{lootr:decorated_pot}[cracked=false,facing=north,waterlogged=false]",
+  "block_entity": "lootr:decorated_pot"
+ },
+ "lootr:lootr_barrel": {
+  "id": "lootr:lootr_barrel",
+  "state": "Block{lootr:lootr_barrel}[facing=north,open=false]",
+  "block_entity": "lootr:lootr_barrel"
+ },
+ "lootr:lootr_chest": {
+  "id": "lootr:lootr_chest",
+  "state": "Block{lootr:lootr_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "lootr:lootr_chest"
+ },
+ "lootr:lootr_inventory": {
+  "id": "lootr:lootr_inventory",
+  "state": "Block{lootr:lootr_inventory}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "lootr:lootr_inventory"
+ },
+ "lootr:lootr_shulker": {
+  "id": "lootr:lootr_shulker",
+  "state": "Block{lootr:lootr_shulker}[facing=up]",
+  "block_entity": "lootr:lootr_shulker"
+ },
+ "lootr:lootr_trapped_chest": {
+  "id": "lootr:lootr_trapped_chest",
+  "state": "Block{lootr:lootr_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "lootr:lootr_trapped_chest"
+ },
+ "lootr:suspicious_gravel": {
+  "id": "lootr:suspicious_gravel",
+  "state": "Block{lootr:suspicious_gravel}[dusted=0]",
+  "block_entity": "lootr:brushable_block"
+ },
+ "lootr:suspicious_sand": {
+  "id": "lootr:suspicious_sand",
+  "state": "Block{lootr:suspicious_sand}[dusted=0]",
+  "block_entity": "lootr:brushable_block"
+ }
+}

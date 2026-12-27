@@ -1,0 +1,167 @@
+{
+ "iceandfire:dragonforge_fire_brick": {
+  "id": "iceandfire:dragonforge_fire_brick",
+  "state": "Block{iceandfire:dragonforge_fire_brick}[grill=false]",
+  "block_entity": "iceandfire:dragonforge_brick"
+ },
+ "iceandfire:dragonforge_fire_core": {
+  "id": "iceandfire:dragonforge_fire_core",
+  "state": "Block{iceandfire:dragonforge_fire_core}",
+  "block_entity": "iceandfire:dragonforge_core"
+ },
+ "iceandfire:dragonforge_fire_core_disabled": {
+  "id": "iceandfire:dragonforge_fire_core_disabled",
+  "state": "Block{iceandfire:dragonforge_fire_core_disabled}",
+  "block_entity": "iceandfire:dragonforge_core"
+ },
+ "iceandfire:dragonforge_fire_input": {
+  "id": "iceandfire:dragonforge_fire_input",
+  "state": "Block{iceandfire:dragonforge_fire_input}[active=false]",
+  "block_entity": "iceandfire:dragonforge_input"
+ },
+ "iceandfire:dragonforge_ice_brick": {
+  "id": "iceandfire:dragonforge_ice_brick",
+  "state": "Block{iceandfire:dragonforge_ice_brick}[grill=false]",
+  "block_entity": "iceandfire:dragonforge_brick"
+ },
+ "iceandfire:dragonforge_ice_core": {
+  "id": "iceandfire:dragonforge_ice_core",
+  "state": "Block{iceandfire:dragonforge_ice_core}",
+  "block_entity": "iceandfire:dragonforge_core"
+ },
+ "iceandfire:dragonforge_ice_core_disabled": {
+  "id": "iceandfire:dragonforge_ice_core_disabled",
+  "state": "Block{iceandfire:dragonforge_ice_core_disabled}",
+  "block_entity": "iceandfire:dragonforge_core"
+ },
+ "iceandfire:dragonforge_ice_input": {
+  "id": "iceandfire:dragonforge_ice_input",
+  "state": "Block{iceandfire:dragonforge_ice_input}[active=false]",
+  "block_entity": "iceandfire:dragonforge_input"
+ },
+ "iceandfire:dragonforge_lightning_brick": {
+  "id": "iceandfire:dragonforge_lightning_brick",
+  "state": "Block{iceandfire:dragonforge_lightning_brick}[grill=false]",
+  "block_entity": "iceandfire:dragonforge_brick"
+ },
+ "iceandfire:dragonforge_lightning_core": {
+  "id": "iceandfire:dragonforge_lightning_core",
+  "state": "Block{iceandfire:dragonforge_lightning_core}",
+  "block_entity": "iceandfire:dragonforge_core"
+ },
+ "iceandfire:dragonforge_lightning_core_disabled": {
+  "id": "iceandfire:dragonforge_lightning_core_disabled",
+  "state": "Block{iceandfire:dragonforge_lightning_core_disabled}",
+  "block_entity": "iceandfire:dragonforge_core"
+ },
+ "iceandfire:dragonforge_lightning_input": {
+  "id": "iceandfire:dragonforge_lightning_input",
+  "state": "Block{iceandfire:dragonforge_lightning_input}[active=false]",
+  "block_entity": "iceandfire:dragonforge_input"
+ },
+ "iceandfire:egginice": {
+  "id": "iceandfire:egginice",
+  "state": "Block{iceandfire:egginice}",
+  "block_entity": "iceandfire:egginice"
+ },
+ "iceandfire:ghost_chest": {
+  "id": "iceandfire:ghost_chest",
+  "state": "Block{iceandfire:ghost_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "iceandfire:ghost_chest"
+ },
+ "iceandfire:lectern": {
+  "id": "iceandfire:lectern",
+  "state": "Block{iceandfire:lectern}[facing=north]",
+  "block_entity": "iceandfire:lectern"
+ },
+ "iceandfire:pixie_house_birch": {
+  "id": "iceandfire:pixie_house_birch",
+  "state": "Block{iceandfire:pixie_house_birch}[facing=north]",
+  "block_entity": "iceandfire:pixie_house"
+ },
+ "iceandfire:pixie_house_dark_oak": {
+  "id": "iceandfire:pixie_house_dark_oak",
+  "state": "Block{iceandfire:pixie_house_dark_oak}[facing=north]",
+  "block_entity": "iceandfire:pixie_house"
+ },
+ "iceandfire:pixie_house_mushroom_brown": {
+  "id": "iceandfire:pixie_house_mushroom_brown",
+  "state": "Block{iceandfire:pixie_house_mushroom_brown}[facing=north]",
+  "block_entity": "iceandfire:pixie_house"
+ },
+ "iceandfire:pixie_house_mushroom_red": {
+  "id": "iceandfire:pixie_house_mushroom_red",
+  "state": "Block{iceandfire:pixie_house_mushroom_red}[facing=north]",
+  "block_entity": "iceandfire:pixie_house"
+ },
+ "iceandfire:pixie_house_oak": {
+  "id": "iceandfire:pixie_house_oak",
+  "state": "Block{iceandfire:pixie_house_oak}[facing=north]",
+  "block_entity": "iceandfire:pixie_house"
+ },
+ "iceandfire:pixie_house_spruce": {
+  "id": "iceandfire:pixie_house_spruce",
+  "state": "Block{iceandfire:pixie_house_spruce}[facing=north]",
+  "block_entity": "iceandfire:pixie_house"
+ },
+ "iceandfire:pixie_jar_0": {
+  "id": "iceandfire:pixie_jar_0",
+  "state": "Block{iceandfire:pixie_jar_0}",
+  "block_entity": "iceandfire:pixie_jar"
+ },
+ "iceandfire:pixie_jar_1": {
+  "id": "iceandfire:pixie_jar_1",
+  "state": "Block{iceandfire:pixie_jar_1}",
+  "block_entity": "iceandfire:pixie_jar"
+ },
+ "iceandfire:pixie_jar_2": {
+  "id": "iceandfire:pixie_jar_2",
+  "state": "Block{iceandfire:pixie_jar_2}",
+  "block_entity": "iceandfire:pixie_jar"
+ },
+ "iceandfire:pixie_jar_3": {
+  "id": "iceandfire:pixie_jar_3",
+  "state": "Block{iceandfire:pixie_jar_3}",
+  "block_entity": "iceandfire:pixie_jar"
+ },
+ "iceandfire:pixie_jar_4": {
+  "id": "iceandfire:pixie_jar_4",
+  "state": "Block{iceandfire:pixie_jar_4}",
+  "block_entity": "iceandfire:pixie_jar"
+ },
+ "iceandfire:pixie_jar_empty": {
+  "id": "iceandfire:pixie_jar_empty",
+  "state": "Block{iceandfire:pixie_jar_empty}",
+  "block_entity": "iceandfire:pixie_jar"
+ },
+ "iceandfire:podium_acacia": {
+  "id": "iceandfire:podium_acacia",
+  "state": "Block{iceandfire:podium_acacia}",
+  "block_entity": "iceandfire:podium"
+ },
+ "iceandfire:podium_birch": {
+  "id": "iceandfire:podium_birch",
+  "state": "Block{iceandfire:podium_birch}",
+  "block_entity": "iceandfire:podium"
+ },
+ "iceandfire:podium_dark_oak": {
+  "id": "iceandfire:podium_dark_oak",
+  "state": "Block{iceandfire:podium_dark_oak}",
+  "block_entity": "iceandfire:podium"
+ },
+ "iceandfire:podium_jungle": {
+  "id": "iceandfire:podium_jungle",
+  "state": "Block{iceandfire:podium_jungle}",
+  "block_entity": "iceandfire:podium"
+ },
+ "iceandfire:podium_oak": {
+  "id": "iceandfire:podium_oak",
+  "state": "Block{iceandfire:podium_oak}",
+  "block_entity": "iceandfire:podium"
+ },
+ "iceandfire:podium_spruce": {
+  "id": "iceandfire:podium_spruce",
+  "state": "Block{iceandfire:podium_spruce}",
+  "block_entity": "iceandfire:podium"
+ }
+}

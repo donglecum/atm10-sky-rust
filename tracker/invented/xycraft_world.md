@@ -1,0 +1,149 @@
+# xycraft_world: recipes standard ATM10 does not have
+
+## extra (135)
+- `data/xycraft/recipe/shaped/aurey_matte_black.json` -> xycraft_world:aurey_block_matte_black; ours [[["aluminum_ingot"], 8], [["black_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_blue.json` -> xycraft_world:aurey_block_matte_blue; ours [[["aluminum_ingot"], 8], [["blue_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_brown.json` -> xycraft_world:aurey_block_matte_brown; ours [[["aluminum_ingot"], 8], [["brown_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_cyan.json` -> xycraft_world:aurey_block_matte_cyan; ours [[["aluminum_ingot"], 8], [["cyan_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_gray.json` -> xycraft_world:aurey_block_matte_gray; ours [[["aluminum_ingot"], 8], [["gray_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_green.json` -> xycraft_world:aurey_block_matte_green; ours [[["aluminum_ingot"], 8], [["green_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_light_blue.json` -> xycraft_world:aurey_block_matte_light_blue; ours [[["aluminum_ingot"], 8], [["light_blue_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_light_gray.json` -> xycraft_world:aurey_block_matte_light_gray; ours [[["aluminum_ingot"], 8], [["light_gray_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_lime.json` -> xycraft_world:aurey_block_matte_lime; ours [[["aluminum_ingot"], 8], [["lime_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_magenta.json` -> xycraft_world:aurey_block_matte_magenta; ours [[["aluminum_ingot"], 8], [["magenta_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_orange.json` -> xycraft_world:aurey_block_matte_orange; ours [[["aluminum_ingot"], 8], [["orange_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_purple.json` -> xycraft_world:aurey_block_matte_purple; ours [[["aluminum_ingot"], 8], [["purple_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_red.json` -> xycraft_world:aurey_block_matte_red; ours [[["aluminum_ingot"], 8], [["red_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_white.json` -> xycraft_world:aurey_block_matte_white; ours [[["aluminum_ingot"], 8], [["white_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/aurey_matte_yellow.json` -> xycraft_world:aurey_block_matte_yellow; ours [[["aluminum_ingot"], 8], [["yellow_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_black.json` -> xycraft_world:glass_viewer_rgb_black; ours [[["black_dye"], 1], [["cheap"], 4]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_blue.json` -> xycraft_world:glass_viewer_rgb_blue; ours [[["blue_dye"], 1], [["cheap"], 4]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_brown.json` -> xycraft_world:glass_viewer_rgb_brown; ours [[["brown_dye"], 1], [["cheap"], 4]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_cyan.json` -> xycraft_world:glass_viewer_rgb_cyan; ours [[["cheap"], 4], [["cyan_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_gray.json` -> xycraft_world:glass_viewer_rgb_gray; ours [[["cheap"], 4], [["gray_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_green.json` -> xycraft_world:glass_viewer_rgb_green; ours [[["cheap"], 4], [["green_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_light_blue.json` -> xycraft_world:glass_viewer_rgb_light_blue; ours [[["cheap"], 4], [["light_blue_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_light_gray.json` -> xycraft_world:glass_viewer_rgb_light_gray; ours [[["cheap"], 4], [["light_gray_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_lime.json` -> xycraft_world:glass_viewer_rgb_lime; ours [[["cheap"], 4], [["lime_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_magenta.json` -> xycraft_world:glass_viewer_rgb_magenta; ours [[["cheap"], 4], [["magenta_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_orange.json` -> xycraft_world:glass_viewer_rgb_orange; ours [[["cheap"], 4], [["orange_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_pink.json` -> xycraft_world:glass_viewer_rgb_pink; ours [[["cheap"], 4], [["pink_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_purple.json` -> xycraft_world:glass_viewer_rgb_purple; ours [[["cheap"], 4], [["purple_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_red.json` -> xycraft_world:glass_viewer_rgb_red; ours [[["cheap"], 4], [["red_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_yellow.json` -> xycraft_world:glass_viewer_rgb_yellow; ours [[["cheap"], 4], [["yellow_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_black.json` -> xycraft_world:lamp_lantern_black; ours [[["aluminum_nugget"], 1], [["black_dye"], 1], [["cheap"], 2], [["kivi"], 2], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_blue.json` -> xycraft_world:lamp_lantern_blue; ours [[["aluminum_nugget"], 1], [["blue_dye"], 1], [["cheap"], 2], [["kivi"], 2], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_brown.json` -> xycraft_world:lamp_lantern_brown; ours [[["aluminum_nugget"], 1], [["brown_dye"], 1], [["cheap"], 2], [["kivi"], 2], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_cyan.json` -> xycraft_world:lamp_lantern_cyan; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["cyan_dye"], 1], [["kivi"], 2], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_gray.json` -> xycraft_world:lamp_lantern_gray; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["gray_dye"], 1], [["kivi"], 2], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_green.json` -> xycraft_world:lamp_lantern_green; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["green_dye"], 1], [["kivi"], 2], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_light_blue.json` -> xycraft_world:lamp_lantern_light_blue; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["light_blue_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_light_gray.json` -> xycraft_world:lamp_lantern_light_gray; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["light_gray_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_lime.json` -> xycraft_world:lamp_lantern_lime; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["lime_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_magenta.json` -> xycraft_world:lamp_lantern_magenta; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["magenta_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_orange.json` -> xycraft_world:lamp_lantern_orange; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["orange_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_pink.json` -> xycraft_world:lamp_lantern_pink; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["pink_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_purple.json` -> xycraft_world:lamp_lantern_purple; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["purple_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_red.json` -> xycraft_world:lamp_lantern_red; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["red_dye"], 1], [["xychorium"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shaped/lamp_pole_yellow.json` -> xycraft_world:lamp_lantern_yellow; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["xychorium"], 1], [["yellow_dye"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_black.json` -> xycraft_world:aurey_block_matte_glowing_black; ours [[["aurey_block_matte_black"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_blue.json` -> xycraft_world:aurey_block_matte_glowing_blue; ours [[["aurey_block_matte_blue"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_brown.json` -> xycraft_world:aurey_block_matte_glowing_brown; ours [[["aurey_block_matte_brown"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_cyan.json` -> xycraft_world:aurey_block_matte_glowing_cyan; ours [[["aurey_block_matte_cyan"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_gray.json` -> xycraft_world:aurey_block_matte_glowing_gray; ours [[["aurey_block_matte_gray"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_green.json` -> xycraft_world:aurey_block_matte_glowing_green; ours [[["aurey_block_matte_green"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_light_blue.json` -> xycraft_world:aurey_block_matte_glowing_light_blue; ours [[["aurey_block_matte_light_blue"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_light_gray.json` -> xycraft_world:aurey_block_matte_glowing_light_gray; ours [[["aurey_block_matte_light_gray"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_lime.json` -> xycraft_world:aurey_block_matte_glowing_lime; ours [[["aurey_block_matte_lime"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_magenta.json` -> xycraft_world:aurey_block_matte_glowing_magenta; ours [[["aurey_block_matte_magenta"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_orange.json` -> xycraft_world:aurey_block_matte_glowing_orange; ours [[["aurey_block_matte_orange"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_purple.json` -> xycraft_world:aurey_block_matte_glowing_purple; ours [[["aurey_block_matte_purple"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_red.json` -> xycraft_world:aurey_block_matte_glowing_red; ours [[["aurey_block_matte_red"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_white.json` -> xycraft_world:aurey_block_matte_glowing_white; ours [[["aurey_block_matte_white"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/aurey_matte_glowing_yellow.json` -> xycraft_world:aurey_block_matte_glowing_yellow; ours [[["aurey_block_matte_yellow"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_black.json` -> xycraft_world:glass_viewer_rgb_glowing_black; ours [[["glass_viewer_rgb_black"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_blue.json` -> xycraft_world:glass_viewer_rgb_glowing_blue; ours [[["glass_viewer_rgb_blue"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_brown.json` -> xycraft_world:glass_viewer_rgb_glowing_brown; ours [[["glass_viewer_rgb_brown"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_cyan.json` -> xycraft_world:glass_viewer_rgb_glowing_cyan; ours [[["glass_viewer_rgb_cyan"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_gray.json` -> xycraft_world:glass_viewer_rgb_glowing_gray; ours [[["glass_viewer_rgb_gray"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_green.json` -> xycraft_world:glass_viewer_rgb_glowing_green; ours [[["glass_viewer_rgb_green"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_light_blue.json` -> xycraft_world:glass_viewer_rgb_glowing_light_blue; ours [[["glass_viewer_rgb_light_blue"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_light_gray.json` -> xycraft_world:glass_viewer_rgb_glowing_light_gray; ours [[["glass_viewer_rgb_light_gray"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_lime.json` -> xycraft_world:glass_viewer_rgb_glowing_lime; ours [[["glass_viewer_rgb_lime"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_magenta.json` -> xycraft_world:glass_viewer_rgb_glowing_magenta; ours [[["glass_viewer_rgb_magenta"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_orange.json` -> xycraft_world:glass_viewer_rgb_glowing_orange; ours [[["glass_viewer_rgb_orange"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_pink.json` -> xycraft_world:glass_viewer_rgb_glowing_pink; ours [[["glass_viewer_rgb_pink"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_purple.json` -> xycraft_world:glass_viewer_rgb_glowing_purple; ours [[["glass_viewer_rgb_purple"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_red.json` -> xycraft_world:glass_viewer_rgb_glowing_red; ours [[["glass_viewer_rgb_red"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/shapeless/glass_viewer_rgb_glowing_yellow.json` -> xycraft_world:glass_viewer_rgb_glowing_yellow; ours [[["glass_viewer_rgb_yellow"], 1], [["glow_ink_sac"], 1]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_black.json` -> xycraft_world:lamp_cube_black; ours [["lamp_flush_black", "lamp_lantern_black", "lamp_pillar_black"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_blue.json` -> xycraft_world:lamp_cube_blue; ours [["lamp_flush_blue", "lamp_lantern_blue", "lamp_pillar_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_brown.json` -> xycraft_world:lamp_cube_brown; ours [["lamp_flush_brown", "lamp_lantern_brown", "lamp_pillar_brown"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_cyan.json` -> xycraft_world:lamp_cube_cyan; ours [["lamp_flush_cyan", "lamp_lantern_cyan", "lamp_pillar_cyan"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_gray.json` -> xycraft_world:lamp_cube_gray; ours [["lamp_flush_gray", "lamp_lantern_gray", "lamp_pillar_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_green.json` -> xycraft_world:lamp_cube_green; ours [["lamp_flush_green", "lamp_lantern_green", "lamp_pillar_green"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_light_blue.json` -> xycraft_world:lamp_cube_light_blue; ours [["lamp_flush_light_blue", "lamp_lantern_light_blue", "lamp_pillar_light_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_light_gray.json` -> xycraft_world:lamp_cube_light_gray; ours [["lamp_flush_light_gray", "lamp_lantern_light_gray", "lamp_pillar_light_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_lime.json` -> xycraft_world:lamp_cube_lime; ours [["lamp_flush_lime", "lamp_lantern_lime", "lamp_pillar_lime"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_magenta.json` -> xycraft_world:lamp_cube_magenta; ours [["lamp_flush_magenta", "lamp_lantern_magenta", "lamp_pillar_magenta"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_orange.json` -> xycraft_world:lamp_cube_orange; ours [["lamp_flush_orange", "lamp_lantern_orange", "lamp_pillar_orange"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_pink.json` -> xycraft_world:lamp_cube_pink; ours [["lamp_flush_pink", "lamp_lantern_pink", "lamp_pillar_pink"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_purple.json` -> xycraft_world:lamp_cube_purple; ours [["lamp_flush_purple", "lamp_lantern_purple", "lamp_pillar_purple"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_red.json` -> xycraft_world:lamp_cube_red; ours [["lamp_flush_red", "lamp_lantern_red", "lamp_pillar_red"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_cube_yellow.json` -> xycraft_world:lamp_cube_yellow; ours [["lamp_flush_yellow", "lamp_lantern_yellow", "lamp_pillar_yellow"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_black.json` -> xycraft_world:lamp_flush_black; ours [["lamp_cube_black", "lamp_lantern_black", "lamp_pillar_black"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_blue.json` -> xycraft_world:lamp_flush_blue; ours [["lamp_cube_blue", "lamp_lantern_blue", "lamp_pillar_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_brown.json` -> xycraft_world:lamp_flush_brown; ours [["lamp_cube_brown", "lamp_lantern_brown", "lamp_pillar_brown"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_cyan.json` -> xycraft_world:lamp_flush_cyan; ours [["lamp_cube_cyan", "lamp_lantern_cyan", "lamp_pillar_cyan"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_gray.json` -> xycraft_world:lamp_flush_gray; ours [["lamp_cube_gray", "lamp_lantern_gray", "lamp_pillar_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_green.json` -> xycraft_world:lamp_flush_green; ours [["lamp_cube_green", "lamp_lantern_green", "lamp_pillar_green"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_light_blue.json` -> xycraft_world:lamp_flush_light_blue; ours [["lamp_cube_light_blue", "lamp_lantern_light_blue", "lamp_pillar_light_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_light_gray.json` -> xycraft_world:lamp_flush_light_gray; ours [["lamp_cube_light_gray", "lamp_lantern_light_gray", "lamp_pillar_light_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_lime.json` -> xycraft_world:lamp_flush_lime; ours [["lamp_cube_lime", "lamp_lantern_lime", "lamp_pillar_lime"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_magenta.json` -> xycraft_world:lamp_flush_magenta; ours [["lamp_cube_magenta", "lamp_lantern_magenta", "lamp_pillar_magenta"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_orange.json` -> xycraft_world:lamp_flush_orange; ours [["lamp_cube_orange", "lamp_lantern_orange", "lamp_pillar_orange"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_pink.json` -> xycraft_world:lamp_flush_pink; ours [["lamp_cube_pink", "lamp_lantern_pink", "lamp_pillar_pink"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_purple.json` -> xycraft_world:lamp_flush_purple; ours [["lamp_cube_purple", "lamp_lantern_purple", "lamp_pillar_purple"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_red.json` -> xycraft_world:lamp_flush_red; ours [["lamp_cube_red", "lamp_lantern_red", "lamp_pillar_red"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_flush_yellow.json` -> xycraft_world:lamp_flush_yellow; ours [["lamp_cube_yellow", "lamp_lantern_yellow", "lamp_pillar_yellow"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_black.json` -> xycraft_world:lamp_lantern_black; ours [["lamp_cube_black", "lamp_flush_black", "lamp_pillar_black"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_blue.json` -> xycraft_world:lamp_lantern_blue; ours [["lamp_cube_blue", "lamp_flush_blue", "lamp_pillar_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_brown.json` -> xycraft_world:lamp_lantern_brown; ours [["lamp_cube_brown", "lamp_flush_brown", "lamp_pillar_brown"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_cyan.json` -> xycraft_world:lamp_lantern_cyan; ours [["lamp_cube_cyan", "lamp_flush_cyan", "lamp_pillar_cyan"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_gray.json` -> xycraft_world:lamp_lantern_gray; ours [["lamp_cube_gray", "lamp_flush_gray", "lamp_pillar_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_green.json` -> xycraft_world:lamp_lantern_green; ours [["lamp_cube_green", "lamp_flush_green", "lamp_pillar_green"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_light_blue.json` -> xycraft_world:lamp_lantern_light_blue; ours [["lamp_cube_light_blue", "lamp_flush_light_blue", "lamp_pillar_light_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_light_gray.json` -> xycraft_world:lamp_lantern_light_gray; ours [["lamp_cube_light_gray", "lamp_flush_light_gray", "lamp_pillar_light_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_lime.json` -> xycraft_world:lamp_lantern_lime; ours [["lamp_cube_lime", "lamp_flush_lime", "lamp_pillar_lime"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_magenta.json` -> xycraft_world:lamp_lantern_magenta; ours [["lamp_cube_magenta", "lamp_flush_magenta", "lamp_pillar_magenta"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_orange.json` -> xycraft_world:lamp_lantern_orange; ours [["lamp_cube_orange", "lamp_flush_orange", "lamp_pillar_orange"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_pink.json` -> xycraft_world:lamp_lantern_pink; ours [["lamp_cube_pink", "lamp_flush_pink", "lamp_pillar_pink"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_purple.json` -> xycraft_world:lamp_lantern_purple; ours [["lamp_cube_purple", "lamp_flush_purple", "lamp_pillar_purple"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_red.json` -> xycraft_world:lamp_lantern_red; ours [["lamp_cube_red", "lamp_flush_red", "lamp_pillar_red"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_lantern_yellow.json` -> xycraft_world:lamp_lantern_yellow; ours [["lamp_cube_yellow", "lamp_flush_yellow", "lamp_pillar_yellow"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_black.json` -> xycraft_world:lamp_pillar_black; ours [["lamp_cube_black", "lamp_flush_black", "lamp_lantern_black"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_blue.json` -> xycraft_world:lamp_pillar_blue; ours [["lamp_cube_blue", "lamp_flush_blue", "lamp_lantern_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_brown.json` -> xycraft_world:lamp_pillar_brown; ours [["lamp_cube_brown", "lamp_flush_brown", "lamp_lantern_brown"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_cyan.json` -> xycraft_world:lamp_pillar_cyan; ours [["lamp_cube_cyan", "lamp_flush_cyan", "lamp_lantern_cyan"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_gray.json` -> xycraft_world:lamp_pillar_gray; ours [["lamp_cube_gray", "lamp_flush_gray", "lamp_lantern_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_green.json` -> xycraft_world:lamp_pillar_green; ours [["lamp_cube_green", "lamp_flush_green", "lamp_lantern_green"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_light_blue.json` -> xycraft_world:lamp_pillar_light_blue; ours [["lamp_cube_light_blue", "lamp_flush_light_blue", "lamp_lantern_light_blue"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_light_gray.json` -> xycraft_world:lamp_pillar_light_gray; ours [["lamp_cube_light_gray", "lamp_flush_light_gray", "lamp_lantern_light_gray"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_lime.json` -> xycraft_world:lamp_pillar_lime; ours [["lamp_cube_lime", "lamp_flush_lime", "lamp_lantern_lime"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_magenta.json` -> xycraft_world:lamp_pillar_magenta; ours [["lamp_cube_magenta", "lamp_flush_magenta", "lamp_lantern_magenta"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_orange.json` -> xycraft_world:lamp_pillar_orange; ours [["lamp_cube_orange", "lamp_flush_orange", "lamp_lantern_orange"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_pink.json` -> xycraft_world:lamp_pillar_pink; ours [["lamp_cube_pink", "lamp_flush_pink", "lamp_lantern_pink"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_purple.json` -> xycraft_world:lamp_pillar_purple; ours [["lamp_cube_purple", "lamp_flush_purple", "lamp_lantern_purple"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_red.json` -> xycraft_world:lamp_pillar_red; ours [["lamp_cube_red", "lamp_flush_red", "lamp_lantern_red"]]; original: nothing makes it
+- `data/xycraft/recipe/stonecutting/lamp_pillar_yellow.json` -> xycraft_world:lamp_pillar_yellow; ours [["lamp_cube_yellow", "lamp_flush_yellow", "lamp_lantern_yellow"]]; original: nothing makes it
+
+## differs (7)
+- `data/xycraft/recipe/shaped/aurey_matte_pink.json` -> xycraft_world:aurey_block_matte_pink; ours [[["aluminum_ingot"], 8], [["pink_dye"], 1]]; original: craft
+- `data/xycraft/recipe/shaped/glass_viewer_rgb_white.json` -> xycraft_world:glass_viewer_rgb_white; ours [[["cheap"], 4], [["white_dye"], 1]]; original: craft
+- `data/xycraft/recipe/shaped/lamp_pole_white.json` -> xycraft_world:lamp_lantern_white; ours [[["aluminum_nugget"], 1], [["cheap"], 2], [["kivi"], 2], [["white_dye"], 1], [["xychorium"], 1]]; original: craft, cut
+- `data/xycraft/recipe/stonecutting/lamp_cube_white.json` -> xycraft_world:lamp_cube_white; ours [["lamp_flush_white", "lamp_lantern_white", "lamp_pillar_white"]]; original: cut
+- `data/xycraft/recipe/stonecutting/lamp_flush_white.json` -> xycraft_world:lamp_flush_white; ours [["lamp_cube_white", "lamp_lantern_white", "lamp_pillar_white"]]; original: cut
+- `data/xycraft/recipe/stonecutting/lamp_lantern_white.json` -> xycraft_world:lamp_lantern_white; ours [["lamp_cube_white", "lamp_flush_white", "lamp_pillar_white"]]; original: craft, cut
+- `data/xycraft/recipe/stonecutting/lamp_pillar_white.json` -> xycraft_world:lamp_pillar_white; ours [["lamp_cube_white", "lamp_flush_white", "lamp_lantern_white"]]; original: cut
+
+## shortcut (0)

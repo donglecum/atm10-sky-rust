@@ -1,0 +1,7 @@
+{
+ "irons_patreon_lib:player_statue": {
+  "id": "irons_patreon_lib:player_statue",
+  "state": "Block{irons_patreon_lib:player_statue}[rotation=0,x_offset=0,y_offset=0,z_offset=0]",
+  "block_entity": "irons_patreon_lib:statue"
+ }
+}

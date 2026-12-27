@@ -1,0 +1,2174 @@
+{
+ "waystones:black_portstone": {
+  "id": "waystones:black_portstone",
+  "state": "Block{waystones:black_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:black_sharestone": {
+  "id": "waystones:black_sharestone",
+  "state": "Block{waystones:black_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:blackstone_waystone": {
+  "id": "waystones:blackstone_waystone",
+  "state": "Block{waystones:blackstone_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:blue_portstone": {
+  "id": "waystones:blue_portstone",
+  "state": "Block{waystones:blue_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:blue_sharestone": {
+  "id": "waystones:blue_sharestone",
+  "state": "Block{waystones:blue_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:brown_portstone": {
+  "id": "waystones:brown_portstone",
+  "state": "Block{waystones:brown_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:brown_sharestone": {
+  "id": "waystones:brown_sharestone",
+  "state": "Block{waystones:brown_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:cyan_portstone": {
+  "id": "waystones:cyan_portstone",
+  "state": "Block{waystones:cyan_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:cyan_sharestone": {
+  "id": "waystones:cyan_sharestone",
+  "state": "Block{waystones:cyan_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:deepslate_waystone": {
+  "id": "waystones:deepslate_waystone",
+  "state": "Block{waystones:deepslate_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:end_stone_waystone": {
+  "id": "waystones:end_stone_waystone",
+  "state": "Block{waystones:end_stone_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:fleeting_memorial": {
+  "id": "waystones:fleeting_memorial",
+  "state": "Block{waystones:fleeting_memorial}[facing=north,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:fleeting_memorial",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:gray_portstone": {
+  "id": "waystones:gray_portstone",
+  "state": "Block{waystones:gray_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:gray_sharestone": {
+  "id": "waystones:gray_sharestone",
+  "state": "Block{waystones:gray_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:green_portstone": {
+  "id": "waystones:green_portstone",
+  "state": "Block{waystones:green_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:green_sharestone": {
+  "id": "waystones:green_sharestone",
+  "state": "Block{waystones:green_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:light_blue_portstone": {
+  "id": "waystones:light_blue_portstone",
+  "state": "Block{waystones:light_blue_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:light_blue_sharestone": {
+  "id": "waystones:light_blue_sharestone",
+  "state": "Block{waystones:light_blue_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:light_gray_portstone": {
+  "id": "waystones:light_gray_portstone",
+  "state": "Block{waystones:light_gray_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:light_gray_sharestone": {
+  "id": "waystones:light_gray_sharestone",
+  "state": "Block{waystones:light_gray_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:lime_portstone": {
+  "id": "waystones:lime_portstone",
+  "state": "Block{waystones:lime_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:lime_sharestone": {
+  "id": "waystones:lime_sharestone",
+  "state": "Block{waystones:lime_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:magenta_portstone": {
+  "id": "waystones:magenta_portstone",
+  "state": "Block{waystones:magenta_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:magenta_sharestone": {
+  "id": "waystones:magenta_sharestone",
+  "state": "Block{waystones:magenta_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:mossy_waystone": {
+  "id": "waystones:mossy_waystone",
+  "state": "Block{waystones:mossy_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:mud_bricks_waystone": {
+  "id": "waystones:mud_bricks_waystone",
+  "state": "Block{waystones:mud_bricks_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:orange_portstone": {
+  "id": "waystones:orange_portstone",
+  "state": "Block{waystones:orange_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:orange_sharestone": {
+  "id": "waystones:orange_sharestone",
+  "state": "Block{waystones:orange_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:pink_portstone": {
+  "id": "waystones:pink_portstone",
+  "state": "Block{waystones:pink_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:pink_sharestone": {
+  "id": "waystones:pink_sharestone",
+  "state": "Block{waystones:pink_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:prismarine_waystone": {
+  "id": "waystones:prismarine_waystone",
+  "state": "Block{waystones:prismarine_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:purple_portstone": {
+  "id": "waystones:purple_portstone",
+  "state": "Block{waystones:purple_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:purple_sharestone": {
+  "id": "waystones:purple_sharestone",
+  "state": "Block{waystones:purple_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:purpur_waystone": {
+  "id": "waystones:purpur_waystone",
+  "state": "Block{waystones:purpur_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:red_nether_bricks_waystone": {
+  "id": "waystones:red_nether_bricks_waystone",
+  "state": "Block{waystones:red_nether_bricks_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:red_portstone": {
+  "id": "waystones:red_portstone",
+  "state": "Block{waystones:red_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:red_sharestone": {
+  "id": "waystones:red_sharestone",
+  "state": "Block{waystones:red_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "waystones:sandy_waystone": {
+  "id": "waystones:sandy_waystone",
+  "state": "Block{waystones:sandy_waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:warp_plate": {
+  "id": "waystones:warp_plate",
+  "state": "Block{waystones:warp_plate}[facing=north,origin=unknown,status=empty,waterlogged=false]",
+  "block_entity": "waystones:warp_plate",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "waystones:waystone",
+  "slots": [],
+  "player_slots": []
+ },
+ "waystones:waystone": {
+  "id": "waystones:waystone",
+  "state": "Block{waystones:waystone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:waystone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "waystones:white_portstone": {
+  "id": "waystones:white_portstone",
+  "state": "Block{waystones:white_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:yellow_portstone": {
+  "id": "waystones:yellow_portstone",
+  "state": "Block{waystones:yellow_portstone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:portstone"
+ },
+ "waystones:yellow_sharestone": {
+  "id": "waystones:yellow_sharestone",
+  "state": "Block{waystones:yellow_sharestone}[facing=north,half=lower,origin=unknown,waterlogged=false]",
+  "block_entity": "waystones:sharestone",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ }
+}

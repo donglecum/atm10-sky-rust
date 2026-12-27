@@ -1,0 +1,5175 @@
+{
+ "excessive_utilities:advanced_filing_cabinet": {
+  "id": "excessive_utilities:advanced_filing_cabinet",
+  "state": "Block{excessive_utilities:advanced_filing_cabinet}[facing=north]",
+  "block_entity": "excessive_utilities:filing_cabinet",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     540.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:bedrockium_drum": {
+  "id": "excessive_utilities:bedrockium_drum",
+  "state": "Block{excessive_utilities:bedrockium_drum}",
+  "block_entity": "excessive_utilities:drum",
+  "fluid": {
+   "any": [
+    1048576000.0
+   ],
+   "down": [
+    1048576000.0
+   ],
+   "up": [
+    1048576000.0
+   ],
+   "north": [
+    1048576000.0
+   ],
+   "south": [
+    1048576000.0
+   ],
+   "west": [
+    1048576000.0
+   ],
+   "east": [
+    1048576000.0
+   ]
+  },
+  "menu": null
+ },
+ "excessive_utilities:chandelier": {
+  "id": "excessive_utilities:chandelier",
+  "state": "Block{excessive_utilities:chandelier}",
+  "block_entity": "excessive_utilities:chandelier",
+  "menu": null
+ },
+ "excessive_utilities:creative_chest": {
+  "id": "excessive_utilities:creative_chest",
+  "state": "Block{excessive_utilities:creative_chest}[facing=north]",
+  "block_entity": "excessive_utilities:creative_chest",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_slot",
+  "slots": [
+   [
+    80.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:creative_drum": {
+  "id": "excessive_utilities:creative_drum",
+  "state": "Block{excessive_utilities:creative_drum}",
+  "block_entity": "excessive_utilities:drum",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": null
+ },
+ "excessive_utilities:creative_energy_source": {
+  "id": "excessive_utilities:creative_energy_source",
+  "state": "Block{excessive_utilities:creative_energy_source}",
+  "block_entity": "excessive_utilities:creative_energy_source",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:creative_harvest": {
+  "id": "excessive_utilities:creative_harvest",
+  "state": "Block{excessive_utilities:creative_harvest}",
+  "block_entity": "excessive_utilities:creative_harvest",
+  "menu": null
+ },
+ "excessive_utilities:creative_mill": {
+  "id": "excessive_utilities:creative_mill",
+  "state": "Block{excessive_utilities:creative_mill}",
+  "block_entity": "excessive_utilities:creative_mill",
+  "menu": null
+ },
+ "excessive_utilities:creative_spike": {
+  "id": "excessive_utilities:creative_spike",
+  "state": "Block{excessive_utilities:creative_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ },
+ "excessive_utilities:crusher": {
+  "id": "excessive_utilities:crusher",
+  "state": "Block{excessive_utilities:crusher}[enabled=false,facing=north]",
+  "block_entity": "excessive_utilities:crusher",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:crusher",
+  "slots": [
+   [
+    47.0,
+    41.0
+   ],
+   [
+    101.0,
+    41.0
+   ],
+   [
+    133.0,
+    41.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    98.0
+   ],
+   [
+    152.0,
+    156.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:culinary_generator": {
+  "id": "excessive_utilities:culinary_generator",
+  "state": "Block{excessive_utilities:culinary_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:culinary_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:death_generator": {
+  "id": "excessive_utilities:death_generator",
+  "state": "Block{excessive_utilities:death_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:death_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:demonically_gargantuan_drum": {
+  "id": "excessive_utilities:demonically_gargantuan_drum",
+  "state": "Block{excessive_utilities:demonically_gargantuan_drum}",
+  "block_entity": "excessive_utilities:drum",
+  "fluid": {
+   "any": [
+    65536000.0
+   ],
+   "down": [
+    65536000.0
+   ],
+   "up": [
+    65536000.0
+   ],
+   "north": [
+    65536000.0
+   ],
+   "south": [
+    65536000.0
+   ],
+   "west": [
+    65536000.0
+   ],
+   "east": [
+    65536000.0
+   ]
+  },
+  "menu": null
+ },
+ "excessive_utilities:diamond_spike": {
+  "id": "excessive_utilities:diamond_spike",
+  "state": "Block{excessive_utilities:diamond_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ },
+ "excessive_utilities:disenchantment_generator": {
+  "id": "excessive_utilities:disenchantment_generator",
+  "state": "Block{excessive_utilities:disenchantment_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:disenchantment_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:dragon_egg_mill": {
+  "id": "excessive_utilities:dragon_egg_mill",
+  "state": "Block{excessive_utilities:dragon_egg_mill}",
+  "block_entity": "excessive_utilities:dragon_egg_mill",
+  "menu": null
+ },
+ "excessive_utilities:enchanter": {
+  "id": "excessive_utilities:enchanter",
+  "state": "Block{excessive_utilities:enchanter}[enabled=false,facing=north]",
+  "block_entity": "excessive_utilities:enchanter",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:enchanter",
+  "slots": [
+   [
+    49.0,
+    41.0
+   ],
+   [
+    73.0,
+    41.0
+   ],
+   [
+    127.0,
+    41.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    98.0
+   ],
+   [
+    152.0,
+    156.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:ender_collector": {
+  "id": "excessive_utilities:ender_collector",
+  "state": "Block{excessive_utilities:ender_collector}[facing=down,powered=false]",
+  "block_entity": "excessive_utilities:ender_collector",
+  "menu": null
+ },
+ "excessive_utilities:ender_generator": {
+  "id": "excessive_utilities:ender_generator",
+  "state": "Block{excessive_utilities:ender_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:ender_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:ender_porcupine": {
+  "id": "excessive_utilities:ender_porcupine",
+  "state": "Block{excessive_utilities:ender_porcupine}",
+  "block_entity": "excessive_utilities:ender_porcupine",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "excessive_utilities:ender_porcupine",
+  "slots": [],
+  "player_slots": []
+ },
+ "excessive_utilities:ender_quarry": {
+  "id": "excessive_utilities:ender_quarry",
+  "state": "Block{excessive_utilities:ender_quarry}[state=idle]",
+  "block_entity": "excessive_utilities:ender_quarry",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_fortune_three_upgrade": {
+  "id": "excessive_utilities:ender_quarry_fortune_three_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_fortune_three_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_fortune_two_upgrade": {
+  "id": "excessive_utilities:ender_quarry_fortune_two_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_fortune_two_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_fortune_upgrade": {
+  "id": "excessive_utilities:ender_quarry_fortune_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_fortune_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_silk_touch_upgrade": {
+  "id": "excessive_utilities:ender_quarry_silk_touch_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_silk_touch_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_speed_three_upgrade": {
+  "id": "excessive_utilities:ender_quarry_speed_three_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_speed_three_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_speed_two_upgrade": {
+  "id": "excessive_utilities:ender_quarry_speed_two_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_speed_two_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_speed_upgrade": {
+  "id": "excessive_utilities:ender_quarry_speed_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_speed_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_upgrade_base": {
+  "id": "excessive_utilities:ender_quarry_upgrade_base",
+  "state": "Block{excessive_utilities:ender_quarry_upgrade_base}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:ender_quarry_world_hole_upgrade": {
+  "id": "excessive_utilities:ender_quarry_world_hole_upgrade",
+  "state": "Block{excessive_utilities:ender_quarry_world_hole_upgrade}",
+  "block_entity": "excessive_utilities:ender_quarry_upgrade",
+  "menu": null
+ },
+ "excessive_utilities:energy_retrieval_node": {
+  "id": "excessive_utilities:energy_retrieval_node",
+  "state": "Block{excessive_utilities:energy_retrieval_node}[down=false,east=false,north=false,placed_on=down,south=false,up=false,west=false]",
+  "block_entity": "excessive_utilities:energy_transfer_node",
+  "menu": "excessive_utilities:energy_transfer_node",
+  "slots": [
+   [
+    35.0,
+    68.0
+   ],
+   [
+    53.0,
+    68.0
+   ],
+   [
+    71.0,
+    68.0
+   ],
+   [
+    89.0,
+    68.0
+   ],
+   [
+    107.0,
+    68.0
+   ],
+   [
+    125.0,
+    68.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    108.0
+   ],
+   [
+    152.0,
+    166.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:energy_transfer_node": {
+  "id": "excessive_utilities:energy_transfer_node",
+  "state": "Block{excessive_utilities:energy_transfer_node}[down=false,east=false,north=false,placed_on=down,south=false,up=false,west=false]",
+  "block_entity": "excessive_utilities:energy_transfer_node",
+  "menu": "excessive_utilities:energy_transfer_node",
+  "slots": [
+   [
+    35.0,
+    68.0
+   ],
+   [
+    53.0,
+    68.0
+   ],
+   [
+    71.0,
+    68.0
+   ],
+   [
+    89.0,
+    68.0
+   ],
+   [
+    107.0,
+    68.0
+   ],
+   [
+    125.0,
+    68.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    108.0
+   ],
+   [
+    152.0,
+    166.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:explosive_generator": {
+  "id": "excessive_utilities:explosive_generator",
+  "state": "Block{excessive_utilities:explosive_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:explosive_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:filing_cabinet": {
+  "id": "excessive_utilities:filing_cabinet",
+  "state": "Block{excessive_utilities:filing_cabinet}[facing=north]",
+  "block_entity": "excessive_utilities:filing_cabinet",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     270.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:fire_mill": {
+  "id": "excessive_utilities:fire_mill",
+  "state": "Block{excessive_utilities:fire_mill}",
+  "block_entity": "excessive_utilities:fire_mill",
+  "menu": null
+ },
+ "excessive_utilities:fluid_retrieval_node": {
+  "id": "excessive_utilities:fluid_retrieval_node",
+  "state": "Block{excessive_utilities:fluid_retrieval_node}[down=false,east=false,north=false,placed_on=down,south=false,up=false,west=false]",
+  "block_entity": "excessive_utilities:fluid_transfer_node",
+  "menu": "excessive_utilities:fluid_transfer_node",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ],
+   [
+    35.0,
+    68.0
+   ],
+   [
+    53.0,
+    68.0
+   ],
+   [
+    71.0,
+    68.0
+   ],
+   [
+    89.0,
+    68.0
+   ],
+   [
+    107.0,
+    68.0
+   ],
+   [
+    125.0,
+    68.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    108.0
+   ],
+   [
+    152.0,
+    166.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:fluid_transfer_node": {
+  "id": "excessive_utilities:fluid_transfer_node",
+  "state": "Block{excessive_utilities:fluid_transfer_node}[down=false,east=false,north=false,placed_on=down,south=false,up=false,west=false]",
+  "block_entity": "excessive_utilities:fluid_transfer_node",
+  "menu": "excessive_utilities:fluid_transfer_node",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ],
+   [
+    35.0,
+    68.0
+   ],
+   [
+    53.0,
+    68.0
+   ],
+   [
+    71.0,
+    68.0
+   ],
+   [
+    89.0,
+    68.0
+   ],
+   [
+    107.0,
+    68.0
+   ],
+   [
+    125.0,
+    68.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    108.0
+   ],
+   [
+    152.0,
+    166.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:frosty_generator": {
+  "id": "excessive_utilities:frosty_generator",
+  "state": "Block{excessive_utilities:frosty_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:frosty_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:furnace": {
+  "id": "excessive_utilities:furnace",
+  "state": "Block{excessive_utilities:furnace}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:furnace",
+  "energy": {
+   "any": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   },
+   "down": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   },
+   "up": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   },
+   "north": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   },
+   "south": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   },
+   "west": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   },
+   "east": {
+    "max": 128000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 128000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:simple_machine",
+  "slots": [
+   [
+    116.0,
+    41.0
+   ],
+   [
+    62.0,
+    41.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    98.0
+   ],
+   [
+    152.0,
+    156.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:furnace_generator": {
+  "id": "excessive_utilities:furnace_generator",
+  "state": "Block{excessive_utilities:furnace_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:furnace_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:golden_spike": {
+  "id": "excessive_utilities:golden_spike",
+  "state": "Block{excessive_utilities:golden_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ },
+ "excessive_utilities:halitosis_generator": {
+  "id": "excessive_utilities:halitosis_generator",
+  "state": "Block{excessive_utilities:halitosis_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:halitosis_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:heated_redstone_generator": {
+  "id": "excessive_utilities:heated_redstone_generator",
+  "state": "Block{excessive_utilities:heated_redstone_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:heated_redstone_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:item_fluid_generator",
+  "slots": [
+   [
+    47.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:iron_drum": {
+  "id": "excessive_utilities:iron_drum",
+  "state": "Block{excessive_utilities:iron_drum}",
+  "block_entity": "excessive_utilities:drum",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "menu": null
+ },
+ "excessive_utilities:iron_spike": {
+  "id": "excessive_utilities:iron_spike",
+  "state": "Block{excessive_utilities:iron_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ },
+ "excessive_utilities:item_retrieval_node": {
+  "id": "excessive_utilities:item_retrieval_node",
+  "state": "Block{excessive_utilities:item_retrieval_node}[down=false,east=false,north=false,placed_on=down,south=false,up=false,west=false]",
+  "block_entity": "excessive_utilities:item_transfer_node",
+  "menu": "excessive_utilities:item_transfer_node",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ],
+   [
+    35.0,
+    51.0
+   ],
+   [
+    53.0,
+    51.0
+   ],
+   [
+    71.0,
+    51.0
+   ],
+   [
+    89.0,
+    51.0
+   ],
+   [
+    107.0,
+    51.0
+   ],
+   [
+    125.0,
+    51.0
+   ],
+   [
+    80.0,
+    25.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    91.0
+   ],
+   [
+    152.0,
+    149.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:item_transfer_node": {
+  "id": "excessive_utilities:item_transfer_node",
+  "state": "Block{excessive_utilities:item_transfer_node}[down=false,east=false,north=false,placed_on=down,south=false,up=false,west=false]",
+  "block_entity": "excessive_utilities:item_transfer_node",
+  "menu": "excessive_utilities:item_transfer_node",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ],
+   [
+    35.0,
+    51.0
+   ],
+   [
+    53.0,
+    51.0
+   ],
+   [
+    71.0,
+    51.0
+   ],
+   [
+    89.0,
+    51.0
+   ],
+   [
+    107.0,
+    51.0
+   ],
+   [
+    125.0,
+    51.0
+   ],
+   [
+    80.0,
+    25.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    91.0
+   ],
+   [
+    152.0,
+    149.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:lava_mill": {
+  "id": "excessive_utilities:lava_mill",
+  "state": "Block{excessive_utilities:lava_mill}",
+  "block_entity": "excessive_utilities:lava_mill",
+  "menu": null
+ },
+ "excessive_utilities:lunar_panel": {
+  "id": "excessive_utilities:lunar_panel",
+  "state": "Block{excessive_utilities:lunar_panel}",
+  "block_entity": "excessive_utilities:gp_panel",
+  "menu": null
+ },
+ "excessive_utilities:magical_snow_globe": {
+  "id": "excessive_utilities:magical_snow_globe",
+  "state": "Block{excessive_utilities:magical_snow_globe}",
+  "block_entity": "excessive_utilities:magical_snow_globe",
+  "menu": null
+ },
+ "excessive_utilities:magmatic_generator": {
+  "id": "excessive_utilities:magmatic_generator",
+  "state": "Block{excessive_utilities:magmatic_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:magmatic_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    1000000.0
+   ],
+   "down": [
+    1000000.0
+   ],
+   "up": [
+    1000000.0
+   ],
+   "north": [
+    1000000.0
+   ],
+   "south": [
+    1000000.0
+   ],
+   "west": [
+    1000000.0
+   ],
+   "east": [
+    1000000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_fluid_generator",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:magnum_torch": {
+  "id": "excessive_utilities:magnum_torch",
+  "state": "Block{excessive_utilities:magnum_torch}",
+  "block_entity": "excessive_utilities:magnum_torch",
+  "menu": null
+ },
+ "excessive_utilities:manual_mill": {
+  "id": "excessive_utilities:manual_mill",
+  "state": "Block{excessive_utilities:manual_mill}",
+  "block_entity": "excessive_utilities:manual_mill",
+  "menu": null
+ },
+ "excessive_utilities:mechanical_miner": {
+  "id": "excessive_utilities:mechanical_miner",
+  "state": "Block{excessive_utilities:mechanical_miner}[facing=north]",
+  "block_entity": "excessive_utilities:mechanical_miner",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:mechanical_miner",
+  "slots": [
+   [
+    62.0,
+    43.0
+   ],
+   [
+    80.0,
+    43.0
+   ],
+   [
+    98.0,
+    43.0
+   ],
+   [
+    62.0,
+    61.0
+   ],
+   [
+    80.0,
+    61.0
+   ],
+   [
+    98.0,
+    61.0
+   ],
+   [
+    62.0,
+    79.0
+   ],
+   [
+    80.0,
+    79.0
+   ],
+   [
+    98.0,
+    79.0
+   ],
+   [
+    153.0,
+    5.0
+   ],
+   [
+    135.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    117.0
+   ],
+   [
+    152.0,
+    175.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:mechanical_user": {
+  "id": "excessive_utilities:mechanical_user",
+  "state": "Block{excessive_utilities:mechanical_user}[facing=north]",
+  "block_entity": "excessive_utilities:mechanical_user",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:mechanical_user",
+  "slots": [
+   [
+    62.0,
+    43.0
+   ],
+   [
+    80.0,
+    43.0
+   ],
+   [
+    98.0,
+    43.0
+   ],
+   [
+    62.0,
+    61.0
+   ],
+   [
+    80.0,
+    61.0
+   ],
+   [
+    98.0,
+    61.0
+   ],
+   [
+    62.0,
+    79.0
+   ],
+   [
+    80.0,
+    79.0
+   ],
+   [
+    98.0,
+    79.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    159.0
+   ],
+   [
+    152.0,
+    217.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:mini_chest": {
+  "id": "excessive_utilities:mini_chest",
+  "state": "Block{excessive_utilities:mini_chest}[facing=north]",
+  "block_entity": "excessive_utilities:mini_chest",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_slot",
+  "slots": [
+   [
+    80.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:nether_star_generator": {
+  "id": "excessive_utilities:nether_star_generator",
+  "state": "Block{excessive_utilities:nether_star_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:nether_star_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:netherite_spike": {
+  "id": "excessive_utilities:netherite_spike",
+  "state": "Block{excessive_utilities:netherite_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ },
+ "excessive_utilities:overclocked_generator": {
+  "id": "excessive_utilities:overclocked_generator",
+  "state": "Block{excessive_utilities:overclocked_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:overclocked_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:peaceful_table": {
+  "id": "excessive_utilities:peaceful_table",
+  "state": "Block{excessive_utilities:peaceful_table}",
+  "block_entity": "excessive_utilities:peaceful_table",
+  "menu": null
+ },
+ "excessive_utilities:pink_generator": {
+  "id": "excessive_utilities:pink_generator",
+  "state": "Block{excessive_utilities:pink_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:pink_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "excessive_utilities:potion_generator": {
+  "id": "excessive_utilities:potion_generator",
+  "state": "Block{excessive_utilities:potion_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:potion_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:qed": {
+  "id": "excessive_utilities:qed",
+  "state": "Block{excessive_utilities:qed}",
+  "block_entity": "excessive_utilities:qed",
+  "menu": "excessive_utilities:qed",
+  "slots": [
+   [
+    124.0,
+    41.0
+   ],
+   [
+    30.0,
+    23.0
+   ],
+   [
+    30.0,
+    41.0
+   ],
+   [
+    30.0,
+    59.0
+   ],
+   [
+    48.0,
+    23.0
+   ],
+   [
+    48.0,
+    41.0
+   ],
+   [
+    48.0,
+    59.0
+   ],
+   [
+    66.0,
+    23.0
+   ],
+   [
+    66.0,
+    41.0
+   ],
+   [
+    66.0,
+    59.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    98.0
+   ],
+   [
+    152.0,
+    156.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:quantum_quarry": {
+  "id": "excessive_utilities:quantum_quarry",
+  "state": "Block{excessive_utilities:quantum_quarry}",
+  "block_entity": "excessive_utilities:quantum_quarry",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:quantum_quarry_actuator": {
+  "id": "excessive_utilities:quantum_quarry_actuator",
+  "state": "Block{excessive_utilities:quantum_quarry_actuator}[facing=up]",
+  "block_entity": "excessive_utilities:quantum_quarry_actuator",
+  "menu": null
+ },
+ "excessive_utilities:rainbow_generator": {
+  "id": "excessive_utilities:rainbow_generator",
+  "state": "Block{excessive_utilities:rainbow_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:rainbow_generator",
+  "energy": {
+   "any": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:reinforced_large_drum": {
+  "id": "excessive_utilities:reinforced_large_drum",
+  "state": "Block{excessive_utilities:reinforced_large_drum}",
+  "block_entity": "excessive_utilities:drum",
+  "fluid": {
+   "any": [
+    4096000.0
+   ],
+   "down": [
+    4096000.0
+   ],
+   "up": [
+    4096000.0
+   ],
+   "north": [
+    4096000.0
+   ],
+   "south": [
+    4096000.0
+   ],
+   "west": [
+    4096000.0
+   ],
+   "east": [
+    4096000.0
+   ]
+  },
+  "menu": null
+ },
+ "excessive_utilities:resonator": {
+  "id": "excessive_utilities:resonator",
+  "state": "Block{excessive_utilities:resonator}",
+  "block_entity": "excessive_utilities:resonator",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:resonator",
+  "slots": [
+   [
+    51.0,
+    38.0
+   ],
+   [
+    105.0,
+    37.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    90.0
+   ],
+   [
+    152.0,
+    148.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:slightly_larger_chest": {
+  "id": "excessive_utilities:slightly_larger_chest",
+  "state": "Block{excessive_utilities:slightly_larger_chest}[facing=north]",
+  "block_entity": "excessive_utilities:slightly_larger_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "minecraft:generic_9x3",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:slimy_generator": {
+  "id": "excessive_utilities:slimy_generator",
+  "state": "Block{excessive_utilities:slimy_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:slimy_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:item_fluid_generator",
+  "slots": [
+   [
+    47.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:solar_panel": {
+  "id": "excessive_utilities:solar_panel",
+  "state": "Block{excessive_utilities:solar_panel}",
+  "block_entity": "excessive_utilities:gp_panel",
+  "menu": null
+ },
+ "excessive_utilities:sound_muffler": {
+  "id": "excessive_utilities:sound_muffler",
+  "state": "Block{excessive_utilities:sound_muffler}",
+  "block_entity": "excessive_utilities:sound_muffler",
+  "menu": null
+ },
+ "excessive_utilities:stone_drum": {
+  "id": "excessive_utilities:stone_drum",
+  "state": "Block{excessive_utilities:stone_drum}",
+  "block_entity": "excessive_utilities:drum",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "excessive_utilities:stone_spike": {
+  "id": "excessive_utilities:stone_spike",
+  "state": "Block{excessive_utilities:stone_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ },
+ "excessive_utilities:survivalist_generator": {
+  "id": "excessive_utilities:survivalist_generator",
+  "state": "Block{excessive_utilities:survivalist_generator}[facing=north,lit=false]",
+  "block_entity": "excessive_utilities:survivalist_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:single_item_generator",
+  "slots": [
+   [
+    68.0,
+    46.0
+   ],
+   [
+    153.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    96.0
+   ],
+   [
+    152.0,
+    154.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:trash_can": {
+  "id": "excessive_utilities:trash_can",
+  "state": "Block{excessive_utilities:trash_can}[facing=north]",
+  "block_entity": "excessive_utilities:trash_can",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:trash_can",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ],
+   [
+    80.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:trash_can_chest": {
+  "id": "excessive_utilities:trash_can_chest",
+  "state": "Block{excessive_utilities:trash_can_chest}[facing=north]",
+  "block_entity": "excessive_utilities:trash_can",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "excessive_utilities:trash_chest",
+  "slots": [
+   [
+    153.0,
+    5.0
+   ],
+   [
+    8.0,
+    24.0
+   ],
+   [
+    26.0,
+    24.0
+   ],
+   [
+    44.0,
+    24.0
+   ],
+   [
+    62.0,
+    24.0
+   ],
+   [
+    80.0,
+    24.0
+   ],
+   [
+    98.0,
+    24.0
+   ],
+   [
+    116.0,
+    24.0
+   ],
+   [
+    134.0,
+    24.0
+   ],
+   [
+    152.0,
+    24.0
+   ],
+   [
+    8.0,
+    42.0
+   ],
+   [
+    26.0,
+    42.0
+   ],
+   [
+    44.0,
+    42.0
+   ],
+   [
+    62.0,
+    42.0
+   ],
+   [
+    80.0,
+    42.0
+   ],
+   [
+    98.0,
+    42.0
+   ],
+   [
+    116.0,
+    42.0
+   ],
+   [
+    134.0,
+    42.0
+   ],
+   [
+    152.0,
+    42.0
+   ],
+   [
+    8.0,
+    60.0
+   ],
+   [
+    26.0,
+    60.0
+   ],
+   [
+    44.0,
+    60.0
+   ],
+   [
+    62.0,
+    60.0
+   ],
+   [
+    80.0,
+    60.0
+   ],
+   [
+    98.0,
+    60.0
+   ],
+   [
+    116.0,
+    60.0
+   ],
+   [
+    134.0,
+    60.0
+   ],
+   [
+    152.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    108.0
+   ],
+   [
+    152.0,
+    166.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:trash_can_energy": {
+  "id": "excessive_utilities:trash_can_energy",
+  "state": "Block{excessive_utilities:trash_can_energy}[facing=north]",
+  "block_entity": "excessive_utilities:energy_trash_can",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:trash_can_fluid": {
+  "id": "excessive_utilities:trash_can_fluid",
+  "state": "Block{excessive_utilities:trash_can_fluid}[facing=north]",
+  "block_entity": "excessive_utilities:fluid_trash_can",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": "excessive_utilities:fluid_trash_can",
+  "slots": [
+   [
+    80.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "excessive_utilities:water_mill": {
+  "id": "excessive_utilities:water_mill",
+  "state": "Block{excessive_utilities:water_mill}",
+  "block_entity": "excessive_utilities:water_mill",
+  "menu": null
+ },
+ "excessive_utilities:wind_mill": {
+  "id": "excessive_utilities:wind_mill",
+  "state": "Block{excessive_utilities:wind_mill}",
+  "block_entity": "excessive_utilities:wind_mill",
+  "menu": null
+ },
+ "excessive_utilities:wireless_fe_battery": {
+  "id": "excessive_utilities:wireless_fe_battery",
+  "state": "Block{excessive_utilities:wireless_fe_battery}",
+  "block_entity": "excessive_utilities:wireless_fe_battery",
+  "energy": {
+   "any": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   },
+   "down": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   },
+   "up": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   },
+   "north": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   },
+   "south": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   },
+   "west": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   },
+   "east": {
+    "max": 15000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 15000
+   }
+  },
+  "menu": null
+ },
+ "excessive_utilities:wireless_fe_transmitter": {
+  "id": "excessive_utilities:wireless_fe_transmitter",
+  "state": "Block{excessive_utilities:wireless_fe_transmitter}",
+  "block_entity": "excessive_utilities:wireless_fe_transmitter",
+  "menu": null
+ },
+ "excessive_utilities:wooden_spike": {
+  "id": "excessive_utilities:wooden_spike",
+  "state": "Block{excessive_utilities:wooden_spike}[facing=up]",
+  "block_entity": "excessive_utilities:spike",
+  "menu": null
+ }
+}

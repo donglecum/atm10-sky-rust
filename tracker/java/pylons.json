@@ -1,0 +1,327 @@
+{
+ "pylons:expulsion_pylon": {
+  "id": "pylons:expulsion_pylon",
+  "state": "Block{pylons:expulsion_pylon}[enabled=true]",
+  "block_entity": "pylons:expulsion_pylon",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "pylons:harvester_pylon": {
+  "id": "pylons:harvester_pylon",
+  "state": "Block{pylons:harvester_pylon}[enabled=true,waterlogged=false]",
+  "block_entity": "pylons:harvester_pylon"
+ },
+ "pylons:infusion_pylon": {
+  "id": "pylons:infusion_pylon",
+  "state": "Block{pylons:infusion_pylon}[enabled=true]",
+  "block_entity": "pylons:infusion_pylon",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "pylons:interdiction_pylon": {
+  "id": "pylons:interdiction_pylon",
+  "state": "Block{pylons:interdiction_pylon}[enabled=true]",
+  "block_entity": "pylons:interdiction_pylon",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "pylons:protection_pylon": {
+  "id": "pylons:protection_pylon",
+  "state": "Block{pylons:protection_pylon}[enabled=true]",
+  "block_entity": "pylons:protection_pylon"
+ }
+}

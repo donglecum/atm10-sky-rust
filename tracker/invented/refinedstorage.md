@@ -1,0 +1,102 @@
+# refinedstorage: recipes standard ATM10 does not have
+
+## shortcut (90)
+- `data/refinedstorage/recipe/coloring/black_cable.json` -> refinedstorage:black_cable; ours [[["black_dye"], 1], [["cables"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/black_controller.json` -> refinedstorage:black_controller; ours [[["black_dye"], 1], [["controllers"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/black_crafting_grid.json` -> refinedstorage:black_crafting_grid; ours [[["black_dye"], 1], [["crafting_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/black_detector.json` -> refinedstorage:black_detector; ours [[["black_dye"], 1], [["detectors"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/black_grid.json` -> refinedstorage:black_grid; ours [[["black_dye"], 1], [["grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/black_pattern_grid.json` -> refinedstorage:black_pattern_grid; ours [[["black_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/blue_cable.json` -> refinedstorage:blue_cable; ours [[["blue_dye"], 1], [["cables"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/blue_controller.json` -> refinedstorage:blue_controller; ours [[["blue_dye"], 1], [["controllers"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/blue_crafting_grid.json` -> refinedstorage:blue_crafting_grid; ours [[["blue_dye"], 1], [["crafting_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/blue_detector.json` -> refinedstorage:blue_detector; ours [[["blue_dye"], 1], [["detectors"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/blue_grid.json` -> refinedstorage:blue_grid; ours [[["blue_dye"], 1], [["grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/blue_pattern_grid.json` -> refinedstorage:blue_pattern_grid; ours [[["blue_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/brown_cable.json` -> refinedstorage:brown_cable; ours [[["brown_dye"], 1], [["cables"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/brown_controller.json` -> refinedstorage:brown_controller; ours [[["brown_dye"], 1], [["controllers"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/brown_crafting_grid.json` -> refinedstorage:brown_crafting_grid; ours [[["brown_dye"], 1], [["crafting_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/brown_detector.json` -> refinedstorage:brown_detector; ours [[["brown_dye"], 1], [["detectors"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/brown_grid.json` -> refinedstorage:brown_grid; ours [[["brown_dye"], 1], [["grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/brown_pattern_grid.json` -> refinedstorage:brown_pattern_grid; ours [[["brown_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/cyan_cable.json` -> refinedstorage:cyan_cable; ours [[["cables"], 1], [["cyan_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/cyan_controller.json` -> refinedstorage:cyan_controller; ours [[["controllers"], 1], [["cyan_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/cyan_crafting_grid.json` -> refinedstorage:cyan_crafting_grid; ours [[["crafting_grids"], 1], [["cyan_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/cyan_detector.json` -> refinedstorage:cyan_detector; ours [[["cyan_dye"], 1], [["detectors"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/cyan_grid.json` -> refinedstorage:cyan_grid; ours [[["cyan_dye"], 1], [["grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/cyan_pattern_grid.json` -> refinedstorage:cyan_pattern_grid; ours [[["cyan_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/gray_controller.json` -> refinedstorage:gray_controller; ours [[["controllers"], 1], [["gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/gray_crafting_grid.json` -> refinedstorage:gray_crafting_grid; ours [[["crafting_grids"], 1], [["gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/gray_detector.json` -> refinedstorage:gray_detector; ours [[["detectors"], 1], [["gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/gray_grid.json` -> refinedstorage:gray_grid; ours [[["gray_dye"], 1], [["grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/gray_pattern_grid.json` -> refinedstorage:gray_pattern_grid; ours [[["gray_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/green_cable.json` -> refinedstorage:green_cable; ours [[["cables"], 1], [["green_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/green_controller.json` -> refinedstorage:green_controller; ours [[["controllers"], 1], [["green_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/green_crafting_grid.json` -> refinedstorage:green_crafting_grid; ours [[["crafting_grids"], 1], [["green_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/green_detector.json` -> refinedstorage:green_detector; ours [[["detectors"], 1], [["green_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/green_grid.json` -> refinedstorage:green_grid; ours [[["green_dye"], 1], [["grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/green_pattern_grid.json` -> refinedstorage:green_pattern_grid; ours [[["green_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_blue_cable.json` -> refinedstorage:light_blue_cable; ours [[["cables"], 1], [["light_blue_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_gray_cable.json` -> refinedstorage:light_gray_cable; ours [[["cables"], 1], [["light_gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_gray_controller.json` -> refinedstorage:light_gray_controller; ours [[["controllers"], 1], [["light_gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_gray_crafting_grid.json` -> refinedstorage:light_gray_crafting_grid; ours [[["crafting_grids"], 1], [["light_gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_gray_detector.json` -> refinedstorage:light_gray_detector; ours [[["detectors"], 1], [["light_gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_gray_grid.json` -> refinedstorage:light_gray_grid; ours [[["grids"], 1], [["light_gray_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_gray_pattern_grid.json` -> refinedstorage:light_gray_pattern_grid; ours [[["light_gray_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/lime_cable.json` -> refinedstorage:lime_cable; ours [[["cables"], 1], [["lime_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/lime_controller.json` -> refinedstorage:lime_controller; ours [[["controllers"], 1], [["lime_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/lime_crafting_grid.json` -> refinedstorage:lime_crafting_grid; ours [[["crafting_grids"], 1], [["lime_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/lime_detector.json` -> refinedstorage:lime_detector; ours [[["detectors"], 1], [["lime_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/lime_grid.json` -> refinedstorage:lime_grid; ours [[["grids"], 1], [["lime_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/lime_pattern_grid.json` -> refinedstorage:lime_pattern_grid; ours [[["lime_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/magenta_cable.json` -> refinedstorage:magenta_cable; ours [[["cables"], 1], [["magenta_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/magenta_controller.json` -> refinedstorage:magenta_controller; ours [[["controllers"], 1], [["magenta_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/magenta_crafting_grid.json` -> refinedstorage:magenta_crafting_grid; ours [[["crafting_grids"], 1], [["magenta_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/magenta_detector.json` -> refinedstorage:magenta_detector; ours [[["detectors"], 1], [["magenta_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/magenta_grid.json` -> refinedstorage:magenta_grid; ours [[["grids"], 1], [["magenta_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/magenta_pattern_grid.json` -> refinedstorage:magenta_pattern_grid; ours [[["magenta_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/orange_cable.json` -> refinedstorage:orange_cable; ours [[["cables"], 1], [["orange_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/orange_controller.json` -> refinedstorage:orange_controller; ours [[["controllers"], 1], [["orange_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/orange_crafting_grid.json` -> refinedstorage:orange_crafting_grid; ours [[["crafting_grids"], 1], [["orange_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/orange_detector.json` -> refinedstorage:orange_detector; ours [[["detectors"], 1], [["orange_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/orange_grid.json` -> refinedstorage:orange_grid; ours [[["grids"], 1], [["orange_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/orange_pattern_grid.json` -> refinedstorage:orange_pattern_grid; ours [[["orange_dye"], 1], [["pattern_grids"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/pink_cable.json` -> refinedstorage:pink_cable; ours [[["cables"], 1], [["pink_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/pink_controller.json` -> refinedstorage:pink_controller; ours [[["controllers"], 1], [["pink_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/pink_crafting_grid.json` -> refinedstorage:pink_crafting_grid; ours [[["crafting_grids"], 1], [["pink_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/pink_detector.json` -> refinedstorage:pink_detector; ours [[["detectors"], 1], [["pink_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/pink_grid.json` -> refinedstorage:pink_grid; ours [[["grids"], 1], [["pink_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/pink_pattern_grid.json` -> refinedstorage:pink_pattern_grid; ours [[["pattern_grids"], 1], [["pink_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/purple_cable.json` -> refinedstorage:purple_cable; ours [[["cables"], 1], [["purple_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/purple_controller.json` -> refinedstorage:purple_controller; ours [[["controllers"], 1], [["purple_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/purple_crafting_grid.json` -> refinedstorage:purple_crafting_grid; ours [[["crafting_grids"], 1], [["purple_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/purple_detector.json` -> refinedstorage:purple_detector; ours [[["detectors"], 1], [["purple_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/purple_grid.json` -> refinedstorage:purple_grid; ours [[["grids"], 1], [["purple_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/purple_pattern_grid.json` -> refinedstorage:purple_pattern_grid; ours [[["pattern_grids"], 1], [["purple_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/red_cable.json` -> refinedstorage:red_cable; ours [[["cables"], 1], [["red_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/red_controller.json` -> refinedstorage:red_controller; ours [[["controllers"], 1], [["red_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/red_crafting_grid.json` -> refinedstorage:red_crafting_grid; ours [[["crafting_grids"], 1], [["red_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/red_detector.json` -> refinedstorage:red_detector; ours [[["detectors"], 1], [["red_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/red_grid.json` -> refinedstorage:red_grid; ours [[["grids"], 1], [["red_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/red_pattern_grid.json` -> refinedstorage:red_pattern_grid; ours [[["pattern_grids"], 1], [["red_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/white_cable.json` -> refinedstorage:white_cable; ours [[["cables"], 1], [["white_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/white_controller.json` -> refinedstorage:white_controller; ours [[["controllers"], 1], [["white_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/white_crafting_grid.json` -> refinedstorage:white_crafting_grid; ours [[["crafting_grids"], 1], [["white_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/white_detector.json` -> refinedstorage:white_detector; ours [[["detectors"], 1], [["white_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/white_grid.json` -> refinedstorage:white_grid; ours [[["grids"], 1], [["white_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/white_pattern_grid.json` -> refinedstorage:white_pattern_grid; ours [[["pattern_grids"], 1], [["white_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/yellow_cable.json` -> refinedstorage:yellow_cable; ours [[["cables"], 1], [["yellow_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/yellow_controller.json` -> refinedstorage:yellow_controller; ours [[["controllers"], 1], [["yellow_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/yellow_crafting_grid.json` -> refinedstorage:yellow_crafting_grid; ours [[["crafting_grids"], 1], [["yellow_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/yellow_detector.json` -> refinedstorage:yellow_detector; ours [[["detectors"], 1], [["yellow_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/yellow_grid.json` -> refinedstorage:yellow_grid; ours [[["grids"], 1], [["yellow_dye"], 1]]; original: refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/yellow_pattern_grid.json` -> refinedstorage:yellow_pattern_grid; ours [[["pattern_grids"], 1], [["yellow_dye"], 1]]; original: refinedstorage:recoloring
+
+## differs (7)
+- `data/refinedstorage/recipe/coloring/gray_cable.json` -> refinedstorage:cable; ours [[["cables"], 1], [["gray_dye"], 1]]; original: craft, refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_blue_controller.json` -> refinedstorage:controller; ours [[["controllers"], 1], [["light_blue_dye"], 1]]; original: craft, refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_blue_crafting_grid.json` -> refinedstorage:crafting_grid; ours [[["crafting_grids"], 1], [["light_blue_dye"], 1]]; original: craft, refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_blue_detector.json` -> refinedstorage:detector; ours [[["detectors"], 1], [["light_blue_dye"], 1]]; original: craft, refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_blue_grid.json` -> refinedstorage:grid; ours [[["grids"], 1], [["light_blue_dye"], 1]]; original: craft, refinedstorage:recoloring
+- `data/refinedstorage/recipe/coloring/light_blue_pattern_grid.json` -> refinedstorage:pattern_grid; ours [[["light_blue_dye"], 1], [["pattern_grids"], 1]]; original: craft, refinedstorage:recoloring
+- `data/refinedstorage/recipe/crafting_grid.json` -> refinedstorage:crafting_grid; ours [[["advanced_processor"], 1], [["crafting_table"], 1], [["grid"], 1]]; original: craft, refinedstorage:recoloring

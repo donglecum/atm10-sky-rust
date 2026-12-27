@@ -1,0 +1,44 @@
+{
+ "cobblegengalore:block_gen_copper": {
+  "id": "cobblegengalore:block_gen_copper",
+  "state": "Block{cobblegengalore:block_gen_copper}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cobblegengalore:block_gen_diamond": {
+  "id": "cobblegengalore:block_gen_diamond",
+  "state": "Block{cobblegengalore:block_gen_diamond}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cobblegengalore:block_gen_emerald": {
+  "id": "cobblegengalore:block_gen_emerald",
+  "state": "Block{cobblegengalore:block_gen_emerald}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cobblegengalore:block_gen_gold": {
+  "id": "cobblegengalore:block_gen_gold",
+  "state": "Block{cobblegengalore:block_gen_gold}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cobblegengalore:block_gen_iron": {
+  "id": "cobblegengalore:block_gen_iron",
+  "state": "Block{cobblegengalore:block_gen_iron}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cobblegengalore:block_gen_netherite": {
+  "id": "cobblegengalore:block_gen_netherite",
+  "state": "Block{cobblegengalore:block_gen_netherite}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cobblegengalore:block_gen_stone": {
+  "id": "cobblegengalore:block_gen_stone",
+  "state": "Block{cobblegengalore:block_gen_stone}",
+  "block_entity": "cobblegengalore:blockgen",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

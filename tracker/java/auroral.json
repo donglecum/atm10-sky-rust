@@ -1,0 +1,177 @@
+{
+ "auroral:cold_brewing_stand": {
+  "id": "auroral:cold_brewing_stand",
+  "state": "Block{auroral:cold_brewing_stand}[has_bottle_0=false,has_bottle_1=false,has_bottle_2=false]",
+  "block_entity": "auroral:cold_brewing_stand",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "auroral:cold_brewing_stand",
+  "slots": [
+   [
+    56.0,
+    51.0
+   ],
+   [
+    79.0,
+    58.0
+   ],
+   [
+    102.0,
+    51.0
+   ],
+   [
+    79.0,
+    17.0
+   ],
+   [
+    17.0,
+    17.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "auroral:glacial_basin": {
+  "id": "auroral:glacial_basin",
+  "state": "Block{auroral:glacial_basin}[aura_level=0]",
+  "block_entity": "auroral:glacial_basin",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "auroral:hearthwood_log": {
+  "id": "auroral:hearthwood_log",
+  "state": "Block{auroral:hearthwood_log}[axis=x,lit=true]",
+  "block_entity": "auroral:hearthwood_log",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "auroral:snow_angel": {
+  "id": "auroral:snow_angel",
+  "state": "Block{auroral:snow_angel}[facing=north,permanent=false]",
+  "block_entity": "auroral:snow_angel",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

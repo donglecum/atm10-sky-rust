@@ -1,0 +1,14 @@
+#!/bin/bash
+# smoke-loop <world> [cap]: smoke-all over every mod; when a mod takes the game down, note it, start the game again and go on with the next one
+export HZ_PIN=fe2aeab; rm -f ~/horizon/work/smoke.json ~/horizon/work/smoke-crashes.txt; G=~/.local/share/horizon/instances/atm10-next
+for n in $(seq 40); do
+  timeout 20 ~/horizon/bin/hz state >/dev/null 2>&1 || { ~/horizon/bin/hz-quit-timed >/dev/null 2>&1; ~/horizon/bin/next-start $1 700 | head -1; }
+  python3 ~/horizon/bin/smoke-all.py atm10-next ${2:-40} --resume 2>&1 | tee ~/horizon/work/smoke-run.txt | grep -E "<--|GAME GONE|FROZEN|Traceback|Error"
+  grep -q "GAME GONE\|FROZEN" ~/horizon/work/smoke-run.txt || break
+  { grep -E "GAME GONE|FROZEN" ~/horizon/work/smoke-run.txt; C=$G/crash-reports/$(ls -t $G/crash-reports | head -1); echo "   $C"; grep -h "panicked at" -A1 $(ls -td ~/.local/share/horizon-launcher/run-records/*/ | head -1)/stderr.log | tail -2 | cut -c1-260; } | tee -a ~/horizon/work/smoke-crashes.txt
+  pkill -9 -f "native-fe2aeab-[0-9a-f]*/horizon-client" ; sleep 4
+done; echo "smoke-loop finished"; python3 - <<'P'
+import json,os
+r=json.load(open(os.path.expanduser('~/horizon/work/smoke.json')))
+print(len(r),'mods played;',sum(not v['problems'] and all(v.get(k,[0,0])[0]>=v.get(k,[0,0])[1] for k in('blocks','items','entities')) for v in r.values()),'without any complaint')
+P

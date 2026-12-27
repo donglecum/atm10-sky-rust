@@ -1,0 +1,7 @@
+{
+ "multipiston:multipistonblock": {
+  "id": "multipiston:multipistonblock",
+  "state": "Block{multipiston:multipistonblock}",
+  "block_entity": "multipiston:multipistonte"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "irons_spellbooks:alchemist_cauldron": {
+  "id": "irons_spellbooks:alchemist_cauldron",
+  "state": "Block{irons_spellbooks:alchemist_cauldron}",
+  "block_entity": "irons_spellbooks:alchemist_cauldron",
+  "fluid": {
+   "any": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "down": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "up": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "north": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "south": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "west": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ],
+   "east": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "irons_spellbooks:bone_vault": {
+  "id": "irons_spellbooks:bone_vault",
+  "state": "Block{irons_spellbooks:bone_vault}[facing=north,ominous=false,vault_state=inactive]",
+  "block_entity": "minecraft:vault"
+ },
+ "irons_spellbooks:cinderous_vault": {
+  "id": "irons_spellbooks:cinderous_vault",
+  "state": "Block{irons_spellbooks:cinderous_vault}[facing=north,ominous=false,vault_state=inactive]",
+  "block_entity": "minecraft:vault"
+ },
+ "irons_spellbooks:pedestal": {
+  "id": "irons_spellbooks:pedestal",
+  "state": "Block{irons_spellbooks:pedestal}[waterlogged=false]",
+  "block_entity": "irons_spellbooks:pedestal"
+ },
+ "irons_spellbooks:scroll_forge": {
+  "id": "irons_spellbooks:scroll_forge",
+  "state": "Block{irons_spellbooks:scroll_forge}[facing=north,waterlogged=false]",
+  "block_entity": "irons_spellbooks:scroll_forge"
+ },
+ "irons_spellbooks:tyros_statue": {
+  "id": "irons_spellbooks:tyros_statue",
+  "state": "Block{irons_spellbooks:tyros_statue}[rotation=0,x_offset=0,y_offset=0,z_offset=0]",
+  "block_entity": "irons_spellbooks:tyros_statue"
+ },
+ "irons_spellbooks:wisewood_chiseled_bookshelf": {
+  "id": "irons_spellbooks:wisewood_chiseled_bookshelf",
+  "state": "Block{irons_spellbooks:wisewood_chiseled_bookshelf}[facing=north,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false]",
+  "block_entity": "irons_spellbooks:wisewood_chiseled_bookshelf"
+ }
+}

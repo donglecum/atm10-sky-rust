@@ -1,0 +1,5 @@
+#!/bin/bash
+# try-placed <item>...: like try-menu, but the block is PLACED from the hand as a player does (setblock leaves out what placing does), then used with an empty hand
+H=~/horizon/bin/hz
+for b in "$@"; do $H close >/dev/null 2>&1; $H command "/setblock 0 120 0 minecraft:air" >/dev/null; $H command "/clear" >/dev/null; $H command "/tp @s 2.6 120 -2.2 40 25" >/dev/null; $H command "/give @s $b" >/dev/null; $H select 1 >/dev/null; sleep 0.3; $H place 0 120 0 > /tmp/claude-1000/tp.json; $H command "/clear" >/dev/null; sleep 0.5; $H interact 0 120 0 >/dev/null; sleep 0.7
+echo "$b placed: $(python3 -c 'import json; d=json.load(open("/tmp/claude-1000/tp.json")); print(d.get("error") or (d.get("block") or {}).get("block"))') -> $($H screen | python3 -c 'import json,sys; print(json.load(sys.stdin).get("screen"))')"; ~/horizon/bin/hz-shot tp_$(echo $b | tr ':/' '__') >/dev/null; done; $H close >/dev/null

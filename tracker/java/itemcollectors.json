@@ -1,0 +1,12 @@
+{
+ "itemcollectors:advanced_collector": {
+  "id": "itemcollectors:advanced_collector",
+  "state": "Block{itemcollectors:advanced_collector}[facing=down]",
+  "block_entity": "itemcollectors:advanced_collector_tile"
+ },
+ "itemcollectors:basic_collector": {
+  "id": "itemcollectors:basic_collector",
+  "state": "Block{itemcollectors:basic_collector}[facing=down]",
+  "block_entity": "itemcollectors:basic_collector_tile"
+ }
+}

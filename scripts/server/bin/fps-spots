@@ -1,0 +1,6 @@
+#!/bin/bash
+# fps-spots [seconds]: frame rate of the running game at the three spots of NORMAL1 (server; wakes the graphics card first), and what the mods draw per frame
+export HZ_PIN=4d72ee1; hz=~/horizon/bin/hz; pgrep -f "python3 .*bin/gpu-awake" >/dev/null || { setsid nohup ~/horizon/bin/gpu-awake 900 >/dev/null 2>&1 & sleep 6; }
+$hz options-set enableVsync false >/dev/null; $hz options-set maxFps 260 >/dev/null; $hz command "/time set day" >/dev/null
+for s in "inside 24 101 1.5 0 5" "above -12 126 -12 -45 30" "away 24 101 1.5 180 0"; do set -- $s; n=$1; shift; $hz command "/tp @s $*" >/dev/null; sleep 12; rm -f ~/horizon/work/drawn.txt
+$hz bench ${S:-12} | python3 -c "import json,sys;b=json.load(sys.stdin);print('%-7s avg %4.0f  slowest %3.0f fps  1%%low %3.0f  cpu %.2f gpu %.2f'%('$n',b['avg_fps'],1000/b['max_ms'],b['low_1pct_fps'],b['cpu']['p50_ms'],b['gpu']['p50_ms']))"; [ -f ~/horizon/work/drawn.txt ] && awk '{v+=$1;t+=$2}END{print "        vertices/frame",v,"blocks",t}' ~/horizon/work/drawn.txt && head -4 ~/horizon/work/drawn.txt; done

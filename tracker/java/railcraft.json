@@ -1,0 +1,3682 @@
+{
+ "railcraft:abandoned_coupler_track": {
+  "id": "railcraft:abandoned_coupler_track",
+  "state": "Block{railcraft:abandoned_coupler_track}[mode=coupler,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:coupler_track",
+  "menu": null
+ },
+ "railcraft:abandoned_delayed_locking_track": {
+  "id": "railcraft:abandoned_delayed_locking_track",
+  "state": "Block{railcraft:abandoned_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:abandoned_dumping_track": {
+  "id": "railcraft:abandoned_dumping_track",
+  "state": "Block{railcraft:abandoned_dumping_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:dumping_track",
+  "menu": null
+ },
+ "railcraft:abandoned_launcher_track": {
+  "id": "railcraft:abandoned_launcher_track",
+  "state": "Block{railcraft:abandoned_launcher_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:launcher_track",
+  "menu": null
+ },
+ "railcraft:abandoned_locking_track": {
+  "id": "railcraft:abandoned_locking_track",
+  "state": "Block{railcraft:abandoned_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:abandoned_messenger_track": {
+  "id": "railcraft:abandoned_messenger_track",
+  "state": "Block{railcraft:abandoned_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:abandoned_routing_track": {
+  "id": "railcraft:abandoned_routing_track",
+  "state": "Block{railcraft:abandoned_routing_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:routing_track",
+  "menu": null
+ },
+ "railcraft:abandoned_turnout_track": {
+  "id": "railcraft:abandoned_turnout_track",
+  "state": "Block{railcraft:abandoned_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:abandoned_wye_track": {
+  "id": "railcraft:abandoned_wye_track",
+  "state": "Block{railcraft:abandoned_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:advanced_detector": {
+  "id": "railcraft:advanced_detector",
+  "state": "Block{railcraft:advanced_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:advanced_detector",
+  "menu": "railcraft:advanced_detector",
+  "slots": [
+   [
+    8,
+    24
+   ],
+   [
+    26,
+    24
+   ],
+   [
+    44,
+    24
+   ],
+   [
+    62,
+    24
+   ],
+   [
+    80,
+    24
+   ],
+   [
+    98,
+    24
+   ],
+   [
+    116,
+    24
+   ],
+   [
+    134,
+    24
+   ],
+   [
+    152,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    58
+   ],
+   [
+    152,
+    116
+   ],
+   36
+  ]
+ },
+ "railcraft:advanced_item_loader": {
+  "id": "railcraft:advanced_item_loader",
+  "state": "Block{railcraft:advanced_item_loader}[facing=down,powered=false]",
+  "block_entity": "railcraft:item_loader",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:item_manipulator",
+  "slots": [
+   [
+    8,
+    26
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    8,
+    44
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    8,
+    62
+   ],
+   [
+    26,
+    62
+   ],
+   [
+    44,
+    62
+   ],
+   [
+    116,
+    26
+   ],
+   [
+    134,
+    26
+   ],
+   [
+    152,
+    26
+   ],
+   [
+    116,
+    44
+   ],
+   [
+    134,
+    44
+   ],
+   [
+    152,
+    44
+   ],
+   [
+    116,
+    62
+   ],
+   [
+    134,
+    62
+   ],
+   [
+    152,
+    62
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    89,
+    26
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:advanced_item_unloader": {
+  "id": "railcraft:advanced_item_unloader",
+  "state": "Block{railcraft:advanced_item_unloader}[facing=up,powered=false]",
+  "block_entity": "railcraft:item_unloader",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:item_manipulator",
+  "slots": [
+   [
+    8,
+    26
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    8,
+    44
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    8,
+    62
+   ],
+   [
+    26,
+    62
+   ],
+   [
+    44,
+    62
+   ],
+   [
+    116,
+    26
+   ],
+   [
+    134,
+    26
+   ],
+   [
+    152,
+    26
+   ],
+   [
+    116,
+    44
+   ],
+   [
+    134,
+    44
+   ],
+   [
+    152,
+    44
+   ],
+   [
+    116,
+    62
+   ],
+   [
+    134,
+    62
+   ],
+   [
+    152,
+    62
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    89,
+    26
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:age_detector": {
+  "id": "railcraft:age_detector",
+  "state": "Block{railcraft:age_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:age_detector",
+  "menu": null
+ },
+ "railcraft:analog_signal_controller_box": {
+  "id": "railcraft:analog_signal_controller_box",
+  "state": "Block{railcraft:analog_signal_controller_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:analog_signal_controller_box",
+  "menu": null
+ },
+ "railcraft:animal_detector": {
+  "id": "railcraft:animal_detector",
+  "state": "Block{railcraft:animal_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:animal_detector",
+  "menu": null
+ },
+ "railcraft:any_detector": {
+  "id": "railcraft:any_detector",
+  "state": "Block{railcraft:any_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:any_detector",
+  "menu": null
+ },
+ "railcraft:black_iron_tank_gauge": {
+  "id": "railcraft:black_iron_tank_gauge",
+  "state": "Block{railcraft:black_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:black_iron_tank_valve": {
+  "id": "railcraft:black_iron_tank_valve",
+  "state": "Block{railcraft:black_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:black_iron_tank_wall": {
+  "id": "railcraft:black_iron_tank_wall",
+  "state": "Block{railcraft:black_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:black_steel_tank_gauge": {
+  "id": "railcraft:black_steel_tank_gauge",
+  "state": "Block{railcraft:black_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:black_steel_tank_valve": {
+  "id": "railcraft:black_steel_tank_valve",
+  "state": "Block{railcraft:black_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:black_steel_tank_wall": {
+  "id": "railcraft:black_steel_tank_wall",
+  "state": "Block{railcraft:black_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:blast_furnace_bricks": {
+  "id": "railcraft:blast_furnace_bricks",
+  "state": "Block{railcraft:blast_furnace_bricks}[lit=false,window=false]",
+  "block_entity": "railcraft:blast_furnace",
+  "menu": null
+ },
+ "railcraft:block_signal": {
+  "id": "railcraft:block_signal",
+  "state": "Block{railcraft:block_signal}[down=true,east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:block_signal",
+  "menu": null
+ },
+ "railcraft:blue_iron_tank_gauge": {
+  "id": "railcraft:blue_iron_tank_gauge",
+  "state": "Block{railcraft:blue_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:blue_iron_tank_valve": {
+  "id": "railcraft:blue_iron_tank_valve",
+  "state": "Block{railcraft:blue_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:blue_iron_tank_wall": {
+  "id": "railcraft:blue_iron_tank_wall",
+  "state": "Block{railcraft:blue_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:blue_steel_tank_gauge": {
+  "id": "railcraft:blue_steel_tank_gauge",
+  "state": "Block{railcraft:blue_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:blue_steel_tank_valve": {
+  "id": "railcraft:blue_steel_tank_valve",
+  "state": "Block{railcraft:blue_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:blue_steel_tank_wall": {
+  "id": "railcraft:blue_steel_tank_wall",
+  "state": "Block{railcraft:blue_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:brown_iron_tank_gauge": {
+  "id": "railcraft:brown_iron_tank_gauge",
+  "state": "Block{railcraft:brown_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:brown_iron_tank_valve": {
+  "id": "railcraft:brown_iron_tank_valve",
+  "state": "Block{railcraft:brown_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:brown_iron_tank_wall": {
+  "id": "railcraft:brown_iron_tank_wall",
+  "state": "Block{railcraft:brown_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:brown_steel_tank_gauge": {
+  "id": "railcraft:brown_steel_tank_gauge",
+  "state": "Block{railcraft:brown_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:brown_steel_tank_valve": {
+  "id": "railcraft:brown_steel_tank_valve",
+  "state": "Block{railcraft:brown_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:brown_steel_tank_wall": {
+  "id": "railcraft:brown_steel_tank_wall",
+  "state": "Block{railcraft:brown_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:cart_dispenser": {
+  "id": "railcraft:cart_dispenser",
+  "state": "Block{railcraft:cart_dispenser}[facing=down,powered=false]",
+  "block_entity": "railcraft:cart_dispenser",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:cart_dispenser",
+  "slots": [
+   [
+    62,
+    24
+   ],
+   [
+    80,
+    24
+   ],
+   [
+    98,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    58
+   ],
+   [
+    152,
+    116
+   ],
+   36
+  ]
+ },
+ "railcraft:chimney": {
+  "id": "railcraft:chimney",
+  "state": "Block{railcraft:chimney}",
+  "block_entity": "railcraft:smoker",
+  "menu": null
+ },
+ "railcraft:coke_oven_bricks": {
+  "id": "railcraft:coke_oven_bricks",
+  "state": "Block{railcraft:coke_oven_bricks}[lit=false,window=false]",
+  "block_entity": "railcraft:coke_oven",
+  "menu": null
+ },
+ "railcraft:commercial_steam_engine": {
+  "id": "railcraft:commercial_steam_engine",
+  "state": "Block{railcraft:commercial_steam_engine}[facing=up]",
+  "block_entity": "railcraft:steam_engine",
+  "energy": {
+   "any": {
+    "max": 200000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 200000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "menu": "railcraft:steam_engine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:crusher": {
+  "id": "railcraft:crusher",
+  "state": "Block{railcraft:crusher}[output=false,rotated=false,type=none]",
+  "block_entity": "railcraft:crusher",
+  "menu": null
+ },
+ "railcraft:cyan_iron_tank_gauge": {
+  "id": "railcraft:cyan_iron_tank_gauge",
+  "state": "Block{railcraft:cyan_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:cyan_iron_tank_valve": {
+  "id": "railcraft:cyan_iron_tank_valve",
+  "state": "Block{railcraft:cyan_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:cyan_iron_tank_wall": {
+  "id": "railcraft:cyan_iron_tank_wall",
+  "state": "Block{railcraft:cyan_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:cyan_steel_tank_gauge": {
+  "id": "railcraft:cyan_steel_tank_gauge",
+  "state": "Block{railcraft:cyan_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:cyan_steel_tank_valve": {
+  "id": "railcraft:cyan_steel_tank_valve",
+  "state": "Block{railcraft:cyan_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:cyan_steel_tank_wall": {
+  "id": "railcraft:cyan_steel_tank_wall",
+  "state": "Block{railcraft:cyan_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:distant_signal": {
+  "id": "railcraft:distant_signal",
+  "state": "Block{railcraft:distant_signal}[down=true,east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:distant_signal",
+  "menu": null
+ },
+ "railcraft:dual_block_signal": {
+  "id": "railcraft:dual_block_signal",
+  "state": "Block{railcraft:dual_block_signal}[east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:dual_block_signal",
+  "menu": null
+ },
+ "railcraft:dual_distant_signal": {
+  "id": "railcraft:dual_distant_signal",
+  "state": "Block{railcraft:dual_distant_signal}[east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:dual_distant_signal",
+  "menu": null
+ },
+ "railcraft:dual_token_signal": {
+  "id": "railcraft:dual_token_signal",
+  "state": "Block{railcraft:dual_token_signal}[east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:dual_token_signal",
+  "menu": null
+ },
+ "railcraft:electric_coupler_track": {
+  "id": "railcraft:electric_coupler_track",
+  "state": "Block{railcraft:electric_coupler_track}[mode=coupler,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:coupler_track",
+  "menu": null
+ },
+ "railcraft:electric_delayed_locking_track": {
+  "id": "railcraft:electric_delayed_locking_track",
+  "state": "Block{railcraft:electric_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:electric_dumping_track": {
+  "id": "railcraft:electric_dumping_track",
+  "state": "Block{railcraft:electric_dumping_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:dumping_track",
+  "menu": null
+ },
+ "railcraft:electric_launcher_track": {
+  "id": "railcraft:electric_launcher_track",
+  "state": "Block{railcraft:electric_launcher_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:launcher_track",
+  "menu": null
+ },
+ "railcraft:electric_locking_track": {
+  "id": "railcraft:electric_locking_track",
+  "state": "Block{railcraft:electric_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:electric_messenger_track": {
+  "id": "railcraft:electric_messenger_track",
+  "state": "Block{railcraft:electric_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:electric_routing_track": {
+  "id": "railcraft:electric_routing_track",
+  "state": "Block{railcraft:electric_routing_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:routing_track",
+  "menu": null
+ },
+ "railcraft:electric_turnout_track": {
+  "id": "railcraft:electric_turnout_track",
+  "state": "Block{railcraft:electric_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:electric_wye_track": {
+  "id": "railcraft:electric_wye_track",
+  "state": "Block{railcraft:electric_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:empty_detector": {
+  "id": "railcraft:empty_detector",
+  "state": "Block{railcraft:empty_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:empty_detector",
+  "menu": null
+ },
+ "railcraft:feed_station": {
+  "id": "railcraft:feed_station",
+  "state": "Block{railcraft:feed_station}[powered=false]",
+  "block_entity": "railcraft:feed_station",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:feed_station",
+  "slots": [
+   [
+    60,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    58
+   ],
+   [
+    152,
+    116
+   ],
+   36
+  ]
+ },
+ "railcraft:fluid_fueled_firebox": {
+  "id": "railcraft:fluid_fueled_firebox",
+  "state": "Block{railcraft:fluid_fueled_firebox}[lit=false]",
+  "block_entity": "railcraft:fluid_fueled_steam_boiler",
+  "menu": null
+ },
+ "railcraft:fluid_loader": {
+  "id": "railcraft:fluid_loader",
+  "state": "Block{railcraft:fluid_loader}[powered=false]",
+  "block_entity": "railcraft:fluid_loader",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:fluid_manipulator",
+  "slots": [
+   [
+    116,
+    26
+   ],
+   [
+    152,
+    26
+   ],
+   [
+    152,
+    62
+   ],
+   [
+    116,
+    62
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    89,
+    26
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:fluid_unloader": {
+  "id": "railcraft:fluid_unloader",
+  "state": "Block{railcraft:fluid_unloader}[powered=false]",
+  "block_entity": "railcraft:fluid_unloader",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:fluid_manipulator",
+  "slots": [
+   [
+    116,
+    26
+   ],
+   [
+    152,
+    26
+   ],
+   [
+    152,
+    62
+   ],
+   [
+    116,
+    62
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    89,
+    26
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:force_track": {
+  "id": "railcraft:force_track",
+  "state": "Block{railcraft:force_track}[color=light_blue,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:force_track",
+  "menu": null
+ },
+ "railcraft:force_track_emitter": {
+  "id": "railcraft:force_track_emitter",
+  "state": "Block{railcraft:force_track_emitter}[color=light_blue,facing=north,powered=false]",
+  "block_entity": "railcraft:force_track_emitter",
+  "energy": {
+   "any": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   }
+  },
+  "menu": null
+ },
+ "railcraft:gray_iron_tank_gauge": {
+  "id": "railcraft:gray_iron_tank_gauge",
+  "state": "Block{railcraft:gray_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:gray_iron_tank_valve": {
+  "id": "railcraft:gray_iron_tank_valve",
+  "state": "Block{railcraft:gray_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:gray_iron_tank_wall": {
+  "id": "railcraft:gray_iron_tank_wall",
+  "state": "Block{railcraft:gray_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:gray_steel_tank_gauge": {
+  "id": "railcraft:gray_steel_tank_gauge",
+  "state": "Block{railcraft:gray_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:gray_steel_tank_valve": {
+  "id": "railcraft:gray_steel_tank_valve",
+  "state": "Block{railcraft:gray_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:gray_steel_tank_wall": {
+  "id": "railcraft:gray_steel_tank_wall",
+  "state": "Block{railcraft:gray_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:green_iron_tank_gauge": {
+  "id": "railcraft:green_iron_tank_gauge",
+  "state": "Block{railcraft:green_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:green_iron_tank_valve": {
+  "id": "railcraft:green_iron_tank_valve",
+  "state": "Block{railcraft:green_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:green_iron_tank_wall": {
+  "id": "railcraft:green_iron_tank_wall",
+  "state": "Block{railcraft:green_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:green_steel_tank_gauge": {
+  "id": "railcraft:green_steel_tank_gauge",
+  "state": "Block{railcraft:green_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:green_steel_tank_valve": {
+  "id": "railcraft:green_steel_tank_valve",
+  "state": "Block{railcraft:green_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:green_steel_tank_wall": {
+  "id": "railcraft:green_steel_tank_wall",
+  "state": "Block{railcraft:green_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:high_pressure_steam_boiler_tank": {
+  "id": "railcraft:high_pressure_steam_boiler_tank",
+  "state": "Block{railcraft:high_pressure_steam_boiler_tank}[connection_type=none]",
+  "block_entity": "railcraft:steam_boiler",
+  "menu": null
+ },
+ "railcraft:high_speed_delayed_locking_track": {
+  "id": "railcraft:high_speed_delayed_locking_track",
+  "state": "Block{railcraft:high_speed_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:high_speed_electric_delayed_locking_track": {
+  "id": "railcraft:high_speed_electric_delayed_locking_track",
+  "state": "Block{railcraft:high_speed_electric_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:high_speed_electric_locking_track": {
+  "id": "railcraft:high_speed_electric_locking_track",
+  "state": "Block{railcraft:high_speed_electric_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:high_speed_electric_messenger_track": {
+  "id": "railcraft:high_speed_electric_messenger_track",
+  "state": "Block{railcraft:high_speed_electric_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:high_speed_electric_turnout_track": {
+  "id": "railcraft:high_speed_electric_turnout_track",
+  "state": "Block{railcraft:high_speed_electric_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:high_speed_electric_wye_track": {
+  "id": "railcraft:high_speed_electric_wye_track",
+  "state": "Block{railcraft:high_speed_electric_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:high_speed_locking_track": {
+  "id": "railcraft:high_speed_locking_track",
+  "state": "Block{railcraft:high_speed_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:high_speed_messenger_track": {
+  "id": "railcraft:high_speed_messenger_track",
+  "state": "Block{railcraft:high_speed_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:high_speed_turnout_track": {
+  "id": "railcraft:high_speed_turnout_track",
+  "state": "Block{railcraft:high_speed_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:high_speed_wye_track": {
+  "id": "railcraft:high_speed_wye_track",
+  "state": "Block{railcraft:high_speed_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:hobbyist_steam_engine": {
+  "id": "railcraft:hobbyist_steam_engine",
+  "state": "Block{railcraft:hobbyist_steam_engine}[facing=up]",
+  "block_entity": "railcraft:hobbyist_steam_engine",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0
+   ],
+   "north": [
+    4000.0,
+    4000.0
+   ],
+   "south": [
+    4000.0,
+    4000.0
+   ],
+   "west": [
+    4000.0,
+    4000.0
+   ],
+   "east": [
+    4000.0,
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:hobbyist_steam_engine",
+  "slots": [
+   [
+    62,
+    39
+   ],
+   [
+    143,
+    21
+   ],
+   [
+    143,
+    56
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:industrial_steam_engine": {
+  "id": "railcraft:industrial_steam_engine",
+  "state": "Block{railcraft:industrial_steam_engine}[facing=up]",
+  "block_entity": "railcraft:steam_engine",
+  "energy": {
+   "any": {
+    "max": 300000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 300000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "menu": "railcraft:steam_engine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:iron_coupler_track": {
+  "id": "railcraft:iron_coupler_track",
+  "state": "Block{railcraft:iron_coupler_track}[mode=coupler,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:coupler_track",
+  "menu": null
+ },
+ "railcraft:iron_delayed_locking_track": {
+  "id": "railcraft:iron_delayed_locking_track",
+  "state": "Block{railcraft:iron_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:iron_dumping_track": {
+  "id": "railcraft:iron_dumping_track",
+  "state": "Block{railcraft:iron_dumping_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:dumping_track",
+  "menu": null
+ },
+ "railcraft:iron_launcher_track": {
+  "id": "railcraft:iron_launcher_track",
+  "state": "Block{railcraft:iron_launcher_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:launcher_track",
+  "menu": null
+ },
+ "railcraft:iron_locking_track": {
+  "id": "railcraft:iron_locking_track",
+  "state": "Block{railcraft:iron_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:iron_messenger_track": {
+  "id": "railcraft:iron_messenger_track",
+  "state": "Block{railcraft:iron_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:iron_routing_track": {
+  "id": "railcraft:iron_routing_track",
+  "state": "Block{railcraft:iron_routing_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:routing_track",
+  "menu": null
+ },
+ "railcraft:iron_turnout_track": {
+  "id": "railcraft:iron_turnout_track",
+  "state": "Block{railcraft:iron_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:iron_wye_track": {
+  "id": "railcraft:iron_wye_track",
+  "state": "Block{railcraft:iron_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:item_detector": {
+  "id": "railcraft:item_detector",
+  "state": "Block{railcraft:item_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:item_detector",
+  "menu": "railcraft:item_detector",
+  "slots": [
+   [
+    8,
+    61
+   ],
+   [
+    26,
+    61
+   ],
+   [
+    44,
+    61
+   ],
+   [
+    62,
+    61
+   ],
+   [
+    80,
+    61
+   ],
+   [
+    98,
+    61
+   ],
+   [
+    116,
+    61
+   ],
+   [
+    134,
+    61
+   ],
+   [
+    152,
+    61
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:item_loader": {
+  "id": "railcraft:item_loader",
+  "state": "Block{railcraft:item_loader}[powered=false]",
+  "block_entity": "railcraft:item_loader",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:item_manipulator",
+  "slots": [
+   [
+    8,
+    26
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    8,
+    44
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    8,
+    62
+   ],
+   [
+    26,
+    62
+   ],
+   [
+    44,
+    62
+   ],
+   [
+    116,
+    26
+   ],
+   [
+    134,
+    26
+   ],
+   [
+    152,
+    26
+   ],
+   [
+    116,
+    44
+   ],
+   [
+    134,
+    44
+   ],
+   [
+    152,
+    44
+   ],
+   [
+    116,
+    62
+   ],
+   [
+    134,
+    62
+   ],
+   [
+    152,
+    62
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    89,
+    26
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:item_unloader": {
+  "id": "railcraft:item_unloader",
+  "state": "Block{railcraft:item_unloader}[powered=false]",
+  "block_entity": "railcraft:item_unloader",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:item_manipulator",
+  "slots": [
+   [
+    8,
+    26
+   ],
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    8,
+    44
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    8,
+    62
+   ],
+   [
+    26,
+    62
+   ],
+   [
+    44,
+    62
+   ],
+   [
+    116,
+    26
+   ],
+   [
+    134,
+    26
+   ],
+   [
+    152,
+    26
+   ],
+   [
+    116,
+    44
+   ],
+   [
+    134,
+    44
+   ],
+   [
+    152,
+    44
+   ],
+   [
+    116,
+    62
+   ],
+   [
+    134,
+    62
+   ],
+   [
+    152,
+    62
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    89,
+    26
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:light_blue_iron_tank_gauge": {
+  "id": "railcraft:light_blue_iron_tank_gauge",
+  "state": "Block{railcraft:light_blue_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:light_blue_iron_tank_valve": {
+  "id": "railcraft:light_blue_iron_tank_valve",
+  "state": "Block{railcraft:light_blue_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:light_blue_iron_tank_wall": {
+  "id": "railcraft:light_blue_iron_tank_wall",
+  "state": "Block{railcraft:light_blue_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:light_blue_steel_tank_gauge": {
+  "id": "railcraft:light_blue_steel_tank_gauge",
+  "state": "Block{railcraft:light_blue_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:light_blue_steel_tank_valve": {
+  "id": "railcraft:light_blue_steel_tank_valve",
+  "state": "Block{railcraft:light_blue_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:light_blue_steel_tank_wall": {
+  "id": "railcraft:light_blue_steel_tank_wall",
+  "state": "Block{railcraft:light_blue_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:light_gray_iron_tank_gauge": {
+  "id": "railcraft:light_gray_iron_tank_gauge",
+  "state": "Block{railcraft:light_gray_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:light_gray_iron_tank_valve": {
+  "id": "railcraft:light_gray_iron_tank_valve",
+  "state": "Block{railcraft:light_gray_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:light_gray_iron_tank_wall": {
+  "id": "railcraft:light_gray_iron_tank_wall",
+  "state": "Block{railcraft:light_gray_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:light_gray_steel_tank_gauge": {
+  "id": "railcraft:light_gray_steel_tank_gauge",
+  "state": "Block{railcraft:light_gray_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:light_gray_steel_tank_valve": {
+  "id": "railcraft:light_gray_steel_tank_valve",
+  "state": "Block{railcraft:light_gray_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:light_gray_steel_tank_wall": {
+  "id": "railcraft:light_gray_steel_tank_wall",
+  "state": "Block{railcraft:light_gray_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:lime_iron_tank_gauge": {
+  "id": "railcraft:lime_iron_tank_gauge",
+  "state": "Block{railcraft:lime_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:lime_iron_tank_valve": {
+  "id": "railcraft:lime_iron_tank_valve",
+  "state": "Block{railcraft:lime_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:lime_iron_tank_wall": {
+  "id": "railcraft:lime_iron_tank_wall",
+  "state": "Block{railcraft:lime_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:lime_steel_tank_gauge": {
+  "id": "railcraft:lime_steel_tank_gauge",
+  "state": "Block{railcraft:lime_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:lime_steel_tank_valve": {
+  "id": "railcraft:lime_steel_tank_valve",
+  "state": "Block{railcraft:lime_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:lime_steel_tank_wall": {
+  "id": "railcraft:lime_steel_tank_wall",
+  "state": "Block{railcraft:lime_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:locomotive_detector": {
+  "id": "railcraft:locomotive_detector",
+  "state": "Block{railcraft:locomotive_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:locomotive_detector",
+  "menu": "railcraft:locomotive_detector",
+  "slots": [
+   [
+    35,
+    26
+   ],
+   [
+    35,
+    52
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    88
+   ],
+   [
+    152,
+    146
+   ],
+   36
+  ]
+ },
+ "railcraft:logbook": {
+  "id": "railcraft:logbook",
+  "state": "Block{railcraft:logbook}[facing=north]",
+  "block_entity": "railcraft:logbook",
+  "menu": null
+ },
+ "railcraft:low_pressure_steam_boiler_tank": {
+  "id": "railcraft:low_pressure_steam_boiler_tank",
+  "state": "Block{railcraft:low_pressure_steam_boiler_tank}[connection_type=none]",
+  "block_entity": "railcraft:steam_boiler",
+  "menu": null
+ },
+ "railcraft:magenta_iron_tank_gauge": {
+  "id": "railcraft:magenta_iron_tank_gauge",
+  "state": "Block{railcraft:magenta_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:magenta_iron_tank_valve": {
+  "id": "railcraft:magenta_iron_tank_valve",
+  "state": "Block{railcraft:magenta_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:magenta_iron_tank_wall": {
+  "id": "railcraft:magenta_iron_tank_wall",
+  "state": "Block{railcraft:magenta_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:magenta_steel_tank_gauge": {
+  "id": "railcraft:magenta_steel_tank_gauge",
+  "state": "Block{railcraft:magenta_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:magenta_steel_tank_valve": {
+  "id": "railcraft:magenta_steel_tank_valve",
+  "state": "Block{railcraft:magenta_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:magenta_steel_tank_wall": {
+  "id": "railcraft:magenta_steel_tank_wall",
+  "state": "Block{railcraft:magenta_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:manual_rolling_machine": {
+  "id": "railcraft:manual_rolling_machine",
+  "state": "Block{railcraft:manual_rolling_machine}",
+  "block_entity": "railcraft:manual_rolling_machine",
+  "menu": "railcraft:manual_rolling_machine",
+  "slots": [
+   [
+    93,
+    27
+   ],
+   [
+    124,
+    35
+   ],
+   [
+    30,
+    17
+   ],
+   [
+    48,
+    17
+   ],
+   [
+    66,
+    17
+   ],
+   [
+    30,
+    35
+   ],
+   [
+    48,
+    35
+   ],
+   [
+    66,
+    35
+   ],
+   [
+    30,
+    53
+   ],
+   [
+    48,
+    53
+   ],
+   [
+    66,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:mob_detector": {
+  "id": "railcraft:mob_detector",
+  "state": "Block{railcraft:mob_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:mob_detector",
+  "menu": null
+ },
+ "railcraft:orange_iron_tank_gauge": {
+  "id": "railcraft:orange_iron_tank_gauge",
+  "state": "Block{railcraft:orange_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:orange_iron_tank_valve": {
+  "id": "railcraft:orange_iron_tank_valve",
+  "state": "Block{railcraft:orange_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:orange_iron_tank_wall": {
+  "id": "railcraft:orange_iron_tank_wall",
+  "state": "Block{railcraft:orange_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:orange_steel_tank_gauge": {
+  "id": "railcraft:orange_steel_tank_gauge",
+  "state": "Block{railcraft:orange_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:orange_steel_tank_valve": {
+  "id": "railcraft:orange_steel_tank_valve",
+  "state": "Block{railcraft:orange_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:orange_steel_tank_wall": {
+  "id": "railcraft:orange_steel_tank_wall",
+  "state": "Block{railcraft:orange_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:personal_world_spike": {
+  "id": "railcraft:personal_world_spike",
+  "state": "Block{railcraft:personal_world_spike}",
+  "block_entity": "railcraft:personal_world_spike",
+  "menu": null
+ },
+ "railcraft:pink_iron_tank_gauge": {
+  "id": "railcraft:pink_iron_tank_gauge",
+  "state": "Block{railcraft:pink_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:pink_iron_tank_valve": {
+  "id": "railcraft:pink_iron_tank_valve",
+  "state": "Block{railcraft:pink_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:pink_iron_tank_wall": {
+  "id": "railcraft:pink_iron_tank_wall",
+  "state": "Block{railcraft:pink_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:pink_steel_tank_gauge": {
+  "id": "railcraft:pink_steel_tank_gauge",
+  "state": "Block{railcraft:pink_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:pink_steel_tank_valve": {
+  "id": "railcraft:pink_steel_tank_valve",
+  "state": "Block{railcraft:pink_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:pink_steel_tank_wall": {
+  "id": "railcraft:pink_steel_tank_wall",
+  "state": "Block{railcraft:pink_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:player_detector": {
+  "id": "railcraft:player_detector",
+  "state": "Block{railcraft:player_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:player_detector",
+  "menu": null
+ },
+ "railcraft:powered_rolling_machine": {
+  "id": "railcraft:powered_rolling_machine",
+  "state": "Block{railcraft:powered_rolling_machine}",
+  "block_entity": "railcraft:powered_rolling_machine",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   },
+   "down": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   },
+   "up": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   },
+   "north": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   },
+   "south": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   },
+   "west": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   },
+   "east": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:powered_rolling_machine",
+  "slots": [
+   [
+    93,
+    17
+   ],
+   [
+    124,
+    35
+   ],
+   [
+    30,
+    17
+   ],
+   [
+    48,
+    17
+   ],
+   [
+    66,
+    17
+   ],
+   [
+    30,
+    35
+   ],
+   [
+    48,
+    35
+   ],
+   [
+    66,
+    35
+   ],
+   [
+    30,
+    53
+   ],
+   [
+    48,
+    53
+   ],
+   [
+    66,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "railcraft:purple_iron_tank_gauge": {
+  "id": "railcraft:purple_iron_tank_gauge",
+  "state": "Block{railcraft:purple_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:purple_iron_tank_valve": {
+  "id": "railcraft:purple_iron_tank_valve",
+  "state": "Block{railcraft:purple_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:purple_iron_tank_wall": {
+  "id": "railcraft:purple_iron_tank_wall",
+  "state": "Block{railcraft:purple_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:purple_steel_tank_gauge": {
+  "id": "railcraft:purple_steel_tank_gauge",
+  "state": "Block{railcraft:purple_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:purple_steel_tank_valve": {
+  "id": "railcraft:purple_steel_tank_valve",
+  "state": "Block{railcraft:purple_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:purple_steel_tank_wall": {
+  "id": "railcraft:purple_steel_tank_wall",
+  "state": "Block{railcraft:purple_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:red_iron_tank_gauge": {
+  "id": "railcraft:red_iron_tank_gauge",
+  "state": "Block{railcraft:red_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:red_iron_tank_valve": {
+  "id": "railcraft:red_iron_tank_valve",
+  "state": "Block{railcraft:red_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:red_iron_tank_wall": {
+  "id": "railcraft:red_iron_tank_wall",
+  "state": "Block{railcraft:red_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:red_steel_tank_gauge": {
+  "id": "railcraft:red_steel_tank_gauge",
+  "state": "Block{railcraft:red_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:red_steel_tank_valve": {
+  "id": "railcraft:red_steel_tank_valve",
+  "state": "Block{railcraft:red_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:red_steel_tank_wall": {
+  "id": "railcraft:red_steel_tank_wall",
+  "state": "Block{railcraft:red_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:reinforced_coupler_track": {
+  "id": "railcraft:reinforced_coupler_track",
+  "state": "Block{railcraft:reinforced_coupler_track}[mode=coupler,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:coupler_track",
+  "menu": null
+ },
+ "railcraft:reinforced_delayed_locking_track": {
+  "id": "railcraft:reinforced_delayed_locking_track",
+  "state": "Block{railcraft:reinforced_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:reinforced_dumping_track": {
+  "id": "railcraft:reinforced_dumping_track",
+  "state": "Block{railcraft:reinforced_dumping_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:dumping_track",
+  "menu": null
+ },
+ "railcraft:reinforced_launcher_track": {
+  "id": "railcraft:reinforced_launcher_track",
+  "state": "Block{railcraft:reinforced_launcher_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:launcher_track",
+  "menu": null
+ },
+ "railcraft:reinforced_locking_track": {
+  "id": "railcraft:reinforced_locking_track",
+  "state": "Block{railcraft:reinforced_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:reinforced_messenger_track": {
+  "id": "railcraft:reinforced_messenger_track",
+  "state": "Block{railcraft:reinforced_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:reinforced_routing_track": {
+  "id": "railcraft:reinforced_routing_track",
+  "state": "Block{railcraft:reinforced_routing_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:routing_track",
+  "menu": null
+ },
+ "railcraft:reinforced_turnout_track": {
+  "id": "railcraft:reinforced_turnout_track",
+  "state": "Block{railcraft:reinforced_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:reinforced_wye_track": {
+  "id": "railcraft:reinforced_wye_track",
+  "state": "Block{railcraft:reinforced_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:ritual": {
+  "id": "railcraft:ritual",
+  "state": "Block{railcraft:ritual}[cracked=false]",
+  "block_entity": "railcraft:ritual",
+  "menu": null
+ },
+ "railcraft:routing_detector": {
+  "id": "railcraft:routing_detector",
+  "state": "Block{railcraft:routing_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:routing_detector",
+  "menu": "railcraft:routing_detector",
+  "slots": [
+   [
+    35,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    78
+   ],
+   [
+    152,
+    136
+   ],
+   36
+  ]
+ },
+ "railcraft:sheep_detector": {
+  "id": "railcraft:sheep_detector",
+  "state": "Block{railcraft:sheep_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:sheep_detector",
+  "menu": "railcraft:sheep_detector",
+  "slots": [
+   [
+    60,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    58
+   ],
+   [
+    152,
+    116
+   ],
+   36
+  ]
+ },
+ "railcraft:signal_block_relay_box": {
+  "id": "railcraft:signal_block_relay_box",
+  "state": "Block{railcraft:signal_block_relay_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:block_signal_relay_box",
+  "menu": null
+ },
+ "railcraft:signal_capacitor_box": {
+  "id": "railcraft:signal_capacitor_box",
+  "state": "Block{railcraft:signal_capacitor_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:signal_capacitor_box",
+  "menu": null
+ },
+ "railcraft:signal_controller_box": {
+  "id": "railcraft:signal_controller_box",
+  "state": "Block{railcraft:signal_controller_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:signal_controller_box",
+  "menu": null
+ },
+ "railcraft:signal_interlock_box": {
+  "id": "railcraft:signal_interlock_box",
+  "state": "Block{railcraft:signal_interlock_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:signal_interlock_box",
+  "menu": null
+ },
+ "railcraft:signal_receiver_box": {
+  "id": "railcraft:signal_receiver_box",
+  "state": "Block{railcraft:signal_receiver_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:signal_receiver_box",
+  "menu": null
+ },
+ "railcraft:signal_sequencer_box": {
+  "id": "railcraft:signal_sequencer_box",
+  "state": "Block{railcraft:signal_sequencer_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:signal_sequencer_box",
+  "menu": null
+ },
+ "railcraft:solid_fueled_firebox": {
+  "id": "railcraft:solid_fueled_firebox",
+  "state": "Block{railcraft:solid_fueled_firebox}[lit=false]",
+  "block_entity": "railcraft:solid_fueled_steam_boiler",
+  "menu": null
+ },
+ "railcraft:steam_oven": {
+  "id": "railcraft:steam_oven",
+  "state": "Block{railcraft:steam_oven}[facing=north,type=default]",
+  "block_entity": "railcraft:steam_oven",
+  "menu": null
+ },
+ "railcraft:steam_turbine": {
+  "id": "railcraft:steam_turbine",
+  "state": "Block{railcraft:steam_turbine}[rotated=false,type=none]",
+  "block_entity": "railcraft:steam_turbine",
+  "menu": null
+ },
+ "railcraft:strap_iron_coupler_track": {
+  "id": "railcraft:strap_iron_coupler_track",
+  "state": "Block{railcraft:strap_iron_coupler_track}[mode=coupler,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:coupler_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_delayed_locking_track": {
+  "id": "railcraft:strap_iron_delayed_locking_track",
+  "state": "Block{railcraft:strap_iron_delayed_locking_track}[holding=false,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:delayed_locking_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_dumping_track": {
+  "id": "railcraft:strap_iron_dumping_track",
+  "state": "Block{railcraft:strap_iron_dumping_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:dumping_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_launcher_track": {
+  "id": "railcraft:strap_iron_launcher_track",
+  "state": "Block{railcraft:strap_iron_launcher_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:launcher_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_locking_track": {
+  "id": "railcraft:strap_iron_locking_track",
+  "state": "Block{railcraft:strap_iron_locking_track}[locking_mode=lockdown,powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:locking_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_messenger_track": {
+  "id": "railcraft:strap_iron_messenger_track",
+  "state": "Block{railcraft:strap_iron_messenger_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:messenger_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_routing_track": {
+  "id": "railcraft:strap_iron_routing_track",
+  "state": "Block{railcraft:strap_iron_routing_track}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "railcraft:routing_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_turnout_track": {
+  "id": "railcraft:strap_iron_turnout_track",
+  "state": "Block{railcraft:strap_iron_turnout_track}[mirrored=false,reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:turnout_track",
+  "menu": null
+ },
+ "railcraft:strap_iron_wye_track": {
+  "id": "railcraft:strap_iron_wye_track",
+  "state": "Block{railcraft:strap_iron_wye_track}[reversed=false,shape=north_south,switched=false,waterlogged=false]",
+  "block_entity": "railcraft:wye_track",
+  "menu": null
+ },
+ "railcraft:switch_track_lever": {
+  "id": "railcraft:switch_track_lever",
+  "state": "Block{railcraft:switch_track_lever}[facing=north,red_flag=north_south,switched=false,waterlogged=true,white_flag=east_west]",
+  "block_entity": "railcraft:switch_track_lever",
+  "menu": null
+ },
+ "railcraft:switch_track_motor": {
+  "id": "railcraft:switch_track_motor",
+  "state": "Block{railcraft:switch_track_motor}[facing=north,red_flag=north_south,switched=false,waterlogged=true,white_flag=east_west]",
+  "block_entity": "railcraft:switch_track_motor",
+  "menu": null
+ },
+ "railcraft:switch_track_router": {
+  "id": "railcraft:switch_track_router",
+  "state": "Block{railcraft:switch_track_router}[facing=north,red_flag=north_south,switched=false,waterlogged=true,white_flag=east_west]",
+  "block_entity": "railcraft:switch_track_router",
+  "menu": "railcraft:switch_track_routing",
+  "slots": [
+   [
+    35,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    78
+   ],
+   [
+    152,
+    136
+   ],
+   36
+  ]
+ },
+ "railcraft:tank_detector": {
+  "id": "railcraft:tank_detector",
+  "state": "Block{railcraft:tank_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:tank_detector",
+  "menu": "railcraft:tank_detector",
+  "slots": [
+   [
+    26,
+    24
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    58
+   ],
+   [
+    152,
+    116
+   ],
+   36
+  ]
+ },
+ "railcraft:token_signal": {
+  "id": "railcraft:token_signal",
+  "state": "Block{railcraft:token_signal}[down=true,east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:token_signal",
+  "menu": null
+ },
+ "railcraft:token_signal_box": {
+  "id": "railcraft:token_signal_box",
+  "state": "Block{railcraft:token_signal_box}[cap=false,east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "railcraft:token_signal_box",
+  "menu": null
+ },
+ "railcraft:train_detector": {
+  "id": "railcraft:train_detector",
+  "state": "Block{railcraft:train_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:train_detector",
+  "menu": null
+ },
+ "railcraft:train_dispenser": {
+  "id": "railcraft:train_dispenser",
+  "state": "Block{railcraft:train_dispenser}[facing=down,powered=false]",
+  "block_entity": "railcraft:train_dispenser",
+  "items": {
+   "any": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "railcraft:train_dispenser",
+  "slots": [
+   [
+    8,
+    29
+   ],
+   [
+    26,
+    29
+   ],
+   [
+    44,
+    29
+   ],
+   [
+    62,
+    29
+   ],
+   [
+    80,
+    29
+   ],
+   [
+    98,
+    29
+   ],
+   [
+    116,
+    29
+   ],
+   [
+    134,
+    29
+   ],
+   [
+    152,
+    29
+   ],
+   [
+    8,
+    61
+   ],
+   [
+    26,
+    61
+   ],
+   [
+    44,
+    61
+   ],
+   [
+    62,
+    61
+   ],
+   [
+    80,
+    61
+   ],
+   [
+    98,
+    61
+   ],
+   [
+    116,
+    61
+   ],
+   [
+    134,
+    61
+   ],
+   [
+    152,
+    61
+   ],
+   [
+    8,
+    79
+   ],
+   [
+    26,
+    79
+   ],
+   [
+    44,
+    79
+   ],
+   [
+    62,
+    79
+   ],
+   [
+    80,
+    79
+   ],
+   [
+    98,
+    79
+   ],
+   [
+    116,
+    79
+   ],
+   [
+    134,
+    79
+   ],
+   [
+    152,
+    79
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    111
+   ],
+   [
+    152,
+    169
+   ],
+   36
+  ]
+ },
+ "railcraft:villager_detector": {
+  "id": "railcraft:villager_detector",
+  "state": "Block{railcraft:villager_detector}[facing=down,powered=false]",
+  "block_entity": "railcraft:villager_detector",
+  "menu": null
+ },
+ "railcraft:void_chest": {
+  "id": "railcraft:void_chest",
+  "state": "Block{railcraft:void_chest}[facing=north,waterlogged=false]",
+  "block_entity": "railcraft:void_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "minecraft:generic_9x3",
+  "slots": [
+   [
+    8,
+    18
+   ],
+   [
+    26,
+    18
+   ],
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    98,
+    18
+   ],
+   [
+    116,
+    18
+   ],
+   [
+    134,
+    18
+   ],
+   [
+    152,
+    18
+   ],
+   [
+    8,
+    36
+   ],
+   [
+    26,
+    36
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    98,
+    36
+   ],
+   [
+    116,
+    36
+   ],
+   [
+    134,
+    36
+   ],
+   [
+    152,
+    36
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "railcraft:water_tank_siding": {
+  "id": "railcraft:water_tank_siding",
+  "state": "Block{railcraft:water_tank_siding}",
+  "block_entity": "railcraft:water_tank_siding",
+  "menu": null
+ },
+ "railcraft:white_iron_tank_gauge": {
+  "id": "railcraft:white_iron_tank_gauge",
+  "state": "Block{railcraft:white_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:white_iron_tank_valve": {
+  "id": "railcraft:white_iron_tank_valve",
+  "state": "Block{railcraft:white_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:white_iron_tank_wall": {
+  "id": "railcraft:white_iron_tank_wall",
+  "state": "Block{railcraft:white_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:white_steel_tank_gauge": {
+  "id": "railcraft:white_steel_tank_gauge",
+  "state": "Block{railcraft:white_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:white_steel_tank_valve": {
+  "id": "railcraft:white_steel_tank_valve",
+  "state": "Block{railcraft:white_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:white_steel_tank_wall": {
+  "id": "railcraft:white_steel_tank_wall",
+  "state": "Block{railcraft:white_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:world_spike": {
+  "id": "railcraft:world_spike",
+  "state": "Block{railcraft:world_spike}",
+  "block_entity": "railcraft:world_spike",
+  "menu": null
+ },
+ "railcraft:yellow_iron_tank_gauge": {
+  "id": "railcraft:yellow_iron_tank_gauge",
+  "state": "Block{railcraft:yellow_iron_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:yellow_iron_tank_valve": {
+  "id": "railcraft:yellow_iron_tank_valve",
+  "state": "Block{railcraft:yellow_iron_tank_valve}[axis=y]",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:yellow_iron_tank_wall": {
+  "id": "railcraft:yellow_iron_tank_wall",
+  "state": "Block{railcraft:yellow_iron_tank_wall}",
+  "block_entity": "railcraft:iron_tank"
+ },
+ "railcraft:yellow_steel_tank_gauge": {
+  "id": "railcraft:yellow_steel_tank_gauge",
+  "state": "Block{railcraft:yellow_steel_tank_gauge}[level=0,type=single]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:yellow_steel_tank_valve": {
+  "id": "railcraft:yellow_steel_tank_valve",
+  "state": "Block{railcraft:yellow_steel_tank_valve}[axis=y]",
+  "block_entity": "railcraft:steel_tank"
+ },
+ "railcraft:yellow_steel_tank_wall": {
+  "id": "railcraft:yellow_steel_tank_wall",
+  "state": "Block{railcraft:yellow_steel_tank_wall}",
+  "block_entity": "railcraft:steel_tank"
+ }
+}

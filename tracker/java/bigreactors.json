@@ -1,0 +1,2715 @@
+{
+ "bigreactors:basic_reactorcasing": {
+  "id": "bigreactors:basic_reactorcasing",
+  "state": "Block{bigreactors:basic_reactorcasing}",
+  "block_entity": "bigreactors:reactorcasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorchargingportfe": {
+  "id": "bigreactors:basic_reactorchargingportfe",
+  "state": "Block{bigreactors:basic_reactorchargingportfe}",
+  "block_entity": "bigreactors:reactorchargingport_fe",
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:reactorchargingport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:basic_reactorcontroller": {
+  "id": "bigreactors:basic_reactorcontroller",
+  "state": "Block{bigreactors:basic_reactorcontroller}",
+  "block_entity": "bigreactors:reactorcontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorcontrolrod": {
+  "id": "bigreactors:basic_reactorcontrolrod",
+  "state": "Block{bigreactors:basic_reactorcontrolrod}",
+  "block_entity": "bigreactors:reactorcontrolrod",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorfuelrod": {
+  "id": "bigreactors:basic_reactorfuelrod",
+  "state": "Block{bigreactors:basic_reactorfuelrod}[axis=y]",
+  "block_entity": "bigreactors:reactorfuelrod",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorglass": {
+  "id": "bigreactors:basic_reactorglass",
+  "state": "Block{bigreactors:basic_reactorglass}[facings=none]",
+  "block_entity": "bigreactors:reactorglass",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorpowertapfe_active": {
+  "id": "bigreactors:basic_reactorpowertapfe_active",
+  "state": "Block{bigreactors:basic_reactorpowertapfe_active}",
+  "block_entity": "bigreactors:reactorpowertap_fe_active",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorpowertapfe_passive": {
+  "id": "bigreactors:basic_reactorpowertapfe_passive",
+  "state": "Block{bigreactors:basic_reactorpowertapfe_passive}",
+  "block_entity": "bigreactors:reactorpowertap_fe_passive",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorredstoneport": {
+  "id": "bigreactors:basic_reactorredstoneport",
+  "state": "Block{bigreactors:basic_reactorredstoneport}",
+  "block_entity": "bigreactors:reactorredstoneport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_reactorsolidaccessport": {
+  "id": "bigreactors:basic_reactorsolidaccessport",
+  "state": "Block{bigreactors:basic_reactorsolidaccessport}",
+  "block_entity": "bigreactors:reactoraccessport",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:reactoraccessport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:basic_turbinecasing": {
+  "id": "bigreactors:basic_turbinecasing",
+  "state": "Block{bigreactors:basic_turbinecasing}",
+  "block_entity": "bigreactors:turbinecasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinechargingportfe": {
+  "id": "bigreactors:basic_turbinechargingportfe",
+  "state": "Block{bigreactors:basic_turbinechargingportfe}",
+  "block_entity": "bigreactors:turbinechargingport_fe",
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:turbinechargingport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:basic_turbinecontroller": {
+  "id": "bigreactors:basic_turbinecontroller",
+  "state": "Block{bigreactors:basic_turbinecontroller}",
+  "block_entity": "bigreactors:turbinecontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinecreativesteamgenerator": {
+  "id": "bigreactors:basic_turbinecreativesteamgenerator",
+  "state": "Block{bigreactors:basic_turbinecreativesteamgenerator}",
+  "block_entity": "bigreactors:turbinecreativesteamgenerator",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinefluidport_forge_active": {
+  "id": "bigreactors:basic_turbinefluidport_forge_active",
+  "state": "Block{bigreactors:basic_turbinefluidport_forge_active}",
+  "block_entity": "bigreactors:turbinefluidport_forge_active",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinefluidport_forge_passive": {
+  "id": "bigreactors:basic_turbinefluidport_forge_passive",
+  "state": "Block{bigreactors:basic_turbinefluidport_forge_passive}",
+  "block_entity": "bigreactors:turbinefluidport_forge_passive",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbineglass": {
+  "id": "bigreactors:basic_turbineglass",
+  "state": "Block{bigreactors:basic_turbineglass}[facings=none]",
+  "block_entity": "bigreactors:turbineglass",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinepowertapfe_active": {
+  "id": "bigreactors:basic_turbinepowertapfe_active",
+  "state": "Block{bigreactors:basic_turbinepowertapfe_active}",
+  "block_entity": "bigreactors:turbinepowertap_fe_active",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinepowertapfe_passive": {
+  "id": "bigreactors:basic_turbinepowertapfe_passive",
+  "state": "Block{bigreactors:basic_turbinepowertapfe_passive}",
+  "block_entity": "bigreactors:turbinepowertap_fe_passive",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbineredstoneport": {
+  "id": "bigreactors:basic_turbineredstoneport",
+  "state": "Block{bigreactors:basic_turbineredstoneport}",
+  "block_entity": "bigreactors:turbineredstoneport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinerotorbearing": {
+  "id": "bigreactors:basic_turbinerotorbearing",
+  "state": "Block{bigreactors:basic_turbinerotorbearing}",
+  "block_entity": "bigreactors:turbinerotorbearing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinerotorblade": {
+  "id": "bigreactors:basic_turbinerotorblade",
+  "state": "Block{bigreactors:basic_turbinerotorblade}[state=z_x_pos]",
+  "block_entity": "bigreactors:turbinerotorblade",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:basic_turbinerotorshaft": {
+  "id": "bigreactors:basic_turbinerotorshaft",
+  "state": "Block{bigreactors:basic_turbinerotorshaft}[state=y_noblades]",
+  "block_entity": "bigreactors:turbinerotorshaft",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:energizercasing": {
+  "id": "bigreactors:energizercasing",
+  "state": "Block{bigreactors:energizercasing}",
+  "block_entity": "bigreactors:energizercasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:energizerchargingportfe": {
+  "id": "bigreactors:energizerchargingportfe",
+  "state": "Block{bigreactors:energizerchargingportfe}",
+  "block_entity": "bigreactors:energizerchargingport_fe",
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:energizerchargingport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:energizercomputerport": {
+  "id": "bigreactors:energizercomputerport",
+  "state": "Block{bigreactors:energizercomputerport}",
+  "block_entity": "bigreactors:energizercomputerport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:energizercontroller": {
+  "id": "bigreactors:energizercontroller",
+  "state": "Block{bigreactors:energizercontroller}",
+  "block_entity": "bigreactors:energizercontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:energizerpowerportfe": {
+  "id": "bigreactors:energizerpowerportfe",
+  "state": "Block{bigreactors:energizerpowerportfe}",
+  "block_entity": "bigreactors:energizerpowerport_fe",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:energizerpowerportfe_active": {
+  "id": "bigreactors:energizerpowerportfe_active",
+  "state": "Block{bigreactors:energizerpowerportfe_active}",
+  "block_entity": "bigreactors:energizerpowerport_fe_active",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:energizerstatus": {
+  "id": "bigreactors:energizerstatus",
+  "state": "Block{bigreactors:energizerstatus}",
+  "block_entity": "bigreactors:energizerstatus",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizercasing": {
+  "id": "bigreactors:fluidizercasing",
+  "state": "Block{bigreactors:fluidizercasing}",
+  "block_entity": "bigreactors:fluidizercasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizercontroller": {
+  "id": "bigreactors:fluidizercontroller",
+  "state": "Block{bigreactors:fluidizercontroller}",
+  "block_entity": "bigreactors:fluidizercontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizerfluidinjector": {
+  "id": "bigreactors:fluidizerfluidinjector",
+  "state": "Block{bigreactors:fluidizerfluidinjector}",
+  "block_entity": "bigreactors:fluidizefluidinjector",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizerglass": {
+  "id": "bigreactors:fluidizerglass",
+  "state": "Block{bigreactors:fluidizerglass}[facings=none]",
+  "block_entity": "bigreactors:fluidizerglass",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizeroutputport": {
+  "id": "bigreactors:fluidizeroutputport",
+  "state": "Block{bigreactors:fluidizeroutputport}",
+  "block_entity": "bigreactors:fluidizeoutputport",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizerpowerport": {
+  "id": "bigreactors:fluidizerpowerport",
+  "state": "Block{bigreactors:fluidizerpowerport}",
+  "block_entity": "bigreactors:fluidizerpowerport",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:fluidizersolidinjector": {
+  "id": "bigreactors:fluidizersolidinjector",
+  "state": "Block{bigreactors:fluidizersolidinjector}",
+  "block_entity": "bigreactors:fluidizersolidinjector",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:fluidizersolidinjector",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:reinforced_reactorcasing": {
+  "id": "bigreactors:reinforced_reactorcasing",
+  "state": "Block{bigreactors:reinforced_reactorcasing}",
+  "block_entity": "bigreactors:reactorcasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorchargingportfe": {
+  "id": "bigreactors:reinforced_reactorchargingportfe",
+  "state": "Block{bigreactors:reinforced_reactorchargingportfe}",
+  "block_entity": "bigreactors:reactorchargingport_fe",
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:reactorchargingport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:reinforced_reactorcomputerport": {
+  "id": "bigreactors:reinforced_reactorcomputerport",
+  "state": "Block{bigreactors:reinforced_reactorcomputerport}",
+  "block_entity": "bigreactors:reactorcomputerport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorcontroller": {
+  "id": "bigreactors:reinforced_reactorcontroller",
+  "state": "Block{bigreactors:reinforced_reactorcontroller}",
+  "block_entity": "bigreactors:reactorcontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorcontrolrod": {
+  "id": "bigreactors:reinforced_reactorcontrolrod",
+  "state": "Block{bigreactors:reinforced_reactorcontrolrod}",
+  "block_entity": "bigreactors:reactorcontrolrod",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorcreativewatergenerator": {
+  "id": "bigreactors:reinforced_reactorcreativewatergenerator",
+  "state": "Block{bigreactors:reinforced_reactorcreativewatergenerator}",
+  "block_entity": "bigreactors:reactorcreativewatergenerator",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorfluidaccessport": {
+  "id": "bigreactors:reinforced_reactorfluidaccessport",
+  "state": "Block{bigreactors:reinforced_reactorfluidaccessport}",
+  "block_entity": "bigreactors:reactoraccessportfluid",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:reactoraccessportfluid",
+  "slots": [],
+  "player_slots": []
+ },
+ "bigreactors:reinforced_reactorfluidport_forge_active": {
+  "id": "bigreactors:reinforced_reactorfluidport_forge_active",
+  "state": "Block{bigreactors:reinforced_reactorfluidport_forge_active}",
+  "block_entity": "bigreactors:reactorfluidport_forge_active",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorfluidport_forge_passive": {
+  "id": "bigreactors:reinforced_reactorfluidport_forge_passive",
+  "state": "Block{bigreactors:reinforced_reactorfluidport_forge_passive}",
+  "block_entity": "bigreactors:reactorfluidport_forge_passive",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorfluidport_mekanism_passive": {
+  "id": "bigreactors:reinforced_reactorfluidport_mekanism_passive",
+  "state": "Block{bigreactors:reinforced_reactorfluidport_mekanism_passive}",
+  "block_entity": "bigreactors:reactorfluidport_mekanism_passive",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorfuelrod": {
+  "id": "bigreactors:reinforced_reactorfuelrod",
+  "state": "Block{bigreactors:reinforced_reactorfuelrod}[axis=y]",
+  "block_entity": "bigreactors:reactorfuelrod",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorglass": {
+  "id": "bigreactors:reinforced_reactorglass",
+  "state": "Block{bigreactors:reinforced_reactorglass}[facings=none]",
+  "block_entity": "bigreactors:reactorglass",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorpowertapfe_active": {
+  "id": "bigreactors:reinforced_reactorpowertapfe_active",
+  "state": "Block{bigreactors:reinforced_reactorpowertapfe_active}",
+  "block_entity": "bigreactors:reactorpowertap_fe_active",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorpowertapfe_passive": {
+  "id": "bigreactors:reinforced_reactorpowertapfe_passive",
+  "state": "Block{bigreactors:reinforced_reactorpowertapfe_passive}",
+  "block_entity": "bigreactors:reactorpowertap_fe_passive",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorredstoneport": {
+  "id": "bigreactors:reinforced_reactorredstoneport",
+  "state": "Block{bigreactors:reinforced_reactorredstoneport}",
+  "block_entity": "bigreactors:reactorredstoneport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_reactorsolidaccessport": {
+  "id": "bigreactors:reinforced_reactorsolidaccessport",
+  "state": "Block{bigreactors:reinforced_reactorsolidaccessport}",
+  "block_entity": "bigreactors:reactoraccessport",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:reactoraccessport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:reinforced_turbinecasing": {
+  "id": "bigreactors:reinforced_turbinecasing",
+  "state": "Block{bigreactors:reinforced_turbinecasing}",
+  "block_entity": "bigreactors:turbinecasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinechargingportfe": {
+  "id": "bigreactors:reinforced_turbinechargingportfe",
+  "state": "Block{bigreactors:reinforced_turbinechargingportfe}",
+  "block_entity": "bigreactors:turbinechargingport_fe",
+  "menu_error": "JavaException: java.lang.IllegalStateException: null",
+  "menu": "bigreactors:turbinechargingport",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    18,
+    0
+   ],
+   [
+    36,
+    0
+   ],
+   [
+    54,
+    0
+   ],
+   [
+    72,
+    0
+   ],
+   [
+    90,
+    0
+   ],
+   [
+    108,
+    0
+   ],
+   [
+    126,
+    0
+   ],
+   [
+    144,
+    0
+   ],
+   [
+    0,
+    18
+   ],
+   [
+    18,
+    18
+   ],
+   [
+    36,
+    18
+   ],
+   [
+    54,
+    18
+   ],
+   [
+    72,
+    18
+   ],
+   [
+    90,
+    18
+   ],
+   [
+    108,
+    18
+   ],
+   [
+    126,
+    18
+   ],
+   [
+    144,
+    18
+   ],
+   [
+    0,
+    36
+   ],
+   [
+    18,
+    36
+   ],
+   [
+    36,
+    36
+   ],
+   [
+    54,
+    36
+   ],
+   [
+    72,
+    36
+   ],
+   [
+    90,
+    36
+   ],
+   [
+    108,
+    36
+   ],
+   [
+    126,
+    36
+   ],
+   [
+    144,
+    36
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "player_slots": []
+ },
+ "bigreactors:reinforced_turbinecomputerport": {
+  "id": "bigreactors:reinforced_turbinecomputerport",
+  "state": "Block{bigreactors:reinforced_turbinecomputerport}",
+  "block_entity": "bigreactors:turbinecomputerport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinecontroller": {
+  "id": "bigreactors:reinforced_turbinecontroller",
+  "state": "Block{bigreactors:reinforced_turbinecontroller}",
+  "block_entity": "bigreactors:turbinecontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinecreativesteamgenerator": {
+  "id": "bigreactors:reinforced_turbinecreativesteamgenerator",
+  "state": "Block{bigreactors:reinforced_turbinecreativesteamgenerator}",
+  "block_entity": "bigreactors:turbinecreativesteamgenerator",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinefluidport_forge_active": {
+  "id": "bigreactors:reinforced_turbinefluidport_forge_active",
+  "state": "Block{bigreactors:reinforced_turbinefluidport_forge_active}",
+  "block_entity": "bigreactors:turbinefluidport_forge_active",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinefluidport_forge_passive": {
+  "id": "bigreactors:reinforced_turbinefluidport_forge_passive",
+  "state": "Block{bigreactors:reinforced_turbinefluidport_forge_passive}",
+  "block_entity": "bigreactors:turbinefluidport_forge_passive",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbineglass": {
+  "id": "bigreactors:reinforced_turbineglass",
+  "state": "Block{bigreactors:reinforced_turbineglass}[facings=none]",
+  "block_entity": "bigreactors:turbineglass",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinepowertapfe_active": {
+  "id": "bigreactors:reinforced_turbinepowertapfe_active",
+  "state": "Block{bigreactors:reinforced_turbinepowertapfe_active}",
+  "block_entity": "bigreactors:turbinepowertap_fe_active",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinepowertapfe_passive": {
+  "id": "bigreactors:reinforced_turbinepowertapfe_passive",
+  "state": "Block{bigreactors:reinforced_turbinepowertapfe_passive}",
+  "block_entity": "bigreactors:turbinepowertap_fe_passive",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbineredstoneport": {
+  "id": "bigreactors:reinforced_turbineredstoneport",
+  "state": "Block{bigreactors:reinforced_turbineredstoneport}",
+  "block_entity": "bigreactors:turbineredstoneport",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinerotorbearing": {
+  "id": "bigreactors:reinforced_turbinerotorbearing",
+  "state": "Block{bigreactors:reinforced_turbinerotorbearing}",
+  "block_entity": "bigreactors:turbinerotorbearing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinerotorblade": {
+  "id": "bigreactors:reinforced_turbinerotorblade",
+  "state": "Block{bigreactors:reinforced_turbinerotorblade}[state=z_x_pos]",
+  "block_entity": "bigreactors:turbinerotorblade",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reinforced_turbinerotorshaft": {
+  "id": "bigreactors:reinforced_turbinerotorshaft",
+  "state": "Block{bigreactors:reinforced_turbinerotorshaft}[state=y_noblades]",
+  "block_entity": "bigreactors:turbinerotorshaft",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorcasing": {
+  "id": "bigreactors:reprocessorcasing",
+  "state": "Block{bigreactors:reprocessorcasing}",
+  "block_entity": "bigreactors:reprocessorcasing",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorcollector": {
+  "id": "bigreactors:reprocessorcollector",
+  "state": "Block{bigreactors:reprocessorcollector}",
+  "block_entity": "bigreactors:reprocessorcollector",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorcontroller": {
+  "id": "bigreactors:reprocessorcontroller",
+  "state": "Block{bigreactors:reprocessorcontroller}",
+  "block_entity": "bigreactors:reprocessorcontroller",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorfluidinjector": {
+  "id": "bigreactors:reprocessorfluidinjector",
+  "state": "Block{bigreactors:reprocessorfluidinjector}",
+  "block_entity": "bigreactors:reprocessorfluidinjector",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorglass": {
+  "id": "bigreactors:reprocessorglass",
+  "state": "Block{bigreactors:reprocessorglass}[facings=none]",
+  "block_entity": "bigreactors:reprocessorglass",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessoroutputport": {
+  "id": "bigreactors:reprocessoroutputport",
+  "state": "Block{bigreactors:reprocessoroutputport}",
+  "block_entity": "bigreactors:reprocessoroutputport",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorpowerport": {
+  "id": "bigreactors:reprocessorpowerport",
+  "state": "Block{bigreactors:reprocessorpowerport}",
+  "block_entity": "bigreactors:reprocessorpowerport",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "bigreactors:reprocessorwasteinjector": {
+  "id": "bigreactors:reprocessorwasteinjector",
+  "state": "Block{bigreactors:reprocessorwasteinjector}",
+  "block_entity": "bigreactors:reprocessorwasteinjector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

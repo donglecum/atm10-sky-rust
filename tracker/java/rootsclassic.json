@@ -1,0 +1,54 @@
+{
+ "rootsclassic:accelerator_standing_stone": {
+  "id": "rootsclassic:accelerator_standing_stone",
+  "state": "Block{rootsclassic:accelerator_standing_stone}[half=lower]"
+ },
+ "rootsclassic:aesthetic_standing_stone": {
+  "id": "rootsclassic:aesthetic_standing_stone",
+  "state": "Block{rootsclassic:aesthetic_standing_stone}[half=lower]"
+ },
+ "rootsclassic:altar": {
+  "id": "rootsclassic:altar",
+  "state": "Block{rootsclassic:altar}",
+  "block_entity": "rootsclassic:altar"
+ },
+ "rootsclassic:brazier": {
+  "id": "rootsclassic:brazier",
+  "state": "Block{rootsclassic:brazier}",
+  "block_entity": "rootsclassic:brazier"
+ },
+ "rootsclassic:entangler_standing_stone": {
+  "id": "rootsclassic:entangler_standing_stone",
+  "state": "Block{rootsclassic:entangler_standing_stone}[half=lower]"
+ },
+ "rootsclassic:grower_standing_stone": {
+  "id": "rootsclassic:grower_standing_stone",
+  "state": "Block{rootsclassic:grower_standing_stone}[half=lower]"
+ },
+ "rootsclassic:healer_standing_stone": {
+  "id": "rootsclassic:healer_standing_stone",
+  "state": "Block{rootsclassic:healer_standing_stone}[half=lower]"
+ },
+ "rootsclassic:igniter_standing_stone": {
+  "id": "rootsclassic:igniter_standing_stone",
+  "state": "Block{rootsclassic:igniter_standing_stone}[half=lower]"
+ },
+ "rootsclassic:imbuer": {
+  "id": "rootsclassic:imbuer",
+  "state": "Block{rootsclassic:imbuer}",
+  "block_entity": "rootsclassic:imbuer"
+ },
+ "rootsclassic:mortar": {
+  "id": "rootsclassic:mortar",
+  "state": "Block{rootsclassic:mortar}",
+  "block_entity": "rootsclassic:mortar"
+ },
+ "rootsclassic:repulsor_standing_stone": {
+  "id": "rootsclassic:repulsor_standing_stone",
+  "state": "Block{rootsclassic:repulsor_standing_stone}[half=lower]"
+ },
+ "rootsclassic:vacuum_standing_stone": {
+  "id": "rootsclassic:vacuum_standing_stone",
+  "state": "Block{rootsclassic:vacuum_standing_stone}[half=lower]"
+ }
+}

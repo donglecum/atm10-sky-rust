@@ -1,0 +1,11 @@
+#!/usr/bin/env python3
+"""gpu-awake [seconds]: keep the graphics card at gaming clocks while measuring. Without a screen the driver leaves it in power
+saving (P5: 721 of 1999 MHz), which a gaming PC never does. A CUDA context that clears 4 MB ten times a second lifts it to P2.
+No root, no settings changed; ends by itself."""
+import ctypes, sys, time
+c = ctypes.CDLL("libcuda.so.1"); d = ctypes.c_int(); x = ctypes.c_void_p(); m = ctypes.c_uint64()
+assert c.cuInit(0) == 0 and c.cuDeviceGet(ctypes.byref(d), 0) == 0 and c.cuCtxCreate_v2(ctypes.byref(x), 0, d) == 0, "no CUDA"
+assert c.cuMemAlloc_v2(ctypes.byref(m), ctypes.c_size_t(4 << 20)) == 0, "no memory"
+end = time.time() + (float(sys.argv[1]) if len(sys.argv) > 1 else 600)
+while time.time() < end:
+    c.cuMemsetD8_v2(m, ctypes.c_ubyte(0), ctypes.c_size_t(4 << 20)); c.cuCtxSynchronize(); time.sleep(0.1)

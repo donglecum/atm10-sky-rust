@@ -1,0 +1,21 @@
+# generatorgalore: 0 of 59 ids missing, 15 exist without the recipe the original has
+
+## Missing ids
+
+
+## Exist, but nothing makes them (the original has a recipe)
+generatorgalore:copper_generator_64x
+generatorgalore:culinary_generator_64x
+generatorgalore:diamond_generator_64x
+generatorgalore:emerald_generator_64x
+generatorgalore:enchantment_generator_64x
+generatorgalore:ender_generator_64x
+generatorgalore:gold_generator_64x
+generatorgalore:halitosis_generator_64x
+generatorgalore:honey_generator_64x
+generatorgalore:iron_generator_64x
+generatorgalore:magmatic_generator_64x
+generatorgalore:netherite_generator_64x
+generatorgalore:netherstar_generator_64x
+generatorgalore:obsidian_generator_64x
+generatorgalore:potion_generator_64x

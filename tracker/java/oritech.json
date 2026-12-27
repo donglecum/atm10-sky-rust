@@ -1,0 +1,4584 @@
+{
+ "oritech:accelerator_controller": {
+  "id": "oritech:accelerator_controller",
+  "state": "Block{oritech:accelerator_controller}[facing=north]",
+  "block_entity": "oritech:accelerator_controller_block_entity",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:accelerator_screen",
+  "slots": [
+   [
+    7,
+    10
+   ],
+   [
+    7,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:accelerator_motor": {
+  "id": "oritech:accelerator_motor",
+  "state": "Block{oritech:accelerator_motor}[facing=north]",
+  "block_entity": "oritech:accelerator_motor_block_entity",
+  "energy": {
+   "any": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   },
+   "down": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   },
+   "up": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   },
+   "north": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   },
+   "south": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   },
+   "west": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   },
+   "east": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000000
+   }
+  },
+  "menu": null
+ },
+ "oritech:accelerator_sensor": {
+  "id": "oritech:accelerator_sensor",
+  "state": "Block{oritech:accelerator_sensor}[facing=north]",
+  "block_entity": "oritech:accelerator_sensor_block_entity",
+  "menu": null
+ },
+ "oritech:advanced_augment_station": {
+  "id": "oritech:advanced_augment_station",
+  "state": "Block{oritech:advanced_augment_station}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:augmenter_research_station_entity",
+  "menu": null
+ },
+ "oritech:arcane_augment_station": {
+  "id": "oritech:arcane_augment_station",
+  "state": "Block{oritech:arcane_augment_station}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:augmenter_research_station_entity",
+  "menu": null
+ },
+ "oritech:assembler_block": {
+  "id": "oritech:assembler_block",
+  "state": "Block{oritech:assembler_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:assembler_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:atomic_forge_block": {
+  "id": "oritech:atomic_forge_block",
+  "state": "Block{oritech:atomic_forge_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:atomic_forge_entity",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:augment_application_block": {
+  "id": "oritech:augment_application_block",
+  "state": "Block{oritech:augment_application_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:player_modifier_block_entity",
+  "energy": {
+   "any": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   },
+   "down": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   },
+   "up": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   },
+   "north": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   },
+   "south": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   },
+   "west": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   },
+   "east": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:basic_generator_block": {
+  "id": "oritech:basic_generator_block",
+  "state": "Block{oritech:basic_generator_block}[facing=north]",
+  "block_entity": "oritech:basic_generator_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:basic_generator_screen",
+  "slots": [
+   [
+    80,
+    21
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:big_solar_panel_block": {
+  "id": "oritech:big_solar_panel_block",
+  "state": "Block{oritech:big_solar_panel_block}[machine_assembled=false]",
+  "block_entity": "oritech:big_solar_entity",
+  "energy": {
+   "any": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 200000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "oritech:bio_generator_block": {
+  "id": "oritech:bio_generator_block",
+  "state": "Block{oritech:bio_generator_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:bio_generator_entity",
+  "energy": {
+   "any": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:black_hole_block": {
+  "id": "oritech:black_hole_block",
+  "state": "Block{oritech:black_hole_block}",
+  "block_entity": "oritech:black_hole_entity"
+ },
+ "oritech:capacitor_addon_extender": {
+  "id": "oritech:capacitor_addon_extender",
+  "state": "Block{oritech:capacitor_addon_extender}[addon_used=false]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:centrifuge_block": {
+  "id": "oritech:centrifuge_block",
+  "state": "Block{oritech:centrifuge_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:centrifuge_entity",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:charger_block": {
+  "id": "oritech:charger_block",
+  "state": "Block{oritech:charger_block}[facing=north]",
+  "block_entity": "oritech:charger_block_entity",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:charger_screen",
+  "slots": [
+   [
+    56,
+    38
+   ],
+   [
+    117,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    76
+   ],
+   41
+  ]
+ },
+ "oritech:cooler_block": {
+  "id": "oritech:cooler_block",
+  "state": "Block{oritech:cooler_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:cooler_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:creative_storage_block": {
+  "id": "oritech:creative_storage_block",
+  "state": "Block{oritech:creative_storage_block}[target_dir=north]",
+  "block_entity": "oritech:creative_storage_entity",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2147483647
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:storage_screen",
+  "slots": [
+   [
+    40,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:creative_tank_block": {
+  "id": "oritech:creative_tank_block",
+  "state": "Block{oritech:creative_tank_block}[lit=false]",
+  "block_entity": "oritech:creative_tank_entity",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:tank_screen",
+  "slots": [
+   [
+    50,
+    19
+   ],
+   [
+    50,
+    61
+   ],
+   [
+    130,
+    42
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:crop_filter_addon": {
+  "id": "oritech:crop_filter_addon",
+  "state": "Block{oritech:crop_filter_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:deep_drill_block": {
+  "id": "oritech:deep_drill_block",
+  "state": "Block{oritech:deep_drill_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:deep_drill_entity",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:destroyer_block": {
+  "id": "oritech:destroyer_block",
+  "state": "Block{oritech:destroyer_block}[facing=north,has_frame=false,machine_assembled=false]",
+  "block_entity": "oritech:destroyer_block_entity",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:drone_port_block": {
+  "id": "oritech:drone_port_block",
+  "state": "Block{oritech:drone_port_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:drone_port_entity",
+  "energy": {
+   "any": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 32768,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:enchanter_block": {
+  "id": "oritech:enchanter_block",
+  "state": "Block{oritech:enchanter_block}[facing=north]",
+  "block_entity": "oritech:enchanter_block_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:enchanter_screen",
+  "slots": [
+   [
+    52,
+    58
+   ],
+   [
+    108,
+    58
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:enchantment_catalyst_block": {
+  "id": "oritech:enchantment_catalyst_block",
+  "state": "Block{oritech:enchantment_catalyst_block}[facing=north]",
+  "block_entity": "oritech:enchantment_catalyst_block_entity",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:catalyst_screen",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    75,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:energy_pipe_connection": {
+  "id": "oritech:energy_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:energy_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:fertilizer_block": {
+  "id": "oritech:fertilizer_block",
+  "state": "Block{oritech:fertilizer_block}[facing=north,has_frame=false]",
+  "block_entity": "oritech:fertilizer_block_entity",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:fluid_pipe_connection": {
+  "id": "oritech:fluid_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:fluid_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:foundry_block": {
+  "id": "oritech:foundry_block",
+  "state": "Block{oritech:foundry_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:foundry_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:fragment_forge_block": {
+  "id": "oritech:fragment_forge_block",
+  "state": "Block{oritech:fragment_forge_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:fragment_forge_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:framed_energy_pipe_connection": {
+  "id": "oritech:framed_energy_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:framed_energy_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:framed_fluid_pipe_connection": {
+  "id": "oritech:framed_fluid_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:framed_fluid_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:framed_item_pipe_connection": {
+  "id": "oritech:framed_item_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:framed_item_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:framed_superconductor_connection": {
+  "id": "oritech:framed_superconductor_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:framed_superconductor}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:fuel_generator_block": {
+  "id": "oritech:fuel_generator_block",
+  "state": "Block{oritech:fuel_generator_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:fuel_generator_entity",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "oritech:hangar_door": {
+  "id": "oritech:hangar_door",
+  "state": "Block{oritech:hangar_door}[facing=north,open=false,rotated=false]",
+  "block_entity": "oritech:hangar_door_entity",
+  "menu": null
+ },
+ "oritech:item_filter_block": {
+  "id": "oritech:item_filter_block",
+  "state": "Block{oritech:item_filter_block}[target_dir=north]",
+  "block_entity": "oritech:item_filter_entity",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:item_filter_screen",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "oritech:item_pipe_connection": {
+  "id": "oritech:item_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:item_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:large_storage_block": {
+  "id": "oritech:large_storage_block",
+  "state": "Block{oritech:large_storage_block}[machine_assembled=false,target_dir=north]",
+  "block_entity": "oritech:large_storage_entity",
+  "energy": {
+   "any": {
+    "max": 60000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 60000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 60000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 60000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 60000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 60000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 60000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:laser_arm_block": {
+  "id": "oritech:laser_arm_block",
+  "state": "Block{oritech:laser_arm_block}[facing=up,machine_assembled=false]",
+  "block_entity": "oritech:laser_arm_entity",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2048
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:lava_generator_block": {
+  "id": "oritech:lava_generator_block",
+  "state": "Block{oritech:lava_generator_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:lava_generator_entity",
+  "energy": {
+   "any": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "oritech:machine_acceptor_addon": {
+  "id": "oritech:machine_acceptor_addon",
+  "state": "Block{oritech:machine_acceptor_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:energy_acceptor_addon_entity",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "oritech:machine_burst_addon": {
+  "id": "oritech:machine_burst_addon",
+  "state": "Block{oritech:machine_burst_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_capacitor_addon": {
+  "id": "oritech:machine_capacitor_addon",
+  "state": "Block{oritech:machine_capacitor_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_combi_addon": {
+  "id": "oritech:machine_combi_addon",
+  "state": "Block{oritech:machine_combi_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:combi_addon_entity",
+  "menu": null
+ },
+ "oritech:machine_core_1": {
+  "id": "oritech:machine_core_1",
+  "state": "Block{oritech:machine_core_1}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_2": {
+  "id": "oritech:machine_core_2",
+  "state": "Block{oritech:machine_core_2}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_3": {
+  "id": "oritech:machine_core_3",
+  "state": "Block{oritech:machine_core_3}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_4": {
+  "id": "oritech:machine_core_4",
+  "state": "Block{oritech:machine_core_4}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_5": {
+  "id": "oritech:machine_core_5",
+  "state": "Block{oritech:machine_core_5}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_6": {
+  "id": "oritech:machine_core_6",
+  "state": "Block{oritech:machine_core_6}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_7": {
+  "id": "oritech:machine_core_7",
+  "state": "Block{oritech:machine_core_7}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_core_hidden": {
+  "id": "oritech:machine_core_hidden",
+  "state": "Block{oritech:machine_core_hidden}[core_used=false]",
+  "block_entity": "oritech:machine_core_entity",
+  "menu": null
+ },
+ "oritech:machine_efficiency_addon": {
+  "id": "oritech:machine_efficiency_addon",
+  "state": "Block{oritech:machine_efficiency_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_extender": {
+  "id": "oritech:machine_extender",
+  "state": "Block{oritech:machine_extender}[addon_used=false]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_fluid_addon": {
+  "id": "oritech:machine_fluid_addon",
+  "state": "Block{oritech:machine_fluid_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_hunter_addon": {
+  "id": "oritech:machine_hunter_addon",
+  "state": "Block{oritech:machine_hunter_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_inventory_proxy_addon": {
+  "id": "oritech:machine_inventory_proxy_addon",
+  "state": "Block{oritech:machine_inventory_proxy_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:inventory_proxy_addon_entity",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": null
+ },
+ "oritech:machine_processing_addon": {
+  "id": "oritech:machine_processing_addon",
+  "state": "Block{oritech:machine_processing_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_redstone_addon": {
+  "id": "oritech:machine_redstone_addon",
+  "state": "Block{oritech:machine_redstone_addon}[addon_used=false,face=floor,facing=north,powered=false]",
+  "block_entity": "oritech:redstone_addon_entity",
+  "menu": "oritech:redstone_addon_screen",
+  "slots": [],
+  "player_slots": []
+ },
+ "oritech:machine_silk_touch_addon": {
+  "id": "oritech:machine_silk_touch_addon",
+  "state": "Block{oritech:machine_silk_touch_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_speed_addon": {
+  "id": "oritech:machine_speed_addon",
+  "state": "Block{oritech:machine_speed_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_ultimate_addon": {
+  "id": "oritech:machine_ultimate_addon",
+  "state": "Block{oritech:machine_ultimate_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:machine_yield_addon": {
+  "id": "oritech:machine_yield_addon",
+  "state": "Block{oritech:machine_yield_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:particle_collector_block": {
+  "id": "oritech:particle_collector_block",
+  "state": "Block{oritech:particle_collector_block}[facing=north]",
+  "block_entity": "oritech:particle_collector_block_entity",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "oritech:pipe_booster_block": {
+  "id": "oritech:pipe_booster_block",
+  "state": "Block{oritech:pipe_booster_block}[facing=north]",
+  "block_entity": "oritech:pipe_booster_block_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   }
+  },
+  "menu": null
+ },
+ "oritech:placer_block": {
+  "id": "oritech:placer_block",
+  "state": "Block{oritech:placer_block}[facing=north,has_frame=false]",
+  "block_entity": "oritech:placer_block_entity",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:power_pole_block": {
+  "id": "oritech:power_pole_block",
+  "state": "Block{oritech:power_pole_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:power_pole_entity",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "oritech:powered_furnace_block": {
+  "id": "oritech:powered_furnace_block",
+  "state": "Block{oritech:powered_furnace_block}[facing=north,lit=false,machine_assembled=false]",
+  "block_entity": "oritech:powered_furnace_entity",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:pulverizer_block": {
+  "id": "oritech:pulverizer_block",
+  "state": "Block{oritech:pulverizer_block}[facing=north]",
+  "block_entity": "oritech:pulverizer_entity",
+  "energy": {
+   "any": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "down": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "up": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "north": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "south": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "west": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "east": {
+    "max": 25000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:pulverizer_screen",
+  "slots": [
+   [
+    56.0,
+    38.0
+   ],
+   [
+    117.0,
+    38.0
+   ],
+   [
+    135.0,
+    38.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "oritech:pump_block": {
+  "id": "oritech:pump_block",
+  "state": "Block{oritech:pump_block}[facing=north]",
+  "block_entity": "oritech:pump_block",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "oritech:quarry_addon": {
+  "id": "oritech:quarry_addon",
+  "state": "Block{oritech:quarry_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:addon_entity",
+  "menu": null
+ },
+ "oritech:reactor_absorber_port": {
+  "id": "oritech:reactor_absorber_port",
+  "state": "Block{oritech:reactor_absorber_port}",
+  "block_entity": "oritech:reactor_absorber_port_block_entity",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:fuel_port_screen",
+  "slots": [
+   [
+    80.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "oritech:reactor_controller": {
+  "id": "oritech:reactor_controller",
+  "state": "Block{oritech:reactor_controller}[facing=north]",
+  "block_entity": "oritech:reactor_controller_block_entity",
+  "menu": null
+ },
+ "oritech:reactor_energy_port": {
+  "id": "oritech:reactor_energy_port",
+  "state": "Block{oritech:reactor_energy_port}[facing=north]",
+  "block_entity": "oritech:reactor_energy_port_block_entity",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "oritech:reactor_explosion_large": {
+  "id": "oritech:reactor_explosion_large",
+  "state": "Block{oritech:reactor_explosion_large}",
+  "block_entity": "oritech:reactor_explosion_entity"
+ },
+ "oritech:reactor_explosion_medium": {
+  "id": "oritech:reactor_explosion_medium",
+  "state": "Block{oritech:reactor_explosion_medium}",
+  "block_entity": "oritech:reactor_explosion_entity",
+  "menu": null
+ },
+ "oritech:reactor_explosion_small": {
+  "id": "oritech:reactor_explosion_small",
+  "state": "Block{oritech:reactor_explosion_small}",
+  "block_entity": "oritech:reactor_explosion_entity",
+  "menu": null
+ },
+ "oritech:reactor_fuel_port": {
+  "id": "oritech:reactor_fuel_port",
+  "state": "Block{oritech:reactor_fuel_port}",
+  "block_entity": "oritech:reactor_fuel_port_block_entity",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:fuel_port_screen",
+  "slots": [
+   [
+    55.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "oritech:refinery_block": {
+  "id": "oritech:refinery_block",
+  "state": "Block{oritech:refinery_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:refinery_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 512
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:refinery_module_block": {
+  "id": "oritech:refinery_module_block",
+  "state": "Block{oritech:refinery_module_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:refinery_module_entity",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "menu": null
+ },
+ "oritech:shrinker_block": {
+  "id": "oritech:shrinker_block",
+  "state": "Block{oritech:shrinker_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:shrinker_block_entity",
+  "energy": {
+   "any": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   },
+   "down": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   },
+   "up": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   },
+   "north": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   },
+   "south": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   },
+   "west": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   },
+   "east": {
+    "max": 50000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 833333
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:simple_augment_station": {
+  "id": "oritech:simple_augment_station",
+  "state": "Block{oritech:simple_augment_station}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:augmenter_research_station_entity",
+  "menu": null
+ },
+ "oritech:small_storage_block": {
+  "id": "oritech:small_storage_block",
+  "state": "Block{oritech:small_storage_block}[target_dir=north]",
+  "block_entity": "oritech:small_storage_entity",
+  "energy": {
+   "any": {
+    "max": 5000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 5000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 5000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 5000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 5000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 5000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:storage_screen",
+  "slots": [
+   [
+    40.0,
+    38.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "oritech:small_tank_block": {
+  "id": "oritech:small_tank_block",
+  "state": "Block{oritech:small_tank_block}[lit=false]",
+  "block_entity": "oritech:small_tank_entity",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:tank_screen",
+  "slots": [
+   [
+    50.0,
+    19.0
+   ],
+   [
+    50.0,
+    61.0
+   ],
+   [
+    130.0,
+    42.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "oritech:steam_boiler_addon": {
+  "id": "oritech:steam_boiler_addon",
+  "state": "Block{oritech:steam_boiler_addon}[addon_used=false,face=floor,facing=north]",
+  "block_entity": "oritech:steam_boiler_addon_entity",
+  "menu": null
+ },
+ "oritech:steam_engine_block": {
+  "id": "oritech:steam_engine_block",
+  "state": "Block{oritech:steam_engine_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:steam_engine_entity",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "menu": null
+ },
+ "oritech:superconductor_connection": {
+  "id": "oritech:superconductor_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:superconductor}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:tainted_refinery_block": {
+  "id": "oritech:tainted_refinery_block",
+  "state": "Block{oritech:tainted_refinery_block}[facing=north,machine_assembled=false]",
+  "block_entity": "oritech:tainted_refinery_entity",
+  "energy": {
+   "any": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   },
+   "down": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   },
+   "up": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   },
+   "north": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   },
+   "south": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   },
+   "west": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   },
+   "east": {
+    "max": 500000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "oritech:tech_door": {
+  "id": "oritech:tech_door",
+  "state": "Block{oritech:tech_door}[facing=north,open=false]",
+  "block_entity": "oritech:tech_door_entity",
+  "menu": null
+ },
+ "oritech:transparent_item_pipe_connection": {
+  "id": "oritech:transparent_item_pipe_connection",
+  "error": "cannot stand alone",
+  "state": "Block{oritech:transparent_item_pipe}[down=0,east=0,north=0,south=0,straight=false,up=0,waterlogged=false,west=0]"
+ },
+ "oritech:treefeller_block": {
+  "id": "oritech:treefeller_block",
+  "state": "Block{oritech:treefeller_block}[facing=north]",
+  "block_entity": "oritech:treefeller_block_entity",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "oritech:treefeller_screen",
+  "slots": [
+   [
+    40.0,
+    25.0
+   ],
+   [
+    59.0,
+    25.0
+   ],
+   [
+    78.0,
+    25.0
+   ],
+   [
+    97.0,
+    25.0
+   ],
+   [
+    116.0,
+    25.0
+   ],
+   [
+    135.0,
+    25.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "oritech:unstable_container": {
+  "id": "oritech:unstable_container",
+  "state": "Block{oritech:unstable_container}[machine_assembled=false,setup=false]",
+  "block_entity": "oritech:unstable_container_block_entity",
+  "energy": {
+   "any": {
+    "max": 20000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000000
+   },
+   "down": {
+    "max": 20000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 20000000
+   },
+   "up": {
+    "max": 20000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 20000000
+   },
+   "north": {
+    "max": 20000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000000
+   },
+   "south": {
+    "max": 20000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000000
+   },
+   "west": {
+    "max": 20000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000000
+   },
+   "east": {
+    "max": 20000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000000
+   }
+  },
+  "menu": "oritech:unstable_container_screen",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ }
+}

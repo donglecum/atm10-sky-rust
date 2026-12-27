@@ -1,0 +1,4463 @@
+{
+ "enderio:advanced_capacitor_bank": {
+  "id": "enderio:advanced_capacitor_bank",
+  "state": "Block{enderio:advanced_capacitor_bank}",
+  "block_entity": "enderio:advanced_capacitor_bank",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "down": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "up": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "south": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "west": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "east": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   }
+  },
+  "menu": "enderio:capacitor_bank",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:alloy_smelter": {
+  "id": "enderio:alloy_smelter",
+  "state": "Block{enderio:alloy_smelter}[facing=north,powered=false]",
+  "block_entity": "enderio:alloy_smelter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:alloy_smelter",
+  "slots": [
+   [
+    8.0,
+    89.0
+   ],
+   [
+    55.0,
+    38.0
+   ],
+   [
+    80.0,
+    28.0
+   ],
+   [
+    104.0,
+    38.0
+   ],
+   [
+    80.0,
+    79.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    126.0
+   ],
+   [
+    152.0,
+    184.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:attractor_obelisk": {
+  "id": "enderio:attractor_obelisk",
+  "state": "Block{enderio:attractor_obelisk}[facing=north]",
+  "block_entity": "enderio:attractor_obelisk",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:attractor_obelisk",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ],
+   [
+    81.0,
+    31.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:aversion_obelisk": {
+  "id": "enderio:aversion_obelisk",
+  "state": "Block{enderio:aversion_obelisk}[facing=north]",
+  "block_entity": "enderio:aversion_obelisk",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:aversion_obelisk",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ],
+   [
+    81.0,
+    31.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:basic_capacitor_bank": {
+  "id": "enderio:basic_capacitor_bank",
+  "state": "Block{enderio:basic_capacitor_bank}",
+  "block_entity": "enderio:basic_capacitor_bank",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 500000
+   }
+  },
+  "menu": "enderio:capacitor_bank",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:conduit": {
+  "id": "enderio:conduit",
+  "state": "Block{enderio:conduit}[waterlogged=false]",
+  "block_entity": "enderio:conduit",
+  "menu": null
+ },
+ "enderio:crafter": {
+  "id": "enderio:crafter",
+  "state": "Block{enderio:crafter}[facing=north,powered=false]",
+  "block_entity": "enderio:crafter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 21,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:crafter",
+  "slots": [
+   [
+    6.0,
+    60.0
+   ],
+   [
+    113.0,
+    16.0
+   ],
+   [
+    131.0,
+    16.0
+   ],
+   [
+    149.0,
+    16.0
+   ],
+   [
+    113.0,
+    34.0
+   ],
+   [
+    131.0,
+    34.0
+   ],
+   [
+    149.0,
+    34.0
+   ],
+   [
+    113.0,
+    52.0
+   ],
+   [
+    131.0,
+    52.0
+   ],
+   [
+    149.0,
+    52.0
+   ],
+   [
+    172.0,
+    34.0
+   ],
+   [
+    31.0,
+    16.0
+   ],
+   [
+    49.0,
+    16.0
+   ],
+   [
+    67.0,
+    16.0
+   ],
+   [
+    31.0,
+    34.0
+   ],
+   [
+    49.0,
+    34.0
+   ],
+   [
+    67.0,
+    34.0
+   ],
+   [
+    31.0,
+    52.0
+   ],
+   [
+    49.0,
+    52.0
+   ],
+   [
+    67.0,
+    52.0
+   ],
+   [
+    90.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    30.0,
+    84.0
+   ],
+   [
+    174.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:creative_power": {
+  "id": "enderio:creative_power",
+  "state": "Block{enderio:creative_power}[facing=north]",
+  "block_entity": "enderio:creative_power",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "enderio:drain": {
+  "id": "enderio:drain",
+  "state": "Block{enderio:drain}[facing=north,powered=false]",
+  "block_entity": "enderio:drain",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:drain",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:enchanter": {
+  "id": "enderio:enchanter",
+  "state": "Block{enderio:enchanter}[facing=north]",
+  "block_entity": "enderio:enchanter",
+  "menu": "enderio:enchanter",
+  "slots": [
+   [
+    16.0,
+    35.0
+   ],
+   [
+    65.0,
+    35.0
+   ],
+   [
+    85.0,
+    35.0
+   ],
+   [
+    144.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:enderface": {
+  "id": "enderio:enderface",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "enderio:enderman_head": {
+  "id": "enderio:enderman_head",
+  "state": "Block{enderio:enderman_head}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "enderio:ender_skull",
+  "menu": null
+ },
+ "enderio:energetic_photovoltaic_module": {
+  "id": "enderio:energetic_photovoltaic_module",
+  "state": "Block{enderio:energetic_photovoltaic_module}[east=true,north=true,north_east=true,north_west=true,south=true,south_east=true,south_west=true,west=true]",
+  "block_entity": "enderio:energetic_photovoltaic_cell",
+  "energy": {
+   "any": {
+    "max": 4000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "enderio:farming_station": {
+  "id": "enderio:farming_station",
+  "state": "Block{enderio:farming_station}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "enderio:farming_station",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:farming_station",
+  "slots": [
+   [
+    12.0,
+    63.0
+   ],
+   [
+    44.0,
+    19.0
+   ],
+   [
+    62.0,
+    19.0
+   ],
+   [
+    80.0,
+    19.0
+   ],
+   [
+    53.0,
+    44.0
+   ],
+   [
+    71.0,
+    44.0
+   ],
+   [
+    53.0,
+    62.0
+   ],
+   [
+    71.0,
+    62.0
+   ],
+   [
+    116.0,
+    19.0
+   ],
+   [
+    134.0,
+    19.0
+   ],
+   [
+    107.0,
+    44.0
+   ],
+   [
+    125.0,
+    44.0
+   ],
+   [
+    143.0,
+    44.0
+   ],
+   [
+    107.0,
+    62.0
+   ],
+   [
+    125.0,
+    62.0
+   ],
+   [
+    143.0,
+    62.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    87.0
+   ],
+   [
+    152.0,
+    145.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:fluid_tank": {
+  "id": "enderio:fluid_tank",
+  "state": "Block{enderio:fluid_tank}[facing=north]",
+  "block_entity": "enderio:fluid_tank",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:fluid_tank",
+  "slots": [
+   [
+    44.0,
+    21.0
+   ],
+   [
+    44.0,
+    52.0
+   ],
+   [
+    116.0,
+    21.0
+   ],
+   [
+    116.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:impulse_hopper": {
+  "id": "enderio:impulse_hopper",
+  "state": "Block{enderio:impulse_hopper}[facing=north,powered=false]",
+  "block_entity": "enderio:impulse_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:impulse_hopper",
+  "slots": [
+   [
+    44.0,
+    9.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    44.0,
+    63.0
+   ],
+   [
+    62.0,
+    9.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    62.0,
+    63.0
+   ],
+   [
+    80.0,
+    9.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    80.0,
+    63.0
+   ],
+   [
+    98.0,
+    9.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    98.0,
+    63.0
+   ],
+   [
+    116.0,
+    9.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    116.0,
+    63.0
+   ],
+   [
+    134.0,
+    9.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    134.0,
+    63.0
+   ],
+   [
+    11.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:inhibitor_obelisk": {
+  "id": "enderio:inhibitor_obelisk",
+  "state": "Block{enderio:inhibitor_obelisk}[facing=north]",
+  "block_entity": "enderio:inhibitor_obelisk",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:inhibitor_obelisk",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:mind_killer": {
+  "id": "enderio:mind_killer",
+  "state": "Block{enderio:mind_killer}",
+  "block_entity": "enderio:mind_killer",
+  "menu": null
+ },
+ "enderio:niard": {
+  "id": "enderio:niard",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "enderio:painted_crafting_table": {
+  "id": "enderio:painted_crafting_table",
+  "state": "Block{enderio:painted_crafting_table}",
+  "block_entity": "enderio:single_painted",
+  "menu": "minecraft:crafting",
+  "slots": [
+   [
+    124.0,
+    35.0
+   ],
+   [
+    30.0,
+    17.0
+   ],
+   [
+    48.0,
+    17.0
+   ],
+   [
+    66.0,
+    17.0
+   ],
+   [
+    30.0,
+    35.0
+   ],
+   [
+    48.0,
+    35.0
+   ],
+   [
+    66.0,
+    35.0
+   ],
+   [
+    30.0,
+    53.0
+   ],
+   [
+    48.0,
+    53.0
+   ],
+   [
+    66.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:painted_fence": {
+  "id": "enderio:painted_fence",
+  "state": "Block{enderio:painted_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_fence_gate": {
+  "id": "enderio:painted_fence_gate",
+  "state": "Block{enderio:painted_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_glowstone": {
+  "id": "enderio:painted_glowstone",
+  "state": "Block{enderio:painted_glowstone}",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_redstone_block": {
+  "id": "enderio:painted_redstone_block",
+  "state": "Block{enderio:painted_redstone_block}",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_sand": {
+  "id": "enderio:painted_sand",
+  "state": "Block{enderio:painted_sand}",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_slab": {
+  "id": "enderio:painted_slab",
+  "state": "Block{enderio:painted_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "enderio:double_painted",
+  "menu": null
+ },
+ "enderio:painted_stairs": {
+  "id": "enderio:painted_stairs",
+  "state": "Block{enderio:painted_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_trapdoor": {
+  "id": "enderio:painted_trapdoor",
+  "state": "Block{enderio:painted_trapdoor}[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_travel_anchor": {
+  "id": "enderio:painted_travel_anchor",
+  "state": "Block{enderio:painted_travel_anchor}[facing=north]",
+  "block_entity": "enderio:painted_travel_anchor",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:travel_anchor",
+  "slots": [
+   [
+    125.0,
+    10.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    103.0
+   ],
+   [
+    152.0,
+    161.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:painted_wall": {
+  "id": "enderio:painted_wall",
+  "state": "Block{enderio:painted_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painted_wooden_pressure_plate": {
+  "id": "enderio:painted_wooden_pressure_plate",
+  "state": "Block{enderio:painted_wooden_pressure_plate}[powered=false]",
+  "block_entity": "enderio:single_painted",
+  "menu": null
+ },
+ "enderio:painting_machine": {
+  "id": "enderio:painting_machine",
+  "state": "Block{enderio:painting_machine}[facing=north,powered=false]",
+  "block_entity": "enderio:painting_machine",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:painting_machine",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ],
+   [
+    67.0,
+    34.0
+   ],
+   [
+    38.0,
+    34.0
+   ],
+   [
+    120.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:pressurized_fluid_tank": {
+  "id": "enderio:pressurized_fluid_tank",
+  "state": "Block{enderio:pressurized_fluid_tank}[facing=north]",
+  "block_entity": "enderio:pressurized_fluid_tank",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:fluid_tank",
+  "slots": [
+   [
+    44.0,
+    21.0
+   ],
+   [
+    44.0,
+    52.0
+   ],
+   [
+    116.0,
+    21.0
+   ],
+   [
+    116.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:pulsating_photovoltaic_module": {
+  "id": "enderio:pulsating_photovoltaic_module",
+  "state": "Block{enderio:pulsating_photovoltaic_module}[east=true,north=true,north_east=true,north_west=true,south=true,south_east=true,south_west=true,west=true]",
+  "block_entity": "enderio:pulsating_photovoltaic_cell",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 16000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 16000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 16000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 16000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 16000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "enderio:relocator_obelisk": {
+  "id": "enderio:relocator_obelisk",
+  "state": "Block{enderio:relocator_obelisk}[facing=north]",
+  "block_entity": "enderio:relocator_obelisk",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:relocator_obelisk",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ],
+   [
+    81.0,
+    31.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:sag_mill": {
+  "id": "enderio:sag_mill",
+  "state": "Block{enderio:sag_mill}[facing=north,powered=false]",
+  "block_entity": "enderio:sag_mill",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:sag_mill",
+  "slots": [
+   [
+    8.0,
+    89.0
+   ],
+   [
+    80.0,
+    28.0
+   ],
+   [
+    49.0,
+    75.0
+   ],
+   [
+    70.0,
+    75.0
+   ],
+   [
+    91.0,
+    75.0
+   ],
+   [
+    112.0,
+    75.0
+   ],
+   [
+    122.0,
+    39.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    126.0
+   ],
+   [
+    152.0,
+    184.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:slice_and_splice": {
+  "id": "enderio:slice_and_splice",
+  "state": "Block{enderio:slice_and_splice}[facing=north,powered=false]",
+  "block_entity": "enderio:slice_and_splice",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:slice_n_splice",
+  "slots": [
+   [
+    8.0,
+    89.0
+   ],
+   [
+    48.0,
+    28.0
+   ],
+   [
+    66.0,
+    28.0
+   ],
+   [
+    38.0,
+    52.0
+   ],
+   [
+    56.0,
+    52.0
+   ],
+   [
+    74.0,
+    52.0
+   ],
+   [
+    38.0,
+    70.0
+   ],
+   [
+    56.0,
+    70.0
+   ],
+   [
+    74.0,
+    70.0
+   ],
+   [
+    128.0,
+    61.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    126.0
+   ],
+   [
+    152.0,
+    184.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:soul_binder": {
+  "id": "enderio:soul_binder",
+  "state": "Block{enderio:soul_binder}[facing=north,powered=false]",
+  "block_entity": "enderio:soul_binder",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:soul_binder",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ],
+   [
+    38.0,
+    34.0
+   ],
+   [
+    59.0,
+    34.0
+   ],
+   [
+    112.0,
+    34.0
+   ],
+   [
+    134.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:soul_engine": {
+  "id": "enderio:soul_engine",
+  "state": "Block{enderio:soul_engine}[facing=north,powered=false]",
+  "block_entity": "enderio:soul_engine",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:soul_engine",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:stirling_generator": {
+  "id": "enderio:stirling_generator",
+  "state": "Block{enderio:stirling_generator}[facing=north,powered=false]",
+  "block_entity": "enderio:stirling_generator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:stirling_generator",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ],
+   [
+    80.0,
+    34.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:travel_anchor": {
+  "id": "enderio:travel_anchor",
+  "state": "Block{enderio:travel_anchor}[facing=north]",
+  "block_entity": "enderio:travel_anchor",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:travel_anchor",
+  "slots": [
+   [
+    125.0,
+    10.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    103.0
+   ],
+   [
+    152.0,
+    161.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:vacuum_chest": {
+  "id": "enderio:vacuum_chest",
+  "state": "Block{enderio:vacuum_chest}[facing=north]",
+  "block_entity": "enderio:vacuum_chest",
+  "items": {
+   "any": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 28,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:vacuum_chest",
+  "slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    124.0
+   ],
+   [
+    152.0,
+    182.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:vat": {
+  "id": "enderio:vat",
+  "state": "Block{enderio:vat}[facing=north,powered=false]",
+  "block_entity": "enderio:vat",
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:vat",
+  "slots": [
+   [
+    56.0,
+    12.0
+   ],
+   [
+    105.0,
+    12.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:vibrant_capacitor_bank": {
+  "id": "enderio:vibrant_capacitor_bank",
+  "state": "Block{enderio:vibrant_capacitor_bank}",
+  "block_entity": "enderio:vibrant_capacitor_bank",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   }
+  },
+  "menu": "enderio:capacitor_bank",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:vibrant_photovoltaic_module": {
+  "id": "enderio:vibrant_photovoltaic_module",
+  "state": "Block{enderio:vibrant_photovoltaic_module}[east=true,north=true,north_east=true,north_west=true,south=true,south_east=true,south_west=true,west=true]",
+  "block_entity": "enderio:vibrant_photovoltaic_cell",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "enderio:wall_enderman_head": {
+  "id": "enderio:wall_enderman_head",
+  "state": "Block{enderio:wall_enderman_head}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "enderio:ender_skull",
+  "menu": null
+ },
+ "enderio:weather_obelisk": {
+  "id": "enderio:weather_obelisk",
+  "state": "Block{enderio:weather_obelisk}[facing=north]",
+  "block_entity": "enderio:weather_obelisk",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:weather_obelisk",
+  "slots": [
+   [
+    80.0,
+    11.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:wired_charger": {
+  "id": "enderio:wired_charger",
+  "state": "Block{enderio:wired_charger}[facing=north]",
+  "block_entity": "enderio:wired_charger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "enderio:wired_charger",
+  "slots": [
+   [
+    33.0,
+    60.0
+   ],
+   [
+    75.0,
+    28.0
+   ],
+   [
+    126.0,
+    28.0
+   ]
+  ],
+  "player_slots": [
+   [
+    29.0,
+    84.0
+   ],
+   [
+    6.0,
+    84.0
+   ],
+   41.0
+  ]
+ },
+ "enderio:wireless_charger": {
+  "id": "enderio:wireless_charger",
+  "state": "Block{enderio:wireless_charger}[facing=north,powered=false]",
+  "block_entity": "enderio:wireless_charger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "enderio:wireless_charger",
+  "slots": [
+   [
+    12.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "enderio:xp_obelisk": {
+  "id": "enderio:xp_obelisk",
+  "state": "Block{enderio:xp_obelisk}[facing=north]",
+  "block_entity": "enderio:xp_obelisk",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": "enderio:xp_obelisk",
+  "slots": [],
+  "player_slots": []
+ },
+ "enderio:xp_vacuum": {
+  "id": "enderio:xp_vacuum",
+  "state": "Block{enderio:xp_vacuum}[facing=north]",
+  "block_entity": "enderio:xp_vacuum",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": "enderio:xp_vacuum",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    70.0
+   ],
+   [
+    152.0,
+    128.0
+   ],
+   36.0
+  ]
+ }
+}

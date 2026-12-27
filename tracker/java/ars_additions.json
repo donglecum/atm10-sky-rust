@@ -1,0 +1,65 @@
+{
+ "ars_additions:archwood_magelight_lantern": {
+  "id": "ars_additions:archwood_magelight_lantern",
+  "state": "Block{ars_additions:archwood_magelight_lantern}[hanging=false,level=0,waterlogged=false]",
+  "block_entity": "ars_additions:magelight_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:enchanting_wixie_cauldron": {
+  "id": "ars_additions:enchanting_wixie_cauldron",
+  "state": "Block{ars_additions:enchanting_wixie_cauldron}[converted=false,filled=false]",
+  "block_entity": "ars_additions:enchanting_wixie_cauldron",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:ender_source_jar": {
+  "id": "ars_additions:ender_source_jar",
+  "state": "Block{ars_additions:ender_source_jar}[fill=0,waterlogged=false]",
+  "block_entity": "ars_additions:ender_source_jar",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:golden_magelight_lantern": {
+  "id": "ars_additions:golden_magelight_lantern",
+  "state": "Block{ars_additions:golden_magelight_lantern}[hanging=false,level=0,waterlogged=false]",
+  "block_entity": "ars_additions:magelight_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:magelight_lantern": {
+  "id": "ars_additions:magelight_lantern",
+  "state": "Block{ars_additions:magelight_lantern}[hanging=false,level=0,waterlogged=false]",
+  "block_entity": "ars_additions:magelight_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:polished_sourcestone_magelight_lantern": {
+  "id": "ars_additions:polished_sourcestone_magelight_lantern",
+  "state": "Block{ars_additions:polished_sourcestone_magelight_lantern}[hanging=false,level=0,waterlogged=false]",
+  "block_entity": "ars_additions:magelight_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:soul_magelight_lantern": {
+  "id": "ars_additions:soul_magelight_lantern",
+  "state": "Block{ars_additions:soul_magelight_lantern}[hanging=false,level=0,waterlogged=false]",
+  "block_entity": "ars_additions:magelight_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:sourcestone_magelight_lantern": {
+  "id": "ars_additions:sourcestone_magelight_lantern",
+  "state": "Block{ars_additions:sourcestone_magelight_lantern}[hanging=false,level=0,waterlogged=false]",
+  "block_entity": "ars_additions:magelight_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_additions:warp_nexus": {
+  "id": "ars_additions:warp_nexus",
+  "state": "Block{ars_additions:warp_nexus}[half=lower,requires_source=true,waterlogged=false]",
+  "block_entity": "ars_additions:warp_nexus",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

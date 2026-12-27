@@ -1,0 +1,220 @@
+{
+ "the_bumblezone:crystalline_flower": {
+  "id": "the_bumblezone:crystalline_flower",
+  "state": "Block{the_bumblezone:crystalline_flower}[flower=false]",
+  "block_entity": "the_bumblezone:crystalline_flower"
+ },
+ "the_bumblezone:essence_block_blue": {
+  "id": "the_bumblezone:essence_block_blue",
+  "state": "Block{the_bumblezone:essence_block_blue}",
+  "block_entity": "the_bumblezone:essence_block"
+ },
+ "the_bumblezone:essence_block_green": {
+  "id": "the_bumblezone:essence_block_green",
+  "state": "Block{the_bumblezone:essence_block_green}",
+  "block_entity": "the_bumblezone:essence_block"
+ },
+ "the_bumblezone:essence_block_purple": {
+  "id": "the_bumblezone:essence_block_purple",
+  "state": "Block{the_bumblezone:essence_block_purple}",
+  "block_entity": "the_bumblezone:essence_block"
+ },
+ "the_bumblezone:essence_block_red": {
+  "id": "the_bumblezone:essence_block_red",
+  "state": "Block{the_bumblezone:essence_block_red}",
+  "block_entity": "the_bumblezone:essence_block"
+ },
+ "the_bumblezone:essence_block_white": {
+  "id": "the_bumblezone:essence_block_white",
+  "state": "Block{the_bumblezone:essence_block_white}",
+  "block_entity": "the_bumblezone:essence_block"
+ },
+ "the_bumblezone:essence_block_yellow": {
+  "id": "the_bumblezone:essence_block_yellow",
+  "state": "Block{the_bumblezone:essence_block_yellow}",
+  "block_entity": "the_bumblezone:essence_block"
+ },
+ "the_bumblezone:honey_cocoon": {
+  "id": "the_bumblezone:honey_cocoon",
+  "state": "Block{the_bumblezone:honey_cocoon}[is_loot=false,waterlogged=false]",
+  "block_entity": "the_bumblezone:honey_cocoon",
+  "items": {
+   "any": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "the_bumblezone:infinity_barrier": {
+  "id": "the_bumblezone:infinity_barrier",
+  "state": "Block{the_bumblezone:infinity_barrier}",
+  "block_entity": "the_bumblezone:infinity_barrier"
+ },
+ "the_bumblezone:pile_of_pollen_suspicious": {
+  "id": "the_bumblezone:pile_of_pollen_suspicious",
+  "state": "Block{the_bumblezone:pile_of_pollen_suspicious}[dusted=0]",
+  "block_entity": "the_bumblezone:state_focused_brushable_block_entity"
+ },
+ "the_bumblezone:potion_candle_base": {
+  "id": "the_bumblezone:potion_candle_base",
+  "state": "Block{the_bumblezone:potion_candle_base}[lit=false,waterlogged=false]",
+  "block_entity": "the_bumblezone:potion_candle"
+ }
+}

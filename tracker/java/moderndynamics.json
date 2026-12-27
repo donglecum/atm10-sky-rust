@@ -1,0 +1,111 @@
+{
+ "moderndynamics:ev_cable": {
+  "id": "moderndynamics:ev_cable",
+  "state": "Block{moderndynamics:ev_cable}[waterlogged=false]",
+  "block_entity": "moderndynamics:ev_cable",
+  "menu": null
+ },
+ "moderndynamics:fluid_pipe": {
+  "id": "moderndynamics:fluid_pipe",
+  "state": "Block{moderndynamics:fluid_pipe}[waterlogged=false]",
+  "block_entity": "moderndynamics:fluid_pipe",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu": null
+ },
+ "moderndynamics:hv_cable": {
+  "id": "moderndynamics:hv_cable",
+  "state": "Block{moderndynamics:hv_cable}[waterlogged=false]",
+  "block_entity": "moderndynamics:hv_cable",
+  "menu": null
+ },
+ "moderndynamics:item_pipe": {
+  "id": "moderndynamics:item_pipe",
+  "state": "Block{moderndynamics:item_pipe}[waterlogged=false]",
+  "block_entity": "moderndynamics:item_pipe",
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "moderndynamics:lv_cable": {
+  "id": "moderndynamics:lv_cable",
+  "state": "Block{moderndynamics:lv_cable}[waterlogged=false]",
+  "block_entity": "moderndynamics:lv_cable",
+  "menu": null
+ },
+ "moderndynamics:machine_extender": {
+  "id": "moderndynamics:machine_extender",
+  "state": "Block{moderndynamics:machine_extender}[top=true]",
+  "block_entity": "moderndynamics:machine_extender",
+  "menu": null
+ },
+ "moderndynamics:mv_cable": {
+  "id": "moderndynamics:mv_cable",
+  "state": "Block{moderndynamics:mv_cable}[waterlogged=false]",
+  "block_entity": "moderndynamics:mv_cable",
+  "menu": null
+ },
+ "moderndynamics:superconductor_cable": {
+  "id": "moderndynamics:superconductor_cable",
+  "state": "Block{moderndynamics:superconductor_cable}[waterlogged=false]",
+  "block_entity": "moderndynamics:superconductor_cable",
+  "menu": null
+ }
+}

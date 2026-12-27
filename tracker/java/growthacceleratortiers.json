@@ -1,0 +1,66 @@
+{
+ "growthacceleratortiers:boosted_growth_accelerator": {
+  "id": "growthacceleratortiers:boosted_growth_accelerator",
+  "state": "GATBoostedBlock[boosted_growth_accelerator][conflicted=false,facing=north,powered=false]",
+  "block_entity": "growthacceleratortiers:boosted_growth_accelerator",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 19200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 19200
+   },
+   "south": {
+    "max": 19200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 19200
+   }
+  },
+  "menu": null
+ },
+ "growthacceleratortiers:cranked_growth_accelerator": {
+  "id": "growthacceleratortiers:cranked_growth_accelerator",
+  "state": "GATCrankedBlock[cranked_growth_accelerator][facing=north,powered=false]",
+  "block_entity": "growthacceleratortiers:cranked_growth_accelerator",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": null
+ },
+ "growthacceleratortiers:directional_growth_accelerator": {
+  "id": "growthacceleratortiers:directional_growth_accelerator",
+  "state": "GATDirectionalBlock[directional_growth_accelerator][conflicted=false,direction=up,facing=north,powered=false]",
+  "block_entity": "growthacceleratortiers:directional_growth_accelerator",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 6400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 6400
+   },
+   "south": {
+    "max": 6400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 6400
+   }
+  },
+  "menu": null
+ }
+}

@@ -1,0 +1,7 @@
+#!/bin/bash
+# parts-check [instance]: starts the built game without a picture and without a world just long enough to see whether it takes all mods ("Mod parts refused" = it would not start)
+I=${1:-atm10}; L=~/.local/share/horizon/instances/$I/logs/latest.log; S=/run/user/$(id -u)/horizon-control.sock; rm -f $S; : > $L
+setsid nohup ~/horizon/launcher/horizon-launcher play --allow-jar-downloads --instance $I --arg --headless --arg --control > ~/horizon/parts.log 2>&1 < /dev/null &
+for i in $(seq 200); do grep -aqE "crashed|refused:" $L && break; [ -S $S ] && break; sleep 2; done
+if grep -aqE "crashed|refused:" $L; then echo "REFUSED:"; grep -aE -A6 "refused:|crashed" $L | grep -v "attached to" | cut -c1-300 | head -12; exit 1; fi
+[ -S $S ] && echo "all mods taken"; ~/horizon/bin/hz quit >/dev/null 2>&1; exit 0

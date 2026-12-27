@@ -1,0 +1,4 @@
+atm10_mod_id,registry_id,note
+create,create_reborn,Create's kinetic core is ported as create_reborn; Create add-ons in the registry depend on it
+sophisticatedbackpacks,sophisticatedcore,registry ships Backpacks + Storage in one package under sophisticatedcore
+sophisticatedstorage,sophisticatedcore,registry ships Backpacks + Storage in one package under sophisticatedcore

@@ -1,0 +1,7 @@
+{
+ "valkyrielib:ghost_block": {
+  "id": "valkyrielib:ghost_block",
+  "state": "Block{valkyrielib:ghost_block}",
+  "block_entity": "valkyrielib:ghost_block"
+ }
+}

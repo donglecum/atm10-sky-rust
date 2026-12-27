@@ -1,0 +1,5 @@
+#!/bin/bash
+# jv-film <name> <seconds> "<cmd or empty>" [click after s: jv-x args...]: film the Java game (30 frames/s) to ~/horizon/work/film/<name>.mp4; after 2 s the command runs, or the jv-x action
+O=~/horizon/work/film; mkdir -p $O; N=$1; S=$2; C=$3; shift 3
+ffmpeg -loglevel error -y -f x11grab -framerate 30 -video_size 1600x900 -i :78 -t $S -c:v libx264 -preset ultrafast -crf 14 $O/$N.mp4 & F=$!; sleep 2; [ -n "$C" ] && ~/horizon/bin/jv-c "$C"; [ $# -gt 0 ] && ~/horizon/bin/jv-x "$@"; wait $F
+ffmpeg -loglevel error -y -i $O/$N.mp4 -vf "fps=${FPS:-3},scale=400:-1,tile=6x6" -frames:v 1 $O/$N.png; echo $O/$N.png

@@ -1,0 +1,297 @@
+{
+ "mahoutsukai:fog_projector": {
+  "id": "mahoutsukai:fog_projector",
+  "state": "Block{mahoutsukai:fog_projector}",
+  "block_entity": "mahoutsukai:fog_projector"
+ },
+ "mahoutsukai:invisible_barrier_block": {
+  "id": "mahoutsukai:invisible_barrier_block",
+  "state": "Block{mahoutsukai:invisible_barrier_block}",
+  "block_entity": "mahoutsukai:invisible_barrier_block"
+ },
+ "mahoutsukai:mahoujin": {
+  "id": "mahoutsukai:mahoujin",
+  "state": "Block{mahoutsukai:mahoujin}",
+  "block_entity": "mahoutsukai:mahoujin"
+ },
+ "mahoutsukai:mahoujin_alarm_barrier": {
+  "id": "mahoutsukai:mahoujin_alarm_barrier",
+  "state": "Block{mahoutsukai:mahoujin_alarm_barrier}",
+  "block_entity": "mahoutsukai:mahoujin_alarm_barrier"
+ },
+ "mahoutsukai:mahoujin_alchemical_exchange": {
+  "id": "mahoutsukai:mahoujin_alchemical_exchange",
+  "state": "Block{mahoutsukai:mahoujin_alchemical_exchange}",
+  "block_entity": "mahoutsukai:mahoujin_alchemical_exchange"
+ },
+ "mahoutsukai:mahoujin_ascension": {
+  "id": "mahoutsukai:mahoujin_ascension",
+  "state": "Block{mahoutsukai:mahoujin_ascension}",
+  "block_entity": "mahoutsukai:mahoujin_ascension"
+ },
+ "mahoutsukai:mahoujin_black_flame": {
+  "id": "mahoutsukai:mahoujin_black_flame",
+  "state": "Block{mahoutsukai:mahoujin_black_flame}",
+  "block_entity": "mahoutsukai:mahoujin_black_flame"
+ },
+ "mahoutsukai:mahoujin_borrowed_authority": {
+  "id": "mahoutsukai:mahoujin_borrowed_authority",
+  "state": "Block{mahoutsukai:mahoujin_borrowed_authority}",
+  "block_entity": "mahoutsukai:mahoujin_borrowed_authority"
+ },
+ "mahoutsukai:mahoujin_butterfly_effect": {
+  "id": "mahoutsukai:mahoujin_butterfly_effect",
+  "state": "Block{mahoutsukai:mahoujin_butterfly_effect}",
+  "block_entity": "mahoutsukai:mahoujin_butterfly_effect"
+ },
+ "mahoutsukai:mahoujin_catalyst_exchange": {
+  "id": "mahoutsukai:mahoujin_catalyst_exchange",
+  "state": "Block{mahoutsukai:mahoujin_catalyst_exchange}",
+  "block_entity": "mahoutsukai:mahoujin_catalyst_exchange"
+ },
+ "mahoutsukai:mahoujin_chronal_exchange": {
+  "id": "mahoutsukai:mahoujin_chronal_exchange",
+  "state": "Block{mahoutsukai:mahoujin_chronal_exchange}",
+  "block_entity": "mahoutsukai:mahoujin_chronal_exchange"
+ },
+ "mahoutsukai:mahoujin_contract": {
+  "id": "mahoutsukai:mahoujin_contract",
+  "state": "Block{mahoutsukai:mahoujin_contract}",
+  "block_entity": "mahoutsukai:mahoujin_contract"
+ },
+ "mahoutsukai:mahoujin_cup_of_heaven": {
+  "id": "mahoutsukai:mahoujin_cup_of_heaven",
+  "state": "Block{mahoutsukai:mahoujin_cup_of_heaven}",
+  "block_entity": "mahoutsukai:mahoujin_cup_of_heaven"
+ },
+ "mahoutsukai:mahoujin_damage_exchange": {
+  "id": "mahoutsukai:mahoujin_damage_exchange",
+  "state": "Block{mahoutsukai:mahoujin_damage_exchange}",
+  "block_entity": "mahoutsukai:mahoujin_damage_exchange"
+ },
+ "mahoutsukai:mahoujin_damage_replication": {
+  "id": "mahoutsukai:mahoujin_damage_replication",
+  "state": "Block{mahoutsukai:mahoujin_damage_replication}",
+  "block_entity": "mahoutsukai:mahoujin_damage_replication"
+ },
+ "mahoutsukai:mahoujin_death_collection": {
+  "id": "mahoutsukai:mahoujin_death_collection",
+  "state": "Block{mahoutsukai:mahoujin_death_collection}",
+  "block_entity": "mahoutsukai:mahoujin_death_collection"
+ },
+ "mahoutsukai:mahoujin_displacement_barrier": {
+  "id": "mahoutsukai:mahoujin_displacement_barrier",
+  "state": "Block{mahoutsukai:mahoujin_displacement_barrier}",
+  "block_entity": "mahoutsukai:mahoujin_displacement_barrier"
+ },
+ "mahoutsukai:mahoujin_drain_life_barrier": {
+  "id": "mahoutsukai:mahoujin_drain_life_barrier",
+  "state": "Block{mahoutsukai:mahoujin_drain_life_barrier}",
+  "block_entity": "mahoutsukai:mahoujin_drain_life_barrier"
+ },
+ "mahoutsukai:mahoujin_durability_exchange": {
+  "id": "mahoutsukai:mahoujin_durability_exchange",
+  "state": "Block{mahoutsukai:mahoujin_durability_exchange}",
+  "block_entity": "mahoutsukai:mahoujin_durability_exchange"
+ },
+ "mahoutsukai:mahoujin_equivalent_displacement": {
+  "id": "mahoutsukai:mahoujin_equivalent_displacement",
+  "state": "Block{mahoutsukai:mahoujin_equivalent_displacement}",
+  "block_entity": "mahoutsukai:mahoujin_equivalent_displacement"
+ },
+ "mahoutsukai:mahoujin_fallen_down": {
+  "id": "mahoutsukai:mahoujin_fallen_down",
+  "state": "Block{mahoutsukai:mahoujin_fallen_down}",
+  "block_entity": "mahoutsukai:mahoujin_fallen_down"
+ },
+ "mahoutsukai:mahoujin_familiars_garden": {
+  "id": "mahoutsukai:mahoujin_familiars_garden",
+  "state": "Block{mahoutsukai:mahoujin_familiars_garden}",
+  "block_entity": "mahoutsukai:mahoujin_familiars_garden"
+ },
+ "mahoutsukai:mahoujin_fay_sight": {
+  "id": "mahoutsukai:mahoujin_fay_sight",
+  "state": "Block{mahoutsukai:mahoujin_fay_sight}",
+  "block_entity": "mahoutsukai:mahoujin_fay_sight"
+ },
+ "mahoutsukai:mahoujin_gandr": {
+  "id": "mahoutsukai:mahoujin_gandr",
+  "state": "Block{mahoutsukai:mahoujin_gandr}",
+  "block_entity": "mahoutsukai:mahoujin_gandr"
+ },
+ "mahoutsukai:mahoujin_geas": {
+  "id": "mahoutsukai:mahoujin_geas",
+  "state": "Block{mahoutsukai:mahoujin_geas}",
+  "block_entity": "mahoutsukai:mahoujin_geas"
+ },
+ "mahoutsukai:mahoujin_gravity_barrier": {
+  "id": "mahoutsukai:mahoujin_gravity_barrier",
+  "state": "Block{mahoutsukai:mahoujin_gravity_barrier}",
+  "block_entity": "mahoutsukai:mahoujin_gravity_barrier"
+ },
+ "mahoutsukai:mahoujin_immunity_exchange": {
+  "id": "mahoutsukai:mahoujin_immunity_exchange",
+  "state": "Block{mahoutsukai:mahoujin_immunity_exchange}",
+  "block_entity": "mahoutsukai:mahoujin_immunity_exchange"
+ },
+ "mahoutsukai:mahoujin_insight": {
+  "id": "mahoutsukai:mahoujin_insight",
+  "state": "Block{mahoutsukai:mahoujin_insight}",
+  "block_entity": "mahoutsukai:mahoujin_insight"
+ },
+ "mahoutsukai:mahoujin_mental_displacement": {
+  "id": "mahoutsukai:mahoujin_mental_displacement",
+  "state": "Block{mahoutsukai:mahoujin_mental_displacement}",
+  "block_entity": "mahoutsukai:mahoujin_mental_displacement"
+ },
+ "mahoutsukai:mahoujin_mystic_eyes": {
+  "id": "mahoutsukai:mahoujin_mystic_eyes",
+  "state": "Block{mahoutsukai:mahoujin_mystic_eyes}",
+  "block_entity": "mahoutsukai:mahoujin_mystic_eyes"
+ },
+ "mahoutsukai:mahoujin_mystic_staff": {
+  "id": "mahoutsukai:mahoujin_mystic_staff",
+  "state": "Block{mahoutsukai:mahoujin_mystic_staff}",
+  "block_entity": "mahoutsukai:mahoujin_mystic_staff"
+ },
+ "mahoutsukai:mahoujin_ordered_displacement": {
+  "id": "mahoutsukai:mahoujin_ordered_displacement",
+  "state": "Block{mahoutsukai:mahoujin_ordered_displacement}",
+  "block_entity": "mahoutsukai:mahoujin_ordered_displacement"
+ },
+ "mahoutsukai:mahoujin_possess_entity": {
+  "id": "mahoutsukai:mahoujin_possess_entity",
+  "state": "Block{mahoutsukai:mahoujin_possess_entity}",
+  "block_entity": "mahoutsukai:mahoujin_possess_entity"
+ },
+ "mahoutsukai:mahoujin_power_consolidation": {
+  "id": "mahoutsukai:mahoujin_power_consolidation",
+  "state": "Block{mahoutsukai:mahoujin_power_consolidation}",
+  "block_entity": "mahoutsukai:mahoujin_power_consolidation"
+ },
+ "mahoutsukai:mahoujin_prediction": {
+  "id": "mahoutsukai:mahoujin_prediction",
+  "state": "Block{mahoutsukai:mahoujin_prediction}",
+  "block_entity": "mahoutsukai:mahoujin_prediction"
+ },
+ "mahoutsukai:mahoujin_presence_concealment": {
+  "id": "mahoutsukai:mahoujin_presence_concealment",
+  "state": "Block{mahoutsukai:mahoujin_presence_concealment}",
+  "block_entity": "mahoutsukai:mahoujin_presence_concealment"
+ },
+ "mahoutsukai:mahoujin_probability_alter": {
+  "id": "mahoutsukai:mahoujin_probability_alter",
+  "state": "Block{mahoutsukai:mahoujin_probability_alter}",
+  "block_entity": "mahoutsukai:mahoujin_probability_alter"
+ },
+ "mahoutsukai:mahoujin_projectile_displacement": {
+  "id": "mahoutsukai:mahoujin_projectile_displacement",
+  "state": "Block{mahoutsukai:mahoujin_projectile_displacement}",
+  "block_entity": "mahoutsukai:mahoujin_projectile_displacement"
+ },
+ "mahoutsukai:mahoujin_projection": {
+  "id": "mahoutsukai:mahoujin_projection",
+  "state": "Block{mahoutsukai:mahoujin_projection}",
+  "block_entity": "mahoutsukai:mahoujin_projection"
+ },
+ "mahoutsukai:mahoujin_projector": {
+  "id": "mahoutsukai:mahoujin_projector",
+  "state": "Block{mahoutsukai:mahoujin_projector}",
+  "block_entity": "mahoutsukai:mahoujin_projector"
+ },
+ "mahoutsukai:mahoujin_protective_displacement": {
+  "id": "mahoutsukai:mahoujin_protective_displacement",
+  "state": "Block{mahoutsukai:mahoujin_protective_displacement}",
+  "block_entity": "mahoutsukai:mahoujin_protective_displacement"
+ },
+ "mahoutsukai:mahoujin_proximity_projection": {
+  "id": "mahoutsukai:mahoujin_proximity_projection",
+  "state": "Block{mahoutsukai:mahoujin_proximity_projection}",
+  "block_entity": "mahoutsukai:mahoujin_proximity_projection"
+ },
+ "mahoutsukai:mahoujin_raise_enclosure": {
+  "id": "mahoutsukai:mahoujin_raise_enclosure",
+  "state": "Block{mahoutsukai:mahoujin_raise_enclosure}",
+  "block_entity": "mahoutsukai:mahoujin_raise_enclosure"
+ },
+ "mahoutsukai:mahoujin_reality_marble": {
+  "id": "mahoutsukai:mahoujin_reality_marble",
+  "state": "Block{mahoutsukai:mahoujin_reality_marble}",
+  "block_entity": "mahoutsukai:mahoujin_reality_marble"
+ },
+ "mahoutsukai:mahoujin_recall_familiar": {
+  "id": "mahoutsukai:mahoujin_recall_familiar",
+  "state": "Block{mahoutsukai:mahoujin_recall_familiar}",
+  "block_entity": "mahoutsukai:mahoujin_recall_familiar"
+ },
+ "mahoutsukai:mahoujin_retribution": {
+  "id": "mahoutsukai:mahoujin_retribution",
+  "state": "Block{mahoutsukai:mahoujin_retribution}",
+  "block_entity": "mahoutsukai:mahoujin_retribution"
+ },
+ "mahoutsukai:mahoujin_reversion_eyes": {
+  "id": "mahoutsukai:mahoujin_reversion_eyes",
+  "state": "Block{mahoutsukai:mahoujin_reversion_eyes}",
+  "block_entity": "mahoutsukai:mahoujin_reversion_eyes"
+ },
+ "mahoutsukai:mahoujin_rho_aias": {
+  "id": "mahoutsukai:mahoujin_rho_aias",
+  "state": "Block{mahoutsukai:mahoujin_rho_aias}",
+  "block_entity": "mahoutsukai:mahoujin_rho_aias"
+ },
+ "mahoutsukai:mahoujin_scrying": {
+  "id": "mahoutsukai:mahoujin_scrying",
+  "state": "Block{mahoutsukai:mahoujin_scrying}",
+  "block_entity": "mahoutsukai:mahoujin_scrying"
+ },
+ "mahoutsukai:mahoujin_selective_displacement": {
+  "id": "mahoutsukai:mahoujin_selective_displacement",
+  "state": "Block{mahoutsukai:mahoujin_selective_displacement}",
+  "block_entity": "mahoutsukai:mahoujin_selective_displacement"
+ },
+ "mahoutsukai:mahoujin_spatial_disorientation": {
+  "id": "mahoutsukai:mahoujin_spatial_disorientation",
+  "state": "Block{mahoutsukai:mahoujin_spatial_disorientation}",
+  "block_entity": "mahoutsukai:mahoujin_spatial_disorientation"
+ },
+ "mahoutsukai:mahoujin_strengthening": {
+  "id": "mahoutsukai:mahoujin_strengthening",
+  "state": "Block{mahoutsukai:mahoujin_strengthening}",
+  "block_entity": "mahoutsukai:mahoujin_strengthening"
+ },
+ "mahoutsukai:mahoujin_summon_familiar": {
+  "id": "mahoutsukai:mahoujin_summon_familiar",
+  "state": "Block{mahoutsukai:mahoujin_summon_familiar}",
+  "block_entity": "mahoutsukai:mahoujin_summon_familiar"
+ },
+ "mahoutsukai:mahoujin_swap_familiar": {
+  "id": "mahoutsukai:mahoujin_swap_familiar",
+  "state": "Block{mahoutsukai:mahoujin_swap_familiar}",
+  "block_entity": "mahoutsukai:mahoujin_swap_familiar"
+ },
+ "mahoutsukai:mahoujin_tangible_barrier": {
+  "id": "mahoutsukai:mahoujin_tangible_barrier",
+  "state": "Block{mahoutsukai:mahoujin_tangible_barrier}",
+  "block_entity": "mahoutsukai:mahoujin_tangible_barrier"
+ },
+ "mahoutsukai:mahoujin_treasury_projection": {
+  "id": "mahoutsukai:mahoujin_treasury_projection",
+  "state": "Block{mahoutsukai:mahoujin_treasury_projection}",
+  "block_entity": "mahoutsukai:mahoujin_treasury_projection"
+ },
+ "mahoutsukai:mahoujin_weapon_shooter": {
+  "id": "mahoutsukai:mahoujin_weapon_shooter",
+  "state": "Block{mahoutsukai:mahoujin_weapon_shooter}",
+  "block_entity": "mahoutsukai:mahoujin_weapon_shooter"
+ },
+ "mahoutsukai:mana_circuit": {
+  "id": "mahoutsukai:mana_circuit",
+  "state": "Block{mahoutsukai:mana_circuit}",
+  "block_entity": "mahoutsukai:mana_circuit"
+ },
+ "mahoutsukai:mana_circuit_magitech": {
+  "id": "mahoutsukai:mana_circuit_magitech",
+  "state": "Block{mahoutsukai:mana_circuit_magitech}[facing=north,opposite=down]",
+  "block_entity": "mahoutsukai:mana_circuit_magitech"
+ }
+}

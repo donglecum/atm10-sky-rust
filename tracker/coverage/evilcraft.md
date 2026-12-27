@@ -1,0 +1,43 @@
+# evilcraft: 36 of 139 ids missing, 2 exist without the recipe the original has
+
+## Missing ids
+evilcraft:biome_extract
+evilcraft:blood
+evilcraft:blood_wand_cap
+evilcraft:blood_waxed_coal_block
+evilcraft:bound_blood_drop
+evilcraft:bucket_poison
+evilcraft:burning_gem_stone
+evilcraft:controlled_zombie_spawn_egg
+evilcraft:darkened_apple
+evilcraft:display_stand
+evilcraft:dull_dust
+evilcraft:ender_tear
+evilcraft:exalted_crafter
+evilcraft:exalted_crafter_empowered
+evilcraft:exalted_crafter_wooden
+evilcraft:exalted_crafter_wooden_empowered
+evilcraft:excrement_pile
+evilcraft:gem_stone_torch
+evilcraft:infested_nether_nether_bricks
+evilcraft:infested_nether_netherrack
+evilcraft:infested_nether_soul_sand
+evilcraft:netherfish_spawn_egg
+evilcraft:obscured_glass
+evilcraft:poison
+evilcraft:poison_bottle
+evilcraft:poison_sac
+evilcraft:poisonous_libelle_spawn_egg
+evilcraft:redstone_grenade
+evilcraft:reinforced_undead_planks_stairs
+evilcraft:spectral_glasses
+evilcraft:spirit_portal
+evilcraft:veined_scribing_tools
+evilcraft:vengeance_spirit_spawn_egg
+evilcraft:werewolf_bone
+evilcraft:werewolf_fur
+evilcraft:werewolf_spawn_egg
+
+## Exist, but nothing makes them (the original has a recipe)
+evilcraft:blood_waxed_coal
+evilcraft:dark_gem_crushed

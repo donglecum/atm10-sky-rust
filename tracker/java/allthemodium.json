@@ -1,0 +1,37 @@
+{
+ "allthemodium:allthemodium_source_jar": {
+  "id": "allthemodium:allthemodium_source_jar",
+  "state": "Block{allthemodium:allthemodium_source_jar}[fill=0,waterlogged=false]",
+  "block_entity": "allthemodium:allthemodium_source_jar",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "allthemodium:lootr_suspicious_clay": {
+  "id": "allthemodium:lootr_suspicious_clay",
+  "state": "Block{allthemodium:lootr_suspicious_clay}[dusted=0]",
+  "block_entity": "lootr:brushable_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "allthemodium:lootr_suspicious_soul_sand": {
+  "id": "allthemodium:lootr_suspicious_soul_sand",
+  "state": "Block{allthemodium:lootr_suspicious_soul_sand}[dusted=0]",
+  "block_entity": "lootr:brushable_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "allthemodium:suspicious_clay": {
+  "id": "allthemodium:suspicious_clay",
+  "state": "Block{allthemodium:suspicious_clay}[dusted=0]",
+  "block_entity": "allthemodium:brushable_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "allthemodium:suspicious_soul_sand": {
+  "id": "allthemodium:suspicious_soul_sand",
+  "state": "Block{allthemodium:suspicious_soul_sand}[dusted=0]",
+  "block_entity": "allthemodium:brushable_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

@@ -1,0 +1,23 @@
+#!/bin/bash
+# repair-data: run every data repair over all installed atm10-next packages (today's file shapes, feature order, light shapes, start-up checks)
+P="$REPO/scripts"; T=~/.local/share/horizon/instances/atm10-next; A=($T/horizon-*mods/*.hmod); ALL=("${A[@]}")
+# CHANGED=1: the per-package repairs only for packages newer than the last run (install-pending keeps the time of the file)
+if [ "${CHANGED:-0}" = 1 ] && [ -f ~/horizon/work/repaired.stamp ]; then A=(); for p in "${ALL[@]}"; do [ "$p" -nt ~/horizon/work/repaired.stamp ] && A+=("$p"); done; echo "${#A[@]} changed packages"; fi
+[ ${#A[@]} = 0 ] && A=("${ALL[0]}")
+python3 "$P/server/clean-cargo.py" $T/horizon-native-mods/*.hmod
+python3 "$P/server/clean-extra.py" $T/horizon-native-mods/*.hmod
+python3 "$P/server/set-game.py" $T/horizon-native-mods 26.4.1 | tail -1
+python3 "$P/add_entity_rows.py" --apply "${A[@]}"
+python3 "$P/fix_loot.py" --apply "${A[@]}" | grep -vE '^  |^types used'
+python3 "$P/fix_gui.py" --apply "${A[@]}"
+python3 "$P/fix_providers.py" --apply "${A[@]}"
+python3 "$P/drop_absent.py" --apply
+python3 "$P/fix_advancements.py" --apply "${A[@]}"
+python3 "$P/fix_recipes.py" --apply "${A[@]}"
+python3 "$P/fix_tag_refs.py" --apply | cut -c1-160
+python3 "$P/upgrade_noise.py" "${A[@]}" | tail -3
+python3 "$P/fix_jigsaw_size.py" --apply "${A[@]}"
+python3 "$P/fix_feature_order.py" --apply
+[ -f ~/horizon/work/light-shapes.json ] && python3 "$P/fix_light_shapes.py" --apply | tail -1
+python3 ~/horizon/bin/precheck.py --fix | grep -v TWICE
+touch ~/horizon/work/repaired.stamp

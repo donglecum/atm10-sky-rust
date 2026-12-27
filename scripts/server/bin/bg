@@ -1,0 +1,4 @@
+#!/bin/bash
+# bg <name> <command...>: run a long job as a user service (survives the end of a session); output in ~/horizon/work/<name>.out, "JOB ENDED <code>" at its end
+N=$1; shift; O=~/horizon/work/$N.out; systemctl --user stop hz-$N 2>/dev/null; systemctl --user reset-failed hz-$N 2>/dev/null; : > $O
+systemd-run --user --quiet --unit=hz-$N --collect --property=KillMode=process --setenv=HOME=$HOME --setenv=PATH=$HOME/.cargo/bin:$PATH ${NOINSTALL:+--setenv=NOINSTALL=$NOINSTALL} bash -c "$(printf '%q ' "$@") >> $O 2>&1; echo \"JOB ENDED \$?\" >> $O"; echo "$N -> $O"

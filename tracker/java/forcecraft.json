@@ -1,0 +1,1248 @@
+{
+ "forcecraft:black_force_furnace": {
+  "id": "forcecraft:black_force_furnace",
+  "state": "Block{forcecraft:black_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:blue_force_furnace": {
+  "id": "forcecraft:blue_force_furnace",
+  "state": "Block{forcecraft:blue_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:brown_force_furnace": {
+  "id": "forcecraft:brown_force_furnace",
+  "state": "Block{forcecraft:brown_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:cyan_force_furnace": {
+  "id": "forcecraft:cyan_force_furnace",
+  "state": "Block{forcecraft:cyan_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:force_engine": {
+  "id": "forcecraft:force_engine",
+  "state": "Block{forcecraft:force_engine}[active=false,facing=up]",
+  "block_entity": "forcecraft:force_engine",
+  "fluid": {
+   "any": [
+    10000.0,
+    10000.0
+   ],
+   "down": [
+    10000.0,
+    10000.0
+   ],
+   "up": [
+    10000.0,
+    10000.0
+   ],
+   "north": [
+    10000.0,
+    10000.0
+   ],
+   "south": [
+    10000.0,
+    10000.0
+   ],
+   "west": [
+    10000.0,
+    10000.0
+   ],
+   "east": [
+    10000.0,
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "forcecraft:force_engine",
+  "slots": [
+   [
+    42.0,
+    23.0
+   ],
+   [
+    118.0,
+    23.0
+   ],
+   [
+    42.0,
+    42.0
+   ],
+   [
+    118.0,
+    42.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    79.0
+   ],
+   [
+    152.0,
+    137.0
+   ],
+   36.0
+  ]
+ },
+ "forcecraft:force_furnace": {
+  "id": "forcecraft:force_furnace",
+  "state": "Block{forcecraft:force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "forcecraft:force_furnace",
+  "slots": [
+   [
+    56.0,
+    17.0
+   ],
+   [
+    56.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    12.0,
+    12.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "forcecraft:gray_force_furnace": {
+  "id": "forcecraft:gray_force_furnace",
+  "state": "Block{forcecraft:gray_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:green_force_furnace": {
+  "id": "forcecraft:green_force_furnace",
+  "state": "Block{forcecraft:green_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:infuser": {
+  "id": "forcecraft:infuser",
+  "state": "Block{forcecraft:infuser}",
+  "block_entity": "forcecraft:infuser",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000
+   }
+  },
+  "fluid": {
+   "any": [
+    50000.0
+   ],
+   "down": [
+    50000.0
+   ],
+   "up": [
+    50000.0
+   ],
+   "north": [
+    50000.0
+   ],
+   "south": [
+    50000.0
+   ],
+   "west": [
+    50000.0
+   ],
+   "east": [
+    50000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 11,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "forcecraft:infuser",
+  "slots": [
+   [
+    80.0,
+    20.0
+   ],
+   [
+    104.0,
+    32.0
+   ],
+   [
+    116.0,
+    57.0
+   ],
+   [
+    104.0,
+    81.0
+   ],
+   [
+    80.0,
+    93.0
+   ],
+   [
+    56.0,
+    81.0
+   ],
+   [
+    44.0,
+    57.0
+   ],
+   [
+    56.0,
+    32.0
+   ],
+   [
+    80.0,
+    57.0
+   ],
+   [
+    8.0,
+    23.0
+   ],
+   [
+    8.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    127.0
+   ],
+   [
+    152.0,
+    185.0
+   ],
+   36.0
+  ]
+ },
+ "forcecraft:light_blue_force_furnace": {
+  "id": "forcecraft:light_blue_force_furnace",
+  "state": "Block{forcecraft:light_blue_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:light_gray_force_furnace": {
+  "id": "forcecraft:light_gray_force_furnace",
+  "state": "Block{forcecraft:light_gray_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:lime_force_furnace": {
+  "id": "forcecraft:lime_force_furnace",
+  "state": "Block{forcecraft:lime_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:magenta_force_furnace": {
+  "id": "forcecraft:magenta_force_furnace",
+  "state": "Block{forcecraft:magenta_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:orange_force_furnace": {
+  "id": "forcecraft:orange_force_furnace",
+  "state": "Block{forcecraft:orange_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:pink_force_furnace": {
+  "id": "forcecraft:pink_force_furnace",
+  "state": "Block{forcecraft:pink_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:purple_force_furnace": {
+  "id": "forcecraft:purple_force_furnace",
+  "state": "Block{forcecraft:purple_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:red_force_furnace": {
+  "id": "forcecraft:red_force_furnace",
+  "state": "Block{forcecraft:red_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "forcecraft:time_torch": {
+  "id": "forcecraft:time_torch",
+  "state": "Block{forcecraft:time_torch}",
+  "menu": null
+ },
+ "forcecraft:wall_time_torch": {
+  "id": "forcecraft:wall_time_torch",
+  "state": "Block{forcecraft:wall_time_torch}[facing=north]",
+  "menu": null
+ },
+ "forcecraft:white_force_furnace": {
+  "id": "forcecraft:white_force_furnace",
+  "state": "Block{forcecraft:white_force_furnace}[facing=north,lit=false]",
+  "block_entity": "forcecraft:furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ }
+}

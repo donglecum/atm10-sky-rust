@@ -1,0 +1,4 @@
+#!/bin/bash
+# pack-head <mod folder>: pack a mod from its last commit (a helper may be in the middle of editing the folder)
+S=$(realpath "$1"); T=~/horizon/work/head/$(basename "$S"); rm -rf "$T"; mkdir -p "$T"; git -C "$S" archive HEAD | tar x -C "$T"
+[ -n "$2" ] && (cd "$T" && eval "$2"); python3 "$REPO/scripts/server/pack-mod.py" "$T" ~/horizon/pending; rm -rf "$T"

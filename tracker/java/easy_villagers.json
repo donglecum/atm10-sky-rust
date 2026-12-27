@@ -1,0 +1,800 @@
+{
+ "easy_villagers:auto_trader": {
+  "id": "easy_villagers:auto_trader",
+  "state": "Block{easy_villagers:auto_trader}[facing=north]",
+  "block_entity": "easy_villagers:auto_trader",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "easy_villagers:auto_trader",
+  "slots": [
+   [
+    36.0,
+    21.0
+   ],
+   [
+    62.0,
+    21.0
+   ],
+   [
+    120.0,
+    22.0
+   ],
+   [
+    53.0,
+    57.0
+   ],
+   [
+    71.0,
+    57.0
+   ],
+   [
+    89.0,
+    57.0
+   ],
+   [
+    107.0,
+    57.0
+   ],
+   [
+    53.0,
+    88.0
+   ],
+   [
+    71.0,
+    88.0
+   ],
+   [
+    89.0,
+    88.0
+   ],
+   [
+    107.0,
+    88.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    120.0
+   ],
+   [
+    152.0,
+    178.0
+   ],
+   36.0
+  ]
+ },
+ "easy_villagers:breeder": {
+  "id": "easy_villagers:breeder",
+  "state": "Block{easy_villagers:breeder}[facing=north]",
+  "block_entity": "easy_villagers:breeder",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "easy_villagers:breeder",
+  "slots": [
+   [
+    52.0,
+    20.0
+   ],
+   [
+    70.0,
+    20.0
+   ],
+   [
+    88.0,
+    20.0
+   ],
+   [
+    106.0,
+    20.0
+   ],
+   [
+    52.0,
+    51.0
+   ],
+   [
+    70.0,
+    51.0
+   ],
+   [
+    88.0,
+    51.0
+   ],
+   [
+    106.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    82.0
+   ],
+   [
+    152.0,
+    140.0
+   ],
+   36.0
+  ]
+ },
+ "easy_villagers:converter": {
+  "id": "easy_villagers:converter",
+  "state": "Block{easy_villagers:converter}[facing=north]",
+  "block_entity": "easy_villagers:converter",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "easy_villagers:converter",
+  "slots": [
+   [
+    52.0,
+    20.0
+   ],
+   [
+    70.0,
+    20.0
+   ],
+   [
+    88.0,
+    20.0
+   ],
+   [
+    106.0,
+    20.0
+   ],
+   [
+    52.0,
+    51.0
+   ],
+   [
+    70.0,
+    51.0
+   ],
+   [
+    88.0,
+    51.0
+   ],
+   [
+    106.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    82.0
+   ],
+   [
+    152.0,
+    140.0
+   ],
+   36.0
+  ]
+ },
+ "easy_villagers:farmer": {
+  "id": "easy_villagers:farmer",
+  "state": "Block{easy_villagers:farmer}[facing=north]",
+  "block_entity": "easy_villagers:farmer",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "easy_villagers:output",
+  "slots": [
+   [
+    52.0,
+    20.0
+   ],
+   [
+    70.0,
+    20.0
+   ],
+   [
+    88.0,
+    20.0
+   ],
+   [
+    106.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "easy_villagers:incubator": {
+  "id": "easy_villagers:incubator",
+  "state": "Block{easy_villagers:incubator}[facing=north]",
+  "block_entity": "easy_villagers:incubator",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "easy_villagers:incubator",
+  "slots": [
+   [
+    52.0,
+    20.0
+   ],
+   [
+    70.0,
+    20.0
+   ],
+   [
+    88.0,
+    20.0
+   ],
+   [
+    106.0,
+    20.0
+   ],
+   [
+    52.0,
+    51.0
+   ],
+   [
+    70.0,
+    51.0
+   ],
+   [
+    88.0,
+    51.0
+   ],
+   [
+    106.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    82.0
+   ],
+   [
+    152.0,
+    140.0
+   ],
+   36.0
+  ]
+ },
+ "easy_villagers:inventory_viewer": {
+  "id": "easy_villagers:inventory_viewer",
+  "state": "Block{easy_villagers:inventory_viewer}[facing=north]",
+  "block_entity": "easy_villagers:inventory_viewer"
+ },
+ "easy_villagers:iron_farm": {
+  "id": "easy_villagers:iron_farm",
+  "state": "Block{easy_villagers:iron_farm}[facing=north]",
+  "block_entity": "easy_villagers:iron_farm",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "easy_villagers:output",
+  "slots": [
+   [
+    52.0,
+    20.0
+   ],
+   [
+    70.0,
+    20.0
+   ],
+   [
+    88.0,
+    20.0
+   ],
+   [
+    106.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "easy_villagers:trader": {
+  "id": "easy_villagers:trader",
+  "state": "Block{easy_villagers:trader}[facing=north]",
+  "block_entity": "easy_villagers:trader"
+ }
+}

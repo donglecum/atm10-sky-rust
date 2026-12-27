@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""build-gate [n]: lets only n (default 3) compilers of the helpers run at a time, the oldest first; the others wait (SIGSTOP) until one ends. Keeps the server out of swap.
+Only rustc processes working inside this project or ~/horizon. Stop it with Ctrl-C / kill: it wakes all."""
+import os, pathlib, signal, sys, time
+N = int(sys.argv[1]) if len(sys.argv) > 1 else 3; H = str(pathlib.Path.home()); OURS = (H + "/Projects/ATM 10 Rust Port", H + "/horizon", H + "/hzn", "/tmp")
+def ours():
+    out = []
+    for p in os.listdir("/proc"):
+        if not p.isdigit(): continue
+        try:
+            if open(f"/proc/{p}/comm").read().strip() != "rustc": continue
+            if not os.readlink(f"/proc/{p}/cwd").startswith(OURS): continue
+            f = open(f"/proc/{p}/stat").read().rsplit(")", 1)[1].split(); out.append((int(f[19]), int(p), f[0], int(f[21]) * 4096 >> 20))
+        except (OSError, IndexError): pass
+    return sorted(out)
+def wake(*_):
+    for _, p, s, _ in ours():
+        if s == "T": os.kill(p, signal.SIGCONT)
+    sys.exit()
+signal.signal(signal.SIGTERM, wake); signal.signal(signal.SIGINT, wake); nice = set()
+while True:
+    for i, (_, p, s, _) in enumerate(ours()):
+        try:
+            if p not in nice: os.setpriority(os.PRIO_PROCESS, p, 15); nice.add(p)
+            if i < N and s == "T": os.kill(p, signal.SIGCONT)
+            elif i >= N and s != "T": os.kill(p, signal.SIGSTOP)
+        except OSError: pass
+    time.sleep(0.4)

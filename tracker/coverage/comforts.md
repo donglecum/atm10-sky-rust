@@ -1,0 +1,38 @@
+# comforts: 32 of 33 ids missing, 0 exist without the recipe the original has
+
+## Missing ids
+comforts:hammock_black
+comforts:hammock_blue
+comforts:hammock_brown
+comforts:hammock_cyan
+comforts:hammock_gray
+comforts:hammock_green
+comforts:hammock_light_blue
+comforts:hammock_light_gray
+comforts:hammock_lime
+comforts:hammock_magenta
+comforts:hammock_orange
+comforts:hammock_pink
+comforts:hammock_purple
+comforts:hammock_red
+comforts:hammock_white
+comforts:hammock_yellow
+comforts:sleeping_bag_black
+comforts:sleeping_bag_blue
+comforts:sleeping_bag_brown
+comforts:sleeping_bag_cyan
+comforts:sleeping_bag_gray
+comforts:sleeping_bag_green
+comforts:sleeping_bag_light_blue
+comforts:sleeping_bag_light_gray
+comforts:sleeping_bag_lime
+comforts:sleeping_bag_magenta
+comforts:sleeping_bag_orange
+comforts:sleeping_bag_pink
+comforts:sleeping_bag_purple
+comforts:sleeping_bag_red
+comforts:sleeping_bag_white
+comforts:sleeping_bag_yellow
+
+## Exist, but nothing makes them (the original has a recipe)
+

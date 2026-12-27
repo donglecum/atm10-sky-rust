@@ -1,0 +1,168 @@
+# Order of the one-by-one pass (2026-12-25): what the ATM Star needs in ATM10 To the Sky comes first
+Human: play ATM10 Sky and make the ATM Star; every mod 1:1, one by one, with the lead (Claude) and DeepSeek API helpers; Macaw's and other building blocks do not matter; tokens are a worry (DeepSeek balance 20.26 USD at the start).
+Four helpers at a time (`pi`, `deepseek/deepseek-flash`, thinking high), one mod each, brief ONE-MOD.md. The lead reviews each diff, builds, tries it in the game, only then the mod counts.
+1. Star mods, simple first: powah, justdirethings, oritech, actuallyadditions; then hostilenetworks, ironfurnaces, xnet, reliquary, rftoolsutility (+rftoolsbase), forbidden_arcanus, industrialforegoing, megacells, advanced_ae, ae2wtlib, mysticalagriculture + mysticalagradditions, productivebees, enderio, allthecompressed, allthemodium, allthetweaks
+2. Star mods, big: mekanism + generators, ae2, create, occultism, ars_nouveau, draconicevolution
+3. New for Sky: void world with an island (skyblockbuilder), exdeorum, extendedcrafting, excessive_utilities; Sky's own recipes (`~/horizon/work/sky/kubejs`)
+4. The other mods both packs have; then those only in ATM10. Decoration last or never.
+Star facts: 60 direct ingredients in 27 mods, 54 exist here; missing: extendedcrafting (singularity, ultimate_singularity, compressor, ultimate_catalyst), excessive_utilities (ender_generator, nether_star_generator).
+## Log (mod | helper | reviewed | tried in the game)
+- powah | DeepSeek | reactor recorded by the lead, being rebuilt | not tried
+- oritech | DeepSeek bb62ef9 | read: SPEC good, tests not weakened; open: 100-tick default of recipes without `time` (ask the original), large storage addons | not tried
+- actuallyadditions | DeepSeek ca647bb | open: display stand spin, booklet, energy/tank bars (pictures exist now) | not tried
+- justdirethings | DeepSeek 67a5343 | open: goo speed by tier, paradox entity, tool settings screen | not tried
+- running: xnet, hostilenetworks, industrialforegoing
+- powah | reactor done: DeepSeek 683da63, FE formula 0 deviation over 278 readings | not tried
+- xnet, hostilenetworks, industrialforegoing | DeepSeek, STOPPED by the human's stop button at 16:47, half edits possible | restart only when told
+- **Rented GPUs (vast.ai, from 17:29):** `~/horizon/bin/vast show|end|guard`, 2x A6000 Sweden 0.90 USD/h, stops itself at 5 h or 5 USD; pi models `vast/qwen4-a`, `vast1/qwen4-b` (thinking low/high/xhigh, never medium). Test mod Squat Grow: Mistral 5 Nano 6.5 min, right at once; Qwen4 35B Q8 6 min, one fault, repaired after a hint; Qwen3.8 27B 32 min, same fault. One card gives ~95 tokens/s in all (llama.cpp): two helpers a card.
+- ironfurnaces | Qwen4 18212a5 (15 min, ~8 ct): mult 16/32/64 of the top furnaces; reviewed, item loss repaired | not tried
+- running on Qwen4: reliquary, forbidden_arcanus, rftoolsutility, mysticalagriculture + agradditions
+- mysticalagriculture + agradditions | Qwen4 9354ed5 / 573f8f6 | right: the "no recipe" ids are made by altar recipes in code (coverage.py does not see those); second round: harvester 17 slots, seed crafting off, till recipes | not tried
+- rftoolsutility | Qwen4 faf50b1 | 16 module recipes as ATM10; second round: screens, sensor, sequencer, dialer | not tried
+- forbidden_arcanus | Qwen4 02807ce | second round: Clibano and forge structure from PLANS.md | not tried
+- rftoolsutility | Qwen4 227a05e | sequencer grid done; star part done; the rest needs filming and the manual (jar rftoolsbase: assets/rftoolsbase/patchouli_books/manual) | not tried
+- running on Qwen4: megacells, forbidden_arcanus (Clibano), reliquary, mysticalagriculture (round 2)
+## To film or photograph in the original (one session of the Java game)
+- rftoolsutility: screen block with every module, its "configure" window; sensor types and what each detects; tablet screen; digit on 6 sides; messages when dialling an unloaded receiver
+- forbidden_arcanus: Clibano menu running with fire, soul fire, enchanted fire; how long one soul burns; residue per smelt; forge menu
+- actuallyadditions: display stand spin and height; oritech: recipe time of files without `time`
+- draconicevolution: formed reactor (positions, meltdown), fusion core menu with a recipe and the crafting effect, energy core tier 2+ menu, draconium chest menu, module grid screen, stabilized spawner timing
+- reliquary: potion table: tooltip of every ingredient item (dump all item tooltips of the original once, useful for every mod), two ingredients together, redstone/glowstone/gunpowder/dragon breath/nether wart in the cauldron; Q2, Q3 in its NOTES.md
+- megacells, advanced_ae, ae2wtlib, mekanism, ae2, create and the rest of the star mods: jv-star picture run (stopped after rftoolsutility/xnet)
+- **20:18: moved to one RTX PRO 6000 Max-Q (Czechia, 1.24 USD/h), vLLM, Qwen4-35B-A3B-FP8** (`scripts/server/vast/`: dl.sh, serve-vllm.sh, tunnel.sh): 1 / 4 / 16 at once = 197 / 601 / 1,289 tokens/s, room for 21 helpers with 262k memory, reads images. pi models `vast2/qwen4-35b` (also qwen4-a, qwen4-b). Downloads cost: look at `inet_down_cost` of an offer times 57 GB before renting (this one: 0.03 = about 2 USD).
+- ten helpers running: forbidden_arcanus, mysticalagriculture, megacells, reliquary (round 2), rftoolsutility (round 3), xnet, hostilenetworks, industrialforegoing, advanced_ae, enderio
+- Clibano measured in the original: tracker/java/shots/forbidden_arcanus/CLIBANO.md
+- megacells | Qwen4 cb6c905 | 8 same, 4 open; 3 waited for our own AE2: helper on ae2_horizon started 20:2x | not tried
+- rftoolsutility | Qwen4 round 3 | right: its first pictures (and xnet's, ironfurnaces', reliquary's, forbidden_arcanus' of 16:39-16:50) showed only dirt; deleted, being retaken; waits for filming: screen modules, tablet, sensor, dialer, digit, tank
+- running since 20:25: productivebees, draconicevolution, ae2 (12 helpers)
+- draconicevolution | Qwen4 b0def92 | SPEC only; 19 rows partly/missing sent back as a build list | not tried
+- industrialforegoing | Qwen4 b829a17 | 12 things fixed, Wither Builder built, original pictures for bars/tanks/buttons; 8 open need filming | not tried
+- advanced_ae | Qwen4 1779bb2 + lead fa7585e | right: ATM10 numbers and recipes, real fluid; lead repaired the bucket (engine named it `quantum_infusion_source_bucket`, model deleted); round 2: armor, terminal, monitor, keys | not tried
+- justdirethings | lead cba99ab | 16:48 build crashed at start: buckets declared without namespace; repaired and packed | not tried
+- running since 20:43: mekanism, create, occultism, ars_nouveau (14 helpers); compiling on the rented machine (rcargo)
+- mysticalagriculture | Qwen4 ace2546 | right (harvester 17 slots, essence farmland, seed drops, dagger recipes); round 3: shaped seed recipes out (both packs switch them off), altars' animation | not tried
+- hostilenetworks | Qwen4 2377f7c | wither chain for the star, HUD, drop tables; round 2: dragon_soul (helper said items missing, they exist), old model recipes out, key, directive, data center | not tried
+- film for hostilenetworks: Deep Learner HUD (place, when shown, one model or four, at Self Aware), Data Model tooltip lines, simulation chamber's model slot
+- reliquary | Qwen4 51aea1c | potion rules, Destruction Catalyst; star needs holy_hand_grenade and witherless_rose; restarted with fresh memory (freshContext) for the items one by one | not tried
+- **powah, first try in the game 21:10**: building order and time right; reactor was invisible and the item purple (picture folder, no client sync): lead ba5753d; side buttons without frame, sort button (invtweaks) on the wrong side in every menu: helper started
+- draconicevolution | Qwen4 36cd845.. | reactor and core menus, module effects, chest 256 slots; round 3: machine sweep, module grid, core sphere, fusion look, all menus against pictures | not tried
+- ars_nouveau | Qwen4 9cc9a21 | potion melder and diffuser, foods, 61 menus; round 2: mana regeneration effect, lit states, apparatus animation, hotkeys, creatures | not tried
+- occultism | Qwen4 0e60693 | 158 rituals now the original's own (durations were wrong in 94); round 2: spirits and familiars, hotkeys, extractor | not tried
+- film: ars_nouveau spell book screen (C) and scribe's table, potion melder result and time, storage lectern buttons; occultism: one summon_foliot_lumberjack ritual from start to end, soul gem catching, familiar behaviour, stabilized storage ritual
+- advanced_ae | Qwen4 0dadcd1 | crafter routing, quantum armor energy and effects, 8 keys; restarted with fresh memory: armor screen, pattern screens, terminal, monitor | not tried
+- mysticalagriculture | Qwen4 bb203cc | done but for three measurements; its "the altars are static" is only proven for the EMPTY altar | not tried
+- film: mysticalagriculture infusion and awakening altar WITH items while crafting (floating items? particles? sound?), essence furnace seconds for raw iron without/with awakened upgrade, harvester width without/inferium/supremium, essence used by hoe tilling
+- **21:30 the four Sky mods started from nothing** (brief NEW-SKY-MOD.md; files from Modrinth, assets and data only, in mods-src/_jars): extendedcrafting 7.0.9, exdeorum 3.12, excessive_utilities 1.13.0, skyblockbuilder 21.1.39
+- enderio: 21:21 the game stopped at the start (staff_of_levity used in code, never declared): lead 532b63b; check_keys.py now finds ids asked for in a loop
+- **powah reactor | tried in the game 21:30, ok**: outline, building one by one, look (compared side by side), menu gauges, about 480,000 FE/t with everything in, pushes into a cell, 36 blocks in one pile with a pickaxe. Left: side buttons, sort button (helper)
+- film: powah reactor broken with fuel inside (does the fuel drop?), broken with an empty hand (does it drop?)
+- create | Qwen4 1a82cbf | arm, precision mechanism chain, 25 kinds of turning blocks without keep(); 73 keep() left; not restarted until seen in the game
+- film: create arm at a stopped belt; outline while choosing targets with the arm; mechanical crafter window mid-assembly
+- frame rate 21:31 with 19 helpers working on the server: 546 / 473 / 1026 (15:00, quiet: 652 / 630 / 1722): measure again when quiet before drawing conclusions
+- ae2 | Qwen4 e5a9ce0 | add-on calls for MEGA and Advanced AE (return row, tanks, stock amounts, cell docks), workbench in the hand; was NOT packed, lead packed it; round 2 with fresh memory: menus and terminals against pictures | not tried
+- film: ae2 spatial IO efficiency with a known pylon count, formed quantum bridge, middle click in the stock export bus
+- **21:32-21:50 picture tour of 19 star mods** (`star-look`, then `look-sheets`, sheets in tracker/ours/sheets, not in git): slots right nearly everywhere, WINDOWS home-made in most mods. Each helper got its list: actuallyadditions, justdirethings, oritech (new helpers), hostilenetworks, rftoolsutility, industrialforegoing, mysticalagriculture, advanced_ae, draconicevolution, enderio, occultism. Good already: powah, forbidden_arcanus, megacells, xnet (new window a400b38, packed, not seen yet)
+- ironfurnaces: no window visible in any of 14 pictures: try by hand
+- blocks hiding the floor: 397 in 45 mods; 35 idle mods repaired and waiting in pending; the others have helpers
+- forbidden_arcanus | Qwen4 ba15645 | Clibano forms; machine and menu now being built with a fresh memory
+- **When Vast is empty: PAUSE** (user, 21:35), or go on with Qwen on the Windows PC if REPORT.md there is good enough; no DeepSeek without asking
+- mekanism | Qwen4 fa1d3f5 | SPEC, advancements, sounds, energy cube, tanks, sorter, QIO in/exporter; was NOT packed, lead packed it; round 2 fresh: miner, assemblicator, QIO, transporters, stations | not tried
+- productivebees | Qwen4 d718ece | honey fluid, bottler, 148 hives and boxes, 0 of 282 ids missing; wrongly left out crude oil and xp fluid ("not ported"): round 2 | not tried
+- film: mekanism side config and auto-eject tab of cube/tank/crusher, QIO "New Filter", sorter list with two filters, security desk; productivebees cryo stasis, bee bomb, nest helmet, centrifuge with a full tank, honey generator, gene indexer
+- draconicevolution | Qwen4 round 3 | dark windows (skin.rs), lone core empty, two windows removed; packed; round 4 fresh: parts inside the windows, 5 Sky fusion recipes | not tried
+- ironfurnaces | lead 1c3ab2a | window was INVISIBLE (screen_extra_data is None under a screen opened with mod_screen_open_over_menu: keep the position before opening) | building 22:02
+- ars_nouveau: models half a block off, chest, oculus, sky block: list sent to the helper 22:03
+- second tour after the build of 22:02 (`round-look`): ironfurnaces xnet reliquary draconicevolution mekanism productivebees create ae2
+- hostilenetworks | Qwen4 ccacfd8 | dragon_soul, old recipes out, optional drops, key, directive, windows; round 3 fresh: IO port passes through (example: actuallyadditions 18c619d), buttons outside the panel | in build after 22:02
+- **Missing for several mods: Curios (ring, belt, charm slots)**: no port exists; needed by angel ring (Sky), Reliquary, Ars, Occultism, Deep Learner key. Own small mod, after the star mods
+- advanced_ae | Qwen4 881a070 | return row, five upgrades, ghost patterns, armor configuration window; round 4 fresh: reaction chamber tanks, armor cards, other windows | next build
+- film: advanced_ae priority tab, crafter's "?" and list buttons
+- actuallyadditions | Qwen4 53609e9 | REJECTED by the lead: guessed instead of measured (title grey inside, one bar place for 16 machines, capacity read from the wrong slot, player_equipment removed); lead measured the places (`/tmp/claude-1000/meas.py` way: find the frame sprite in the original's picture, difference 0.0) and sent them back
+- **22:16 build opened** with 47 changed mods. Second tour until 22:22 (then a helper's own game took the control: hz-start now refuses a second game)
+- ironfurnaces: window visible, picture and title missing: lead a61aa7e; helper: gear panel, views, clicks
+- xnet: window invisible (state reader and sender did not agree, no test between them): lead 9e36160
+- forbidden_arcanus | Qwen4 cca4b3d | Clibano machine, menu, recipes | first look in the 22:26 build
+- hostilenetworks | Qwen4 86bb63f + lead df61029 | IO port, buttons; Dragon Soul was "done" but the engine left the recipe out
+- industrialforegoing | Qwen4 3c71cee | slot colours, tanks, buttons, tabs from the pictures | first look in the 22:26 build
+- mysticalagriculture: altar ring measured by the lead (pedestals 3 straight, 2 diagonal), flame/arrow beside the window sent back
+- `log-by-mod`: what the ENGINE complains about, per mod, in tracker/ours/log: 290 lines (recipes left out, models missing). One helper has the small mods; occultism, enderio, justdirethings have theirs
+- helpers misread the clock and stopped an hour early (mekanism, enderio): no times in the instructions any more, the lead stops them
+- **22:39 build opened** (third of the evening): third tour. SEEN AND RIGHT: ironfurnaces window, xnet windows open (look of the widgets still), industrialforegoing colours and tanks, hostilenetworks nearly
+- extendedcrafting | Qwen4 dfdf047 | first try: runs, but "0 singularities" in the game (tests read files outside the package): sent back
+- excessive_utilities | Qwen4 e95af63 | ten generators incl. ender and nether star; round 2: GP, chain to the star generators, angel ring | in the next build
+- exdeorum | Qwen4 bf2e642 | barrels, crucibles, sieves; round 2: contents seen, hammers, crooks, groups | in the next build
+- rftoolsutility | Qwen4 85e4ba1 | eight windows; round: the exact layouts are in the jar (`gui/*.gui`)
+- actuallyadditions | Qwen4 ca99ac1 | bars and titles as measured; round: crosshair text, firework box, buttons
+- oritech | Qwen4 cbc06be | titles, small models; round: windows, bone converter
+- invtweaks/powah | Qwen4 095e536 / 0ba5a33 | powah side panels right; sort button's rule incomplete (up to three buttons), sent back
+- productivebees | Qwen4 a9265d2 | hive window; round: bees as creatures
+- advanced_ae | Qwen4 ff40b97 | reaction chamber tanks, camo, workbench key; needs ae2_horizon dbb9d64 or newer
+- occultism 7751e8e: familiars "shaped by 7 allowed entity templates": probably the OLD checker again (phantom, shulker work in the engine): try more templates or draw the jar geo as ars_nouveau creature_render.rs does
+- **23:07 STOP to all helpers (Vast nearly empty). Everything committed and packed.** Next steps are in each mod's NOTES.md/FULL.md:
+  - extendedcrafting b2f1ea9 (lead: 494 -> 19 singularities) | excessive_utilities 9035f16 (GP and resonator as wip.patch) | exdeorum 554f8ae (line 4 next; `exdeorum:ore_chunk` recipe type and grass_seeds missing: 16 recipes left out) | skyblockbuilder fcb57d1 (never seen in the game)
+  - forbidden_arcanus 859d042 (Clibano repaired, fire look open) | occultism 7751e8e (familiars, effects open) | ars_nouveau (creatures, chest, block geos) | reliquary 3768fa6 (10 more items; chalices, stores, charms open)
+  - mekanism f06fe40 (6 windows, sounds, robit open) | draconic (7 windows; detector, fusion core open) | xnet ee87da9 (look; button test, network test, antennas open) | rftoolsutility 3dc741d (layouts from .gui measured, nothing built) | oritech 9d7c3c1 (windows as wip.patch) | industrialforegoing 9e2d1ee | ironfurnaces 588a2b7 | actuallyadditions (buttons, outlines, display stand open) | productivebees a6b8246 (lead: server crash with bees in the last places) | advanced_ae 1e38f4a | ae2 4b44d55 | invtweaks 6ddf10b | extendedae, createaddition, atmcompat
+- **Crash found 23:12**: productivebees hive wrote its display data by container slot (0..14) into a list for 5 bees
+- **2026-12-26, after the stop (lead, tried in the game)**:
+  - ATM Star: appears in the 9×9 with all 49 ingredients; since extendedcrafting cb330c4 it also COSTS them (before, it was free)
+  - Clibano: 8 ore give 8 ingots, nothing doubled by shift-click. Salvaging table gives back 7 for 7
+  - extendedcrafting manual tables gave back 14 for 7: name compared with and without the mod's id, 05cc012
+  - Mekanism laser 01027ea, EI feeder 0ede3ac: doubled items fixed, only unit-tested
+  - skyblockbuilder: void world right, but no island and no settings (path without the mod's folder), 1f38ff5. End generator open: `skyblockbuilder:end/main_island` density unknown
+  - **00:31 build opened in a fresh sky world: the spawn island stands** (7673 blocks, player on it, empty void around it). Picture: ~/horizon/shots/sky2.png
+  - drop test in this build: basic_table, ultimate_table, salvaging_table, barrel all 7 for 7
+  - open on the island: 96 blocks left out, all Chipped (our package carries only part of the original's blocks, e.g. dark_oak_crate, flowering_dark_oak_log, woven_spruce_trapdoor; cherry_birch_leaves has a blockstate but no block); the four RFTools screens show a home-made picture (bars), compare with the original
+- **2026-12-26 06:30: helper on the human's PC** (Qwen4, benchmark passed, one at a time, PC-HELPER.md). First: excessive_utilities, grid power and resonator
+- excessive_utilities | PC helper 6af1f1b | grid power, resonator: read by the lead, 9 faults with 22 green tests (cleanup inverted: one dead mill deletes the living; unloaded chunk = mill lost; upgrade slot taken for a display) | sent back, not in the game
+- excessive_utilities | PC helper 137148d | all 9 faults repaired, read by the lead | in build star12
+- oritech | PC helper, running: windows of the processing machines
+- **2026-12-26 07:35, the lead: Sky's own recipes were missing altogether** (94 KubeJS files): six star ingredients had no recipe. Now `mods-src/skypack` 9ed6849 (scripts/pack): 1,348 recipes, 901 removed, 129 tags. What does not fit yet is in its REPORT.md, most of it from:
+  - (done 07:42: allthecompressed 96d7157 has Sky's five kinds; now 1,573 recipes in, 132 out)
+  - powah: energizing recipes are written in the code (extra_recipes.rs); it must read `powah:energizing` recipes from the data (13 of Sky's)
+  - kubejs:universal_press and 3 silent plates: no such items; mods we do not have: geore, envirotech, forcecraft, cobblegengalore
+  - Sky's behaviour scripts: pebbles by sneaking on dirt (exdeorum/pebbles.js), flux dust (flux/dust.js), 7 loot changes
+- `scripts/star_chain.py`: the star's whole recipe tree. ~30 things left that only code makes (singularities, Powah crystals, fusion crafting, bees, syringe ...): check each one in the game
+- excessive_utilities was NEVER in the game before d65e404: its own serde_json made the build leave it out quietly. slim-build now stops and names such mods
+- **2026-12-26 08:10, tried in the game (sky world)**: Sky's recipes: the game knows 1,436 of them (`recipe-ask.py`); Resonator window right, overload not yet; it found no recipe (types not registered, a46afa0); Powah battery could not be asked for by a recipe (3908f8c)
+- **Next for the PC helper, one line = one task** (after oritech):
+  1. exdeorum: pebbles by sneaking with an empty hand on dirt (Sky's pebbles.js: 6 kinds, list rolled twice as long, else stone_pebble), `exdeorum:ore_chunk` recipe type (15 recipes)
+  2. draconicevolution: fusion crafting must read `draconicevolution:fusion_crafting` recipes from the data (Sky adds 5), not only its own list; same for powah `powah:energizing` (Sky adds 13) and advanced_ae `advanced_ae:reaction`
+  3. excessive_utilities: crusher (148 recipes), then unstable crafting + the other crafting kinds in OPEN_KINDS (support.rs), then enchanter, qed
+  4. integrateddynamics: drying basins read recipes from the data (Sky adds 16)
+  5. kubejs items of Sky: universal_press (inscriber, 12 recipes) and the 3 silent plates, in atmcompat
+- **08:20: all seven Sky star ingredients crafted in the game from their real recipes** (/tmp craft.py: grid used up, one piece out). Resonator and generators read no ingredient ({"item"} form; whole fuel stack lost): fb47c51, in build star16. Same in createaddition: fixed
+- **Sky's mod list compared: tracker/sky-mods.md.** Real gaps: geore, georenouveau, envirotech/envirocore, forcecraft, exmachinis, ae2things, soulshards, squatgrow, xycraft_override, notenoughwands, sophisticatedbackpacks/storage names, epitaphs, productivefarming, retrofactorymanager. About 150 of ours are ATM10 only (iceandfire: a fire dragon burnt the player on the sky platform): a Sky profile should switch them off
+- **08:45**: Resonator in the game: takes quartz, pauses at 7 of 8 GP, works with the creative mill. Panels gave nothing (asked the sky inside the solid block) and gp.tsv was written 20 times a second (owner unreadable while the block ticks): 2e5d438. `scripts/shapes_from_models.py`: ~290 thin blocks were full cubes, written in 38 mods (oritech left for later, its helper is in there); build star17
+- **08:28 in the game: the Resonator is right** (paused at 7 of 8 GP, runs at 8, 200 ticks, 1 for 1, file written once). Generators took fuel but never started (id with and without the mod's name, third time this mistake): fixed, build star18
+- oritech | PC helper d3ea784 + lead 0e27639 | shared window for 9 processing machines; the lead: Details panel re-measured, "addon toggle" was Inventory Tweaks' sort button in the picture | look at it in star18
+- exdeorum | PC helper running: pebbles, ore chunks, recipe types
+- later for excessive_utilities: speed upgrade slot (153,7) in the generators (each upgrade = one more run per tick, GP cost as the resonator), owner of generators
+- **09:00: pictures were coarse in the WHOLE pack**: `textureBudgetMiB:0` = 256 MiB for 16,384 block pictures = 32 px each (now 1536 in both instances' horizon-graphics.txt: **put this into the PC's file at the next pc-sync too**), and the sheet for icons and windows was full (249.8 of 268 million pixels): slim.py leaves out unused giants (79 million)
+- Generators tried in the game: right. Oritech: `scripts/geo_models.py` in the mod makes all block models from the jar's geometry and the `packaged` pose; `look-blocks <mod> <blocks>` puts ours beside the original's picture. ac133be
+- exdeorum | PC helper 6a2b906 | pebbles from dirt, 10 ore chunk recipes (5 metals not in the pack), type test; read by the lead: good | try in star21
+- powah + draconicevolution | PC helper running: energizing and fusion recipes from the data
+- **09:25 the first minutes on the island, in the game (`sky-start-test`)**: pebbles right (24 clicks, 24 pebbles). Sieve, barrel, crucible answered NO click (part on the item, not on the block) and had grave faults (compost for free, whole stack taken, mesh destroyed, 25 sieves from one gravel, witch water gone): rewritten by the lead; hammers were no tools. Build star22
+- To ask the original (Java instance + exdeorum jar from ~/horizon/work/sky/jars): numbers listed in mods-src/exdeorum/NOTES.md
+- **09:45**: sieve, barrel, crucible take clicks; their timers stood still (tick reply Unchanged) and the hammer gave cobblestone; fixed, build star23. Same fault: reliquary Fertile Lily Pad never worked, fixed
+- **09:38 the island's first minutes work in the game** (star23): pebbles, cobblestone, sieve (ore chunks, coal, flint), mesh out/back, compost -> dirt, water in and out, cobblestone -> lava over lava. Open: hammer gives the block itself (searching, star24 with log lines)
+- **10:10 the first minutes on the island are right in the game, all of it** (star26): hammer cobblestone -> gravel -> sand -> dust; no chunks of metals the pack has not. Cause of the hammer: `1.0` read with as_i64
+- powah | PC helper e01e7de + lead | energizing recipes from the data (91 files), Sky's come through now | in the next build
+- extendedcrafting | lead f32faf1 | the compressor lost 63 of the first 64, used no power, overwrote its result; auto table panicked on the last piece; crafters took whole stacks: rewritten with shared helpers | singularity-test in star28. Open: crafting core knows 4 pedestals only and takes no power
+- **10:40: Sky's settings files were missing in the test instance** (our mods ran with ATM10's or the original's values): scripts/pack/config.py copies them (atm10, atm10-next; the PC and a later Sky instance need it too). Brings Sky's quest book along: look at it
+- draconicevolution | PC helper 6fbdbac | fusion recipes from the data (39 + Sky's 5) | read: good; fusion-test.py in star30
+- iron singularity made in the game (star29) with Sky's 25,000 / 2.5M FE
+- excessive_utilities | PC helper running: crusher, speed upgrades
+- The helper replaced ~/.cargo/bin/cargo-horizon-mod by the fe2aeab build (old one beside it); it was not asked to
+- **10:35** Improbable Probability Device refused batteries charged in a machine: the charge was a long, the recipe's JSON number an int. powah 7c0113c saves the short one, star31
+- Sky's own values that sat in code tables: hostilenetworks 4ed5362 (drowned: nautilus shell; enderman: 1 head), enderio d4d0e62 (**grains of infinity from a fire on `allthecompressed:obsidian_1x`**: an island has no bedrock)
+- **Mods that still have a code table and do not read Sky's recipes from the data** (next for the PC, one task each): productivebees (bee_fishing 5, conversions 3, spawning 1+9, centrifuge 1), xycraft_machines extractor (4), ars_nouveau glyph + enchanting_apparatus (2), integrateddynamics drying basins (16), advanced_ae reaction (1)
+- **The running original answers (Java instance with Sky's four mods, `jv-open`, `zz_watch2.js`)**: goo (all six sides at once, 1/2/5/10 steps a tick), time crystals (three dimensions, 1 in 5, 1 in 20), crusher (20 FE x 200), generators (1,000,000 FE, take none), sieve (10 clicks, Efficiency +17 %), melting, rain, Extended Crafting's compressor and auto table (its NOTES.md), the dragon's and the chimera's drops. All put in, builds star32/star33
+- excessive_utilities | PC helper 98f6ebb..c8cdd0e | crusher, speed upgrades: handed the whole recipe file to the ingredient check, never started; repaired 6536b58, right in the game (star32)
+- productivebees | PC helper 14be4e2 | eight recipe kinds from the data: good; only the first fishing bee of a biome had a chance, repaired 9850af4
+- integrateddynamics | PC helper running: drying basins and squeezers from the data
+- **next for the PC**: extendedcrafting auto tables after its NOTES.md "Measured in the running original" (saved recipe as ten slots, even filling by hoppers, 500 FE each tick, result count)
+- bhc green heart (dragon), Sky's own loot modifiers (`~/horizon/work/sky/kubejs/data/modpack/loot_modifiers`: drygmy/wannabee, 5 %; `allthemods/…sigil`: wither gives a division sigil at 35 %) are not in
+- integrateddynamics | PC helper 848a546..44c7bc3 | the four recipe types load; BUT drying basin and squeezer (hand and mechanical) have no real item slots (one text id, one output, no item+fluid recipes, no window slots): **rewrite after measuring the original**, not on the star's way
+- extendedcrafting | PC helper running: auto tables as measured
+- **12:35 the End never opened in a sky world** (skyblockbuilder's terrain files had the wrong names: 4c148ce) and the Overworld was plains everywhere: now a void with the game's biomes. **Nether is still one biome** (flat world): needs generator `skyblockbuilder:void` with `structures: true` and `horizon:structure_candidates` naming EVERY other random-spread set of the pack that may stand in a nether biome (an unknown set stops the level): make that list in slim-build for the instance it builds
+- skypack: a recipe Sky replaces under the same id was only removed when the new one names a chemical (polonium!): make.py repaired, REPORT.md lists such losses under "LOST" (now 1, railcraft)

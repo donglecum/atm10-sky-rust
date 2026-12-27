@@ -1,0 +1,5 @@
+#!/bin/bash
+# try-menu <block>...: put each block on the stand of the running game, use it with an empty hand, say which screen opens, leave a picture ~/horizon/shots/try_<name>.png
+H=~/horizon/bin/hz
+for b in "$@"; do $H close >/dev/null 2>&1; $H command "/setblock 0 120 0 minecraft:air" >/dev/null; $H command "/setblock 0 120 0 $b" >/dev/null; sleep 0.6; $H interact 0 120 0 > /tmp/claude-1000/ti.json; sleep 0.5
+echo "$b -> $($H screen | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d.get("screen"), len(d.get("slots") or []), "slots")') $(python3 -c 'import json; d=json.load(open("/tmp/claude-1000/ti.json")); print(d.get("error",""), d.get("screen",""))')"; ~/horizon/bin/hz-shot try_$(echo $b | tr ':/' '__') >/dev/null; done; $H close >/dev/null

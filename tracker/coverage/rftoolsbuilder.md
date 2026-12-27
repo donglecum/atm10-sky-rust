@@ -1,0 +1,42 @@
+# rftoolsbuilder: 32 of 41 ids missing, 5 exist without the recipe the original has
+
+## Missing ids
+rftoolsbuilder:blue_shield_template_block
+rftoolsbuilder:green_shield_template_block
+rftoolsbuilder:mover_control
+rftoolsbuilder:mover_control2
+rftoolsbuilder:mover_control3
+rftoolsbuilder:mover_control4
+rftoolsbuilder:mover_status
+rftoolsbuilder:red_shield_template_block
+rftoolsbuilder:shape_card_liquid
+rftoolsbuilder:shape_card_pump
+rftoolsbuilder:shape_card_pump_clear
+rftoolsbuilder:shape_card_quarry
+rftoolsbuilder:shape_card_quarry_clear
+rftoolsbuilder:shape_card_quarry_clear_fortune
+rftoolsbuilder:shape_card_quarry_clear_silk
+rftoolsbuilder:shape_card_quarry_fortune
+rftoolsbuilder:shape_card_quarry_silk
+rftoolsbuilder:shape_card_void
+rftoolsbuilder:shield_block1
+rftoolsbuilder:shield_block2
+rftoolsbuilder:shield_block3
+rftoolsbuilder:shield_block4
+rftoolsbuilder:shielding_cutout
+rftoolsbuilder:shielding_solid
+rftoolsbuilder:shielding_translucent
+rftoolsbuilder:space_chamber
+rftoolsbuilder:space_chamber_card
+rftoolsbuilder:vehicle_builder
+rftoolsbuilder:vehicle_card
+rftoolsbuilder:vehicle_control_module
+rftoolsbuilder:vehicle_status_module
+rftoolsbuilder:yellow_shield_template_block
+
+## Exist, but nothing makes them (the original has a recipe)
+rftoolsbuilder:mover
+rftoolsbuilder:mover_controller
+rftoolsbuilder:projector
+rftoolsbuilder:scanner
+rftoolsbuilder:space_chamber_controller

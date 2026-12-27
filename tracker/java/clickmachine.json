@@ -1,0 +1,113 @@
+{
+ "clickmachine:click_machine": {
+  "id": "clickmachine:click_machine",
+  "state": "Block{clickmachine:click_machine}[active=true,facing=north]",
+  "block_entity": "clickmachine:click_machine",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "clickmachine:click_machine",
+  "slots": [
+   [
+    8.0,
+    50.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    114.0
+   ],
+   [
+    152.0,
+    172.0
+   ],
+   36.0
+  ]
+ }
+}

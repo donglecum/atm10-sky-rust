@@ -1,0 +1,186 @@
+{
+ "envirotech:aethium_void_miner_ccu": {
+  "id": "envirotech:aethium_void_miner_ccu",
+  "state": "Block{envirotech:aethium_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:aethium_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:erodium_void_miner_ccu": {
+  "id": "envirotech:erodium_void_miner_ccu",
+  "state": "Block{envirotech:erodium_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:erodium_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:ionite_void_miner_ccu": {
+  "id": "envirotech:ionite_void_miner_ccu",
+  "state": "Block{envirotech:ionite_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:ionite_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:kyronite_void_miner_ccu": {
+  "id": "envirotech:kyronite_void_miner_ccu",
+  "state": "Block{envirotech:kyronite_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:kyronite_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:litherite_void_miner_ccu": {
+  "id": "envirotech:litherite_void_miner_ccu",
+  "state": "Block{envirotech:litherite_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:litherite_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:nanorite_void_miner_ccu": {
+  "id": "envirotech:nanorite_void_miner_ccu",
+  "state": "Block{envirotech:nanorite_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:nanorite_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:pladium_void_miner_ccu": {
+  "id": "envirotech:pladium_void_miner_ccu",
+  "state": "Block{envirotech:pladium_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:pladium_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ },
+ "envirotech:xerothium_void_miner_ccu": {
+  "id": "envirotech:xerothium_void_miner_ccu",
+  "state": "Block{envirotech:xerothium_void_miner_ccu}[facing=down]",
+  "block_entity": "envirotech:xerothium_void_miner_ccu",
+  "menu": "envirotech:void_miner",
+  "slots": [
+   [
+    80.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    86.0
+   ],
+   [
+    152.0,
+    144.0
+   ],
+   36.0
+  ]
+ }
+}

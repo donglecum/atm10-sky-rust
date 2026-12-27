@@ -1,0 +1,9 @@
+{
+ "ars_creo:starbuncle_wheel": {
+  "id": "ars_creo:starbuncle_wheel",
+  "state": "Block{ars_creo:starbuncle_wheel}[facing=north]",
+  "block_entity": "ars_creo:starbuncle_wheel",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

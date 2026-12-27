@@ -1,0 +1,1039 @@
+{
+ "mysticalagriculture:awakening_altar": {
+  "id": "mysticalagriculture:awakening_altar",
+  "state": "Block{mysticalagriculture:awakening_altar}",
+  "block_entity": "mysticalagriculture:awakening_altar",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mysticalagriculture:awakening_pedestal": {
+  "id": "mysticalagriculture:awakening_pedestal",
+  "state": "Block{mysticalagriculture:awakening_pedestal}",
+  "block_entity": "mysticalagriculture:awakening_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mysticalagriculture:enchanter": {
+  "id": "mysticalagriculture:enchanter",
+  "state": "Block{mysticalagriculture:enchanter}[facing=north]",
+  "block_entity": "mysticalagriculture:enchanter",
+  "menu": "mysticalagriculture:enchanter",
+  "slots": [
+   [
+    17.0,
+    41.0
+   ],
+   [
+    39.0,
+    41.0
+   ],
+   [
+    79.0,
+    41.0
+   ],
+   [
+    139.0,
+    41.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mysticalagriculture:essence_vessel": {
+  "id": "mysticalagriculture:essence_vessel",
+  "state": "Block{mysticalagriculture:essence_vessel}",
+  "block_entity": "mysticalagriculture:essence_vessel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     40.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mysticalagriculture:furnace": {
+  "id": "mysticalagriculture:furnace",
+  "state": "Block{mysticalagriculture:furnace}[facing=north,running=false]",
+  "block_entity": "mysticalagriculture:furnace",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "up": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "south": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "west": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "east": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "mysticalagriculture:furnace",
+  "slots": [
+   [
+    152.0,
+    9.0
+   ],
+   [
+    74.0,
+    52.0
+   ],
+   [
+    30.0,
+    56.0
+   ],
+   [
+    134.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    112.0
+   ],
+   [
+    152.0,
+    170.0
+   ],
+   36.0
+  ]
+ },
+ "mysticalagriculture:harvester": {
+  "id": "mysticalagriculture:harvester",
+  "state": "Block{mysticalagriculture:harvester}[facing=north,running=false]",
+  "block_entity": "mysticalagriculture:harvester",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "up": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "south": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "west": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "east": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 16,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "mysticalagriculture:harvester",
+  "slots": [
+   [
+    152.0,
+    9.0
+   ],
+   [
+    30.0,
+    56.0
+   ],
+   [
+    80.0,
+    42.0
+   ],
+   [
+    98.0,
+    42.0
+   ],
+   [
+    116.0,
+    42.0
+   ],
+   [
+    134.0,
+    42.0
+   ],
+   [
+    152.0,
+    42.0
+   ],
+   [
+    80.0,
+    60.0
+   ],
+   [
+    98.0,
+    60.0
+   ],
+   [
+    116.0,
+    60.0
+   ],
+   [
+    134.0,
+    60.0
+   ],
+   [
+    152.0,
+    60.0
+   ],
+   [
+    80.0,
+    78.0
+   ],
+   [
+    98.0,
+    78.0
+   ],
+   [
+    116.0,
+    78.0
+   ],
+   [
+    134.0,
+    78.0
+   ],
+   [
+    152.0,
+    78.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    112.0
+   ],
+   [
+    152.0,
+    170.0
+   ],
+   36.0
+  ]
+ },
+ "mysticalagriculture:infusion_altar": {
+  "id": "mysticalagriculture:infusion_altar",
+  "state": "Block{mysticalagriculture:infusion_altar}",
+  "block_entity": "mysticalagriculture:infusion_altar",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mysticalagriculture:infusion_pedestal": {
+  "id": "mysticalagriculture:infusion_pedestal",
+  "state": "Block{mysticalagriculture:infusion_pedestal}",
+  "block_entity": "mysticalagriculture:infusion_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mysticalagriculture:seed_reprocessor": {
+  "id": "mysticalagriculture:seed_reprocessor",
+  "state": "Block{mysticalagriculture:seed_reprocessor}[facing=north,running=false]",
+  "block_entity": "mysticalagriculture:seed_reprocessor",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "up": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "south": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "west": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "east": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "mysticalagriculture:reprocessor",
+  "slots": [
+   [
+    152.0,
+    9.0
+   ],
+   [
+    74.0,
+    52.0
+   ],
+   [
+    30.0,
+    56.0
+   ],
+   [
+    134.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    112.0
+   ],
+   [
+    152.0,
+    170.0
+   ],
+   36.0
+  ]
+ },
+ "mysticalagriculture:soul_extractor": {
+  "id": "mysticalagriculture:soul_extractor",
+  "state": "Block{mysticalagriculture:soul_extractor}[facing=north,running=false]",
+  "block_entity": "mysticalagriculture:soul_extractor",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "up": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "south": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "west": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "east": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "mysticalagriculture:soul_extractor",
+  "slots": [
+   [
+    152.0,
+    9.0
+   ],
+   [
+    74.0,
+    52.0
+   ],
+   [
+    30.0,
+    56.0
+   ],
+   [
+    134.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    112.0
+   ],
+   [
+    152.0,
+    170.0
+   ],
+   36.0
+  ]
+ },
+ "mysticalagriculture:tinkering_table": {
+  "id": "mysticalagriculture:tinkering_table",
+  "state": "Block{mysticalagriculture:tinkering_table}[facing=north]",
+  "block_entity": "mysticalagriculture:tinkering_table",
+  "menu": "mysticalagriculture:tinkering_table",
+  "slots": [
+   [
+    80.0,
+    49.0
+   ],
+   [
+    140.0,
+    36.0
+   ],
+   [
+    140.0,
+    62.0
+   ],
+   [
+    20.0,
+    18.0
+   ],
+   [
+    20.0,
+    39.0
+   ],
+   [
+    20.0,
+    60.0
+   ],
+   [
+    20.0,
+    81.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    115.0
+   ],
+   [
+    152.0,
+    173.0
+   ],
+   36.0
+  ]
+ }
+}

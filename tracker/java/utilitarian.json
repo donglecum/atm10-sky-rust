@@ -1,0 +1,132 @@
+{
+ "utilitarian:fluid_hopper": {
+  "id": "utilitarian:fluid_hopper",
+  "state": "Block{utilitarian:fluid_hopper}[enabled=true,facing=down]",
+  "block_entity": "utilitarian:fluid_hopper"
+ },
+ "utilitarian:no_soliciting_banner": {
+  "id": "utilitarian:no_soliciting_banner",
+  "state": "Block{utilitarian:no_soliciting_banner}[rotation=0]",
+  "block_entity": "utilitarian:no_soliciting_banner"
+ },
+ "utilitarian:no_soliciting_wall_banner": {
+  "id": "utilitarian:no_soliciting_wall_banner",
+  "state": "Block{utilitarian:no_soliciting_wall_banner}[facing=north]",
+  "block_entity": "utilitarian:no_soliciting_banner"
+ },
+ "utilitarian:redstone_clock": {
+  "id": "utilitarian:redstone_clock",
+  "state": "Block{utilitarian:redstone_clock}[enabled=true,powered=false]",
+  "block_entity": "utilitarian:redstone_clock"
+ },
+ "utilitarian:tps_meter": {
+  "id": "utilitarian:tps_meter",
+  "state": "Block{utilitarian:tps_meter}[power=0]",
+  "block_entity": "utilitarian:tps_meter"
+ },
+ "utilitarian:well_behaved_dropper": {
+  "id": "utilitarian:well_behaved_dropper",
+  "state": "Block{utilitarian:well_behaved_dropper}[enabled=true]",
+  "block_entity": "utilitarian:well_behaved_dropper",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ }
+}

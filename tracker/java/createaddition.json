@@ -1,0 +1,721 @@
+{
+ "createaddition:alternator": {
+  "id": "createaddition:alternator",
+  "state": "Block{createaddition:alternator}[facing=north]",
+  "block_entity": "createaddition:alternator",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 5000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:connector": {
+  "id": "createaddition:connector",
+  "state": "Block{createaddition:connector}[facing=north,mode=none,rotation=none,variant=default]",
+  "block_entity": "createaddition:connector",
+  "energy": {
+   "any": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:creative_energy": {
+  "id": "createaddition:creative_energy",
+  "state": "Block{createaddition:creative_energy}[facing=north]",
+  "block_entity": "createaddition:creative_energy",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:digital_adapter": {
+  "id": "createaddition:digital_adapter",
+  "state": "Block{createaddition:digital_adapter}",
+  "block_entity": "createaddition:digital_adapter",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:electric_motor": {
+  "id": "createaddition:electric_motor",
+  "state": "Block{createaddition:electric_motor}[facing=north,powered=false]",
+  "block_entity": "createaddition:electric_motor",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:electric_pump": {
+  "id": "createaddition:electric_pump",
+  "state": "Block{createaddition:electric_pump}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "createaddition:electric_pump",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:large_connector": {
+  "id": "createaddition:large_connector",
+  "state": "Block{createaddition:large_connector}[facing=north,mode=none,rotation=none,variant=default]",
+  "block_entity": "createaddition:large_connector",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 5000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:liquid_blaze_burner": {
+  "id": "createaddition:liquid_blaze_burner",
+  "state": "Block{createaddition:liquid_blaze_burner}[blaze=smouldering,facing=north]",
+  "block_entity": "createaddition:liquid_blaze_burner",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:modular_accumulator": {
+  "id": "createaddition:modular_accumulator",
+  "state": "Block{createaddition:modular_accumulator}[bottom=true,top=true]",
+  "block_entity": "createaddition:modular_accumulator",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 5000
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:portable_energy_interface": {
+  "id": "createaddition:portable_energy_interface",
+  "state": "Block{createaddition:portable_energy_interface}[facing=north]",
+  "block_entity": "createaddition:portable_energy_interface",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:redstone_relay": {
+  "id": "createaddition:redstone_relay",
+  "state": "Block{createaddition:redstone_relay}[facing=north,powered=false,rotation=none,vertical=false]",
+  "block_entity": "createaddition:redstone_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:rolling_mill": {
+  "id": "createaddition:rolling_mill",
+  "state": "Block{createaddition:rolling_mill}[facing=north]",
+  "block_entity": "createaddition:rolling_mill",
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:servo_motor": {
+  "id": "createaddition:servo_motor",
+  "state": "Block{createaddition:servo_motor}[facing=north,powered=false,roll=0]",
+  "block_entity": "createaddition:servo_motor",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:small_light_connector": {
+  "id": "createaddition:small_light_connector",
+  "state": "Block{createaddition:small_light_connector}[facing=north,mode=none,powered=true,rotation=none,variant=default]",
+  "block_entity": "createaddition:small_light_connector",
+  "energy": {
+   "any": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "createaddition:tesla_coil": {
+  "id": "createaddition:tesla_coil",
+  "state": "Block{createaddition:tesla_coil}[facing=north,powered=false]",
+  "block_entity": "createaddition:tesla_coil",
+  "energy": {
+   "any": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 40000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

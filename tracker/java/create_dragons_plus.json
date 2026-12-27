@@ -1,0 +1,8 @@
+{
+ "create_dragons_plus:fluid_hatch": {
+  "id": "create_dragons_plus:fluid_hatch",
+  "state": "Block{create_dragons_plus:fluid_hatch}[facing=north,waterlogged=false]",
+  "block_entity": "create_dragons_plus:fluid_hatch",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

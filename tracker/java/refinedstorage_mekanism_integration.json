@@ -1,0 +1,27 @@
+{
+ "refinedstorage_mekanism_integration:1024b_chemical_storage_block": {
+  "id": "refinedstorage_mekanism_integration:1024b_chemical_storage_block",
+  "state": "Block{refinedstorage_mekanism_integration:1024b_chemical_storage_block}",
+  "block_entity": "refinedstorage_mekanism_integration:1024b_chemical_storage_block"
+ },
+ "refinedstorage_mekanism_integration:256b_chemical_storage_block": {
+  "id": "refinedstorage_mekanism_integration:256b_chemical_storage_block",
+  "state": "Block{refinedstorage_mekanism_integration:256b_chemical_storage_block}",
+  "block_entity": "refinedstorage_mekanism_integration:256b_chemical_storage_block"
+ },
+ "refinedstorage_mekanism_integration:64b_chemical_storage_block": {
+  "id": "refinedstorage_mekanism_integration:64b_chemical_storage_block",
+  "state": "Block{refinedstorage_mekanism_integration:64b_chemical_storage_block}",
+  "block_entity": "refinedstorage_mekanism_integration:64b_chemical_storage_block"
+ },
+ "refinedstorage_mekanism_integration:8192b_chemical_storage_block": {
+  "id": "refinedstorage_mekanism_integration:8192b_chemical_storage_block",
+  "state": "Block{refinedstorage_mekanism_integration:8192b_chemical_storage_block}",
+  "block_entity": "refinedstorage_mekanism_integration:8192b_chemical_storage_block"
+ },
+ "refinedstorage_mekanism_integration:creative_chemical_storage_block": {
+  "id": "refinedstorage_mekanism_integration:creative_chemical_storage_block",
+  "state": "Block{refinedstorage_mekanism_integration:creative_chemical_storage_block}",
+  "block_entity": "refinedstorage_mekanism_integration:creative_chemical_storage_block"
+ }
+}

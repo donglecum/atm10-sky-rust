@@ -1,0 +1,9 @@
+#!/bin/bash
+# jv-ready: from the title screen of the Java reference game into its world: big window, open the first world, wait for it, set up the test stand
+L=~/.local/share/horizon/instances/atm10-java/logs/latest.log; X=~/horizon/bin/jv-x
+until grep -aq "Game took .* seconds to start" $L; do sleep 2; done; sleep 4
+W=$($X search --name "Minecraft|All The Mods" | tail -1); $X windowmove $W 0 0; $X windowsize $W 1600 900; sleep 4
+$X mousemove 680 376 click 1; sleep 8; $X mousemove 760 140 click --repeat 2 --delay 150 1
+until grep -aq "logged in with entity id" $L; do sleep 2; done; sleep 5
+~/horizon/bin/jv-c "gamemode creative" "execute in minecraft:overworld run tp @s 2.6 125 -2.2 40 25" "look stand" "execute in minecraft:overworld run tp @s 2.6 120 -2.2 40 25" "look stand" "effect give @s minecraft:night_vision infinite 1 true" "clear"
+until grep -aq "Dismiss announcements" $L; do sleep 2; done; sleep 20; $X key F1; sleep 2; ~/horizon/bin/jv-shot now; [ -n "$1" ] && ~/horizon/bin/jv-c "$1"; echo "test stand ready"

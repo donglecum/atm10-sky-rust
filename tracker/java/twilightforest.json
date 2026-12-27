@@ -1,0 +1,5226 @@
+{
+ "twilightforest:acacia_drying_rack": {
+  "id": "twilightforest:acacia_drying_rack",
+  "state": "Block{twilightforest:acacia_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:alpha_yeti_trophy": {
+  "id": "twilightforest:alpha_yeti_trophy",
+  "state": "Block{twilightforest:alpha_yeti_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:alpha_yeti_wall_trophy": {
+  "id": "twilightforest:alpha_yeti_wall_trophy",
+  "state": "Block{twilightforest:alpha_yeti_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:antibuilder": {
+  "id": "twilightforest:antibuilder",
+  "state": "Block{twilightforest:antibuilder}",
+  "block_entity": "twilightforest:antibuilder"
+ },
+ "twilightforest:bamboo_drying_rack": {
+  "id": "twilightforest:bamboo_drying_rack",
+  "state": "Block{twilightforest:bamboo_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:beanstalk_grower": {
+  "id": "twilightforest:beanstalk_grower",
+  "state": "Block{twilightforest:beanstalk_grower}",
+  "block_entity": "twilightforest:beanstalk_grower"
+ },
+ "twilightforest:birch_drying_rack": {
+  "id": "twilightforest:birch_drying_rack",
+  "state": "Block{twilightforest:birch_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:brazier": {
+  "id": "twilightforest:brazier",
+  "state": "Block{twilightforest:brazier}[half=lower,light=off]",
+  "block_entity": "twilightforest:brazier"
+ },
+ "twilightforest:candelabra": {
+  "id": "twilightforest:candelabra",
+  "state": "Block{twilightforest:candelabra}[facing=north,has_candle_1=false,has_candle_2=false,has_candle_3=false,lighting=none,on_wall=false,waterlogged=false]",
+  "block_entity": "twilightforest:candelabra"
+ },
+ "twilightforest:canopy_chest": {
+  "id": "twilightforest:canopy_chest",
+  "state": "Block{twilightforest:canopy_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:canopy_drying_rack": {
+  "id": "twilightforest:canopy_drying_rack",
+  "state": "Block{twilightforest:canopy_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:canopy_hanging_sign": {
+  "id": "twilightforest:canopy_hanging_sign",
+  "state": "Block{twilightforest:canopy_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:canopy_sign": {
+  "id": "twilightforest:canopy_sign",
+  "state": "Block{twilightforest:canopy_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:canopy_trapped_chest": {
+  "id": "twilightforest:canopy_trapped_chest",
+  "state": "Block{twilightforest:canopy_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:canopy_wall_hanging_sign": {
+  "id": "twilightforest:canopy_wall_hanging_sign",
+  "state": "Block{twilightforest:canopy_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:canopy_wall_sign": {
+  "id": "twilightforest:canopy_wall_sign",
+  "state": "Block{twilightforest:canopy_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:carminite_builder": {
+  "id": "twilightforest:carminite_builder",
+  "state": "Block{twilightforest:carminite_builder}[state=builder_inactive]",
+  "block_entity": "twilightforest:tower_builder"
+ },
+ "twilightforest:carminite_reactor": {
+  "id": "twilightforest:carminite_reactor",
+  "state": "Block{twilightforest:carminite_reactor}[active=false]",
+  "block_entity": "twilightforest:carminite_reactor"
+ },
+ "twilightforest:cherry_drying_rack": {
+  "id": "twilightforest:cherry_drying_rack",
+  "state": "Block{twilightforest:cherry_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:chiseled_canopy_bookshelf": {
+  "id": "twilightforest:chiseled_canopy_bookshelf",
+  "state": "Block{twilightforest:chiseled_canopy_bookshelf}[facing=north,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false,spawner=false]",
+  "block_entity": "twilightforest:chiseled_canopy_bookshelf",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:cicada": {
+  "id": "twilightforest:cicada",
+  "state": "Block{twilightforest:cicada}[facing=up]",
+  "block_entity": "twilightforest:cicada"
+ },
+ "twilightforest:cicada_jar": {
+  "id": "twilightforest:cicada_jar",
+  "state": "Block{twilightforest:cicada_jar}[waterlogged=false]",
+  "block_entity": "twilightforest:jar"
+ },
+ "twilightforest:cinder_furnace": {
+  "id": "twilightforest:cinder_furnace",
+  "state": "Block{twilightforest:cinder_furnace}[facing=north,lit=false]",
+  "block_entity": "twilightforest:cinder_furnace"
+ },
+ "twilightforest:creeper_skull_candle": {
+  "id": "twilightforest:creeper_skull_candle",
+  "state": "Block{twilightforest:creeper_skull_candle}[candles=1,lighting=none,rotation=0]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:creeper_wall_skull_candle": {
+  "id": "twilightforest:creeper_wall_skull_candle",
+  "state": "Block{twilightforest:creeper_wall_skull_candle}[candles=1,facing=north,lighting=none]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:crimson_drying_rack": {
+  "id": "twilightforest:crimson_drying_rack",
+  "state": "Block{twilightforest:crimson_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:dark_chest": {
+  "id": "twilightforest:dark_chest",
+  "state": "Block{twilightforest:dark_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:dark_drying_rack": {
+  "id": "twilightforest:dark_drying_rack",
+  "state": "Block{twilightforest:dark_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:dark_hanging_sign": {
+  "id": "twilightforest:dark_hanging_sign",
+  "state": "Block{twilightforest:dark_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:dark_oak_drying_rack": {
+  "id": "twilightforest:dark_oak_drying_rack",
+  "state": "Block{twilightforest:dark_oak_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:dark_sign": {
+  "id": "twilightforest:dark_sign",
+  "state": "Block{twilightforest:dark_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:dark_trapped_chest": {
+  "id": "twilightforest:dark_trapped_chest",
+  "state": "Block{twilightforest:dark_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:dark_wall_hanging_sign": {
+  "id": "twilightforest:dark_wall_hanging_sign",
+  "state": "Block{twilightforest:dark_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:dark_wall_sign": {
+  "id": "twilightforest:dark_wall_sign",
+  "state": "Block{twilightforest:dark_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:encased_fire_jet": {
+  "id": "twilightforest:encased_fire_jet",
+  "state": "Block{twilightforest:encased_fire_jet}[state=idle]",
+  "block_entity": "twilightforest:flame_jet"
+ },
+ "twilightforest:encased_smoker": {
+  "id": "twilightforest:encased_smoker",
+  "state": "Block{twilightforest:encased_smoker}[active=false]",
+  "block_entity": "twilightforest:smoker"
+ },
+ "twilightforest:fire_jet": {
+  "id": "twilightforest:fire_jet",
+  "state": "Block{twilightforest:fire_jet}[state=idle]",
+  "block_entity": "twilightforest:flame_jet"
+ },
+ "twilightforest:firefly": {
+  "id": "twilightforest:firefly",
+  "state": "Block{twilightforest:firefly}[facing=up]",
+  "block_entity": "twilightforest:firefly"
+ },
+ "twilightforest:firefly_jar": {
+  "id": "twilightforest:firefly_jar",
+  "state": "Block{twilightforest:firefly_jar}[waterlogged=false]",
+  "block_entity": "twilightforest:jar"
+ },
+ "twilightforest:ghast_trap": {
+  "id": "twilightforest:ghast_trap",
+  "state": "Block{twilightforest:ghast_trap}[active=false]",
+  "block_entity": "twilightforest:ghast_trap"
+ },
+ "twilightforest:hydra_trophy": {
+  "id": "twilightforest:hydra_trophy",
+  "state": "Block{twilightforest:hydra_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:hydra_wall_trophy": {
+  "id": "twilightforest:hydra_wall_trophy",
+  "state": "Block{twilightforest:hydra_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:jungle_drying_rack": {
+  "id": "twilightforest:jungle_drying_rack",
+  "state": "Block{twilightforest:jungle_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:keepsake_casket": {
+  "id": "twilightforest:keepsake_casket",
+  "state": "Block{twilightforest:keepsake_casket}[damage=0,facing=north,multilogged=air]",
+  "block_entity": "twilightforest:keepsake_casket"
+ },
+ "twilightforest:knight_phantom_trophy": {
+  "id": "twilightforest:knight_phantom_trophy",
+  "state": "Block{twilightforest:knight_phantom_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:knight_phantom_wall_trophy": {
+  "id": "twilightforest:knight_phantom_wall_trophy",
+  "state": "Block{twilightforest:knight_phantom_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:lich_trophy": {
+  "id": "twilightforest:lich_trophy",
+  "state": "Block{twilightforest:lich_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:lich_wall_trophy": {
+  "id": "twilightforest:lich_wall_trophy",
+  "state": "Block{twilightforest:lich_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:mangrove_chest": {
+  "id": "twilightforest:mangrove_chest",
+  "state": "Block{twilightforest:mangrove_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mangrove_drying_rack": {
+  "id": "twilightforest:mangrove_drying_rack",
+  "state": "Block{twilightforest:mangrove_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mangrove_hanging_sign": {
+  "id": "twilightforest:mangrove_hanging_sign",
+  "state": "Block{twilightforest:mangrove_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:mangrove_sign": {
+  "id": "twilightforest:mangrove_sign",
+  "state": "Block{twilightforest:mangrove_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:mangrove_trapped_chest": {
+  "id": "twilightforest:mangrove_trapped_chest",
+  "state": "Block{twilightforest:mangrove_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mangrove_wall_hanging_sign": {
+  "id": "twilightforest:mangrove_wall_hanging_sign",
+  "state": "Block{twilightforest:mangrove_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:mangrove_wall_sign": {
+  "id": "twilightforest:mangrove_wall_sign",
+  "state": "Block{twilightforest:mangrove_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:mason_jar": {
+  "id": "twilightforest:mason_jar",
+  "state": "Block{twilightforest:mason_jar}[waterlogged=false]",
+  "block_entity": "twilightforest:mason_jar",
+  "items": {
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mining_chest": {
+  "id": "twilightforest:mining_chest",
+  "state": "Block{twilightforest:mining_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mining_drying_rack": {
+  "id": "twilightforest:mining_drying_rack",
+  "state": "Block{twilightforest:mining_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mining_hanging_sign": {
+  "id": "twilightforest:mining_hanging_sign",
+  "state": "Block{twilightforest:mining_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:mining_sign": {
+  "id": "twilightforest:mining_sign",
+  "state": "Block{twilightforest:mining_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:mining_trapped_chest": {
+  "id": "twilightforest:mining_trapped_chest",
+  "state": "Block{twilightforest:mining_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:mining_wall_hanging_sign": {
+  "id": "twilightforest:mining_wall_hanging_sign",
+  "state": "Block{twilightforest:mining_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:mining_wall_sign": {
+  "id": "twilightforest:mining_wall_sign",
+  "state": "Block{twilightforest:mining_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:minoshroom_trophy": {
+  "id": "twilightforest:minoshroom_trophy",
+  "state": "Block{twilightforest:minoshroom_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:minoshroom_wall_trophy": {
+  "id": "twilightforest:minoshroom_wall_trophy",
+  "state": "Block{twilightforest:minoshroom_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:moonworm": {
+  "id": "twilightforest:moonworm",
+  "state": "Block{twilightforest:moonworm}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:moonworm"
+ },
+ "twilightforest:naga_trophy": {
+  "id": "twilightforest:naga_trophy",
+  "state": "Block{twilightforest:naga_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:naga_wall_trophy": {
+  "id": "twilightforest:naga_wall_trophy",
+  "state": "Block{twilightforest:naga_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:oak_drying_rack": {
+  "id": "twilightforest:oak_drying_rack",
+  "state": "Block{twilightforest:oak_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:ominous_black_candle": {
+  "id": "twilightforest:ominous_black_candle",
+  "state": "Block{twilightforest:ominous_black_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_blue_candle": {
+  "id": "twilightforest:ominous_blue_candle",
+  "state": "Block{twilightforest:ominous_blue_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_brown_candle": {
+  "id": "twilightforest:ominous_brown_candle",
+  "state": "Block{twilightforest:ominous_brown_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_candle": {
+  "id": "twilightforest:ominous_candle",
+  "state": "Block{twilightforest:ominous_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_cyan_candle": {
+  "id": "twilightforest:ominous_cyan_candle",
+  "state": "Block{twilightforest:ominous_cyan_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_gray_candle": {
+  "id": "twilightforest:ominous_gray_candle",
+  "state": "Block{twilightforest:ominous_gray_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_green_candle": {
+  "id": "twilightforest:ominous_green_candle",
+  "state": "Block{twilightforest:ominous_green_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_light_blue_candle": {
+  "id": "twilightforest:ominous_light_blue_candle",
+  "state": "Block{twilightforest:ominous_light_blue_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_light_gray_candle": {
+  "id": "twilightforest:ominous_light_gray_candle",
+  "state": "Block{twilightforest:ominous_light_gray_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_lime_candle": {
+  "id": "twilightforest:ominous_lime_candle",
+  "state": "Block{twilightforest:ominous_lime_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_magenta_candle": {
+  "id": "twilightforest:ominous_magenta_candle",
+  "state": "Block{twilightforest:ominous_magenta_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_orange_candle": {
+  "id": "twilightforest:ominous_orange_candle",
+  "state": "Block{twilightforest:ominous_orange_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_pink_candle": {
+  "id": "twilightforest:ominous_pink_candle",
+  "state": "Block{twilightforest:ominous_pink_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_purple_candle": {
+  "id": "twilightforest:ominous_purple_candle",
+  "state": "Block{twilightforest:ominous_purple_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_red_candle": {
+  "id": "twilightforest:ominous_red_candle",
+  "state": "Block{twilightforest:ominous_red_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_white_candle": {
+  "id": "twilightforest:ominous_white_candle",
+  "state": "Block{twilightforest:ominous_white_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:ominous_yellow_candle": {
+  "id": "twilightforest:ominous_yellow_candle",
+  "state": "Block{twilightforest:ominous_yellow_candle}[candles=1]",
+  "block_entity": "twilightforest:ominous_candle"
+ },
+ "twilightforest:piglin_skull_candle": {
+  "id": "twilightforest:piglin_skull_candle",
+  "state": "Block{twilightforest:piglin_skull_candle}[candles=1,lighting=none,rotation=0]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:piglin_wall_skull_candle": {
+  "id": "twilightforest:piglin_wall_skull_candle",
+  "state": "Block{twilightforest:piglin_wall_skull_candle}[candles=1,facing=north,lighting=none]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:player_skull_candle": {
+  "id": "twilightforest:player_skull_candle",
+  "state": "Block{twilightforest:player_skull_candle}[candles=1,lighting=none,rotation=0]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:player_wall_skull_candle": {
+  "id": "twilightforest:player_wall_skull_candle",
+  "state": "Block{twilightforest:player_wall_skull_candle}[candles=1,facing=north,lighting=none]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:quest_ram_trophy": {
+  "id": "twilightforest:quest_ram_trophy",
+  "state": "Block{twilightforest:quest_ram_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:quest_ram_wall_trophy": {
+  "id": "twilightforest:quest_ram_wall_trophy",
+  "state": "Block{twilightforest:quest_ram_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:reactor_debris": {
+  "id": "twilightforest:reactor_debris",
+  "state": "Block{twilightforest:reactor_debris}",
+  "block_entity": "twilightforest:reactor_debris"
+ },
+ "twilightforest:red_thread": {
+  "id": "twilightforest:red_thread",
+  "state": "Block{twilightforest:red_thread}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "twilightforest:red_thread"
+ },
+ "twilightforest:skeleton_skull_candle": {
+  "id": "twilightforest:skeleton_skull_candle",
+  "state": "Block{twilightforest:skeleton_skull_candle}[candles=1,lighting=none,rotation=0]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:skeleton_wall_skull_candle": {
+  "id": "twilightforest:skeleton_wall_skull_candle",
+  "state": "Block{twilightforest:skeleton_wall_skull_candle}[candles=1,facing=north,lighting=none]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:skull_chest": {
+  "id": "twilightforest:skull_chest",
+  "state": "Block{twilightforest:skull_chest}[facing=north,multilogged=air]",
+  "block_entity": "twilightforest:skull_chest"
+ },
+ "twilightforest:smoker": {
+  "id": "twilightforest:smoker",
+  "state": "Block{twilightforest:smoker}",
+  "block_entity": "twilightforest:smoker"
+ },
+ "twilightforest:snow_queen_trophy": {
+  "id": "twilightforest:snow_queen_trophy",
+  "state": "Block{twilightforest:snow_queen_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:snow_queen_wall_trophy": {
+  "id": "twilightforest:snow_queen_wall_trophy",
+  "state": "Block{twilightforest:snow_queen_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:sorting_chest": {
+  "id": "twilightforest:sorting_chest",
+  "state": "Block{twilightforest:sorting_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:sorting_drying_rack": {
+  "id": "twilightforest:sorting_drying_rack",
+  "state": "Block{twilightforest:sorting_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:sorting_hanging_sign": {
+  "id": "twilightforest:sorting_hanging_sign",
+  "state": "Block{twilightforest:sorting_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:sorting_sign": {
+  "id": "twilightforest:sorting_sign",
+  "state": "Block{twilightforest:sorting_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:sorting_trapped_chest": {
+  "id": "twilightforest:sorting_trapped_chest",
+  "state": "Block{twilightforest:sorting_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:sorting_wall_hanging_sign": {
+  "id": "twilightforest:sorting_wall_hanging_sign",
+  "state": "Block{twilightforest:sorting_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:sorting_wall_sign": {
+  "id": "twilightforest:sorting_wall_sign",
+  "state": "Block{twilightforest:sorting_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:spruce_drying_rack": {
+  "id": "twilightforest:spruce_drying_rack",
+  "state": "Block{twilightforest:spruce_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:time_chest": {
+  "id": "twilightforest:time_chest",
+  "state": "Block{twilightforest:time_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:time_drying_rack": {
+  "id": "twilightforest:time_drying_rack",
+  "state": "Block{twilightforest:time_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:time_hanging_sign": {
+  "id": "twilightforest:time_hanging_sign",
+  "state": "Block{twilightforest:time_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:time_sign": {
+  "id": "twilightforest:time_sign",
+  "state": "Block{twilightforest:time_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:time_trapped_chest": {
+  "id": "twilightforest:time_trapped_chest",
+  "state": "Block{twilightforest:time_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:time_wall_hanging_sign": {
+  "id": "twilightforest:time_wall_hanging_sign",
+  "state": "Block{twilightforest:time_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:time_wall_sign": {
+  "id": "twilightforest:time_wall_sign",
+  "state": "Block{twilightforest:time_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:transformation_chest": {
+  "id": "twilightforest:transformation_chest",
+  "state": "Block{twilightforest:transformation_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:transformation_drying_rack": {
+  "id": "twilightforest:transformation_drying_rack",
+  "state": "Block{twilightforest:transformation_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:transformation_hanging_sign": {
+  "id": "twilightforest:transformation_hanging_sign",
+  "state": "Block{twilightforest:transformation_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:transformation_sign": {
+  "id": "twilightforest:transformation_sign",
+  "state": "Block{twilightforest:transformation_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:transformation_trapped_chest": {
+  "id": "twilightforest:transformation_trapped_chest",
+  "state": "Block{twilightforest:transformation_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:transformation_wall_hanging_sign": {
+  "id": "twilightforest:transformation_wall_hanging_sign",
+  "state": "Block{twilightforest:transformation_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:transformation_wall_sign": {
+  "id": "twilightforest:transformation_wall_sign",
+  "state": "Block{twilightforest:transformation_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:twilight_oak_chest": {
+  "id": "twilightforest:twilight_oak_chest",
+  "state": "Block{twilightforest:twilight_oak_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:twilight_oak_drying_rack": {
+  "id": "twilightforest:twilight_oak_drying_rack",
+  "state": "Block{twilightforest:twilight_oak_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:twilight_oak_hanging_sign": {
+  "id": "twilightforest:twilight_oak_hanging_sign",
+  "state": "Block{twilightforest:twilight_oak_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:twilight_oak_sign": {
+  "id": "twilightforest:twilight_oak_sign",
+  "state": "Block{twilightforest:twilight_oak_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:twilight_oak_trapped_chest": {
+  "id": "twilightforest:twilight_oak_trapped_chest",
+  "state": "Block{twilightforest:twilight_oak_trapped_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "minecraft:trapped_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "twilightforest:twilight_oak_wall_hanging_sign": {
+  "id": "twilightforest:twilight_oak_wall_hanging_sign",
+  "state": "Block{twilightforest:twilight_oak_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "twilightforest:twilight_wall_sign": {
+  "id": "twilightforest:twilight_wall_sign",
+  "state": "Block{twilightforest:twilight_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "twilightforest:ur_ghast_trophy": {
+  "id": "twilightforest:ur_ghast_trophy",
+  "state": "Block{twilightforest:ur_ghast_trophy}[powered=true,rotation=0]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:ur_ghast_wall_trophy": {
+  "id": "twilightforest:ur_ghast_wall_trophy",
+  "state": "Block{twilightforest:ur_ghast_wall_trophy}[facing=north,powered=true]",
+  "block_entity": "twilightforest:trophy"
+ },
+ "twilightforest:vangrove_drying_rack": {
+  "id": "twilightforest:vangrove_drying_rack",
+  "state": "Block{twilightforest:vangrove_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:warped_drying_rack": {
+  "id": "twilightforest:warped_drying_rack",
+  "state": "Block{twilightforest:warped_drying_rack}[facing=north,waterlogged=false]",
+  "block_entity": "twilightforest:drying_rack",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "twilightforest:wither_skeleton_skull_candle": {
+  "id": "twilightforest:wither_skeleton_skull_candle",
+  "state": "Block{twilightforest:wither_skeleton_skull_candle}[candles=1,lighting=none,rotation=0]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:wither_skeleton_wall_skull_candle": {
+  "id": "twilightforest:wither_skeleton_wall_skull_candle",
+  "state": "Block{twilightforest:wither_skeleton_wall_skull_candle}[candles=1,facing=north,lighting=none]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:zombie_skull_candle": {
+  "id": "twilightforest:zombie_skull_candle",
+  "state": "Block{twilightforest:zombie_skull_candle}[candles=1,lighting=none,rotation=0]",
+  "block_entity": "twilightforest:skull_candle"
+ },
+ "twilightforest:zombie_wall_skull_candle": {
+  "id": "twilightforest:zombie_wall_skull_candle",
+  "state": "Block{twilightforest:zombie_wall_skull_candle}[candles=1,facing=north,lighting=none]",
+  "block_entity": "twilightforest:skull_candle"
+ }
+}

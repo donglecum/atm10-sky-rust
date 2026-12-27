@@ -1,0 +1,570 @@
+{
+ "ftbquests:aux_task_screen": {
+  "id": "ftbquests:aux_task_screen",
+  "state": "Block{ftbquests:aux_task_screen}[facing=north]",
+  "block_entity": "ftbquests:aux_task_screen"
+ },
+ "ftbquests:barrier": {
+  "id": "ftbquests:barrier",
+  "state": "Block{ftbquests:barrier}[open=false]",
+  "block_entity": "ftbquests:barrier"
+ },
+ "ftbquests:detector": {
+  "id": "ftbquests:detector",
+  "state": "Block{ftbquests:detector}[powered=false]",
+  "block_entity": "ftbquests:detector"
+ },
+ "ftbquests:loot_crate_opener": {
+  "id": "ftbquests:loot_crate_opener",
+  "state": "Block{ftbquests:loot_crate_opener}",
+  "block_entity": "ftbquests:loot_crate_opener",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  }
+ },
+ "ftbquests:screen_1": {
+  "id": "ftbquests:screen_1",
+  "state": "Block{ftbquests:screen_1}[facing=north]",
+  "block_entity": "ftbquests:core_task_screen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "ftbquests:screen_3": {
+  "id": "ftbquests:screen_3",
+  "state": "Block{ftbquests:screen_3}[facing=north]",
+  "block_entity": "ftbquests:core_task_screen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "ftbquests:screen_5": {
+  "id": "ftbquests:screen_5",
+  "state": "Block{ftbquests:screen_5}[facing=north]",
+  "block_entity": "ftbquests:core_task_screen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "ftbquests:screen_7": {
+  "id": "ftbquests:screen_7",
+  "state": "Block{ftbquests:screen_7}[facing=north]",
+  "block_entity": "ftbquests:core_task_screen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "ftbquests:stage_barrier": {
+  "id": "ftbquests:stage_barrier",
+  "state": "Block{ftbquests:stage_barrier}[open=false]",
+  "block_entity": "ftbquests:stage_barrier"
+ }
+}

@@ -1,0 +1,22 @@
+# utilitarian: 16 of 57 ids missing, 0 exist without the recipe the original has
+
+## Missing ids
+utilitarian:black_trapped_soliciting_carpet
+utilitarian:blue_trapped_soliciting_carpet
+utilitarian:brown_trapped_soliciting_carpet
+utilitarian:cyan_trapped_soliciting_carpet
+utilitarian:gray_trapped_soliciting_carpet
+utilitarian:green_trapped_soliciting_carpet
+utilitarian:light_blue_trapped_soliciting_carpet
+utilitarian:light_gray_trapped_soliciting_carpet
+utilitarian:lime_trapped_soliciting_carpet
+utilitarian:magenta_trapped_soliciting_carpet
+utilitarian:orange_trapped_soliciting_carpet
+utilitarian:pink_trapped_soliciting_carpet
+utilitarian:purple_trapped_soliciting_carpet
+utilitarian:red_trapped_soliciting_carpet
+utilitarian:white_trapped_soliciting_carpet
+utilitarian:yellow_trapped_soliciting_carpet
+
+## Exist, but nothing makes them (the original has a recipe)
+

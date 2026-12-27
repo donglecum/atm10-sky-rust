@@ -1,0 +1,1109 @@
+{
+ "advanced_ae:adv_pattern_provider": {
+  "id": "advanced_ae:adv_pattern_provider",
+  "state": "AdvPatternProviderBlock[adv_pattern_provider][connection_state=false,push_direction=all]",
+  "block_entity": "advanced_ae:adv_pattern_provider",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "up": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "north": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "south": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "west": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "east": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "advanced_ae:adv_pattern_provider",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "advanced_ae:data_entangler": {
+  "id": "advanced_ae:data_entangler",
+  "state": "AAECraftingUnitBlock[data_entangler][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_accelerator": {
+  "id": "advanced_ae:quantum_accelerator",
+  "state": "AAECraftingUnitBlock[quantum_accelerator][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_core": {
+  "id": "advanced_ae:quantum_core",
+  "state": "AAECraftingUnitBlock[quantum_core][formed=true,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_crafter": {
+  "id": "advanced_ae:quantum_crafter",
+  "state": "QuantumCrafterBlock[quantum_crafter][facing=north,spin=0,working=false]",
+  "block_entity": "advanced_ae:quantum_craft",
+  "menu": "advanced_ae:quantum_crafter",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "advanced_ae:quantum_multi_threader": {
+  "id": "advanced_ae:quantum_multi_threader",
+  "state": "AAECraftingUnitBlock[quantum_multi_threader][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_storage_128": {
+  "id": "advanced_ae:quantum_storage_128",
+  "state": "AAECraftingUnitBlock[quantum_storage_128][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_storage_256": {
+  "id": "advanced_ae:quantum_storage_256",
+  "state": "AAECraftingUnitBlock[quantum_storage_256][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_structure": {
+  "id": "advanced_ae:quantum_structure",
+  "state": "AAECraftingUnitBlock[quantum_structure][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:quantum_unit": {
+  "id": "advanced_ae:quantum_unit",
+  "state": "AAECraftingUnitBlock[quantum_unit][formed=false,light_level=0,multiblocked=false,powered=false]",
+  "block_entity": "advanced_ae:quantum_core",
+  "menu": null
+ },
+ "advanced_ae:reaction_chamber": {
+  "id": "advanced_ae:reaction_chamber",
+  "state": "ReactionChamberBlock[reaction_chamber][facing=north,working=false]",
+  "block_entity": "advanced_ae:reaction_chamber",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "advanced_ae:reaction_chamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "advanced_ae:small_adv_pattern_provider": {
+  "id": "advanced_ae:small_adv_pattern_provider",
+  "state": "SmallAdvPatternProviderBlock[small_adv_pattern_provider][connection_state=false,push_direction=all]",
+  "block_entity": "advanced_ae:small_adv_pattern_provider",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "up": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "north": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "south": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "west": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "east": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "advanced_ae:small_adv_pattern_provider",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ }
+}

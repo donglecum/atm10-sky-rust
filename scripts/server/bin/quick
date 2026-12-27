@@ -1,0 +1,22 @@
+#!/bin/bash
+# quick <world> <mod>...: put the data/ and assets/ of these mods' sources into the finished atm10-next build and its packages, start at once.
+# For data mistakes only (no Rust changes): one minute instead of a ten-minute build. The next real build uses the repaired packages.
+export HZ_PIN=fe2aeab; W=$1; shift; T=~/.local/share/horizon/instances/atm10-next; ~/horizon/bin/hz-quit-timed >/dev/null
+V=$(ls -td ~/.local/share/horizon-launcher/versions/native-fe2aeab-*/ | head -1)
+for m in "$@"; do S=~/hzn/$m; [ -d $S/data ] || S=~/hzn/_upstream/$m; [ -d $S/data ] || S=~/horizon/work/unpacked/$m; P=$(ls $T/horizon-*mods/$m.hmod)
+  python3 - $S $P $V/horizon-native-mods/$m <<'P'
+import os,shutil,sys,zipfile
+s,p,v=sys.argv[1:]; z=zipfile.ZipFile(p); old={n:z.read(n) for n in z.namelist() if not n.endswith("/")}; z.close(); new={k:b for k,b in old.items() if not k.startswith(("data/","assets/"))}
+for top in("data","assets"):
+    for r,_,fs in os.walk(os.path.join(s,top)):
+        for f in fs: q=os.path.join(r,f); new[os.path.relpath(q,s)]=open(q,"rb").read()
+ch=[k for k in {*old,*new} if old.get(k)!=new.get(k)]; print(os.path.basename(p),len(ch),"files changed",ch[:4])
+with zipfile.ZipFile(p+".t","w",zipfile.ZIP_DEFLATED) as o:
+    for k,b in new.items(): o.writestr(zipfile.ZipInfo(k),b,zipfile.ZIP_DEFLATED)
+os.replace(p+".t",p)
+for k in ch:
+    q=os.path.join(v,k)
+    if k in new: os.makedirs(os.path.dirname(q),exist_ok=True); open(q,"wb").write(new[k])
+    elif os.path.exists(q): os.remove(q)
+P
+done; ~/horizon/bin/next-start $W 500

@@ -1,0 +1,1337 @@
+{
+ "silentgear:alloy_forge": {
+  "id": "silentgear:alloy_forge",
+  "state": "Block{silentgear:alloy_forge}[facing=north,lit=false]",
+  "block_entity": "silentgear:alloy_forge",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:metal_alloyer",
+  "slots": [
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    62,
+    26
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    62,
+    44
+   ],
+   [
+    126,
+    35
+   ],
+   [
+    126,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:crude_mixer": {
+  "id": "silentgear:crude_mixer",
+  "state": "Block{silentgear:crude_mixer}[facing=north,lit=false]",
+  "block_entity": "silentgear:crude_mixer",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:crude_mixer",
+  "slots": [
+   [
+    17,
+    35
+   ],
+   [
+    35,
+    35
+   ],
+   [
+    53,
+    35
+   ],
+   [
+    71,
+    35
+   ],
+   [
+    126,
+    35
+   ],
+   [
+    126,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:material_grader": {
+  "id": "silentgear:material_grader",
+  "state": "Block{silentgear:material_grader}[facing=south,lit=false,waterlogged=false]",
+  "block_entity": "silentgear:material_grader",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:material_grader",
+  "slots": [
+   [
+    26,
+    35
+   ],
+   [
+    26,
+    55
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    98,
+    35
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    134,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:metal_press": {
+  "id": "silentgear:metal_press",
+  "state": "Block{silentgear:metal_press}[facing=north,lit=true]",
+  "block_entity": "silentgear:metal_press",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:metal_press",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    117,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:paint_mixer": {
+  "id": "silentgear:paint_mixer",
+  "state": "Block{silentgear:paint_mixer}",
+  "block_entity": "silentgear:paint_mixer",
+  "menu": "silentgear:paint_mixer",
+  "slots": [
+   [
+    17,
+    26
+   ],
+   [
+    35,
+    26
+   ],
+   [
+    53,
+    26
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    17,
+    44
+   ],
+   [
+    35,
+    44
+   ],
+   [
+    53,
+    44
+   ],
+   [
+    71,
+    44
+   ],
+   [
+    126,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:recrystallizer": {
+  "id": "silentgear:recrystallizer",
+  "state": "Block{silentgear:recrystallizer}[facing=north,lit=false]",
+  "block_entity": "silentgear:recrystallizer",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:recrystallizer",
+  "slots": [
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    62,
+    26
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    62,
+    44
+   ],
+   [
+    126,
+    35
+   ],
+   [
+    126,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:refabricator": {
+  "id": "silentgear:refabricator",
+  "state": "Block{silentgear:refabricator}[facing=north,lit=false]",
+  "block_entity": "silentgear:refabricator",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:refabricator",
+  "slots": [
+   [
+    26,
+    26
+   ],
+   [
+    44,
+    26
+   ],
+   [
+    62,
+    26
+   ],
+   [
+    26,
+    44
+   ],
+   [
+    44,
+    44
+   ],
+   [
+    62,
+    44
+   ],
+   [
+    126,
+    35
+   ],
+   [
+    126,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:salvager": {
+  "id": "silentgear:salvager",
+  "state": "Block{silentgear:salvager}[facing=south,lit=false]",
+  "block_entity": "silentgear:salvager",
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:salvager",
+  "slots": [
+   [
+    9,
+    35
+   ],
+   [
+    62,
+    17
+   ],
+   [
+    80,
+    17
+   ],
+   [
+    98,
+    17
+   ],
+   [
+    116,
+    17
+   ],
+   [
+    134,
+    17
+   ],
+   [
+    152,
+    17
+   ],
+   [
+    62,
+    35
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    98,
+    35
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    134,
+    35
+   ],
+   [
+    152,
+    35
+   ],
+   [
+    62,
+    53
+   ],
+   [
+    80,
+    53
+   ],
+   [
+    98,
+    53
+   ],
+   [
+    116,
+    53
+   ],
+   [
+    134,
+    53
+   ],
+   [
+    152,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:starlight_charger": {
+  "id": "silentgear:starlight_charger",
+  "state": "Block{silentgear:starlight_charger}",
+  "block_entity": "silentgear:starlight_charger",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:starlight_charger",
+  "slots": [
+   [
+    56,
+    23
+   ],
+   [
+    56,
+    46
+   ],
+   [
+    116,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "silentgear:stone_anvil": {
+  "id": "silentgear:stone_anvil",
+  "state": "Block{silentgear:stone_anvil}[facing=north,waterlogged=false]",
+  "block_entity": "silentgear:stone_anvil",
+  "menu": null
+ },
+ "silentgear:super_mixer": {
+  "id": "silentgear:super_mixer",
+  "state": "Block{silentgear:super_mixer}[facing=north,lit=false]",
+  "block_entity": "silentgear:super_mixer",
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "silentgear:super_mixer",
+  "slots": [
+   [
+    17,
+    26
+   ],
+   [
+    35,
+    26
+   ],
+   [
+    53,
+    26
+   ],
+   [
+    71,
+    26
+   ],
+   [
+    17,
+    44
+   ],
+   [
+    35,
+    44
+   ],
+   [
+    53,
+    44
+   ],
+   [
+    71,
+    44
+   ],
+   [
+    126,
+    35
+   ],
+   [
+    126,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ }
+}

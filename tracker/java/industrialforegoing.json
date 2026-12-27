@@ -1,0 +1,11732 @@
+{
+ "industrialforegoing:animal_baby_separator": {
+  "id": "industrialforegoing:animal_baby_separator",
+  "state": "Block{industrialforegoing:animal_baby_separator}[subfacing=north]",
+  "block_entity": "industrialforegoing:animal_baby_separator",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    42.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:animal_feeder": {
+  "id": "industrialforegoing:animal_feeder",
+  "state": "Block{industrialforegoing:animal_feeder}[subfacing=north]",
+  "block_entity": "industrialforegoing:animal_feeder",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    53.0,
+    22.0
+   ],
+   [
+    71.0,
+    22.0
+   ],
+   [
+    89.0,
+    22.0
+   ],
+   [
+    107.0,
+    22.0
+   ],
+   [
+    125.0,
+    22.0
+   ],
+   [
+    143.0,
+    22.0
+   ],
+   [
+    53.0,
+    40.0
+   ],
+   [
+    71.0,
+    40.0
+   ],
+   [
+    89.0,
+    40.0
+   ],
+   [
+    107.0,
+    40.0
+   ],
+   [
+    125.0,
+    40.0
+   ],
+   [
+    143.0,
+    40.0
+   ],
+   [
+    53.0,
+    58.0
+   ],
+   [
+    71.0,
+    58.0
+   ],
+   [
+    89.0,
+    58.0
+   ],
+   [
+    107.0,
+    58.0
+   ],
+   [
+    125.0,
+    58.0
+   ],
+   [
+    143.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:animal_rancher": {
+  "id": "industrialforegoing:animal_rancher",
+  "state": "Block{industrialforegoing:animal_rancher}[subfacing=north]",
+  "block_entity": "industrialforegoing:animal_rancher",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    74.0,
+    22.0
+   ],
+   [
+    92.0,
+    22.0
+   ],
+   [
+    110.0,
+    22.0
+   ],
+   [
+    128.0,
+    22.0
+   ],
+   [
+    146.0,
+    22.0
+   ],
+   [
+    74.0,
+    40.0
+   ],
+   [
+    92.0,
+    40.0
+   ],
+   [
+    110.0,
+    40.0
+   ],
+   [
+    128.0,
+    40.0
+   ],
+   [
+    146.0,
+    40.0
+   ],
+   [
+    74.0,
+    58.0
+   ],
+   [
+    92.0,
+    58.0
+   ],
+   [
+    110.0,
+    58.0
+   ],
+   [
+    128.0,
+    58.0
+   ],
+   [
+    146.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:biofuel_generator": {
+  "id": "industrialforegoing:biofuel_generator",
+  "state": "Block{industrialforegoing:biofuel_generator}[subfacing=north]",
+  "block_entity": "industrialforegoing:biofuel_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": "titanium:addon_container",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:bioreactor": {
+  "id": "industrialforegoing:bioreactor",
+  "state": "Block{industrialforegoing:bioreactor}[subfacing=north]",
+  "block_entity": "industrialforegoing:bioreactor",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    69.0,
+    22.0
+   ],
+   [
+    87.0,
+    22.0
+   ],
+   [
+    105.0,
+    22.0
+   ],
+   [
+    69.0,
+    40.0
+   ],
+   [
+    87.0,
+    40.0
+   ],
+   [
+    105.0,
+    40.0
+   ],
+   [
+    69.0,
+    58.0
+   ],
+   [
+    87.0,
+    58.0
+   ],
+   [
+    105.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:block_breaker": {
+  "id": "industrialforegoing:block_breaker",
+  "state": "Block{industrialforegoing:block_breaker}[facing=down]",
+  "block_entity": "industrialforegoing:block_breaker",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    54.0,
+    22.0
+   ],
+   [
+    72.0,
+    22.0
+   ],
+   [
+    90.0,
+    22.0
+   ],
+   [
+    108.0,
+    22.0
+   ],
+   [
+    126.0,
+    22.0
+   ],
+   [
+    144.0,
+    22.0
+   ],
+   [
+    54.0,
+    40.0
+   ],
+   [
+    72.0,
+    40.0
+   ],
+   [
+    90.0,
+    40.0
+   ],
+   [
+    108.0,
+    40.0
+   ],
+   [
+    126.0,
+    40.0
+   ],
+   [
+    144.0,
+    40.0
+   ],
+   [
+    54.0,
+    58.0
+   ],
+   [
+    72.0,
+    58.0
+   ],
+   [
+    90.0,
+    58.0
+   ],
+   [
+    108.0,
+    58.0
+   ],
+   [
+    126.0,
+    58.0
+   ],
+   [
+    144.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:block_placer": {
+  "id": "industrialforegoing:block_placer",
+  "state": "Block{industrialforegoing:block_placer}[facing=down]",
+  "block_entity": "industrialforegoing:block_placer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    54.0,
+    22.0
+   ],
+   [
+    72.0,
+    22.0
+   ],
+   [
+    90.0,
+    22.0
+   ],
+   [
+    108.0,
+    22.0
+   ],
+   [
+    126.0,
+    22.0
+   ],
+   [
+    144.0,
+    22.0
+   ],
+   [
+    54.0,
+    40.0
+   ],
+   [
+    72.0,
+    40.0
+   ],
+   [
+    90.0,
+    40.0
+   ],
+   [
+    108.0,
+    40.0
+   ],
+   [
+    126.0,
+    40.0
+   ],
+   [
+    144.0,
+    40.0
+   ],
+   [
+    54.0,
+    58.0
+   ],
+   [
+    72.0,
+    58.0
+   ],
+   [
+    90.0,
+    58.0
+   ],
+   [
+    108.0,
+    58.0
+   ],
+   [
+    126.0,
+    58.0
+   ],
+   [
+    144.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:conveyor": {
+  "id": "industrialforegoing:conveyor",
+  "state": "Block{industrialforegoing:conveyor}[facing=north,type=flat,waterlogged=false]",
+  "block_entity": "industrialforegoing:conveyor",
+  "menu": null
+ },
+ "industrialforegoing:dissolution_chamber": {
+  "id": "industrialforegoing:dissolution_chamber",
+  "state": "Block{industrialforegoing:dissolution_chamber}[subfacing=north]",
+  "block_entity": "industrialforegoing:dissolution_chamber",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    16000.0
+   ],
+   "down": [
+    8000.0,
+    16000.0
+   ],
+   "up": [
+    8000.0,
+    16000.0
+   ],
+   "north": [
+    8000.0,
+    16000.0
+   ],
+   "south": [
+    8000.0,
+    16000.0
+   ],
+   "west": [
+    8000.0,
+    16000.0
+   ],
+   "east": [
+    8000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 13,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 13,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 13,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 13,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 13,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 13,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    34.0,
+    19.0
+   ],
+   [
+    56.0,
+    17.0
+   ],
+   [
+    78.0,
+    19.0
+   ],
+   [
+    32.0,
+    41.0
+   ],
+   [
+    80.0,
+    41.0
+   ],
+   [
+    34.0,
+    63.0
+   ],
+   [
+    56.0,
+    65.0
+   ],
+   [
+    78.0,
+    63.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    129.0,
+    22.0
+   ],
+   [
+    129.0,
+    40.0
+   ],
+   [
+    129.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:dye_mixer": {
+  "id": "industrialforegoing:dye_mixer",
+  "state": "Block{industrialforegoing:dye_mixer}[subfacing=north]",
+  "block_entity": "industrialforegoing:dye_mixer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    33.0,
+    21.0
+   ],
+   [
+    33.0,
+    40.0
+   ],
+   [
+    33.0,
+    59.0
+   ],
+   [
+    134.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:enchantment_applicator": {
+  "id": "industrialforegoing:enchantment_applicator",
+  "state": "Block{industrialforegoing:enchantment_applicator}[subfacing=north]",
+  "block_entity": "industrialforegoing:enchantment_applicator",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    60.0,
+    40.0
+   ],
+   [
+    85.0,
+    40.0
+   ],
+   [
+    145.0,
+    40.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:enchantment_extractor": {
+  "id": "industrialforegoing:enchantment_extractor",
+  "state": "Block{industrialforegoing:enchantment_extractor}[subfacing=north]",
+  "block_entity": "industrialforegoing:enchantment_extractor",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    40.0,
+    22.0
+   ],
+   [
+    40.0,
+    58.0
+   ],
+   [
+    90.0,
+    22.0
+   ],
+   [
+    108.0,
+    22.0
+   ],
+   [
+    126.0,
+    22.0
+   ],
+   [
+    90.0,
+    58.0
+   ],
+   [
+    108.0,
+    58.0
+   ],
+   [
+    126.0,
+    58.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:enchantment_factory": {
+  "id": "industrialforegoing:enchantment_factory",
+  "state": "Block{industrialforegoing:enchantment_factory}[subfacing=north]",
+  "block_entity": "industrialforegoing:enchantment_factory",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     1.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    70.0,
+    54.0
+   ],
+   [
+    135.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:enchantment_sorter": {
+  "id": "industrialforegoing:enchantment_sorter",
+  "state": "Block{industrialforegoing:enchantment_sorter}[subfacing=north]",
+  "block_entity": "industrialforegoing:enchantment_sorter",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    35.0,
+    40.0
+   ],
+   [
+    90.0,
+    20.0
+   ],
+   [
+    108.0,
+    20.0
+   ],
+   [
+    126.0,
+    20.0
+   ],
+   [
+    144.0,
+    20.0
+   ],
+   [
+    90.0,
+    60.0
+   ],
+   [
+    108.0,
+    60.0
+   ],
+   [
+    126.0,
+    60.0
+   ],
+   [
+    144.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:fermentation_station": {
+  "id": "industrialforegoing:fermentation_station",
+  "state": "Block{industrialforegoing:fermentation_station}[subfacing=north]",
+  "block_entity": "industrialforegoing:fermentation_station",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0,
+    32000.0,
+    2000.0
+   ],
+   "down": [
+    4000.0,
+    32000.0,
+    2000.0
+   ],
+   "up": [
+    4000.0,
+    32000.0,
+    2000.0
+   ],
+   "north": [
+    4000.0,
+    32000.0,
+    2000.0
+   ],
+   "south": [
+    4000.0,
+    32000.0,
+    2000.0
+   ],
+   "west": [
+    4000.0,
+    32000.0,
+    2000.0
+   ],
+   "east": [
+    4000.0,
+    32000.0,
+    2000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:fluid_collector": {
+  "id": "industrialforegoing:fluid_collector",
+  "state": "Block{industrialforegoing:fluid_collector}[facing=down]",
+  "block_entity": "industrialforegoing:fluid_collector",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:fluid_extractor": {
+  "id": "industrialforegoing:fluid_extractor",
+  "state": "Block{industrialforegoing:fluid_extractor}[subfacing=north]",
+  "block_entity": "industrialforegoing:fluid_extractor",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:fluid_laser_base": {
+  "id": "industrialforegoing:fluid_laser_base",
+  "state": "Block{industrialforegoing:fluid_laser_base}",
+  "block_entity": "industrialforegoing:fluid_laser_base",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    50.0,
+    42.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:fluid_placer": {
+  "id": "industrialforegoing:fluid_placer",
+  "state": "Block{industrialforegoing:fluid_placer}[facing=down]",
+  "block_entity": "industrialforegoing:fluid_placer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:fluid_sieving_machine": {
+  "id": "industrialforegoing:fluid_sieving_machine",
+  "state": "Block{industrialforegoing:fluid_sieving_machine}[subfacing=north]",
+  "block_entity": "industrialforegoing:fluid_sieving_machine",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    60.0,
+    31.0
+   ],
+   [
+    78.0,
+    31.0
+   ],
+   [
+    60.0,
+    49.0
+   ],
+   [
+    78.0,
+    49.0
+   ],
+   [
+    140.0,
+    40.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:hydroponic_bed": {
+  "id": "industrialforegoing:hydroponic_bed",
+  "state": "Block{industrialforegoing:hydroponic_bed}",
+  "block_entity": "industrialforegoing:hydroponic_bed",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    1000.0,
+    10.0
+   ],
+   "down": [
+    1000.0,
+    10.0
+   ],
+   "up": [
+    1000.0,
+    10.0
+   ],
+   "north": [
+    1000.0,
+    10.0
+   ],
+   "south": [
+    1000.0,
+    10.0
+   ],
+   "west": [
+    1000.0,
+    10.0
+   ],
+   "east": [
+    1000.0,
+    10.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    79.0,
+    22.0
+   ],
+   [
+    97.0,
+    22.0
+   ],
+   [
+    115.0,
+    22.0
+   ],
+   [
+    133.0,
+    22.0
+   ],
+   [
+    151.0,
+    22.0
+   ],
+   [
+    79.0,
+    40.0
+   ],
+   [
+    97.0,
+    40.0
+   ],
+   [
+    115.0,
+    40.0
+   ],
+   [
+    133.0,
+    40.0
+   ],
+   [
+    151.0,
+    40.0
+   ],
+   [
+    79.0,
+    58.0
+   ],
+   [
+    97.0,
+    58.0
+   ],
+   [
+    115.0,
+    58.0
+   ],
+   [
+    133.0,
+    58.0
+   ],
+   [
+    151.0,
+    58.0
+   ],
+   [
+    106.0,
+    80.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:infinity_backpack_block": {
+  "id": "industrialforegoing:infinity_backpack_block",
+  "state": "Block{industrialforegoing:infinity_backpack_block}[subfacing=north]",
+  "block_entity": "industrialforegoing:infinity_backpack",
+  "menu": null
+ },
+ "industrialforegoing:infinity_charger": {
+  "id": "industrialforegoing:infinity_charger",
+  "state": "Block{industrialforegoing:infinity_charger}[subfacing=north]",
+  "block_entity": "industrialforegoing:infinity_charger",
+  "energy": {
+   "any": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "down": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "up": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "north": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "south": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "west": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   },
+   "east": {
+    "max": -727379968,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    80.0,
+    40.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:laser_drill": {
+  "id": "industrialforegoing:laser_drill",
+  "state": "Block{industrialforegoing:laser_drill}[facing=down]",
+  "block_entity": "industrialforegoing:laser_drill",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:latex_processing_unit": {
+  "id": "industrialforegoing:latex_processing_unit",
+  "state": "Block{industrialforegoing:latex_processing_unit}[subfacing=north]",
+  "block_entity": "industrialforegoing:latex_processing_unit",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 11,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    104.0,
+    22.0
+   ],
+   [
+    122.0,
+    22.0
+   ],
+   [
+    140.0,
+    22.0
+   ],
+   [
+    104.0,
+    40.0
+   ],
+   [
+    122.0,
+    40.0
+   ],
+   [
+    140.0,
+    40.0
+   ],
+   [
+    104.0,
+    58.0
+   ],
+   [
+    122.0,
+    58.0
+   ],
+   [
+    140.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:marine_fisher": {
+  "id": "industrialforegoing:marine_fisher",
+  "state": "Block{industrialforegoing:marine_fisher}",
+  "block_entity": "industrialforegoing:marine_fisher",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    50.0,
+    22.0
+   ],
+   [
+    68.0,
+    22.0
+   ],
+   [
+    86.0,
+    22.0
+   ],
+   [
+    104.0,
+    22.0
+   ],
+   [
+    122.0,
+    22.0
+   ],
+   [
+    140.0,
+    22.0
+   ],
+   [
+    50.0,
+    40.0
+   ],
+   [
+    68.0,
+    40.0
+   ],
+   [
+    86.0,
+    40.0
+   ],
+   [
+    104.0,
+    40.0
+   ],
+   [
+    122.0,
+    40.0
+   ],
+   [
+    140.0,
+    40.0
+   ],
+   [
+    50.0,
+    58.0
+   ],
+   [
+    68.0,
+    58.0
+   ],
+   [
+    86.0,
+    58.0
+   ],
+   [
+    104.0,
+    58.0
+   ],
+   [
+    122.0,
+    58.0
+   ],
+   [
+    140.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:material_stonework_factory": {
+  "id": "industrialforegoing:material_stonework_factory",
+  "state": "Block{industrialforegoing:material_stonework_factory}[subfacing=north]",
+  "block_entity": "industrialforegoing:material_stonework_factory",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    2000.0,
+    2000.0
+   ],
+   "down": [
+    2000.0,
+    2000.0
+   ],
+   "up": [
+    2000.0,
+    2000.0
+   ],
+   "north": [
+    2000.0,
+    2000.0
+   ],
+   "south": [
+    2000.0,
+    2000.0
+   ],
+   "west": [
+    2000.0,
+    2000.0
+   ],
+   "east": [
+    2000.0,
+    2000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    74.0,
+    23.0
+   ],
+   [
+    74.0,
+    41.0
+   ],
+   [
+    94.0,
+    23.0
+   ],
+   [
+    94.0,
+    41.0
+   ],
+   [
+    114.0,
+    23.0
+   ],
+   [
+    114.0,
+    41.0
+   ],
+   [
+    134.0,
+    23.0
+   ],
+   [
+    134.0,
+    41.0
+   ],
+   [
+    154.0,
+    23.0
+   ],
+   [
+    154.0,
+    41.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mechanical_dirt": {
+  "id": "industrialforegoing:mechanical_dirt",
+  "state": "Block{industrialforegoing:mechanical_dirt}[subfacing=north]",
+  "block_entity": "industrialforegoing:mechanical_dirt",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mob_crusher": {
+  "id": "industrialforegoing:mob_crusher",
+  "state": "Block{industrialforegoing:mob_crusher}[subfacing=north]",
+  "block_entity": "industrialforegoing:mob_crusher",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 20,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 20,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 20,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 20,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 20,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 20,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    64.0,
+    22.0
+   ],
+   [
+    82.0,
+    22.0
+   ],
+   [
+    100.0,
+    22.0
+   ],
+   [
+    118.0,
+    22.0
+   ],
+   [
+    136.0,
+    22.0
+   ],
+   [
+    154.0,
+    22.0
+   ],
+   [
+    64.0,
+    40.0
+   ],
+   [
+    82.0,
+    40.0
+   ],
+   [
+    100.0,
+    40.0
+   ],
+   [
+    118.0,
+    40.0
+   ],
+   [
+    136.0,
+    40.0
+   ],
+   [
+    154.0,
+    40.0
+   ],
+   [
+    64.0,
+    58.0
+   ],
+   [
+    82.0,
+    58.0
+   ],
+   [
+    100.0,
+    58.0
+   ],
+   [
+    118.0,
+    58.0
+   ],
+   [
+    136.0,
+    58.0
+   ],
+   [
+    154.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mob_detector": {
+  "id": "industrialforegoing:mob_detector",
+  "state": "Block{industrialforegoing:mob_detector}[subfacing=north]",
+  "block_entity": "industrialforegoing:mob_detector",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mob_duplicator": {
+  "id": "industrialforegoing:mob_duplicator",
+  "state": "Block{industrialforegoing:mob_duplicator}",
+  "block_entity": "industrialforegoing:mob_duplicator",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    64.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mob_slaughter_factory": {
+  "id": "industrialforegoing:mob_slaughter_factory",
+  "state": "Block{industrialforegoing:mob_slaughter_factory}[subfacing=north]",
+  "block_entity": "industrialforegoing:mob_slaughter_factory",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_crimed": {
+  "id": "industrialforegoing:mycelial_crimed",
+  "state": "Block{industrialforegoing:mycelial_crimed}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_crimed",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_culinary": {
+  "id": "industrialforegoing:mycelial_culinary",
+  "state": "Block{industrialforegoing:mycelial_culinary}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_culinary",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_death": {
+  "id": "industrialforegoing:mycelial_death",
+  "state": "Block{industrialforegoing:mycelial_death}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_death",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_disenchantment": {
+  "id": "industrialforegoing:mycelial_disenchantment",
+  "state": "Block{industrialforegoing:mycelial_disenchantment}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_disenchantment",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ],
+   [
+    65.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_ender": {
+  "id": "industrialforegoing:mycelial_ender",
+  "state": "Block{industrialforegoing:mycelial_ender}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_ender",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_explosive": {
+  "id": "industrialforegoing:mycelial_explosive",
+  "state": "Block{industrialforegoing:mycelial_explosive}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_explosive",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_frosty": {
+  "id": "industrialforegoing:mycelial_frosty",
+  "state": "Block{industrialforegoing:mycelial_frosty}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_frosty",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_furnace": {
+  "id": "industrialforegoing:mycelial_furnace",
+  "state": "Block{industrialforegoing:mycelial_furnace}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_furnace",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_halitosis": {
+  "id": "industrialforegoing:mycelial_halitosis",
+  "state": "Block{industrialforegoing:mycelial_halitosis}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_halitosis",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_magma": {
+  "id": "industrialforegoing:mycelial_magma",
+  "state": "Block{industrialforegoing:mycelial_magma}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_magma",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    65.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_meatallurgic": {
+  "id": "industrialforegoing:mycelial_meatallurgic",
+  "state": "Block{industrialforegoing:mycelial_meatallurgic}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_meatallurgic",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    65.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_netherstar": {
+  "id": "industrialforegoing:mycelial_netherstar",
+  "state": "Block{industrialforegoing:mycelial_netherstar}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_netherstar",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_pink": {
+  "id": "industrialforegoing:mycelial_pink",
+  "state": "Block{industrialforegoing:mycelial_pink}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_pink",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "industrialforegoing:mycelial_potion": {
+  "id": "industrialforegoing:mycelial_potion",
+  "state": "Block{industrialforegoing:mycelial_potion}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_potion",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_reactor": {
+  "id": "industrialforegoing:mycelial_reactor",
+  "state": "Block{industrialforegoing:mycelial_reactor}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_reactor",
+  "energy": {
+   "any": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_rocket": {
+  "id": "industrialforegoing:mycelial_rocket",
+  "state": "Block{industrialforegoing:mycelial_rocket}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_rocket",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    44.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:mycelial_slimey": {
+  "id": "industrialforegoing:mycelial_slimey",
+  "state": "Block{industrialforegoing:mycelial_slimey}[subfacing=north]",
+  "block_entity": "industrialforegoing:mycelial_slimey",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    65.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:ore_laser_base": {
+  "id": "industrialforegoing:ore_laser_base",
+  "state": "Block{industrialforegoing:ore_laser_base}",
+  "block_entity": "industrialforegoing:ore_laser_base",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    30.0,
+    24.0
+   ],
+   [
+    48.0,
+    24.0
+   ],
+   [
+    30.0,
+    42.0
+   ],
+   [
+    48.0,
+    42.0
+   ],
+   [
+    30.0,
+    60.0
+   ],
+   [
+    48.0,
+    60.0
+   ],
+   [
+    74.0,
+    24.0
+   ],
+   [
+    92.0,
+    24.0
+   ],
+   [
+    110.0,
+    24.0
+   ],
+   [
+    128.0,
+    24.0
+   ],
+   [
+    146.0,
+    24.0
+   ],
+   [
+    74.0,
+    42.0
+   ],
+   [
+    92.0,
+    42.0
+   ],
+   [
+    110.0,
+    42.0
+   ],
+   [
+    128.0,
+    42.0
+   ],
+   [
+    146.0,
+    42.0
+   ],
+   [
+    74.0,
+    60.0
+   ],
+   [
+    92.0,
+    60.0
+   ],
+   [
+    110.0,
+    60.0
+   ],
+   [
+    128.0,
+    60.0
+   ],
+   [
+    146.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:pitiful_generator": {
+  "id": "industrialforegoing:pitiful_generator",
+  "state": "Block{industrialforegoing:pitiful_generator}[subfacing=north]",
+  "block_entity": "industrialforegoing:pitiful_generator",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    46.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:plant_fertilizer": {
+  "id": "industrialforegoing:plant_fertilizer",
+  "state": "Block{industrialforegoing:plant_fertilizer}[subfacing=north]",
+  "block_entity": "industrialforegoing:plant_fertilizer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    50.0,
+    22.0
+   ],
+   [
+    68.0,
+    22.0
+   ],
+   [
+    86.0,
+    22.0
+   ],
+   [
+    104.0,
+    22.0
+   ],
+   [
+    122.0,
+    22.0
+   ],
+   [
+    140.0,
+    22.0
+   ],
+   [
+    50.0,
+    40.0
+   ],
+   [
+    68.0,
+    40.0
+   ],
+   [
+    86.0,
+    40.0
+   ],
+   [
+    104.0,
+    40.0
+   ],
+   [
+    122.0,
+    40.0
+   ],
+   [
+    140.0,
+    40.0
+   ],
+   [
+    50.0,
+    58.0
+   ],
+   [
+    68.0,
+    58.0
+   ],
+   [
+    86.0,
+    58.0
+   ],
+   [
+    104.0,
+    58.0
+   ],
+   [
+    122.0,
+    58.0
+   ],
+   [
+    140.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:plant_gatherer": {
+  "id": "industrialforegoing:plant_gatherer",
+  "state": "Block{industrialforegoing:plant_gatherer}[subfacing=north]",
+  "block_entity": "industrialforegoing:plant_gatherer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    1000.0
+   ],
+   "down": [
+    8000.0,
+    1000.0
+   ],
+   "up": [
+    8000.0,
+    1000.0
+   ],
+   "north": [
+    8000.0,
+    1000.0
+   ],
+   "south": [
+    8000.0,
+    1000.0
+   ],
+   "west": [
+    8000.0,
+    1000.0
+   ],
+   "east": [
+    8000.0,
+    1000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    78.0,
+    22.0
+   ],
+   [
+    96.0,
+    22.0
+   ],
+   [
+    114.0,
+    22.0
+   ],
+   [
+    132.0,
+    22.0
+   ],
+   [
+    150.0,
+    22.0
+   ],
+   [
+    78.0,
+    40.0
+   ],
+   [
+    96.0,
+    40.0
+   ],
+   [
+    114.0,
+    40.0
+   ],
+   [
+    132.0,
+    40.0
+   ],
+   [
+    150.0,
+    40.0
+   ],
+   [
+    78.0,
+    58.0
+   ],
+   [
+    96.0,
+    58.0
+   ],
+   [
+    114.0,
+    58.0
+   ],
+   [
+    132.0,
+    58.0
+   ],
+   [
+    150.0,
+    58.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:plant_sower": {
+  "id": "industrialforegoing:plant_sower",
+  "state": "Block{industrialforegoing:plant_sower}[subfacing=north]",
+  "block_entity": "industrialforegoing:plant_sower",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    108.0,
+    22.0
+   ],
+   [
+    126.0,
+    22.0
+   ],
+   [
+    144.0,
+    22.0
+   ],
+   [
+    108.0,
+    40.0
+   ],
+   [
+    126.0,
+    40.0
+   ],
+   [
+    144.0,
+    40.0
+   ],
+   [
+    108.0,
+    58.0
+   ],
+   [
+    126.0,
+    58.0
+   ],
+   [
+    144.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:potion_brewer": {
+  "id": "industrialforegoing:potion_brewer",
+  "state": "Block{industrialforegoing:potion_brewer}[subfacing=north]",
+  "block_entity": "industrialforegoing:potion_brewer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 13,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 13,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 13,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 13,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 13,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 13,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    55.0,
+    19.0
+   ],
+   [
+    73.0,
+    19.0
+   ],
+   [
+    91.0,
+    19.0
+   ],
+   [
+    109.0,
+    19.0
+   ],
+   [
+    127.0,
+    19.0
+   ],
+   [
+    145.0,
+    19.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    45.0,
+    61.0
+   ],
+   [
+    123.0,
+    42.0
+   ],
+   [
+    82.0,
+    64.0
+   ],
+   [
+    100.0,
+    64.0
+   ],
+   [
+    118.0,
+    64.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:resourceful_furnace": {
+  "id": "industrialforegoing:resourceful_furnace",
+  "state": "Block{industrialforegoing:resourceful_furnace}[subfacing=north]",
+  "block_entity": "industrialforegoing:resourceful_furnace",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 8,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    44.0,
+    40.0
+   ],
+   [
+    44.0,
+    58.0
+   ],
+   [
+    110.0,
+    22.0
+   ],
+   [
+    110.0,
+    40.0
+   ],
+   [
+    110.0,
+    58.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:sewage_composter": {
+  "id": "industrialforegoing:sewage_composter",
+  "state": "Block{industrialforegoing:sewage_composter}[subfacing=north]",
+  "block_entity": "industrialforegoing:sewage_composter",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    90.0,
+    22.0
+   ],
+   [
+    108.0,
+    22.0
+   ],
+   [
+    126.0,
+    22.0
+   ],
+   [
+    144.0,
+    22.0
+   ],
+   [
+    90.0,
+    40.0
+   ],
+   [
+    108.0,
+    40.0
+   ],
+   [
+    126.0,
+    40.0
+   ],
+   [
+    144.0,
+    40.0
+   ],
+   [
+    90.0,
+    58.0
+   ],
+   [
+    108.0,
+    58.0
+   ],
+   [
+    126.0,
+    58.0
+   ],
+   [
+    144.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:sewer": {
+  "id": "industrialforegoing:sewer",
+  "state": "Block{industrialforegoing:sewer}[subfacing=north]",
+  "block_entity": "industrialforegoing:sewer",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:simulated_hydroponic_bed": {
+  "id": "industrialforegoing:simulated_hydroponic_bed",
+  "state": "Block{industrialforegoing:simulated_hydroponic_bed}",
+  "block_entity": "industrialforegoing:simulated_hydroponic_bed",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 23,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 23,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 23,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 23,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 23,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 23,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    45.0,
+    22.0
+   ],
+   [
+    63.0,
+    22.0
+   ],
+   [
+    81.0,
+    22.0
+   ],
+   [
+    99.0,
+    22.0
+   ],
+   [
+    117.0,
+    22.0
+   ],
+   [
+    135.0,
+    22.0
+   ],
+   [
+    153.0,
+    22.0
+   ],
+   [
+    45.0,
+    40.0
+   ],
+   [
+    63.0,
+    40.0
+   ],
+   [
+    81.0,
+    40.0
+   ],
+   [
+    99.0,
+    40.0
+   ],
+   [
+    117.0,
+    40.0
+   ],
+   [
+    135.0,
+    40.0
+   ],
+   [
+    153.0,
+    40.0
+   ],
+   [
+    45.0,
+    58.0
+   ],
+   [
+    63.0,
+    58.0
+   ],
+   [
+    81.0,
+    58.0
+   ],
+   [
+    99.0,
+    58.0
+   ],
+   [
+    117.0,
+    58.0
+   ],
+   [
+    135.0,
+    58.0
+   ],
+   [
+    153.0,
+    58.0
+   ],
+   [
+    106.0,
+    80.0
+   ],
+   [
+    79.0,
+    80.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:sludge_refiner": {
+  "id": "industrialforegoing:sludge_refiner",
+  "state": "Block{industrialforegoing:sludge_refiner}[subfacing=north]",
+  "block_entity": "industrialforegoing:sludge_refiner",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    80.0,
+    22.0
+   ],
+   [
+    98.0,
+    22.0
+   ],
+   [
+    116.0,
+    22.0
+   ],
+   [
+    134.0,
+    22.0
+   ],
+   [
+    152.0,
+    22.0
+   ],
+   [
+    80.0,
+    40.0
+   ],
+   [
+    98.0,
+    40.0
+   ],
+   [
+    116.0,
+    40.0
+   ],
+   [
+    134.0,
+    40.0
+   ],
+   [
+    152.0,
+    40.0
+   ],
+   [
+    80.0,
+    58.0
+   ],
+   [
+    98.0,
+    58.0
+   ],
+   [
+    116.0,
+    58.0
+   ],
+   [
+    134.0,
+    58.0
+   ],
+   [
+    152.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:spores_recreator": {
+  "id": "industrialforegoing:spores_recreator",
+  "state": "Block{industrialforegoing:spores_recreator}[subfacing=north]",
+  "block_entity": "industrialforegoing:spores_recreator",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 14,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ],
+   [
+    53.0,
+    22.0
+   ],
+   [
+    53.0,
+    40.0
+   ],
+   [
+    53.0,
+    58.0
+   ],
+   [
+    110.0,
+    22.0
+   ],
+   [
+    128.0,
+    22.0
+   ],
+   [
+    146.0,
+    22.0
+   ],
+   [
+    110.0,
+    40.0
+   ],
+   [
+    128.0,
+    40.0
+   ],
+   [
+    146.0,
+    40.0
+   ],
+   [
+    110.0,
+    58.0
+   ],
+   [
+    128.0,
+    58.0
+   ],
+   [
+    146.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:stasis_chamber": {
+  "id": "industrialforegoing:stasis_chamber",
+  "state": "Block{industrialforegoing:stasis_chamber}[subfacing=north]",
+  "block_entity": "industrialforegoing:stasis_chamber",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:transporter": {
+  "id": "industrialforegoing:transporter",
+  "state": "Block{industrialforegoing:transporter}[waterlogged=false]",
+  "block_entity": "industrialforegoing:transporter",
+  "items": {
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "industrialforegoing:washing_factory": {
+  "id": "industrialforegoing:washing_factory",
+  "state": "Block{industrialforegoing:washing_factory}[subfacing=north]",
+  "block_entity": "industrialforegoing:washing_factory",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    40.0,
+    40.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:water_condensator": {
+  "id": "industrialforegoing:water_condensator",
+  "state": "Block{industrialforegoing:water_condensator}[subfacing=north]",
+  "block_entity": "industrialforegoing:water_condensator",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    180.0,
+    101.0
+   ],
+   [
+    180.0,
+    154.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "industrialforegoing:wither_builder": {
+  "id": "industrialforegoing:wither_builder",
+  "state": "Block{industrialforegoing:wither_builder}[subfacing=north]",
+  "block_entity": "industrialforegoing:wither_builder",
+  "energy": {
+   "any": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   },
+   "down": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   },
+   "up": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   },
+   "north": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   },
+   "south": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   },
+   "west": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   },
+   "east": {
+    "max": 70000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 70000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    180.0,
+    11.0
+   ],
+   [
+    180.0,
+    29.0
+   ],
+   [
+    180.0,
+    47.0
+   ],
+   [
+    180.0,
+    65.0
+   ],
+   [
+    64.0,
+    25.0
+   ],
+   [
+    82.0,
+    25.0
+   ],
+   [
+    100.0,
+    25.0
+   ],
+   [
+    64.0,
+    43.0
+   ],
+   [
+    82.0,
+    43.0
+   ],
+   [
+    100.0,
+    43.0
+   ],
+   [
+    82.0,
+    61.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ }
+}

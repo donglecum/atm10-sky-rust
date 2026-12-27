@@ -1,0 +1,7 @@
+{
+ "cb_multipart:multipart": {
+  "id": "cb_multipart:multipart",
+  "state": "Block{cb_multipart:multipart}",
+  "block_entity": "cb_multipart:saved_multipart"
+ }
+}

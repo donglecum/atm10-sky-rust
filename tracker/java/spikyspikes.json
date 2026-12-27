@@ -1,0 +1,32 @@
+{
+ "spikyspikes:diamond_spike": {
+  "id": "spikyspikes:diamond_spike",
+  "state": "Block{spikyspikes:diamond_spike}[facing=up,waterlogged=false]",
+  "block_entity": "spikyspikes:spike"
+ },
+ "spikyspikes:golden_spike": {
+  "id": "spikyspikes:golden_spike",
+  "state": "Block{spikyspikes:golden_spike}[facing=up,waterlogged=false]",
+  "block_entity": "spikyspikes:spike"
+ },
+ "spikyspikes:iron_spike": {
+  "id": "spikyspikes:iron_spike",
+  "state": "Block{spikyspikes:iron_spike}[facing=up,waterlogged=false]",
+  "block_entity": "spikyspikes:spike"
+ },
+ "spikyspikes:netherite_spike": {
+  "id": "spikyspikes:netherite_spike",
+  "state": "Block{spikyspikes:netherite_spike}[facing=up,waterlogged=false]",
+  "block_entity": "spikyspikes:spike"
+ },
+ "spikyspikes:stone_spike": {
+  "id": "spikyspikes:stone_spike",
+  "state": "Block{spikyspikes:stone_spike}[facing=up,waterlogged=false]",
+  "block_entity": "spikyspikes:spike"
+ },
+ "spikyspikes:wooden_spike": {
+  "id": "spikyspikes:wooden_spike",
+  "state": "Block{spikyspikes:wooden_spike}[facing=up,waterlogged=false]",
+  "block_entity": "spikyspikes:spike"
+ }
+}

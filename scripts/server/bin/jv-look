@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+"""jv-look: take the pictures `/look shoot <regex>` announces in the Java game's KubeJS log, into tracker/java/shots/<mod>/<block>.{world,menu}.png (until 'SHOT done')"""
+import os, pathlib, re, subprocess, time
+L = pathlib.Path.home() / ".local/share/horizon/instances/atm10-java/logs/kubejs/server.log"
+O = pathlib.Path("$REPO/tracker/java/shots"); E = {**os.environ, "DISPLAY": ":78"}
+f = open(L, errors="replace"); f.seek(0, 2); n = 0; jobs = []
+while True:
+    line = f.readline()
+    if not line: time.sleep(0.05); continue
+    m = re.search(r"SHOT (world|menu|move|done) (\S+)(?: (\w+))?", line)
+    if not m: continue
+    if m[1] == "done": break
+    if m[1] == "move": subprocess.run(["xdotool", "mousemove", "800", "12"], env=E); continue
+    ns, name = m[2].split(":"); d = O / ns; d.mkdir(parents=True, exist_ok=True)
+    crop = "620x560+490+170" if m[1] == "world" else "1000x760+300+70"
+    jobs.append(subprocess.Popen(["import", "-display", ":78", "-window", "root", "-crop", crop, "+repage", "-quality", "95", str(d / f"{name.replace('/', '_')}.{m[1]}.png")], env=E)); n += 1
+    jobs = [j for j in jobs if j.poll() is None]
+for j in jobs: j.wait()
+print(f"{n} pictures")

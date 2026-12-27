@@ -1,0 +1,35 @@
+# bigreactors: 27 of 113 ids missing, 3 exist without the recipe the original has
+
+## Missing ids
+bigreactors:anglesite_ore
+bigreactors:basic_reactorpowertapfe_passive
+bigreactors:basic_turbinefluidport_forge_passive
+bigreactors:basic_turbinepowertapfe_passive
+bigreactors:benitoite_ore
+bigreactors:blutonium_bucket
+bigreactors:cryomisi_bucket
+bigreactors:cyanite_bucket
+bigreactors:deepslate_yellorite_ore
+bigreactors:energizercomputerport
+bigreactors:energizerpowerportfe_active
+bigreactors:magentite_bucket
+bigreactors:redfrigium_bucket
+bigreactors:reinforced_reactorcomputerport
+bigreactors:reinforced_reactorfluidport_forge_passive
+bigreactors:reinforced_reactorfluidport_mekanism_passive
+bigreactors:reinforced_reactorpowertapfe_passive
+bigreactors:reinforced_turbinecomputerport
+bigreactors:reinforced_turbinefluidport_forge_passive
+bigreactors:reinforced_turbinepowertapfe_passive
+bigreactors:rossinite_bucket
+bigreactors:steam_bucket
+bigreactors:tangerium_bucket
+bigreactors:verderium_bucket
+bigreactors:wrench
+bigreactors:yellorite_ore
+bigreactors:yellorium_bucket
+
+## Exist, but nothing makes them (the original has a recipe)
+bigreactors:reinforced_reactorcontrolrod
+bigreactors:reinforced_reactorfuelrod
+bigreactors:reinforced_reactorsolidaccessport

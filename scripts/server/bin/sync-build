@@ -1,0 +1,21 @@
+#!/usr/bin/env python3
+"""sync-build: put the data/ and assets/ of every installed atm10-next package into the newest finished build (data changes without a rebuild)."""
+import glob, os, sys, zipfile
+H = os.path.expanduser("~"); V = max(glob.glob(H + "/.local/share/horizon-launcher/versions/native-fe2aeab-*/"), key=os.path.getmtime) + "horizon-native-mods/"
+tot = 0
+for p in glob.glob(H + "/.local/share/horizon/instances/atm10-next/horizon-native-mods/*.hmod"):
+    m = os.path.basename(p)[:-5]; d = V + m
+    if not os.path.isdir(d): continue
+    c = 0
+    with zipfile.ZipFile(p) as z:
+        want = {i.filename: i for i in z.infolist() if i.filename.startswith(("data/", "assets/")) and not i.is_dir()}
+        have = {os.path.relpath(os.path.join(r, f), d): os.path.join(r, f) for t in ("data", "assets") for r, _, fs in os.walk(os.path.join(d, t)) for f in fs}
+        for k in have.keys() - want.keys(): os.remove(have[k]); c += 1
+        for k, i in want.items():
+            if k in have and os.path.getsize(have[k]) == i.file_size and open(have[k], "rb").read() == z.read(i): continue
+            q = os.path.join(d, k); os.makedirs(os.path.dirname(q), exist_ok=True); b = z.read(i)
+            if os.path.exists(q): os.remove(q)
+            open(q, "wb").write(b); c += 1
+    tot += c
+    if c: print(m, c, end="; ")
+print("\n", tot, "files synced into", V)

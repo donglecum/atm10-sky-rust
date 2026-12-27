@@ -1,0 +1,4261 @@
+{
+ "refurbished_furniture:acacia_basin": {
+  "id": "refurbished_furniture:acacia_basin",
+  "state": "Block{refurbished_furniture:acacia_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:acacia_bath": {
+  "id": "refurbished_furniture:acacia_bath",
+  "state": "Block{refurbished_furniture:acacia_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:acacia_crate": {
+  "id": "refurbished_furniture:acacia_crate",
+  "state": "Block{refurbished_furniture:acacia_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:acacia_cutting_board": {
+  "id": "refurbished_furniture:acacia_cutting_board",
+  "state": "Block{refurbished_furniture:acacia_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:acacia_dark_ceiling_fan": {
+  "id": "refurbished_furniture:acacia_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:acacia_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:acacia_drawer": {
+  "id": "refurbished_furniture:acacia_drawer",
+  "state": "Block{refurbished_furniture:acacia_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:acacia_kitchen_drawer": {
+  "id": "refurbished_furniture:acacia_kitchen_drawer",
+  "state": "Block{refurbished_furniture:acacia_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:acacia_kitchen_sink": {
+  "id": "refurbished_furniture:acacia_kitchen_sink",
+  "state": "Block{refurbished_furniture:acacia_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:acacia_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:acacia_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:acacia_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:acacia_light_ceiling_fan": {
+  "id": "refurbished_furniture:acacia_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:acacia_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:acacia_mail_box": {
+  "id": "refurbished_furniture:acacia_mail_box",
+  "state": "Block{refurbished_furniture:acacia_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:acacia_storage_cabinet": {
+  "id": "refurbished_furniture:acacia_storage_cabinet",
+  "state": "Block{refurbished_furniture:acacia_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:acacia_storage_jar": {
+  "id": "refurbished_furniture:acacia_storage_jar",
+  "state": "Block{refurbished_furniture:acacia_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:acacia_toilet": {
+  "id": "refurbished_furniture:acacia_toilet",
+  "state": "Block{refurbished_furniture:acacia_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:birch_basin": {
+  "id": "refurbished_furniture:birch_basin",
+  "state": "Block{refurbished_furniture:birch_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:birch_bath": {
+  "id": "refurbished_furniture:birch_bath",
+  "state": "Block{refurbished_furniture:birch_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:birch_crate": {
+  "id": "refurbished_furniture:birch_crate",
+  "state": "Block{refurbished_furniture:birch_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:birch_cutting_board": {
+  "id": "refurbished_furniture:birch_cutting_board",
+  "state": "Block{refurbished_furniture:birch_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:birch_dark_ceiling_fan": {
+  "id": "refurbished_furniture:birch_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:birch_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:birch_drawer": {
+  "id": "refurbished_furniture:birch_drawer",
+  "state": "Block{refurbished_furniture:birch_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:birch_kitchen_drawer": {
+  "id": "refurbished_furniture:birch_kitchen_drawer",
+  "state": "Block{refurbished_furniture:birch_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:birch_kitchen_sink": {
+  "id": "refurbished_furniture:birch_kitchen_sink",
+  "state": "Block{refurbished_furniture:birch_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:birch_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:birch_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:birch_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:birch_light_ceiling_fan": {
+  "id": "refurbished_furniture:birch_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:birch_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:birch_mail_box": {
+  "id": "refurbished_furniture:birch_mail_box",
+  "state": "Block{refurbished_furniture:birch_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:birch_storage_cabinet": {
+  "id": "refurbished_furniture:birch_storage_cabinet",
+  "state": "Block{refurbished_furniture:birch_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:birch_storage_jar": {
+  "id": "refurbished_furniture:birch_storage_jar",
+  "state": "Block{refurbished_furniture:birch_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:birch_toilet": {
+  "id": "refurbished_furniture:birch_toilet",
+  "state": "Block{refurbished_furniture:birch_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:black_basin": {
+  "id": "refurbished_furniture:black_basin",
+  "state": "Block{refurbished_furniture:black_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:black_bath": {
+  "id": "refurbished_furniture:black_bath",
+  "state": "Block{refurbished_furniture:black_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:black_cooler": {
+  "id": "refurbished_furniture:black_cooler",
+  "state": "Block{refurbished_furniture:black_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:black_grill": {
+  "id": "refurbished_furniture:black_grill",
+  "state": "Block{refurbished_furniture:black_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:black_kitchen_drawer": {
+  "id": "refurbished_furniture:black_kitchen_drawer",
+  "state": "Block{refurbished_furniture:black_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:black_kitchen_sink": {
+  "id": "refurbished_furniture:black_kitchen_sink",
+  "state": "Block{refurbished_furniture:black_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:black_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:black_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:black_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:black_lamp": {
+  "id": "refurbished_furniture:black_lamp",
+  "state": "Block{refurbished_furniture:black_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:black_toilet": {
+  "id": "refurbished_furniture:black_toilet",
+  "state": "Block{refurbished_furniture:black_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:blue_basin": {
+  "id": "refurbished_furniture:blue_basin",
+  "state": "Block{refurbished_furniture:blue_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:blue_bath": {
+  "id": "refurbished_furniture:blue_bath",
+  "state": "Block{refurbished_furniture:blue_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:blue_cooler": {
+  "id": "refurbished_furniture:blue_cooler",
+  "state": "Block{refurbished_furniture:blue_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:blue_grill": {
+  "id": "refurbished_furniture:blue_grill",
+  "state": "Block{refurbished_furniture:blue_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:blue_kitchen_drawer": {
+  "id": "refurbished_furniture:blue_kitchen_drawer",
+  "state": "Block{refurbished_furniture:blue_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:blue_kitchen_sink": {
+  "id": "refurbished_furniture:blue_kitchen_sink",
+  "state": "Block{refurbished_furniture:blue_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:blue_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:blue_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:blue_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:blue_lamp": {
+  "id": "refurbished_furniture:blue_lamp",
+  "state": "Block{refurbished_furniture:blue_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:blue_toilet": {
+  "id": "refurbished_furniture:blue_toilet",
+  "state": "Block{refurbished_furniture:blue_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:brown_basin": {
+  "id": "refurbished_furniture:brown_basin",
+  "state": "Block{refurbished_furniture:brown_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:brown_bath": {
+  "id": "refurbished_furniture:brown_bath",
+  "state": "Block{refurbished_furniture:brown_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:brown_cooler": {
+  "id": "refurbished_furniture:brown_cooler",
+  "state": "Block{refurbished_furniture:brown_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:brown_grill": {
+  "id": "refurbished_furniture:brown_grill",
+  "state": "Block{refurbished_furniture:brown_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:brown_kitchen_drawer": {
+  "id": "refurbished_furniture:brown_kitchen_drawer",
+  "state": "Block{refurbished_furniture:brown_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:brown_kitchen_sink": {
+  "id": "refurbished_furniture:brown_kitchen_sink",
+  "state": "Block{refurbished_furniture:brown_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:brown_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:brown_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:brown_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:brown_lamp": {
+  "id": "refurbished_furniture:brown_lamp",
+  "state": "Block{refurbished_furniture:brown_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:brown_toilet": {
+  "id": "refurbished_furniture:brown_toilet",
+  "state": "Block{refurbished_furniture:brown_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:cherry_basin": {
+  "id": "refurbished_furniture:cherry_basin",
+  "state": "Block{refurbished_furniture:cherry_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:cherry_bath": {
+  "id": "refurbished_furniture:cherry_bath",
+  "state": "Block{refurbished_furniture:cherry_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:cherry_crate": {
+  "id": "refurbished_furniture:cherry_crate",
+  "state": "Block{refurbished_furniture:cherry_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:cherry_cutting_board": {
+  "id": "refurbished_furniture:cherry_cutting_board",
+  "state": "Block{refurbished_furniture:cherry_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:cherry_dark_ceiling_fan": {
+  "id": "refurbished_furniture:cherry_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:cherry_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:cherry_drawer": {
+  "id": "refurbished_furniture:cherry_drawer",
+  "state": "Block{refurbished_furniture:cherry_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:cherry_kitchen_drawer": {
+  "id": "refurbished_furniture:cherry_kitchen_drawer",
+  "state": "Block{refurbished_furniture:cherry_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:cherry_kitchen_sink": {
+  "id": "refurbished_furniture:cherry_kitchen_sink",
+  "state": "Block{refurbished_furniture:cherry_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:cherry_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:cherry_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:cherry_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:cherry_light_ceiling_fan": {
+  "id": "refurbished_furniture:cherry_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:cherry_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:cherry_mail_box": {
+  "id": "refurbished_furniture:cherry_mail_box",
+  "state": "Block{refurbished_furniture:cherry_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:cherry_storage_cabinet": {
+  "id": "refurbished_furniture:cherry_storage_cabinet",
+  "state": "Block{refurbished_furniture:cherry_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:cherry_storage_jar": {
+  "id": "refurbished_furniture:cherry_storage_jar",
+  "state": "Block{refurbished_furniture:cherry_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:cherry_toilet": {
+  "id": "refurbished_furniture:cherry_toilet",
+  "state": "Block{refurbished_furniture:cherry_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:computer": {
+  "id": "refurbished_furniture:computer",
+  "state": "Block{refurbished_furniture:computer}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:computer"
+ },
+ "refurbished_furniture:crimson_basin": {
+  "id": "refurbished_furniture:crimson_basin",
+  "state": "Block{refurbished_furniture:crimson_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:crimson_bath": {
+  "id": "refurbished_furniture:crimson_bath",
+  "state": "Block{refurbished_furniture:crimson_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:crimson_crate": {
+  "id": "refurbished_furniture:crimson_crate",
+  "state": "Block{refurbished_furniture:crimson_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:crimson_cutting_board": {
+  "id": "refurbished_furniture:crimson_cutting_board",
+  "state": "Block{refurbished_furniture:crimson_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:crimson_dark_ceiling_fan": {
+  "id": "refurbished_furniture:crimson_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:crimson_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:crimson_drawer": {
+  "id": "refurbished_furniture:crimson_drawer",
+  "state": "Block{refurbished_furniture:crimson_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:crimson_kitchen_drawer": {
+  "id": "refurbished_furniture:crimson_kitchen_drawer",
+  "state": "Block{refurbished_furniture:crimson_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:crimson_kitchen_sink": {
+  "id": "refurbished_furniture:crimson_kitchen_sink",
+  "state": "Block{refurbished_furniture:crimson_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:crimson_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:crimson_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:crimson_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:crimson_light_ceiling_fan": {
+  "id": "refurbished_furniture:crimson_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:crimson_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:crimson_mail_box": {
+  "id": "refurbished_furniture:crimson_mail_box",
+  "state": "Block{refurbished_furniture:crimson_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:crimson_storage_cabinet": {
+  "id": "refurbished_furniture:crimson_storage_cabinet",
+  "state": "Block{refurbished_furniture:crimson_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:crimson_storage_jar": {
+  "id": "refurbished_furniture:crimson_storage_jar",
+  "state": "Block{refurbished_furniture:crimson_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:crimson_toilet": {
+  "id": "refurbished_furniture:crimson_toilet",
+  "state": "Block{refurbished_furniture:crimson_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:cyan_basin": {
+  "id": "refurbished_furniture:cyan_basin",
+  "state": "Block{refurbished_furniture:cyan_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:cyan_bath": {
+  "id": "refurbished_furniture:cyan_bath",
+  "state": "Block{refurbished_furniture:cyan_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:cyan_cooler": {
+  "id": "refurbished_furniture:cyan_cooler",
+  "state": "Block{refurbished_furniture:cyan_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:cyan_grill": {
+  "id": "refurbished_furniture:cyan_grill",
+  "state": "Block{refurbished_furniture:cyan_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:cyan_kitchen_drawer": {
+  "id": "refurbished_furniture:cyan_kitchen_drawer",
+  "state": "Block{refurbished_furniture:cyan_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:cyan_kitchen_sink": {
+  "id": "refurbished_furniture:cyan_kitchen_sink",
+  "state": "Block{refurbished_furniture:cyan_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:cyan_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:cyan_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:cyan_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:cyan_lamp": {
+  "id": "refurbished_furniture:cyan_lamp",
+  "state": "Block{refurbished_furniture:cyan_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:cyan_toilet": {
+  "id": "refurbished_furniture:cyan_toilet",
+  "state": "Block{refurbished_furniture:cyan_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:dark_ceiling_light": {
+  "id": "refurbished_furniture:dark_ceiling_light",
+  "state": "Block{refurbished_furniture:dark_ceiling_light}[face=floor,facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:dark_electricity_generator": {
+  "id": "refurbished_furniture:dark_electricity_generator",
+  "state": "Block{refurbished_furniture:dark_electricity_generator}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:electricity_generator"
+ },
+ "refurbished_furniture:dark_freezer": {
+  "id": "refurbished_furniture:dark_freezer",
+  "state": "Block{refurbished_furniture:dark_freezer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:freezer",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refurbished_furniture:dark_fridge": {
+  "id": "refurbished_furniture:dark_fridge",
+  "state": "Block{refurbished_furniture:dark_fridge}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:fridge"
+ },
+ "refurbished_furniture:dark_lightswitch": {
+  "id": "refurbished_furniture:dark_lightswitch",
+  "state": "Block{refurbished_furniture:dark_lightswitch}[enabled=false,face=wall,facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:lightswitch"
+ },
+ "refurbished_furniture:dark_microwave": {
+  "id": "refurbished_furniture:dark_microwave",
+  "state": "Block{refurbished_furniture:dark_microwave}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:microwave"
+ },
+ "refurbished_furniture:dark_oak_basin": {
+  "id": "refurbished_furniture:dark_oak_basin",
+  "state": "Block{refurbished_furniture:dark_oak_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:dark_oak_bath": {
+  "id": "refurbished_furniture:dark_oak_bath",
+  "state": "Block{refurbished_furniture:dark_oak_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:dark_oak_crate": {
+  "id": "refurbished_furniture:dark_oak_crate",
+  "state": "Block{refurbished_furniture:dark_oak_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:dark_oak_cutting_board": {
+  "id": "refurbished_furniture:dark_oak_cutting_board",
+  "state": "Block{refurbished_furniture:dark_oak_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:dark_oak_dark_ceiling_fan": {
+  "id": "refurbished_furniture:dark_oak_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:dark_oak_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:dark_oak_drawer": {
+  "id": "refurbished_furniture:dark_oak_drawer",
+  "state": "Block{refurbished_furniture:dark_oak_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:dark_oak_kitchen_drawer": {
+  "id": "refurbished_furniture:dark_oak_kitchen_drawer",
+  "state": "Block{refurbished_furniture:dark_oak_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:dark_oak_kitchen_sink": {
+  "id": "refurbished_furniture:dark_oak_kitchen_sink",
+  "state": "Block{refurbished_furniture:dark_oak_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:dark_oak_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:dark_oak_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:dark_oak_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:dark_oak_light_ceiling_fan": {
+  "id": "refurbished_furniture:dark_oak_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:dark_oak_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:dark_oak_mail_box": {
+  "id": "refurbished_furniture:dark_oak_mail_box",
+  "state": "Block{refurbished_furniture:dark_oak_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:dark_oak_storage_cabinet": {
+  "id": "refurbished_furniture:dark_oak_storage_cabinet",
+  "state": "Block{refurbished_furniture:dark_oak_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:dark_oak_storage_jar": {
+  "id": "refurbished_furniture:dark_oak_storage_jar",
+  "state": "Block{refurbished_furniture:dark_oak_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:dark_oak_toilet": {
+  "id": "refurbished_furniture:dark_oak_toilet",
+  "state": "Block{refurbished_furniture:dark_oak_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:dark_range_hood": {
+  "id": "refurbished_furniture:dark_range_hood",
+  "state": "Block{refurbished_furniture:dark_range_hood}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:range_hood"
+ },
+ "refurbished_furniture:dark_stove": {
+  "id": "refurbished_furniture:dark_stove",
+  "state": "Block{refurbished_furniture:dark_stove}[facing=north,lit=false,open=false,powered=false]",
+  "block_entity": "refurbished_furniture:stove",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refurbished_furniture:dark_toaster": {
+  "id": "refurbished_furniture:dark_toaster",
+  "state": "Block{refurbished_furniture:dark_toaster}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:toaster"
+ },
+ "refurbished_furniture:door_mat": {
+  "id": "refurbished_furniture:door_mat",
+  "state": "Block{refurbished_furniture:door_mat}[facing=north]",
+  "block_entity": "refurbished_furniture:door_mat"
+ },
+ "refurbished_furniture:doorbell": {
+  "id": "refurbished_furniture:doorbell",
+  "state": "Block{refurbished_furniture:doorbell}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:doorbell"
+ },
+ "refurbished_furniture:frying_pan": {
+  "id": "refurbished_furniture:frying_pan",
+  "state": "Block{refurbished_furniture:frying_pan}[facing=north,lit=false]",
+  "block_entity": "refurbished_furniture:frying_pan"
+ },
+ "refurbished_furniture:gray_basin": {
+  "id": "refurbished_furniture:gray_basin",
+  "state": "Block{refurbished_furniture:gray_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:gray_bath": {
+  "id": "refurbished_furniture:gray_bath",
+  "state": "Block{refurbished_furniture:gray_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:gray_cooler": {
+  "id": "refurbished_furniture:gray_cooler",
+  "state": "Block{refurbished_furniture:gray_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:gray_grill": {
+  "id": "refurbished_furniture:gray_grill",
+  "state": "Block{refurbished_furniture:gray_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:gray_kitchen_drawer": {
+  "id": "refurbished_furniture:gray_kitchen_drawer",
+  "state": "Block{refurbished_furniture:gray_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:gray_kitchen_sink": {
+  "id": "refurbished_furniture:gray_kitchen_sink",
+  "state": "Block{refurbished_furniture:gray_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:gray_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:gray_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:gray_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:gray_lamp": {
+  "id": "refurbished_furniture:gray_lamp",
+  "state": "Block{refurbished_furniture:gray_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:gray_toilet": {
+  "id": "refurbished_furniture:gray_toilet",
+  "state": "Block{refurbished_furniture:gray_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:green_basin": {
+  "id": "refurbished_furniture:green_basin",
+  "state": "Block{refurbished_furniture:green_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:green_bath": {
+  "id": "refurbished_furniture:green_bath",
+  "state": "Block{refurbished_furniture:green_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:green_cooler": {
+  "id": "refurbished_furniture:green_cooler",
+  "state": "Block{refurbished_furniture:green_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:green_grill": {
+  "id": "refurbished_furniture:green_grill",
+  "state": "Block{refurbished_furniture:green_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:green_kitchen_drawer": {
+  "id": "refurbished_furniture:green_kitchen_drawer",
+  "state": "Block{refurbished_furniture:green_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:green_kitchen_sink": {
+  "id": "refurbished_furniture:green_kitchen_sink",
+  "state": "Block{refurbished_furniture:green_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:green_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:green_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:green_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:green_lamp": {
+  "id": "refurbished_furniture:green_lamp",
+  "state": "Block{refurbished_furniture:green_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:green_toilet": {
+  "id": "refurbished_furniture:green_toilet",
+  "state": "Block{refurbished_furniture:green_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:jungle_basin": {
+  "id": "refurbished_furniture:jungle_basin",
+  "state": "Block{refurbished_furniture:jungle_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:jungle_bath": {
+  "id": "refurbished_furniture:jungle_bath",
+  "state": "Block{refurbished_furniture:jungle_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:jungle_crate": {
+  "id": "refurbished_furniture:jungle_crate",
+  "state": "Block{refurbished_furniture:jungle_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:jungle_cutting_board": {
+  "id": "refurbished_furniture:jungle_cutting_board",
+  "state": "Block{refurbished_furniture:jungle_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:jungle_dark_ceiling_fan": {
+  "id": "refurbished_furniture:jungle_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:jungle_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:jungle_drawer": {
+  "id": "refurbished_furniture:jungle_drawer",
+  "state": "Block{refurbished_furniture:jungle_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:jungle_kitchen_drawer": {
+  "id": "refurbished_furniture:jungle_kitchen_drawer",
+  "state": "Block{refurbished_furniture:jungle_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:jungle_kitchen_sink": {
+  "id": "refurbished_furniture:jungle_kitchen_sink",
+  "state": "Block{refurbished_furniture:jungle_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:jungle_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:jungle_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:jungle_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:jungle_light_ceiling_fan": {
+  "id": "refurbished_furniture:jungle_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:jungle_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:jungle_mail_box": {
+  "id": "refurbished_furniture:jungle_mail_box",
+  "state": "Block{refurbished_furniture:jungle_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:jungle_storage_cabinet": {
+  "id": "refurbished_furniture:jungle_storage_cabinet",
+  "state": "Block{refurbished_furniture:jungle_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:jungle_storage_jar": {
+  "id": "refurbished_furniture:jungle_storage_jar",
+  "state": "Block{refurbished_furniture:jungle_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:jungle_toilet": {
+  "id": "refurbished_furniture:jungle_toilet",
+  "state": "Block{refurbished_furniture:jungle_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_blue_basin": {
+  "id": "refurbished_furniture:light_blue_basin",
+  "state": "Block{refurbished_furniture:light_blue_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_blue_bath": {
+  "id": "refurbished_furniture:light_blue_bath",
+  "state": "Block{refurbished_furniture:light_blue_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_blue_cooler": {
+  "id": "refurbished_furniture:light_blue_cooler",
+  "state": "Block{refurbished_furniture:light_blue_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:light_blue_grill": {
+  "id": "refurbished_furniture:light_blue_grill",
+  "state": "Block{refurbished_furniture:light_blue_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:light_blue_kitchen_drawer": {
+  "id": "refurbished_furniture:light_blue_kitchen_drawer",
+  "state": "Block{refurbished_furniture:light_blue_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:light_blue_kitchen_sink": {
+  "id": "refurbished_furniture:light_blue_kitchen_sink",
+  "state": "Block{refurbished_furniture:light_blue_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_blue_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:light_blue_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:light_blue_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:light_blue_lamp": {
+  "id": "refurbished_furniture:light_blue_lamp",
+  "state": "Block{refurbished_furniture:light_blue_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:light_blue_toilet": {
+  "id": "refurbished_furniture:light_blue_toilet",
+  "state": "Block{refurbished_furniture:light_blue_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_ceiling_light": {
+  "id": "refurbished_furniture:light_ceiling_light",
+  "state": "Block{refurbished_furniture:light_ceiling_light}[face=floor,facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:light_electricity_generator": {
+  "id": "refurbished_furniture:light_electricity_generator",
+  "state": "Block{refurbished_furniture:light_electricity_generator}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:electricity_generator"
+ },
+ "refurbished_furniture:light_freezer": {
+  "id": "refurbished_furniture:light_freezer",
+  "state": "Block{refurbished_furniture:light_freezer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:freezer",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refurbished_furniture:light_fridge": {
+  "id": "refurbished_furniture:light_fridge",
+  "state": "Block{refurbished_furniture:light_fridge}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:fridge"
+ },
+ "refurbished_furniture:light_gray_basin": {
+  "id": "refurbished_furniture:light_gray_basin",
+  "state": "Block{refurbished_furniture:light_gray_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_gray_bath": {
+  "id": "refurbished_furniture:light_gray_bath",
+  "state": "Block{refurbished_furniture:light_gray_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_gray_cooler": {
+  "id": "refurbished_furniture:light_gray_cooler",
+  "state": "Block{refurbished_furniture:light_gray_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:light_gray_grill": {
+  "id": "refurbished_furniture:light_gray_grill",
+  "state": "Block{refurbished_furniture:light_gray_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:light_gray_kitchen_drawer": {
+  "id": "refurbished_furniture:light_gray_kitchen_drawer",
+  "state": "Block{refurbished_furniture:light_gray_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:light_gray_kitchen_sink": {
+  "id": "refurbished_furniture:light_gray_kitchen_sink",
+  "state": "Block{refurbished_furniture:light_gray_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_gray_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:light_gray_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:light_gray_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:light_gray_lamp": {
+  "id": "refurbished_furniture:light_gray_lamp",
+  "state": "Block{refurbished_furniture:light_gray_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:light_gray_toilet": {
+  "id": "refurbished_furniture:light_gray_toilet",
+  "state": "Block{refurbished_furniture:light_gray_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:light_lightswitch": {
+  "id": "refurbished_furniture:light_lightswitch",
+  "state": "Block{refurbished_furniture:light_lightswitch}[enabled=false,face=wall,facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:lightswitch"
+ },
+ "refurbished_furniture:light_microwave": {
+  "id": "refurbished_furniture:light_microwave",
+  "state": "Block{refurbished_furniture:light_microwave}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:microwave"
+ },
+ "refurbished_furniture:light_range_hood": {
+  "id": "refurbished_furniture:light_range_hood",
+  "state": "Block{refurbished_furniture:light_range_hood}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:range_hood"
+ },
+ "refurbished_furniture:light_stove": {
+  "id": "refurbished_furniture:light_stove",
+  "state": "Block{refurbished_furniture:light_stove}[facing=north,lit=false,open=false,powered=false]",
+  "block_entity": "refurbished_furniture:stove",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refurbished_furniture:light_toaster": {
+  "id": "refurbished_furniture:light_toaster",
+  "state": "Block{refurbished_furniture:light_toaster}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:toaster"
+ },
+ "refurbished_furniture:lime_basin": {
+  "id": "refurbished_furniture:lime_basin",
+  "state": "Block{refurbished_furniture:lime_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:lime_bath": {
+  "id": "refurbished_furniture:lime_bath",
+  "state": "Block{refurbished_furniture:lime_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:lime_cooler": {
+  "id": "refurbished_furniture:lime_cooler",
+  "state": "Block{refurbished_furniture:lime_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:lime_grill": {
+  "id": "refurbished_furniture:lime_grill",
+  "state": "Block{refurbished_furniture:lime_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:lime_kitchen_drawer": {
+  "id": "refurbished_furniture:lime_kitchen_drawer",
+  "state": "Block{refurbished_furniture:lime_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:lime_kitchen_sink": {
+  "id": "refurbished_furniture:lime_kitchen_sink",
+  "state": "Block{refurbished_furniture:lime_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:lime_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:lime_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:lime_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:lime_lamp": {
+  "id": "refurbished_furniture:lime_lamp",
+  "state": "Block{refurbished_furniture:lime_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:lime_toilet": {
+  "id": "refurbished_furniture:lime_toilet",
+  "state": "Block{refurbished_furniture:lime_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:magenta_basin": {
+  "id": "refurbished_furniture:magenta_basin",
+  "state": "Block{refurbished_furniture:magenta_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:magenta_bath": {
+  "id": "refurbished_furniture:magenta_bath",
+  "state": "Block{refurbished_furniture:magenta_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:magenta_cooler": {
+  "id": "refurbished_furniture:magenta_cooler",
+  "state": "Block{refurbished_furniture:magenta_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:magenta_grill": {
+  "id": "refurbished_furniture:magenta_grill",
+  "state": "Block{refurbished_furniture:magenta_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:magenta_kitchen_drawer": {
+  "id": "refurbished_furniture:magenta_kitchen_drawer",
+  "state": "Block{refurbished_furniture:magenta_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:magenta_kitchen_sink": {
+  "id": "refurbished_furniture:magenta_kitchen_sink",
+  "state": "Block{refurbished_furniture:magenta_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:magenta_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:magenta_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:magenta_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:magenta_lamp": {
+  "id": "refurbished_furniture:magenta_lamp",
+  "state": "Block{refurbished_furniture:magenta_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:magenta_toilet": {
+  "id": "refurbished_furniture:magenta_toilet",
+  "state": "Block{refurbished_furniture:magenta_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:mangrove_basin": {
+  "id": "refurbished_furniture:mangrove_basin",
+  "state": "Block{refurbished_furniture:mangrove_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:mangrove_bath": {
+  "id": "refurbished_furniture:mangrove_bath",
+  "state": "Block{refurbished_furniture:mangrove_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:mangrove_crate": {
+  "id": "refurbished_furniture:mangrove_crate",
+  "state": "Block{refurbished_furniture:mangrove_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:mangrove_cutting_board": {
+  "id": "refurbished_furniture:mangrove_cutting_board",
+  "state": "Block{refurbished_furniture:mangrove_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:mangrove_dark_ceiling_fan": {
+  "id": "refurbished_furniture:mangrove_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:mangrove_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:mangrove_drawer": {
+  "id": "refurbished_furniture:mangrove_drawer",
+  "state": "Block{refurbished_furniture:mangrove_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:mangrove_kitchen_drawer": {
+  "id": "refurbished_furniture:mangrove_kitchen_drawer",
+  "state": "Block{refurbished_furniture:mangrove_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:mangrove_kitchen_sink": {
+  "id": "refurbished_furniture:mangrove_kitchen_sink",
+  "state": "Block{refurbished_furniture:mangrove_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:mangrove_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:mangrove_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:mangrove_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:mangrove_light_ceiling_fan": {
+  "id": "refurbished_furniture:mangrove_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:mangrove_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:mangrove_mail_box": {
+  "id": "refurbished_furniture:mangrove_mail_box",
+  "state": "Block{refurbished_furniture:mangrove_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:mangrove_storage_cabinet": {
+  "id": "refurbished_furniture:mangrove_storage_cabinet",
+  "state": "Block{refurbished_furniture:mangrove_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:mangrove_storage_jar": {
+  "id": "refurbished_furniture:mangrove_storage_jar",
+  "state": "Block{refurbished_furniture:mangrove_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:mangrove_toilet": {
+  "id": "refurbished_furniture:mangrove_toilet",
+  "state": "Block{refurbished_furniture:mangrove_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:oak_basin": {
+  "id": "refurbished_furniture:oak_basin",
+  "state": "Block{refurbished_furniture:oak_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:oak_bath": {
+  "id": "refurbished_furniture:oak_bath",
+  "state": "Block{refurbished_furniture:oak_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:oak_crate": {
+  "id": "refurbished_furniture:oak_crate",
+  "state": "Block{refurbished_furniture:oak_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:oak_cutting_board": {
+  "id": "refurbished_furniture:oak_cutting_board",
+  "state": "Block{refurbished_furniture:oak_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:oak_dark_ceiling_fan": {
+  "id": "refurbished_furniture:oak_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:oak_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:oak_drawer": {
+  "id": "refurbished_furniture:oak_drawer",
+  "state": "Block{refurbished_furniture:oak_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:oak_kitchen_drawer": {
+  "id": "refurbished_furniture:oak_kitchen_drawer",
+  "state": "Block{refurbished_furniture:oak_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:oak_kitchen_sink": {
+  "id": "refurbished_furniture:oak_kitchen_sink",
+  "state": "Block{refurbished_furniture:oak_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:oak_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:oak_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:oak_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:oak_light_ceiling_fan": {
+  "id": "refurbished_furniture:oak_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:oak_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:oak_mail_box": {
+  "id": "refurbished_furniture:oak_mail_box",
+  "state": "Block{refurbished_furniture:oak_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:oak_storage_cabinet": {
+  "id": "refurbished_furniture:oak_storage_cabinet",
+  "state": "Block{refurbished_furniture:oak_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:oak_storage_jar": {
+  "id": "refurbished_furniture:oak_storage_jar",
+  "state": "Block{refurbished_furniture:oak_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:oak_toilet": {
+  "id": "refurbished_furniture:oak_toilet",
+  "state": "Block{refurbished_furniture:oak_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:orange_basin": {
+  "id": "refurbished_furniture:orange_basin",
+  "state": "Block{refurbished_furniture:orange_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:orange_bath": {
+  "id": "refurbished_furniture:orange_bath",
+  "state": "Block{refurbished_furniture:orange_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:orange_cooler": {
+  "id": "refurbished_furniture:orange_cooler",
+  "state": "Block{refurbished_furniture:orange_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:orange_grill": {
+  "id": "refurbished_furniture:orange_grill",
+  "state": "Block{refurbished_furniture:orange_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:orange_kitchen_drawer": {
+  "id": "refurbished_furniture:orange_kitchen_drawer",
+  "state": "Block{refurbished_furniture:orange_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:orange_kitchen_sink": {
+  "id": "refurbished_furniture:orange_kitchen_sink",
+  "state": "Block{refurbished_furniture:orange_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:orange_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:orange_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:orange_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:orange_lamp": {
+  "id": "refurbished_furniture:orange_lamp",
+  "state": "Block{refurbished_furniture:orange_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:orange_toilet": {
+  "id": "refurbished_furniture:orange_toilet",
+  "state": "Block{refurbished_furniture:orange_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:pink_basin": {
+  "id": "refurbished_furniture:pink_basin",
+  "state": "Block{refurbished_furniture:pink_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:pink_bath": {
+  "id": "refurbished_furniture:pink_bath",
+  "state": "Block{refurbished_furniture:pink_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:pink_cooler": {
+  "id": "refurbished_furniture:pink_cooler",
+  "state": "Block{refurbished_furniture:pink_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:pink_grill": {
+  "id": "refurbished_furniture:pink_grill",
+  "state": "Block{refurbished_furniture:pink_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:pink_kitchen_drawer": {
+  "id": "refurbished_furniture:pink_kitchen_drawer",
+  "state": "Block{refurbished_furniture:pink_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:pink_kitchen_sink": {
+  "id": "refurbished_furniture:pink_kitchen_sink",
+  "state": "Block{refurbished_furniture:pink_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:pink_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:pink_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:pink_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:pink_lamp": {
+  "id": "refurbished_furniture:pink_lamp",
+  "state": "Block{refurbished_furniture:pink_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:pink_toilet": {
+  "id": "refurbished_furniture:pink_toilet",
+  "state": "Block{refurbished_furniture:pink_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:plate": {
+  "id": "refurbished_furniture:plate",
+  "state": "Block{refurbished_furniture:plate}",
+  "block_entity": "refurbished_furniture:plate"
+ },
+ "refurbished_furniture:post_box": {
+  "id": "refurbished_furniture:post_box",
+  "state": "Block{refurbished_furniture:post_box}[facing=north]",
+  "block_entity": "refurbished_furniture:post_box"
+ },
+ "refurbished_furniture:purple_basin": {
+  "id": "refurbished_furniture:purple_basin",
+  "state": "Block{refurbished_furniture:purple_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:purple_bath": {
+  "id": "refurbished_furniture:purple_bath",
+  "state": "Block{refurbished_furniture:purple_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:purple_cooler": {
+  "id": "refurbished_furniture:purple_cooler",
+  "state": "Block{refurbished_furniture:purple_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:purple_grill": {
+  "id": "refurbished_furniture:purple_grill",
+  "state": "Block{refurbished_furniture:purple_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:purple_kitchen_drawer": {
+  "id": "refurbished_furniture:purple_kitchen_drawer",
+  "state": "Block{refurbished_furniture:purple_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:purple_kitchen_sink": {
+  "id": "refurbished_furniture:purple_kitchen_sink",
+  "state": "Block{refurbished_furniture:purple_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:purple_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:purple_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:purple_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:purple_lamp": {
+  "id": "refurbished_furniture:purple_lamp",
+  "state": "Block{refurbished_furniture:purple_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:purple_toilet": {
+  "id": "refurbished_furniture:purple_toilet",
+  "state": "Block{refurbished_furniture:purple_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:recycle_bin": {
+  "id": "refurbished_furniture:recycle_bin",
+  "state": "Block{refurbished_furniture:recycle_bin}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:recycle_bin",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refurbished_furniture:red_basin": {
+  "id": "refurbished_furniture:red_basin",
+  "state": "Block{refurbished_furniture:red_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:red_bath": {
+  "id": "refurbished_furniture:red_bath",
+  "state": "Block{refurbished_furniture:red_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:red_cooler": {
+  "id": "refurbished_furniture:red_cooler",
+  "state": "Block{refurbished_furniture:red_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:red_grill": {
+  "id": "refurbished_furniture:red_grill",
+  "state": "Block{refurbished_furniture:red_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:red_kitchen_drawer": {
+  "id": "refurbished_furniture:red_kitchen_drawer",
+  "state": "Block{refurbished_furniture:red_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:red_kitchen_sink": {
+  "id": "refurbished_furniture:red_kitchen_sink",
+  "state": "Block{refurbished_furniture:red_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:red_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:red_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:red_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:red_lamp": {
+  "id": "refurbished_furniture:red_lamp",
+  "state": "Block{refurbished_furniture:red_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:red_toilet": {
+  "id": "refurbished_furniture:red_toilet",
+  "state": "Block{refurbished_furniture:red_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:spruce_basin": {
+  "id": "refurbished_furniture:spruce_basin",
+  "state": "Block{refurbished_furniture:spruce_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:spruce_bath": {
+  "id": "refurbished_furniture:spruce_bath",
+  "state": "Block{refurbished_furniture:spruce_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:spruce_crate": {
+  "id": "refurbished_furniture:spruce_crate",
+  "state": "Block{refurbished_furniture:spruce_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:spruce_cutting_board": {
+  "id": "refurbished_furniture:spruce_cutting_board",
+  "state": "Block{refurbished_furniture:spruce_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:spruce_dark_ceiling_fan": {
+  "id": "refurbished_furniture:spruce_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:spruce_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:spruce_drawer": {
+  "id": "refurbished_furniture:spruce_drawer",
+  "state": "Block{refurbished_furniture:spruce_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:spruce_kitchen_drawer": {
+  "id": "refurbished_furniture:spruce_kitchen_drawer",
+  "state": "Block{refurbished_furniture:spruce_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:spruce_kitchen_sink": {
+  "id": "refurbished_furniture:spruce_kitchen_sink",
+  "state": "Block{refurbished_furniture:spruce_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:spruce_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:spruce_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:spruce_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:spruce_light_ceiling_fan": {
+  "id": "refurbished_furniture:spruce_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:spruce_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:spruce_mail_box": {
+  "id": "refurbished_furniture:spruce_mail_box",
+  "state": "Block{refurbished_furniture:spruce_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:spruce_storage_cabinet": {
+  "id": "refurbished_furniture:spruce_storage_cabinet",
+  "state": "Block{refurbished_furniture:spruce_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:spruce_storage_jar": {
+  "id": "refurbished_furniture:spruce_storage_jar",
+  "state": "Block{refurbished_furniture:spruce_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:spruce_toilet": {
+  "id": "refurbished_furniture:spruce_toilet",
+  "state": "Block{refurbished_furniture:spruce_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:television": {
+  "id": "refurbished_furniture:television",
+  "state": "Block{refurbished_furniture:television}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:television"
+ },
+ "refurbished_furniture:warped_basin": {
+  "id": "refurbished_furniture:warped_basin",
+  "state": "Block{refurbished_furniture:warped_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:warped_bath": {
+  "id": "refurbished_furniture:warped_bath",
+  "state": "Block{refurbished_furniture:warped_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:warped_crate": {
+  "id": "refurbished_furniture:warped_crate",
+  "state": "Block{refurbished_furniture:warped_crate}[open=false]",
+  "block_entity": "refurbished_furniture:crate"
+ },
+ "refurbished_furniture:warped_cutting_board": {
+  "id": "refurbished_furniture:warped_cutting_board",
+  "state": "Block{refurbished_furniture:warped_cutting_board}[facing=north]",
+  "block_entity": "refurbished_furniture:cutting_board"
+ },
+ "refurbished_furniture:warped_dark_ceiling_fan": {
+  "id": "refurbished_furniture:warped_dark_ceiling_fan",
+  "state": "Block{refurbished_furniture:warped_dark_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:warped_drawer": {
+  "id": "refurbished_furniture:warped_drawer",
+  "state": "Block{refurbished_furniture:warped_drawer}[facing=north,left=false,open=false,right=false]",
+  "block_entity": "refurbished_furniture:drawer"
+ },
+ "refurbished_furniture:warped_kitchen_drawer": {
+  "id": "refurbished_furniture:warped_kitchen_drawer",
+  "state": "Block{refurbished_furniture:warped_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:warped_kitchen_sink": {
+  "id": "refurbished_furniture:warped_kitchen_sink",
+  "state": "Block{refurbished_furniture:warped_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:warped_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:warped_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:warped_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:warped_light_ceiling_fan": {
+  "id": "refurbished_furniture:warped_light_ceiling_fan",
+  "state": "Block{refurbished_furniture:warped_light_ceiling_fan}[facing=north,lit=false,powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_fan"
+ },
+ "refurbished_furniture:warped_mail_box": {
+  "id": "refurbished_furniture:warped_mail_box",
+  "state": "Block{refurbished_furniture:warped_mail_box}[enabled=false,facing=north]",
+  "block_entity": "refurbished_furniture:mail_box"
+ },
+ "refurbished_furniture:warped_storage_cabinet": {
+  "id": "refurbished_furniture:warped_storage_cabinet",
+  "state": "Block{refurbished_furniture:warped_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:warped_storage_jar": {
+  "id": "refurbished_furniture:warped_storage_jar",
+  "state": "Block{refurbished_furniture:warped_storage_jar}[facing=north]",
+  "block_entity": "refurbished_furniture:storage_jar"
+ },
+ "refurbished_furniture:warped_toilet": {
+  "id": "refurbished_furniture:warped_toilet",
+  "state": "Block{refurbished_furniture:warped_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:white_basin": {
+  "id": "refurbished_furniture:white_basin",
+  "state": "Block{refurbished_furniture:white_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:white_bath": {
+  "id": "refurbished_furniture:white_bath",
+  "state": "Block{refurbished_furniture:white_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:white_cooler": {
+  "id": "refurbished_furniture:white_cooler",
+  "state": "Block{refurbished_furniture:white_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:white_grill": {
+  "id": "refurbished_furniture:white_grill",
+  "state": "Block{refurbished_furniture:white_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:white_kitchen_drawer": {
+  "id": "refurbished_furniture:white_kitchen_drawer",
+  "state": "Block{refurbished_furniture:white_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:white_kitchen_sink": {
+  "id": "refurbished_furniture:white_kitchen_sink",
+  "state": "Block{refurbished_furniture:white_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:white_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:white_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:white_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:white_lamp": {
+  "id": "refurbished_furniture:white_lamp",
+  "state": "Block{refurbished_furniture:white_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:white_toilet": {
+  "id": "refurbished_furniture:white_toilet",
+  "state": "Block{refurbished_furniture:white_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:workbench": {
+  "id": "refurbished_furniture:workbench",
+  "state": "Block{refurbished_furniture:workbench}[facing=north,powered=false]",
+  "block_entity": "refurbished_furniture:workbench"
+ },
+ "refurbished_furniture:yellow_basin": {
+  "id": "refurbished_furniture:yellow_basin",
+  "state": "Block{refurbished_furniture:yellow_basin}[facing=north]",
+  "block_entity": "refurbished_furniture:basin",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "refurbished_furniture:yellow_bath": {
+  "id": "refurbished_furniture:yellow_bath",
+  "state": "Block{refurbished_furniture:yellow_bath}[facing=north,type=bottom]",
+  "block_entity": "refurbished_furniture:bath",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  }
+ },
+ "refurbished_furniture:yellow_cooler": {
+  "id": "refurbished_furniture:yellow_cooler",
+  "state": "Block{refurbished_furniture:yellow_cooler}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:cooler"
+ },
+ "refurbished_furniture:yellow_grill": {
+  "id": "refurbished_furniture:yellow_grill",
+  "state": "Block{refurbished_furniture:yellow_grill}[facing=north]",
+  "block_entity": "refurbished_furniture:grill"
+ },
+ "refurbished_furniture:yellow_kitchen_drawer": {
+  "id": "refurbished_furniture:yellow_kitchen_drawer",
+  "state": "Block{refurbished_furniture:yellow_kitchen_drawer}[facing=north,open=false]",
+  "block_entity": "refurbished_furniture:kitchen_drawer"
+ },
+ "refurbished_furniture:yellow_kitchen_sink": {
+  "id": "refurbished_furniture:yellow_kitchen_sink",
+  "state": "Block{refurbished_furniture:yellow_kitchen_sink}[facing=north]",
+  "block_entity": "refurbished_furniture:kitchen_sink",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  }
+ },
+ "refurbished_furniture:yellow_kitchen_storage_cabinet": {
+  "id": "refurbished_furniture:yellow_kitchen_storage_cabinet",
+  "state": "Block{refurbished_furniture:yellow_kitchen_storage_cabinet}[facing=north,hinge=left,open=false]",
+  "block_entity": "refurbished_furniture:cabinet"
+ },
+ "refurbished_furniture:yellow_lamp": {
+  "id": "refurbished_furniture:yellow_lamp",
+  "state": "Block{refurbished_furniture:yellow_lamp}[powered=false]",
+  "block_entity": "refurbished_furniture:ceiling_light"
+ },
+ "refurbished_furniture:yellow_toilet": {
+  "id": "refurbished_furniture:yellow_toilet",
+  "state": "Block{refurbished_furniture:yellow_toilet}[facing=north]",
+  "block_entity": "refurbished_furniture:toilet",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ }
+}

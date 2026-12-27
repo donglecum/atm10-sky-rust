@@ -1,0 +1,180 @@
+# ae2_horizon: recipes standard ATM10 does not have
+
+## kubejs (9)
+- `data/ae2/recipe/components/certus_quartz_dust.json` -> ae2:certus_quartz_dust; ours [["certus_quartz_crystal"]]; original: ae2:inscriber, craft, create:milling, mekanism:crushing
+- `data/ae2/recipe/components/fluix_dust.json` -> ae2:fluix_dust; ours [["fluix_crystal"]]; original: ae2:inscriber, craft, create:milling, mekanism:crushing
+- `data/ae2/recipe/components/sky_dust.json` -> ae2:sky_dust; ours [["sky_stone_block"]]; original: ae2:inscriber, cobblegengalore:blockgen, create:milling, mekanism:crushing
+- `data/ae2/recipe/decorative/quartz_glass.json` -> ae2:quartz_glass; ours [[["certus_quartz_dust"], 5], [["glass"], 4]]; original: craft
+- `data/ae2/recipe/network/cables/covered_fluix_clean.json` -> ae2:fluix_covered_cable; ours [[["colored_covered_cable"], 1], [["water_bucket"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_fluix_clean.json` -> ae2:fluix_covered_dense_cable; ours [[["colored_covered_dense_cable"], 1], [["water_bucket"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_fluix_clean.json` -> ae2:fluix_smart_dense_cable; ours [[["colored_smart_dense_cable"], 1], [["water_bucket"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_fluix_clean.json` -> ae2:fluix_smart_cable; ours [[["colored_smart_cable"], 1], [["water_bucket"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/wireless_booster.json` -> ae2:wireless_booster; ours [[["all_certus_quartz"], 1], [["ender_dust"], 1], [["fluix_dust"], 1], [["iron_ingot"], 3]]; original: craft
+
+## differs (159)
+- `data/ae2/recipe/materials/annihilationcore.json` -> ae2:annihilation_core; ours [[["fluix_dust"], 1], [["logic_processor"], 1], [["quartz"], 1]]; original: craft
+- `data/ae2/recipe/materials/cardspeed.json` -> ae2:speed_card; ours [[["advanced_card"], 1], [["fluix_crystal"], 1]]; original: craft
+- `data/ae2/recipe/misc/fluixpearl.json` -> ae2:fluix_pearl; ours [[["ender_pearl"], 1], [["fluix_crystal"], 4], [["fluix_dust"], 4]]; original: craft
+- `data/ae2/recipe/network/blocks/energy_vibration_chamber.json` -> ae2:vibration_chamber; ours [[["copper_ingot"], 2], [["energy_acceptor"], 1], [["fluix_crystal"], 1], [["furnace"], 1], [["iron_ingot"], 4]]; original: craft
+- `data/ae2/recipe/network/blocks/interfaces_interface.json` -> ae2:interface; ours [[["annihilation_core"], 1], [["formation_core"], 1], [["glass"], 2], [["iron_ingot"], 4]]; original: craft
+- `data/ae2/recipe/network/blocks/io_condenser.json` -> ae2:condenser; ours [[["fluix_dust"], 1], [["glass"], 4], [["iron_ingot"], 4]]; original: craft
+- `data/ae2/recipe/network/blocks/io_port.json` -> ae2:io_port; ours [[["drive"], 2], [["fluix_glass_cable"], 1], [["glass"], 3], [["iron_ingot"], 2], [["logic_processor"], 1]]; original: craft
+- `data/ae2/recipe/network/blocks/storage_chest.json` -> ae2:chest; ours [[["copper_ingot"], 1], [["fluix_glass_cable"], 2], [["glass"], 2], [["iron_ingot"], 2], [["terminal"], 1]]; original: craft
+- `data/ae2/recipe/network/cables/covered_black.json` -> ae2:black_covered_cable; ours [[["black_dye"], 1], [["covered_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_black_upgrade.json` -> ae2:black_covered_cable; ours [[["black_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_blue.json` -> ae2:blue_covered_cable; ours [[["blue_dye"], 1], [["covered_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_blue_upgrade.json` -> ae2:blue_covered_cable; ours [[["blue_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_brown.json` -> ae2:brown_covered_cable; ours [[["brown_dye"], 1], [["covered_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_brown_upgrade.json` -> ae2:brown_covered_cable; ours [[["brown_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_cyan.json` -> ae2:cyan_covered_cable; ours [[["covered_cable"], 8], [["cyan_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_cyan_upgrade.json` -> ae2:cyan_covered_cable; ours [[["cyan_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_gray.json` -> ae2:gray_covered_cable; ours [[["covered_cable"], 8], [["gray_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_gray_upgrade.json` -> ae2:gray_covered_cable; ours [[["gray_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_green.json` -> ae2:green_covered_cable; ours [[["covered_cable"], 8], [["green_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_green_upgrade.json` -> ae2:green_covered_cable; ours [[["green_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_light_blue.json` -> ae2:light_blue_covered_cable; ours [[["covered_cable"], 8], [["light_blue_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_light_blue_upgrade.json` -> ae2:light_blue_covered_cable; ours [[["light_blue_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_light_gray.json` -> ae2:light_gray_covered_cable; ours [[["covered_cable"], 8], [["light_gray_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_light_gray_upgrade.json` -> ae2:light_gray_covered_cable; ours [[["light_gray_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_lime.json` -> ae2:lime_covered_cable; ours [[["covered_cable"], 8], [["lime_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_lime_upgrade.json` -> ae2:lime_covered_cable; ours [[["lime_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_magenta.json` -> ae2:magenta_covered_cable; ours [[["covered_cable"], 8], [["magenta_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_magenta_upgrade.json` -> ae2:magenta_covered_cable; ours [[["magenta_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_orange.json` -> ae2:orange_covered_cable; ours [[["covered_cable"], 8], [["orange_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_orange_upgrade.json` -> ae2:orange_covered_cable; ours [[["orange_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_pink.json` -> ae2:pink_covered_cable; ours [[["covered_cable"], 8], [["pink_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_pink_upgrade.json` -> ae2:pink_covered_cable; ours [[["pink_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_purple.json` -> ae2:purple_covered_cable; ours [[["covered_cable"], 8], [["purple_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_purple_upgrade.json` -> ae2:purple_covered_cable; ours [[["purple_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_red.json` -> ae2:red_covered_cable; ours [[["covered_cable"], 8], [["red_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_red_upgrade.json` -> ae2:red_covered_cable; ours [[["red_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_white.json` -> ae2:white_covered_cable; ours [[["covered_cable"], 8], [["white_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_white_upgrade.json` -> ae2:white_covered_cable; ours [[["white_glass_cable"], 1], [["wool"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_yellow.json` -> ae2:yellow_covered_cable; ours [[["covered_cable"], 8], [["yellow_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/covered_yellow_upgrade.json` -> ae2:yellow_covered_cable; ours [[["wool"], 1], [["yellow_glass_cable"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_black.json` -> ae2:black_covered_dense_cable; ours [[["black_dye"], 1], [["covered_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_black_upgrade.json` -> ae2:black_covered_dense_cable; ours [[["black_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_blue.json` -> ae2:blue_covered_dense_cable; ours [[["blue_dye"], 1], [["covered_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_blue_upgrade.json` -> ae2:blue_covered_dense_cable; ours [[["blue_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_brown.json` -> ae2:brown_covered_dense_cable; ours [[["brown_dye"], 1], [["covered_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_brown_upgrade.json` -> ae2:brown_covered_dense_cable; ours [[["brown_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_cyan.json` -> ae2:cyan_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["cyan_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_cyan_upgrade.json` -> ae2:cyan_covered_dense_cable; ours [[["cyan_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_gray.json` -> ae2:gray_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["gray_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_gray_upgrade.json` -> ae2:gray_covered_dense_cable; ours [[["gray_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_green.json` -> ae2:green_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["green_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_green_upgrade.json` -> ae2:green_covered_dense_cable; ours [[["green_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_light_blue.json` -> ae2:light_blue_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["light_blue_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_light_blue_upgrade.json` -> ae2:light_blue_covered_dense_cable; ours [[["light_blue_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_light_gray.json` -> ae2:light_gray_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["light_gray_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_light_gray_upgrade.json` -> ae2:light_gray_covered_dense_cable; ours [[["light_gray_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_lime.json` -> ae2:lime_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["lime_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_lime_upgrade.json` -> ae2:lime_covered_dense_cable; ours [[["lime_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_magenta.json` -> ae2:magenta_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["magenta_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_magenta_upgrade.json` -> ae2:magenta_covered_dense_cable; ours [[["magenta_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_orange.json` -> ae2:orange_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["orange_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_orange_upgrade.json` -> ae2:orange_covered_dense_cable; ours [[["orange_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_pink.json` -> ae2:pink_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["pink_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_pink_upgrade.json` -> ae2:pink_covered_dense_cable; ours [[["pink_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_purple.json` -> ae2:purple_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["purple_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_purple_upgrade.json` -> ae2:purple_covered_dense_cable; ours [[["purple_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_red.json` -> ae2:red_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["red_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_red_upgrade.json` -> ae2:red_covered_dense_cable; ours [[["red_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_white.json` -> ae2:white_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["white_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_white_upgrade.json` -> ae2:white_covered_dense_cable; ours [[["white_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_yellow.json` -> ae2:yellow_covered_dense_cable; ours [[["covered_dense_cable"], 8], [["yellow_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_covered_yellow_upgrade.json` -> ae2:yellow_covered_dense_cable; ours [[["yellow_covered_cable"], 4]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_black.json` -> ae2:black_smart_dense_cable; ours [[["black_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_black_upgrade.json` -> ae2:black_smart_dense_cable; ours [[["black_covered_dense_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_blue.json` -> ae2:blue_smart_dense_cable; ours [[["blue_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_blue_upgrade.json` -> ae2:blue_smart_dense_cable; ours [[["blue_covered_dense_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_brown.json` -> ae2:brown_smart_dense_cable; ours [[["brown_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_brown_upgrade.json` -> ae2:brown_smart_dense_cable; ours [[["brown_covered_dense_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_cyan.json` -> ae2:cyan_smart_dense_cable; ours [[["cyan_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_cyan_upgrade.json` -> ae2:cyan_smart_dense_cable; ours [[["cyan_covered_dense_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_gray.json` -> ae2:gray_smart_dense_cable; ours [[["gray_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_gray_upgrade.json` -> ae2:gray_smart_dense_cable; ours [[["glowstone_dust"], 1], [["gray_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_green.json` -> ae2:green_smart_dense_cable; ours [[["green_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_green_upgrade.json` -> ae2:green_smart_dense_cable; ours [[["glowstone_dust"], 1], [["green_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_light_blue.json` -> ae2:light_blue_smart_dense_cable; ours [[["light_blue_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_light_blue_upgrade.json` -> ae2:light_blue_smart_dense_cable; ours [[["glowstone_dust"], 1], [["light_blue_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_light_gray.json` -> ae2:light_gray_smart_dense_cable; ours [[["light_gray_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_light_gray_upgrade.json` -> ae2:light_gray_smart_dense_cable; ours [[["glowstone_dust"], 1], [["light_gray_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_lime.json` -> ae2:lime_smart_dense_cable; ours [[["lime_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_lime_upgrade.json` -> ae2:lime_smart_dense_cable; ours [[["glowstone_dust"], 1], [["lime_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_magenta.json` -> ae2:magenta_smart_dense_cable; ours [[["magenta_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_magenta_upgrade.json` -> ae2:magenta_smart_dense_cable; ours [[["glowstone_dust"], 1], [["magenta_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_orange.json` -> ae2:orange_smart_dense_cable; ours [[["orange_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_orange_upgrade.json` -> ae2:orange_smart_dense_cable; ours [[["glowstone_dust"], 1], [["orange_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_pink.json` -> ae2:pink_smart_dense_cable; ours [[["pink_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_pink_upgrade.json` -> ae2:pink_smart_dense_cable; ours [[["glowstone_dust"], 1], [["pink_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_purple.json` -> ae2:purple_smart_dense_cable; ours [[["purple_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_purple_upgrade.json` -> ae2:purple_smart_dense_cable; ours [[["glowstone_dust"], 1], [["purple_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_red.json` -> ae2:red_smart_dense_cable; ours [[["red_dye"], 1], [["smart_dense_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_red_upgrade.json` -> ae2:red_smart_dense_cable; ours [[["glowstone_dust"], 1], [["red_covered_dense_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_white.json` -> ae2:white_smart_dense_cable; ours [[["smart_dense_cable"], 8], [["white_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_white_upgrade.json` -> ae2:white_smart_dense_cable; ours [[["glowstone_dust"], 1], [["redstone"], 1], [["white_covered_dense_cable"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_yellow.json` -> ae2:yellow_smart_dense_cable; ours [[["smart_dense_cable"], 8], [["yellow_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/dense_smart_yellow_upgrade.json` -> ae2:yellow_smart_dense_cable; ours [[["glowstone_dust"], 1], [["redstone"], 1], [["yellow_covered_dense_cable"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_black.json` -> ae2:black_glass_cable; ours [[["black_dye"], 1], [["glass_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_blue.json` -> ae2:blue_glass_cable; ours [[["blue_dye"], 1], [["glass_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_brown.json` -> ae2:brown_glass_cable; ours [[["brown_dye"], 1], [["glass_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_cyan.json` -> ae2:cyan_glass_cable; ours [[["cyan_dye"], 1], [["glass_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_fluix.json` -> ae2:fluix_glass_cable; ours [[["fluix_crystal"], 2], [["quartz_fiber"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_fluix_clean.json` -> ae2:fluix_glass_cable; ours [[["colored_glass_cable"], 1], [["water_bucket"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_gray.json` -> ae2:gray_glass_cable; ours [[["glass_cable"], 8], [["gray_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_green.json` -> ae2:green_glass_cable; ours [[["glass_cable"], 8], [["green_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_light_blue.json` -> ae2:light_blue_glass_cable; ours [[["glass_cable"], 8], [["light_blue_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_light_gray.json` -> ae2:light_gray_glass_cable; ours [[["glass_cable"], 8], [["light_gray_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_lime.json` -> ae2:lime_glass_cable; ours [[["glass_cable"], 8], [["lime_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_magenta.json` -> ae2:magenta_glass_cable; ours [[["glass_cable"], 8], [["magenta_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_orange.json` -> ae2:orange_glass_cable; ours [[["glass_cable"], 8], [["orange_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_pink.json` -> ae2:pink_glass_cable; ours [[["glass_cable"], 8], [["pink_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_purple.json` -> ae2:purple_glass_cable; ours [[["glass_cable"], 8], [["purple_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_red.json` -> ae2:red_glass_cable; ours [[["glass_cable"], 8], [["red_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_white.json` -> ae2:white_glass_cable; ours [[["glass_cable"], 8], [["white_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/glass_yellow.json` -> ae2:yellow_glass_cable; ours [[["glass_cable"], 8], [["yellow_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_black.json` -> ae2:black_smart_cable; ours [[["black_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_black_upgrade.json` -> ae2:black_smart_cable; ours [[["black_covered_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_blue.json` -> ae2:blue_smart_cable; ours [[["blue_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_blue_upgrade.json` -> ae2:blue_smart_cable; ours [[["blue_covered_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_brown.json` -> ae2:brown_smart_cable; ours [[["brown_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_brown_upgrade.json` -> ae2:brown_smart_cable; ours [[["brown_covered_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_cyan.json` -> ae2:cyan_smart_cable; ours [[["cyan_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_cyan_upgrade.json` -> ae2:cyan_smart_cable; ours [[["cyan_covered_cable"], 1], [["glowstone_dust"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_gray.json` -> ae2:gray_smart_cable; ours [[["gray_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_gray_upgrade.json` -> ae2:gray_smart_cable; ours [[["glowstone_dust"], 1], [["gray_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_green.json` -> ae2:green_smart_cable; ours [[["green_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_green_upgrade.json` -> ae2:green_smart_cable; ours [[["glowstone_dust"], 1], [["green_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_light_blue.json` -> ae2:light_blue_smart_cable; ours [[["light_blue_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_light_blue_upgrade.json` -> ae2:light_blue_smart_cable; ours [[["glowstone_dust"], 1], [["light_blue_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_light_gray.json` -> ae2:light_gray_smart_cable; ours [[["light_gray_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_light_gray_upgrade.json` -> ae2:light_gray_smart_cable; ours [[["glowstone_dust"], 1], [["light_gray_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_lime.json` -> ae2:lime_smart_cable; ours [[["lime_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_lime_upgrade.json` -> ae2:lime_smart_cable; ours [[["glowstone_dust"], 1], [["lime_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_magenta.json` -> ae2:magenta_smart_cable; ours [[["magenta_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_magenta_upgrade.json` -> ae2:magenta_smart_cable; ours [[["glowstone_dust"], 1], [["magenta_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_orange.json` -> ae2:orange_smart_cable; ours [[["orange_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_orange_upgrade.json` -> ae2:orange_smart_cable; ours [[["glowstone_dust"], 1], [["orange_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_pink.json` -> ae2:pink_smart_cable; ours [[["pink_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_pink_upgrade.json` -> ae2:pink_smart_cable; ours [[["glowstone_dust"], 1], [["pink_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_purple.json` -> ae2:purple_smart_cable; ours [[["purple_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_purple_upgrade.json` -> ae2:purple_smart_cable; ours [[["glowstone_dust"], 1], [["purple_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_red.json` -> ae2:red_smart_cable; ours [[["red_dye"], 1], [["smart_cable"], 8]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_red_upgrade.json` -> ae2:red_smart_cable; ours [[["glowstone_dust"], 1], [["red_covered_cable"], 1], [["redstone"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_white.json` -> ae2:white_smart_cable; ours [[["smart_cable"], 8], [["white_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_white_upgrade.json` -> ae2:white_smart_cable; ours [[["glowstone_dust"], 1], [["redstone"], 1], [["white_covered_cable"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_yellow.json` -> ae2:yellow_smart_cable; ours [[["smart_cable"], 8], [["yellow_dye"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cables/smart_yellow_upgrade.json` -> ae2:yellow_smart_cable; ours [[["glowstone_dust"], 1], [["redstone"], 1], [["yellow_covered_cable"], 1]]; original: craft, modern_industrialization:mixer
+- `data/ae2/recipe/network/cells/item_storage_components_cell_256k_part.json` -> ae2:cell_component_256k; ours [[["calculation_processor"], 1], [["cell_component_64k"], 3], [["quartz_glass"], 1], [["sky_dust"], 4]]; original: craft
+- `data/ae2/recipe/network/crafting/cpu_crafting_monitor.json` -> ae2:crafting_monitor; ours [[["crafting_unit"], 1], [["terminal"], 1]]; original: craft
+- `data/ae2/recipe/network/parts/quartz_fiber_part.json` -> ae2:quartz_fiber; ours [[["certus_quartz_dust"], 3], [["glass"], 6]]; original: craft
+- `data/ae2/recipe/network/parts/terminals.json` -> ae2:terminal; ours [[["annihilation_core"], 1], [["formation_core"], 1], [["logic_processor"], 1], [["semi_dark_monitor"], 1]]; original: craft
+- `data/ae2/recipe/tools/network_tool.json` -> ae2:network_tool; ours [[["calculation_processor"], 1], [["chest"], 1], [["quartz_wrench"], 1], [["semi_dark_monitor"], 1]]; original: craft
+
+## shortcut (1)
+- `data/ae2/recipe/network/parts/cable_anchor.json` -> ae2:cable_anchor; ours [[["knife"], 1], [["metal_ingots"], 1]]; original: ae2:quartz_cutting
+
+## extra (2)
+- `data/ae2/recipe/tools/name_press_certus.json` -> ae2:name_press; ours [[["certus_quartz_cutting_knife"], 1], [["iron_ingot"], 1]]; original: nothing makes it
+- `data/ae2/recipe/tools/name_press_nether.json` -> ae2:name_press; ours [[["iron_ingot"], 1], [["nether_quartz_cutting_knife"], 1]]; original: nothing makes it

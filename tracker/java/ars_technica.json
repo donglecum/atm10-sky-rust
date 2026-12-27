@@ -1,0 +1,23 @@
+{
+ "ars_technica:precise_relay": {
+  "id": "ars_technica:precise_relay",
+  "state": "Block{ars_technica:precise_relay}[waterlogged=false]",
+  "block_entity": "ars_technica:precise_relay_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_technica:source_motor": {
+  "id": "ars_technica:source_motor",
+  "state": "Block{ars_technica:source_motor}[facing=north]",
+  "block_entity": "ars_technica:source_motor_block_entity",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_technica:transmutation_turret": {
+  "id": "ars_technica:transmutation_turret",
+  "state": "Block{ars_technica:transmutation_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "ars_technica:transmutation_turret_block_entity",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

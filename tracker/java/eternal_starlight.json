@@ -1,0 +1,809 @@
+{
+ "eternal_starlight:abyssal_geyser": {
+  "id": "eternal_starlight:abyssal_geyser",
+  "state": "Block{eternal_starlight:abyssal_geyser}",
+  "block_entity": "eternal_starlight:abyssal_geyser"
+ },
+ "eternal_starlight:acacia_starfire_bird_aviary": {
+  "id": "eternal_starlight:acacia_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:acacia_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:alloy_furnace": {
+  "id": "eternal_starlight:alloy_furnace",
+  "state": "Block{eternal_starlight:alloy_furnace}[facing=north,x_offset=0,y_offset=0,z_offset=1]",
+  "block_entity": "eternal_starlight:alloy_furnace",
+  "menu": "eternal_starlight:alloy_furnace",
+  "slots": [
+   [
+    30.0,
+    17.0
+   ],
+   [
+    48.0,
+    17.0
+   ],
+   [
+    66.0,
+    17.0
+   ],
+   [
+    30.0,
+    35.0
+   ],
+   [
+    48.0,
+    35.0
+   ],
+   [
+    66.0,
+    35.0
+   ],
+   [
+    30.0,
+    53.0
+   ],
+   [
+    48.0,
+    53.0
+   ],
+   [
+    66.0,
+    53.0
+   ],
+   [
+    10.0,
+    53.0
+   ],
+   [
+    86.0,
+    53.0
+   ],
+   [
+    124.0,
+    18.0
+   ],
+   [
+    115.0,
+    53.0
+   ],
+   [
+    133.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "eternal_starlight:bamboo_starfire_bird_aviary": {
+  "id": "eternal_starlight:bamboo_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:bamboo_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:banyin_hanging_sign": {
+  "id": "eternal_starlight:banyin_hanging_sign",
+  "state": "Block{eternal_starlight:banyin_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:banyin_sign": {
+  "id": "eternal_starlight:banyin_sign",
+  "state": "Block{eternal_starlight:banyin_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:banyin_starfire_bird_aviary": {
+  "id": "eternal_starlight:banyin_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:banyin_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:banyin_wall_hanging_sign": {
+  "id": "eternal_starlight:banyin_wall_hanging_sign",
+  "state": "Block{eternal_starlight:banyin_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:banyin_wall_sign": {
+  "id": "eternal_starlight:banyin_wall_sign",
+  "state": "Block{eternal_starlight:banyin_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:birch_starfire_bird_aviary": {
+  "id": "eternal_starlight:birch_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:birch_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:cherry_starfire_bird_aviary": {
+  "id": "eternal_starlight:cherry_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:cherry_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:cradlewood_hanging_sign": {
+  "id": "eternal_starlight:cradlewood_hanging_sign",
+  "state": "Block{eternal_starlight:cradlewood_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:cradlewood_sign": {
+  "id": "eternal_starlight:cradlewood_sign",
+  "state": "Block{eternal_starlight:cradlewood_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:cradlewood_starfire_bird_aviary": {
+  "id": "eternal_starlight:cradlewood_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:cradlewood_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:cradlewood_wall_hanging_sign": {
+  "id": "eternal_starlight:cradlewood_wall_hanging_sign",
+  "state": "Block{eternal_starlight:cradlewood_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:cradlewood_wall_sign": {
+  "id": "eternal_starlight:cradlewood_wall_sign",
+  "state": "Block{eternal_starlight:cradlewood_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:crimson_starfire_bird_aviary": {
+  "id": "eternal_starlight:crimson_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:crimson_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:cryobyssal_geyser": {
+  "id": "eternal_starlight:cryobyssal_geyser",
+  "state": "Block{eternal_starlight:cryobyssal_geyser}",
+  "block_entity": "eternal_starlight:abyssal_geyser"
+ },
+ "eternal_starlight:crystalborn_catalyst": {
+  "id": "eternal_starlight:crystalborn_catalyst",
+  "state": "Block{eternal_starlight:crystalborn_catalyst}[facing=north,lit=false]",
+  "block_entity": "eternal_starlight:crystalborn_catalyst",
+  "menu": "eternal_starlight:crystalborn_catalyst",
+  "slots": [
+   [
+    8.0,
+    36.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    66.0
+   ],
+   [
+    152.0,
+    124.0
+   ],
+   36.0
+  ]
+ },
+ "eternal_starlight:dark_oak_starfire_bird_aviary": {
+  "id": "eternal_starlight:dark_oak_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:dark_oak_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:drying_rack": {
+  "id": "eternal_starlight:drying_rack",
+  "state": "Block{eternal_starlight:drying_rack}[campfire=false,facing=north,lit=false]",
+  "block_entity": "eternal_starlight:drying_rack"
+ },
+ "eternal_starlight:dusk_emitter": {
+  "id": "eternal_starlight:dusk_emitter",
+  "state": "Block{eternal_starlight:dusk_emitter}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "eternal_starlight:dusk_emitter"
+ },
+ "eternal_starlight:dusk_light": {
+  "id": "eternal_starlight:dusk_light",
+  "state": "Block{eternal_starlight:dusk_light}[facing=up]",
+  "block_entity": "eternal_starlight:dusk_light"
+ },
+ "eternal_starlight:dusk_lockbox": {
+  "id": "eternal_starlight:dusk_lockbox",
+  "state": "Block{eternal_starlight:dusk_lockbox}",
+  "block_entity": "eternal_starlight:dusk_lockbox"
+ },
+ "eternal_starlight:eclipse_core": {
+  "id": "eternal_starlight:eclipse_core",
+  "state": "Block{eternal_starlight:eclipse_core}[lit=false]",
+  "block_entity": "eternal_starlight:eclipse_core"
+ },
+ "eternal_starlight:energy_transmitter": {
+  "id": "eternal_starlight:energy_transmitter",
+  "state": "Block{eternal_starlight:energy_transmitter}[direct_power=0,facing=up,offset_transformation=identity,power=0,powered=false]",
+  "block_entity": "eternal_starlight:energy_transmitter"
+ },
+ "eternal_starlight:golem_steel_crate": {
+  "id": "eternal_starlight:golem_steel_crate",
+  "state": "Block{eternal_starlight:golem_steel_crate}[facing=north,open=false]",
+  "block_entity": "eternal_starlight:crate",
+  "menu": "eternal_starlight:crate",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ],
+   [
+    8.0,
+    72.0
+   ],
+   [
+    26.0,
+    72.0
+   ],
+   [
+    44.0,
+    72.0
+   ],
+   [
+    62.0,
+    72.0
+   ],
+   [
+    80.0,
+    72.0
+   ],
+   [
+    98.0,
+    72.0
+   ],
+   [
+    116.0,
+    72.0
+   ],
+   [
+    134.0,
+    72.0
+   ],
+   [
+    152.0,
+    72.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    103.0
+   ],
+   [
+    152.0,
+    161.0
+   ],
+   36.0
+  ]
+ },
+ "eternal_starlight:golem_steel_jet": {
+  "id": "eternal_starlight:golem_steel_jet",
+  "state": "Block{eternal_starlight:golem_steel_jet}[facing=up,power=0]",
+  "block_entity": "eternal_starlight:golem_steel_jet"
+ },
+ "eternal_starlight:jinglestem_hanging_sign": {
+  "id": "eternal_starlight:jinglestem_hanging_sign",
+  "state": "Block{eternal_starlight:jinglestem_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:jinglestem_sign": {
+  "id": "eternal_starlight:jinglestem_sign",
+  "state": "Block{eternal_starlight:jinglestem_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:jinglestem_starfire_bird_aviary": {
+  "id": "eternal_starlight:jinglestem_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:jinglestem_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:jinglestem_wall_hanging_sign": {
+  "id": "eternal_starlight:jinglestem_wall_hanging_sign",
+  "state": "Block{eternal_starlight:jinglestem_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:jinglestem_wall_sign": {
+  "id": "eternal_starlight:jinglestem_wall_sign",
+  "state": "Block{eternal_starlight:jinglestem_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:jungle_starfire_bird_aviary": {
+  "id": "eternal_starlight:jungle_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:jungle_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:loot_chest": {
+  "id": "eternal_starlight:loot_chest",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "eternal_starlight:lunar_hanging_sign": {
+  "id": "eternal_starlight:lunar_hanging_sign",
+  "state": "Block{eternal_starlight:lunar_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:lunar_sign": {
+  "id": "eternal_starlight:lunar_sign",
+  "state": "Block{eternal_starlight:lunar_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:lunar_starfire_bird_aviary": {
+  "id": "eternal_starlight:lunar_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:lunar_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:lunar_vine": {
+  "id": "eternal_starlight:lunar_vine",
+  "state": "Block{eternal_starlight:lunar_vine}[facing=north]",
+  "block_entity": "eternal_starlight:lunar_vine"
+ },
+ "eternal_starlight:lunar_wall_hanging_sign": {
+  "id": "eternal_starlight:lunar_wall_hanging_sign",
+  "state": "Block{eternal_starlight:lunar_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:lunar_wall_sign": {
+  "id": "eternal_starlight:lunar_wall_sign",
+  "state": "Block{eternal_starlight:lunar_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:mangrove_starfire_bird_aviary": {
+  "id": "eternal_starlight:mangrove_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:mangrove_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:northland_hanging_sign": {
+  "id": "eternal_starlight:northland_hanging_sign",
+  "state": "Block{eternal_starlight:northland_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:northland_sign": {
+  "id": "eternal_starlight:northland_sign",
+  "state": "Block{eternal_starlight:northland_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:northland_starfire_bird_aviary": {
+  "id": "eternal_starlight:northland_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:northland_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:northland_wall_hanging_sign": {
+  "id": "eternal_starlight:northland_wall_hanging_sign",
+  "state": "Block{eternal_starlight:northland_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:northland_wall_sign": {
+  "id": "eternal_starlight:northland_wall_sign",
+  "state": "Block{eternal_starlight:northland_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:oak_starfire_bird_aviary": {
+  "id": "eternal_starlight:oak_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:oak_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:oxidized_alloy_furnace": {
+  "id": "eternal_starlight:oxidized_alloy_furnace",
+  "state": "Block{eternal_starlight:oxidized_alloy_furnace}[facing=north,x_offset=0,y_offset=0,z_offset=1]",
+  "block_entity": "eternal_starlight:alloy_furnace",
+  "menu": "eternal_starlight:alloy_furnace",
+  "slots": [
+   [
+    30.0,
+    17.0
+   ],
+   [
+    48.0,
+    17.0
+   ],
+   [
+    66.0,
+    17.0
+   ],
+   [
+    30.0,
+    35.0
+   ],
+   [
+    48.0,
+    35.0
+   ],
+   [
+    66.0,
+    35.0
+   ],
+   [
+    30.0,
+    53.0
+   ],
+   [
+    48.0,
+    53.0
+   ],
+   [
+    66.0,
+    53.0
+   ],
+   [
+    10.0,
+    53.0
+   ],
+   [
+    86.0,
+    53.0
+   ],
+   [
+    124.0,
+    18.0
+   ],
+   [
+    115.0,
+    53.0
+   ],
+   [
+    133.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "eternal_starlight:oxidized_golem_steel_jet": {
+  "id": "eternal_starlight:oxidized_golem_steel_jet",
+  "state": "Block{eternal_starlight:oxidized_golem_steel_jet}[facing=up,power=0]",
+  "block_entity": "eternal_starlight:golem_steel_jet"
+ },
+ "eternal_starlight:reinforced_dusk_light": {
+  "id": "eternal_starlight:reinforced_dusk_light",
+  "state": "Block{eternal_starlight:reinforced_dusk_light}[facing=up]",
+  "block_entity": "eternal_starlight:dusk_light"
+ },
+ "eternal_starlight:scarlet_hanging_sign": {
+  "id": "eternal_starlight:scarlet_hanging_sign",
+  "state": "Block{eternal_starlight:scarlet_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:scarlet_sign": {
+  "id": "eternal_starlight:scarlet_sign",
+  "state": "Block{eternal_starlight:scarlet_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:scarlet_starfire_bird_aviary": {
+  "id": "eternal_starlight:scarlet_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:scarlet_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:scarlet_wall_hanging_sign": {
+  "id": "eternal_starlight:scarlet_wall_hanging_sign",
+  "state": "Block{eternal_starlight:scarlet_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:scarlet_wall_sign": {
+  "id": "eternal_starlight:scarlet_wall_sign",
+  "state": "Block{eternal_starlight:scarlet_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:solar_egg": {
+  "id": "eternal_starlight:solar_egg",
+  "state": "Block{eternal_starlight:solar_egg}[x_offset=1,y_offset=0,z_offset=1]",
+  "block_entity": "eternal_starlight:solar_egg"
+ },
+ "eternal_starlight:spruce_starfire_bird_aviary": {
+  "id": "eternal_starlight:spruce_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:spruce_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:starfire_bird_nest": {
+  "id": "eternal_starlight:starfire_bird_nest",
+  "state": "Block{eternal_starlight:starfire_bird_nest}[eggs=0,facing=north]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:suspicious_dimslag": {
+  "id": "eternal_starlight:suspicious_dimslag",
+  "state": "Block{eternal_starlight:suspicious_dimslag}[dusted=0]",
+  "block_entity": "eternal_starlight:brushable_block"
+ },
+ "eternal_starlight:suspicious_dusted_gravel": {
+  "id": "eternal_starlight:suspicious_dusted_gravel",
+  "state": "Block{eternal_starlight:suspicious_dusted_gravel}[dusted=0]",
+  "block_entity": "eternal_starlight:brushable_block"
+ },
+ "eternal_starlight:tangled_skull": {
+  "id": "eternal_starlight:tangled_skull",
+  "state": "Block{eternal_starlight:tangled_skull}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:skull"
+ },
+ "eternal_starlight:tangled_wall_skull": {
+  "id": "eternal_starlight:tangled_wall_skull",
+  "state": "Block{eternal_starlight:tangled_wall_skull}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "eternal_starlight:skull"
+ },
+ "eternal_starlight:thermabyssal_geyser": {
+  "id": "eternal_starlight:thermabyssal_geyser",
+  "state": "Block{eternal_starlight:thermabyssal_geyser}",
+  "block_entity": "eternal_starlight:abyssal_geyser"
+ },
+ "eternal_starlight:torreya_campfire": {
+  "id": "eternal_starlight:torreya_campfire",
+  "state": "Block{eternal_starlight:torreya_campfire}[facing=north,lit=true,signal_fire=false,starfire=false,waterlogged=false]",
+  "block_entity": "eternal_starlight:torreya_campfire"
+ },
+ "eternal_starlight:torreya_hanging_sign": {
+  "id": "eternal_starlight:torreya_hanging_sign",
+  "state": "Block{eternal_starlight:torreya_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:torreya_sign": {
+  "id": "eternal_starlight:torreya_sign",
+  "state": "Block{eternal_starlight:torreya_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:torreya_starfire_bird_aviary": {
+  "id": "eternal_starlight:torreya_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:torreya_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:torreya_wall_hanging_sign": {
+  "id": "eternal_starlight:torreya_wall_hanging_sign",
+  "state": "Block{eternal_starlight:torreya_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:hanging_sign"
+ },
+ "eternal_starlight:torreya_wall_sign": {
+  "id": "eternal_starlight:torreya_wall_sign",
+  "state": "Block{eternal_starlight:torreya_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "eternal_starlight:sign"
+ },
+ "eternal_starlight:warped_starfire_bird_aviary": {
+  "id": "eternal_starlight:warped_starfire_bird_aviary",
+  "state": "Block{eternal_starlight:warped_starfire_bird_aviary}[eggs=0,facing=north,open=false]",
+  "block_entity": "eternal_starlight:starfire_bird_nest"
+ },
+ "eternal_starlight:waxed_alloy_furnace": {
+  "id": "eternal_starlight:waxed_alloy_furnace",
+  "state": "Block{eternal_starlight:waxed_alloy_furnace}[facing=north,x_offset=0,y_offset=0,z_offset=1]",
+  "block_entity": "eternal_starlight:alloy_furnace",
+  "menu": "eternal_starlight:alloy_furnace",
+  "slots": [
+   [
+    30.0,
+    17.0
+   ],
+   [
+    48.0,
+    17.0
+   ],
+   [
+    66.0,
+    17.0
+   ],
+   [
+    30.0,
+    35.0
+   ],
+   [
+    48.0,
+    35.0
+   ],
+   [
+    66.0,
+    35.0
+   ],
+   [
+    30.0,
+    53.0
+   ],
+   [
+    48.0,
+    53.0
+   ],
+   [
+    66.0,
+    53.0
+   ],
+   [
+    10.0,
+    53.0
+   ],
+   [
+    86.0,
+    53.0
+   ],
+   [
+    124.0,
+    18.0
+   ],
+   [
+    115.0,
+    53.0
+   ],
+   [
+    133.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "eternal_starlight:waxed_golem_steel_jet": {
+  "id": "eternal_starlight:waxed_golem_steel_jet",
+  "state": "Block{eternal_starlight:waxed_golem_steel_jet}[facing=up,power=0]",
+  "block_entity": "eternal_starlight:golem_steel_jet"
+ }
+}

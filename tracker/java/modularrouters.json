@@ -1,0 +1,175 @@
+{
+ "modularrouters:modular_router": {
+  "id": "modularrouters:modular_router",
+  "state": "Block{modularrouters:modular_router}[active=false,can_emit=false,facing=north]",
+  "block_entity": "modularrouters:modular_router",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "modularrouters:modular_router",
+  "slots": [
+   [
+    8,
+    40
+   ],
+   [
+    8,
+    72
+   ],
+   [
+    26,
+    72
+   ],
+   [
+    44,
+    72
+   ],
+   [
+    62,
+    72
+   ],
+   [
+    80,
+    72
+   ],
+   [
+    98,
+    72
+   ],
+   [
+    116,
+    72
+   ],
+   [
+    134,
+    72
+   ],
+   [
+    152,
+    72
+   ],
+   [
+    80,
+    40
+   ],
+   [
+    98,
+    40
+   ],
+   [
+    116,
+    40
+   ],
+   [
+    134,
+    40
+   ],
+   [
+    152,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    162
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "modularrouters:template_frame": {
+  "id": "modularrouters:template_frame",
+  "state": "Block{modularrouters:template_frame}",
+  "block_entity": "modularrouters:template_frame",
+  "menu": null
+ }
+}

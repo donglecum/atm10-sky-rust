@@ -1,0 +1,892 @@
+{
+ "astralsorcery:altar_illumination": {
+  "id": "astralsorcery:altar_illumination",
+  "state": "Block{astralsorcery:altar_illumination}",
+  "block_entity": "astralsorcery:altar",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "astralsorcery:altar_illumination",
+  "slots": [
+   [
+    36.0,
+    37.0
+   ],
+   [
+    54.0,
+    37.0
+   ],
+   [
+    72.0,
+    37.0
+   ],
+   [
+    36.0,
+    55.0
+   ],
+   [
+    54.0,
+    55.0
+   ],
+   [
+    72.0,
+    55.0
+   ],
+   [
+    36.0,
+    73.0
+   ],
+   [
+    54.0,
+    73.0
+   ],
+   [
+    72.0,
+    73.0
+   ]
+  ],
+  "player_slots": [
+   [
+    28.0,
+    133.0
+   ],
+   [
+    172.0,
+    191.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "astralsorcery:altar_luminance": {
+  "id": "astralsorcery:altar_luminance",
+  "state": "Block{astralsorcery:altar_luminance}",
+  "block_entity": "astralsorcery:altar",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "astralsorcery:altar_luminance",
+  "slots": [
+   [
+    56.0,
+    57.0
+   ],
+   [
+    74.0,
+    57.0
+   ],
+   [
+    92.0,
+    57.0
+   ],
+   [
+    56.0,
+    75.0
+   ],
+   [
+    74.0,
+    75.0
+   ],
+   [
+    92.0,
+    75.0
+   ],
+   [
+    56.0,
+    93.0
+   ],
+   [
+    74.0,
+    93.0
+   ],
+   [
+    92.0,
+    93.0
+   ],
+   [
+    33.0,
+    34.0
+   ],
+   [
+    33.0,
+    75.0
+   ],
+   [
+    33.0,
+    116.0
+   ],
+   [
+    74.0,
+    34.0
+   ],
+   [
+    74.0,
+    116.0
+   ],
+   [
+    115.0,
+    34.0
+   ],
+   [
+    115.0,
+    75.0
+   ],
+   [
+    115.0,
+    116.0
+   ],
+   [
+    13.0,
+    14.0
+   ],
+   [
+    33.0,
+    14.0
+   ],
+   [
+    74.0,
+    14.0
+   ],
+   [
+    115.0,
+    14.0
+   ],
+   [
+    135.0,
+    14.0
+   ],
+   [
+    13.0,
+    34.0
+   ],
+   [
+    135.0,
+    34.0
+   ],
+   [
+    13.0,
+    75.0
+   ],
+   [
+    135.0,
+    75.0
+   ],
+   [
+    13.0,
+    116.0
+   ],
+   [
+    135.0,
+    116.0
+   ],
+   [
+    13.0,
+    136.0
+   ],
+   [
+    33.0,
+    136.0
+   ],
+   [
+    74.0,
+    136.0
+   ],
+   [
+    115.0,
+    136.0
+   ],
+   [
+    135.0,
+    136.0
+   ],
+   [
+    193.0,
+    59.0
+   ]
+  ],
+  "player_slots": [
+   [
+    48.0,
+    173.0
+   ],
+   [
+    192.0,
+    231.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "astralsorcery:altar_radiance": {
+  "id": "astralsorcery:altar_radiance",
+  "state": "Block{astralsorcery:altar_radiance}",
+  "block_entity": "astralsorcery:altar",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "astralsorcery:altar_radiance",
+  "slots": [
+   [
+    56.0,
+    57.0
+   ],
+   [
+    74.0,
+    57.0
+   ],
+   [
+    92.0,
+    57.0
+   ],
+   [
+    56.0,
+    75.0
+   ],
+   [
+    74.0,
+    75.0
+   ],
+   [
+    92.0,
+    75.0
+   ],
+   [
+    56.0,
+    93.0
+   ],
+   [
+    74.0,
+    93.0
+   ],
+   [
+    92.0,
+    93.0
+   ],
+   [
+    33.0,
+    34.0
+   ],
+   [
+    33.0,
+    75.0
+   ],
+   [
+    33.0,
+    116.0
+   ],
+   [
+    74.0,
+    34.0
+   ],
+   [
+    74.0,
+    116.0
+   ],
+   [
+    115.0,
+    34.0
+   ],
+   [
+    115.0,
+    75.0
+   ],
+   [
+    115.0,
+    116.0
+   ],
+   [
+    13.0,
+    14.0
+   ],
+   [
+    33.0,
+    14.0
+   ],
+   [
+    74.0,
+    14.0
+   ],
+   [
+    115.0,
+    14.0
+   ],
+   [
+    135.0,
+    14.0
+   ],
+   [
+    13.0,
+    34.0
+   ],
+   [
+    135.0,
+    34.0
+   ],
+   [
+    13.0,
+    75.0
+   ],
+   [
+    135.0,
+    75.0
+   ],
+   [
+    13.0,
+    116.0
+   ],
+   [
+    135.0,
+    116.0
+   ],
+   [
+    13.0,
+    136.0
+   ],
+   [
+    33.0,
+    136.0
+   ],
+   [
+    74.0,
+    136.0
+   ],
+   [
+    115.0,
+    136.0
+   ],
+   [
+    135.0,
+    136.0
+   ],
+   [
+    193.0,
+    59.0
+   ]
+  ],
+  "player_slots": [
+   [
+    48.0,
+    173.0
+   ],
+   [
+    192.0,
+    231.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "astralsorcery:altar_resonance": {
+  "id": "astralsorcery:altar_resonance",
+  "state": "Block{astralsorcery:altar_resonance}",
+  "block_entity": "astralsorcery:altar",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "astralsorcery:altar_resonance",
+  "slots": [
+   [
+    36.0,
+    37.0
+   ],
+   [
+    54.0,
+    37.0
+   ],
+   [
+    72.0,
+    37.0
+   ],
+   [
+    36.0,
+    55.0
+   ],
+   [
+    54.0,
+    55.0
+   ],
+   [
+    72.0,
+    55.0
+   ],
+   [
+    36.0,
+    73.0
+   ],
+   [
+    54.0,
+    73.0
+   ],
+   [
+    72.0,
+    73.0
+   ],
+   [
+    13.0,
+    14.0
+   ],
+   [
+    13.0,
+    55.0
+   ],
+   [
+    13.0,
+    96.0
+   ],
+   [
+    54.0,
+    14.0
+   ],
+   [
+    54.0,
+    96.0
+   ],
+   [
+    95.0,
+    14.0
+   ],
+   [
+    95.0,
+    55.0
+   ],
+   [
+    95.0,
+    96.0
+   ]
+  ],
+  "player_slots": [
+   [
+    28.0,
+    133.0
+   ],
+   [
+    172.0,
+    191.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "astralsorcery:attunement_altar": {
+  "id": "astralsorcery:attunement_altar",
+  "state": "Block{astralsorcery:attunement_altar}",
+  "block_entity": "astralsorcery:attunement_altar",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:cave_illuminator": {
+  "id": "astralsorcery:cave_illuminator",
+  "state": "Block{astralsorcery:cave_illuminator}",
+  "block_entity": "astralsorcery:cave_illuminator",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:celestial_crystal_cluster": {
+  "id": "astralsorcery:celestial_crystal_cluster",
+  "state": "Block{astralsorcery:celestial_crystal_cluster}[stage=0]",
+  "block_entity": "astralsorcery:celestial_crystal_cluster",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:celestial_gateway": {
+  "id": "astralsorcery:celestial_gateway",
+  "state": "Block{astralsorcery:celestial_gateway}",
+  "block_entity": "astralsorcery:celestial_gateway",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:chalice": {
+  "id": "astralsorcery:chalice",
+  "state": "Block{astralsorcery:chalice}",
+  "block_entity": "astralsorcery:chalice",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:focus_relay": {
+  "id": "astralsorcery:focus_relay",
+  "state": "Block{astralsorcery:focus_relay}",
+  "block_entity": "astralsorcery:focus_relay",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:gem_crystal_cluster": {
+  "id": "astralsorcery:gem_crystal_cluster",
+  "state": "Block{astralsorcery:gem_crystal_cluster}[stage=stage_0]",
+  "block_entity": "astralsorcery:gem_crystal_cluster",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:infuser": {
+  "id": "astralsorcery:infuser",
+  "state": "Block{astralsorcery:infuser}",
+  "block_entity": "astralsorcery:infuser",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lens": {
+  "id": "astralsorcery:lens",
+  "state": "Block{astralsorcery:lens}[against=down]",
+  "block_entity": "astralsorcery:lens",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lightwell": {
+  "id": "astralsorcery:lightwell",
+  "state": "Block{astralsorcery:lightwell}",
+  "block_entity": "astralsorcery:lightwell",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lumen_alchemy_array": {
+  "id": "astralsorcery:lumen_alchemy_array",
+  "state": "Block{astralsorcery:lumen_alchemy_array}[enabled=true]",
+  "block_entity": "astralsorcery:lumen_alchemy_array",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lumen_array": {
+  "id": "astralsorcery:lumen_array",
+  "state": "Block{astralsorcery:lumen_array}[enabled=true]",
+  "block_entity": "astralsorcery:lumen_array",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lumen_crystal_cluster": {
+  "id": "astralsorcery:lumen_crystal_cluster",
+  "state": "Block{astralsorcery:lumen_crystal_cluster}[facing=north,stage=0]",
+  "block_entity": "astralsorcery:lumen_crystal_cluster",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lumen_crystallizer": {
+  "id": "astralsorcery:lumen_crystallizer",
+  "state": "Block{astralsorcery:lumen_crystallizer}",
+  "block_entity": "astralsorcery:lumen_crystallizer",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:lumen_filament": {
+  "id": "astralsorcery:lumen_filament",
+  "state": "Block{astralsorcery:lumen_filament}",
+  "block_entity": "astralsorcery:lumen_filament",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:prism": {
+  "id": "astralsorcery:prism",
+  "state": "Block{astralsorcery:prism}[against=down]",
+  "block_entity": "astralsorcery:prism",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:starlight_focus_celestial_crystal": {
+  "id": "astralsorcery:starlight_focus_celestial_crystal",
+  "state": "Block{astralsorcery:starlight_focus_celestial_crystal}",
+  "block_entity": "astralsorcery:starlight_focus_crystal",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:starlight_focus_rock_crystal": {
+  "id": "astralsorcery:starlight_focus_rock_crystal",
+  "state": "Block{astralsorcery:starlight_focus_rock_crystal}",
+  "block_entity": "astralsorcery:starlight_focus_crystal",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:structure_marker": {
+  "id": "astralsorcery:structure_marker",
+  "state": "Block{astralsorcery:structure_marker}",
+  "block_entity": "astralsorcery:structure_marker",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:translucent_block": {
+  "id": "astralsorcery:translucent_block",
+  "state": "Block{astralsorcery:translucent_block}",
+  "block_entity": "astralsorcery:translucent_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:translucent_tree": {
+  "id": "astralsorcery:translucent_tree",
+  "state": "Block{astralsorcery:translucent_tree}",
+  "block_entity": "astralsorcery:translucent_tree",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "astralsorcery:tree_beacon": {
+  "id": "astralsorcery:tree_beacon",
+  "state": "Block{astralsorcery:tree_beacon}",
+  "block_entity": "astralsorcery:tree_beacon",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

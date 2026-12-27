@@ -1,0 +1,8 @@
+#!/bin/bash
+# hz-quit-timed: quit the game and say how long it took to exit (fails after 60 s: a freeze)
+C=$(ls -d ~/.local/share/horizon-launcher/versions/nightly-*/horizon-ctl | tail -1)
+PID=$(ss -xlp 2>/dev/null | grep horizon-client | grep -oE 'pid=[0-9]+' | head -1 | cut -d= -f2)
+[ -n "$PID" ] || { echo "no running game"; exit 1; }
+S=$(date +%s%N); $C --timeout 60 quit >/dev/null 2>&1
+for i in $(seq 600); do kill -0 $PID 2>/dev/null || { echo "exited cleanly after $(( ($(date +%s%N)-S)/1000000 )) ms"; pkill -f "Xvfb :77"; exit 0; }; sleep 0.1; done
+echo "STILL RUNNING after 60 s (pid $PID)"; exit 1

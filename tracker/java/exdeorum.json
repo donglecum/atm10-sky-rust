@@ -1,0 +1,5835 @@
+{
+ "exdeorum:acacia_barrel": {
+  "id": "exdeorum:acacia_barrel",
+  "state": "Block{exdeorum:acacia_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:acacia_compressed_sieve": {
+  "id": "exdeorum:acacia_compressed_sieve",
+  "state": "Block{exdeorum:acacia_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:acacia_crucible": {
+  "id": "exdeorum:acacia_crucible",
+  "state": "Block{exdeorum:acacia_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:acacia_sieve": {
+  "id": "exdeorum:acacia_sieve",
+  "state": "Block{exdeorum:acacia_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:archwood_barrel": {
+  "id": "exdeorum:archwood_barrel",
+  "state": "Block{exdeorum:archwood_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:archwood_sieve": {
+  "id": "exdeorum:archwood_sieve",
+  "state": "Block{exdeorum:archwood_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:bamboo_barrel": {
+  "id": "exdeorum:bamboo_barrel",
+  "state": "Block{exdeorum:bamboo_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:bamboo_compressed_sieve": {
+  "id": "exdeorum:bamboo_compressed_sieve",
+  "state": "Block{exdeorum:bamboo_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:bamboo_crucible": {
+  "id": "exdeorum:bamboo_crucible",
+  "state": "Block{exdeorum:bamboo_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:bamboo_sieve": {
+  "id": "exdeorum:bamboo_sieve",
+  "state": "Block{exdeorum:bamboo_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:birch_barrel": {
+  "id": "exdeorum:birch_barrel",
+  "state": "Block{exdeorum:birch_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:birch_compressed_sieve": {
+  "id": "exdeorum:birch_compressed_sieve",
+  "state": "Block{exdeorum:birch_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:birch_crucible": {
+  "id": "exdeorum:birch_crucible",
+  "state": "Block{exdeorum:birch_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:birch_sieve": {
+  "id": "exdeorum:birch_sieve",
+  "state": "Block{exdeorum:birch_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:blue_archwood_compressed_sieve": {
+  "id": "exdeorum:blue_archwood_compressed_sieve",
+  "state": "Block{exdeorum:blue_archwood_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve"
+ },
+ "exdeorum:blue_archwood_crucible": {
+  "id": "exdeorum:blue_archwood_crucible",
+  "state": "Block{exdeorum:blue_archwood_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "exdeorum:bluebright_barrel": {
+  "id": "exdeorum:bluebright_barrel",
+  "state": "Block{exdeorum:bluebright_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:bluebright_compressed_sieve": {
+  "id": "exdeorum:bluebright_compressed_sieve",
+  "state": "Block{exdeorum:bluebright_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:bluebright_crucible": {
+  "id": "exdeorum:bluebright_crucible",
+  "state": "Block{exdeorum:bluebright_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:bluebright_sieve": {
+  "id": "exdeorum:bluebright_sieve",
+  "state": "Block{exdeorum:bluebright_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:cherry_barrel": {
+  "id": "exdeorum:cherry_barrel",
+  "state": "Block{exdeorum:cherry_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:cherry_compressed_sieve": {
+  "id": "exdeorum:cherry_compressed_sieve",
+  "state": "Block{exdeorum:cherry_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:cherry_crucible": {
+  "id": "exdeorum:cherry_crucible",
+  "state": "Block{exdeorum:cherry_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:cherry_sieve": {
+  "id": "exdeorum:cherry_sieve",
+  "state": "Block{exdeorum:cherry_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:comet_barrel": {
+  "id": "exdeorum:comet_barrel",
+  "state": "Block{exdeorum:comet_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:comet_compressed_sieve": {
+  "id": "exdeorum:comet_compressed_sieve",
+  "state": "Block{exdeorum:comet_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:comet_crucible": {
+  "id": "exdeorum:comet_crucible",
+  "state": "Block{exdeorum:comet_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:comet_sieve": {
+  "id": "exdeorum:comet_sieve",
+  "state": "Block{exdeorum:comet_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:crimson_barrel": {
+  "id": "exdeorum:crimson_barrel",
+  "state": "Block{exdeorum:crimson_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:crimson_compressed_sieve": {
+  "id": "exdeorum:crimson_compressed_sieve",
+  "state": "Block{exdeorum:crimson_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:crimson_crucible": {
+  "id": "exdeorum:crimson_crucible",
+  "state": "Block{exdeorum:crimson_crucible}",
+  "block_entity": "exdeorum:lava_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:crimson_sieve": {
+  "id": "exdeorum:crimson_sieve",
+  "state": "Block{exdeorum:crimson_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:crystallized_barrel": {
+  "id": "exdeorum:crystallized_barrel",
+  "state": "Block{exdeorum:crystallized_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:crystallized_compressed_sieve": {
+  "id": "exdeorum:crystallized_compressed_sieve",
+  "state": "Block{exdeorum:crystallized_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:crystallized_crucible": {
+  "id": "exdeorum:crystallized_crucible",
+  "state": "Block{exdeorum:crystallized_crucible}",
+  "block_entity": "exdeorum:lava_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:crystallized_sieve": {
+  "id": "exdeorum:crystallized_sieve",
+  "state": "Block{exdeorum:crystallized_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:dark_oak_barrel": {
+  "id": "exdeorum:dark_oak_barrel",
+  "state": "Block{exdeorum:dark_oak_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:dark_oak_compressed_sieve": {
+  "id": "exdeorum:dark_oak_compressed_sieve",
+  "state": "Block{exdeorum:dark_oak_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:dark_oak_crucible": {
+  "id": "exdeorum:dark_oak_crucible",
+  "state": "Block{exdeorum:dark_oak_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:dark_oak_sieve": {
+  "id": "exdeorum:dark_oak_sieve",
+  "state": "Block{exdeorum:dark_oak_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:dead_barrel": {
+  "id": "exdeorum:dead_barrel",
+  "state": "Block{exdeorum:dead_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:dead_compressed_sieve": {
+  "id": "exdeorum:dead_compressed_sieve",
+  "state": "Block{exdeorum:dead_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:dead_crucible": {
+  "id": "exdeorum:dead_crucible",
+  "state": "Block{exdeorum:dead_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:dead_sieve": {
+  "id": "exdeorum:dead_sieve",
+  "state": "Block{exdeorum:dead_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:dusk_barrel": {
+  "id": "exdeorum:dusk_barrel",
+  "state": "Block{exdeorum:dusk_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:dusk_compressed_sieve": {
+  "id": "exdeorum:dusk_compressed_sieve",
+  "state": "Block{exdeorum:dusk_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:dusk_crucible": {
+  "id": "exdeorum:dusk_crucible",
+  "state": "Block{exdeorum:dusk_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:dusk_sieve": {
+  "id": "exdeorum:dusk_sieve",
+  "state": "Block{exdeorum:dusk_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:fir_barrel": {
+  "id": "exdeorum:fir_barrel",
+  "state": "Block{exdeorum:fir_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:fir_compressed_sieve": {
+  "id": "exdeorum:fir_compressed_sieve",
+  "state": "Block{exdeorum:fir_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:fir_crucible": {
+  "id": "exdeorum:fir_crucible",
+  "state": "Block{exdeorum:fir_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:fir_sieve": {
+  "id": "exdeorum:fir_sieve",
+  "state": "Block{exdeorum:fir_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:frostbright_barrel": {
+  "id": "exdeorum:frostbright_barrel",
+  "state": "Block{exdeorum:frostbright_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:frostbright_compressed_sieve": {
+  "id": "exdeorum:frostbright_compressed_sieve",
+  "state": "Block{exdeorum:frostbright_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:frostbright_crucible": {
+  "id": "exdeorum:frostbright_crucible",
+  "state": "Block{exdeorum:frostbright_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:frostbright_sieve": {
+  "id": "exdeorum:frostbright_sieve",
+  "state": "Block{exdeorum:frostbright_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:golden_oak_compressed_sieve": {
+  "id": "exdeorum:golden_oak_compressed_sieve",
+  "state": "Block{exdeorum:golden_oak_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:golden_oak_crucible": {
+  "id": "exdeorum:golden_oak_crucible",
+  "state": "Block{exdeorum:golden_oak_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:green_archwood_compressed_sieve": {
+  "id": "exdeorum:green_archwood_compressed_sieve",
+  "state": "Block{exdeorum:green_archwood_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve"
+ },
+ "exdeorum:green_archwood_crucible": {
+  "id": "exdeorum:green_archwood_crucible",
+  "state": "Block{exdeorum:green_archwood_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "exdeorum:hellbark_barrel": {
+  "id": "exdeorum:hellbark_barrel",
+  "state": "Block{exdeorum:hellbark_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:hellbark_compressed_sieve": {
+  "id": "exdeorum:hellbark_compressed_sieve",
+  "state": "Block{exdeorum:hellbark_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:hellbark_crucible": {
+  "id": "exdeorum:hellbark_crucible",
+  "state": "Block{exdeorum:hellbark_crucible}",
+  "block_entity": "exdeorum:lava_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:hellbark_sieve": {
+  "id": "exdeorum:hellbark_sieve",
+  "state": "Block{exdeorum:hellbark_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:infested_leaves": {
+  "id": "exdeorum:infested_leaves",
+  "state": "Block{exdeorum:infested_leaves}[distance=7,fully_infested=false,persistent=false,waterlogged=false]",
+  "block_entity": "exdeorum:infested_leaves",
+  "menu": null
+ },
+ "exdeorum:jacaranda_barrel": {
+  "id": "exdeorum:jacaranda_barrel",
+  "state": "Block{exdeorum:jacaranda_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:jacaranda_compressed_sieve": {
+  "id": "exdeorum:jacaranda_compressed_sieve",
+  "state": "Block{exdeorum:jacaranda_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:jacaranda_crucible": {
+  "id": "exdeorum:jacaranda_crucible",
+  "state": "Block{exdeorum:jacaranda_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:jacaranda_sieve": {
+  "id": "exdeorum:jacaranda_sieve",
+  "state": "Block{exdeorum:jacaranda_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:jungle_barrel": {
+  "id": "exdeorum:jungle_barrel",
+  "state": "Block{exdeorum:jungle_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:jungle_compressed_sieve": {
+  "id": "exdeorum:jungle_compressed_sieve",
+  "state": "Block{exdeorum:jungle_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:jungle_crucible": {
+  "id": "exdeorum:jungle_crucible",
+  "state": "Block{exdeorum:jungle_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:jungle_sieve": {
+  "id": "exdeorum:jungle_sieve",
+  "state": "Block{exdeorum:jungle_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:lunar_barrel": {
+  "id": "exdeorum:lunar_barrel",
+  "state": "Block{exdeorum:lunar_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:lunar_compressed_sieve": {
+  "id": "exdeorum:lunar_compressed_sieve",
+  "state": "Block{exdeorum:lunar_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:lunar_crucible": {
+  "id": "exdeorum:lunar_crucible",
+  "state": "Block{exdeorum:lunar_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:lunar_sieve": {
+  "id": "exdeorum:lunar_sieve",
+  "state": "Block{exdeorum:lunar_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:magic_barrel": {
+  "id": "exdeorum:magic_barrel",
+  "state": "Block{exdeorum:magic_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:magic_compressed_sieve": {
+  "id": "exdeorum:magic_compressed_sieve",
+  "state": "Block{exdeorum:magic_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:magic_crucible": {
+  "id": "exdeorum:magic_crucible",
+  "state": "Block{exdeorum:magic_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:magic_sieve": {
+  "id": "exdeorum:magic_sieve",
+  "state": "Block{exdeorum:magic_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:mahogany_barrel": {
+  "id": "exdeorum:mahogany_barrel",
+  "state": "Block{exdeorum:mahogany_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:mahogany_compressed_sieve": {
+  "id": "exdeorum:mahogany_compressed_sieve",
+  "state": "Block{exdeorum:mahogany_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:mahogany_crucible": {
+  "id": "exdeorum:mahogany_crucible",
+  "state": "Block{exdeorum:mahogany_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:mahogany_sieve": {
+  "id": "exdeorum:mahogany_sieve",
+  "state": "Block{exdeorum:mahogany_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:mangrove_barrel": {
+  "id": "exdeorum:mangrove_barrel",
+  "state": "Block{exdeorum:mangrove_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:mangrove_compressed_sieve": {
+  "id": "exdeorum:mangrove_compressed_sieve",
+  "state": "Block{exdeorum:mangrove_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:mangrove_crucible": {
+  "id": "exdeorum:mangrove_crucible",
+  "state": "Block{exdeorum:mangrove_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:mangrove_sieve": {
+  "id": "exdeorum:mangrove_sieve",
+  "state": "Block{exdeorum:mangrove_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:maple_barrel": {
+  "id": "exdeorum:maple_barrel",
+  "state": "Block{exdeorum:maple_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:maple_compressed_sieve": {
+  "id": "exdeorum:maple_compressed_sieve",
+  "state": "Block{exdeorum:maple_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:maple_crucible": {
+  "id": "exdeorum:maple_crucible",
+  "state": "Block{exdeorum:maple_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:maple_sieve": {
+  "id": "exdeorum:maple_sieve",
+  "state": "Block{exdeorum:maple_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:mechanical_hammer": {
+  "id": "exdeorum:mechanical_hammer",
+  "state": "Block{exdeorum:mechanical_hammer}[facing=north,running=false]",
+  "block_entity": "exdeorum:mechanical_hammer",
+  "energy": {
+   "any": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "down": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "up": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "north": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "south": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "west": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "east": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     1.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "exdeorum:mechanical_hammer",
+  "slots": [
+   [
+    32.0,
+    35.0
+   ],
+   [
+    56.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "exdeorum:mechanical_sieve": {
+  "id": "exdeorum:mechanical_sieve",
+  "state": "Block{exdeorum:mechanical_sieve}",
+  "block_entity": "exdeorum:mechanical_sieve",
+  "energy": {
+   "any": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "down": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "up": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "north": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "south": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "west": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   },
+   "east": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 40000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "exdeorum:mechanical_sieve",
+  "slots": [
+   [
+    26.0,
+    30.0
+   ],
+   [
+    26.0,
+    53.0
+   ],
+   [
+    80.0,
+    15.0
+   ],
+   [
+    98.0,
+    15.0
+   ],
+   [
+    116.0,
+    15.0
+   ],
+   [
+    134.0,
+    15.0
+   ],
+   [
+    152.0,
+    15.0
+   ],
+   [
+    80.0,
+    33.0
+   ],
+   [
+    98.0,
+    33.0
+   ],
+   [
+    116.0,
+    33.0
+   ],
+   [
+    134.0,
+    33.0
+   ],
+   [
+    152.0,
+    33.0
+   ],
+   [
+    80.0,
+    51.0
+   ],
+   [
+    98.0,
+    51.0
+   ],
+   [
+    116.0,
+    51.0
+   ],
+   [
+    134.0,
+    51.0
+   ],
+   [
+    152.0,
+    51.0
+   ],
+   [
+    80.0,
+    69.0
+   ],
+   [
+    98.0,
+    69.0
+   ],
+   [
+    116.0,
+    69.0
+   ],
+   [
+    134.0,
+    69.0
+   ],
+   [
+    152.0,
+    69.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    91.0
+   ],
+   [
+    152.0,
+    149.0
+   ],
+   36.0
+  ]
+ },
+ "exdeorum:oak_barrel": {
+  "id": "exdeorum:oak_barrel",
+  "state": "Block{exdeorum:oak_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:oak_compressed_sieve": {
+  "id": "exdeorum:oak_compressed_sieve",
+  "state": "Block{exdeorum:oak_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:oak_crucible": {
+  "id": "exdeorum:oak_crucible",
+  "state": "Block{exdeorum:oak_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:oak_sieve": {
+  "id": "exdeorum:oak_sieve",
+  "state": "Block{exdeorum:oak_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:palm_barrel": {
+  "id": "exdeorum:palm_barrel",
+  "state": "Block{exdeorum:palm_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:palm_compressed_sieve": {
+  "id": "exdeorum:palm_compressed_sieve",
+  "state": "Block{exdeorum:palm_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:palm_crucible": {
+  "id": "exdeorum:palm_crucible",
+  "state": "Block{exdeorum:palm_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:palm_sieve": {
+  "id": "exdeorum:palm_sieve",
+  "state": "Block{exdeorum:palm_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:porcelain_crucible": {
+  "id": "exdeorum:porcelain_crucible",
+  "state": "Block{exdeorum:porcelain_crucible}",
+  "block_entity": "exdeorum:lava_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:purple_archwood_compressed_sieve": {
+  "id": "exdeorum:purple_archwood_compressed_sieve",
+  "state": "Block{exdeorum:purple_archwood_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve"
+ },
+ "exdeorum:purple_archwood_crucible": {
+  "id": "exdeorum:purple_archwood_crucible",
+  "state": "Block{exdeorum:purple_archwood_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "exdeorum:red_archwood_compressed_sieve": {
+  "id": "exdeorum:red_archwood_compressed_sieve",
+  "state": "Block{exdeorum:red_archwood_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve"
+ },
+ "exdeorum:red_archwood_crucible": {
+  "id": "exdeorum:red_archwood_crucible",
+  "state": "Block{exdeorum:red_archwood_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "exdeorum:redwood_barrel": {
+  "id": "exdeorum:redwood_barrel",
+  "state": "Block{exdeorum:redwood_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:redwood_compressed_sieve": {
+  "id": "exdeorum:redwood_compressed_sieve",
+  "state": "Block{exdeorum:redwood_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:redwood_crucible": {
+  "id": "exdeorum:redwood_crucible",
+  "state": "Block{exdeorum:redwood_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:redwood_sieve": {
+  "id": "exdeorum:redwood_sieve",
+  "state": "Block{exdeorum:redwood_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:skyroot_barrel": {
+  "id": "exdeorum:skyroot_barrel",
+  "state": "Block{exdeorum:skyroot_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:skyroot_compressed_sieve": {
+  "id": "exdeorum:skyroot_compressed_sieve",
+  "state": "Block{exdeorum:skyroot_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:skyroot_crucible": {
+  "id": "exdeorum:skyroot_crucible",
+  "state": "Block{exdeorum:skyroot_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:skyroot_sieve": {
+  "id": "exdeorum:skyroot_sieve",
+  "state": "Block{exdeorum:skyroot_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:spruce_barrel": {
+  "id": "exdeorum:spruce_barrel",
+  "state": "Block{exdeorum:spruce_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:spruce_compressed_sieve": {
+  "id": "exdeorum:spruce_compressed_sieve",
+  "state": "Block{exdeorum:spruce_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:spruce_crucible": {
+  "id": "exdeorum:spruce_crucible",
+  "state": "Block{exdeorum:spruce_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:spruce_sieve": {
+  "id": "exdeorum:spruce_sieve",
+  "state": "Block{exdeorum:spruce_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:starlit_barrel": {
+  "id": "exdeorum:starlit_barrel",
+  "state": "Block{exdeorum:starlit_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:starlit_compressed_sieve": {
+  "id": "exdeorum:starlit_compressed_sieve",
+  "state": "Block{exdeorum:starlit_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:starlit_crucible": {
+  "id": "exdeorum:starlit_crucible",
+  "state": "Block{exdeorum:starlit_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:starlit_sieve": {
+  "id": "exdeorum:starlit_sieve",
+  "state": "Block{exdeorum:starlit_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:stone_barrel": {
+  "id": "exdeorum:stone_barrel",
+  "state": "Block{exdeorum:stone_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:umbran_barrel": {
+  "id": "exdeorum:umbran_barrel",
+  "state": "Block{exdeorum:umbran_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:umbran_compressed_sieve": {
+  "id": "exdeorum:umbran_compressed_sieve",
+  "state": "Block{exdeorum:umbran_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:umbran_crucible": {
+  "id": "exdeorum:umbran_crucible",
+  "state": "Block{exdeorum:umbran_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:umbran_sieve": {
+  "id": "exdeorum:umbran_sieve",
+  "state": "Block{exdeorum:umbran_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:warped_barrel": {
+  "id": "exdeorum:warped_barrel",
+  "state": "Block{exdeorum:warped_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:warped_compressed_sieve": {
+  "id": "exdeorum:warped_compressed_sieve",
+  "state": "Block{exdeorum:warped_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:warped_crucible": {
+  "id": "exdeorum:warped_crucible",
+  "state": "Block{exdeorum:warped_crucible}",
+  "block_entity": "exdeorum:lava_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:warped_sieve": {
+  "id": "exdeorum:warped_sieve",
+  "state": "Block{exdeorum:warped_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ },
+ "exdeorum:willow_barrel": {
+  "id": "exdeorum:willow_barrel",
+  "state": "Block{exdeorum:willow_barrel}",
+  "block_entity": "exdeorum:barrel",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:willow_compressed_sieve": {
+  "id": "exdeorum:willow_compressed_sieve",
+  "state": "Block{exdeorum:willow_compressed_sieve}",
+  "block_entity": "exdeorum:compressed_sieve",
+  "menu": null
+ },
+ "exdeorum:willow_crucible": {
+  "id": "exdeorum:willow_crucible",
+  "state": "Block{exdeorum:willow_crucible}",
+  "block_entity": "exdeorum:water_crucible",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "exdeorum:willow_sieve": {
+  "id": "exdeorum:willow_sieve",
+  "state": "Block{exdeorum:willow_sieve}",
+  "block_entity": "exdeorum:sieve",
+  "menu": null
+ }
+}

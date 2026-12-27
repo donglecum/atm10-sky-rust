@@ -1,0 +1,3389 @@
+{
+ "immersiveengineering:advanced_blast_furnace": {
+  "id": "immersiveengineering:advanced_blast_furnace",
+  "state": "Block{immersiveengineering:advanced_blast_furnace}[active=true,facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:advanced_blast_furnace_dummy",
+  "menu": null
+ },
+ "immersiveengineering:alloy_smelter": {
+  "id": "immersiveengineering:alloy_smelter",
+  "state": "Block{immersiveengineering:alloy_smelter}[active=true,facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:alloy_smelter_dummy",
+  "menu": null
+ },
+ "immersiveengineering:alu_slope": {
+  "id": "immersiveengineering:alu_slope",
+  "state": "Block{immersiveengineering:alu_slope}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:structuralarm",
+  "menu": null
+ },
+ "immersiveengineering:aluminum_hanging_sign": {
+  "id": "immersiveengineering:aluminum_hanging_sign",
+  "state": "Block{immersiveengineering:aluminum_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:hanging_sign",
+  "menu": null
+ },
+ "immersiveengineering:aluminum_sign": {
+  "id": "immersiveengineering:aluminum_sign",
+  "state": "Block{immersiveengineering:aluminum_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:sign",
+  "menu": null
+ },
+ "immersiveengineering:aluminum_wall_hanging_sign": {
+  "id": "immersiveengineering:aluminum_wall_hanging_sign",
+  "state": "Block{immersiveengineering:aluminum_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:hanging_sign",
+  "menu": null
+ },
+ "immersiveengineering:aluminum_wall_sign": {
+  "id": "immersiveengineering:aluminum_wall_sign",
+  "state": "Block{immersiveengineering:aluminum_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:sign",
+  "menu": null
+ },
+ "immersiveengineering:arc_furnace": {
+  "id": "immersiveengineering:arc_furnace",
+  "state": "Block{immersiveengineering:arc_furnace}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:arc_furnace_dummy",
+  "menu": null
+ },
+ "immersiveengineering:assembler": {
+  "id": "immersiveengineering:assembler",
+  "state": "Block{immersiveengineering:assembler}[facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:assembler_dummy",
+  "menu": null
+ },
+ "immersiveengineering:auto_workbench": {
+  "id": "immersiveengineering:auto_workbench",
+  "state": "Block{immersiveengineering:auto_workbench}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:auto_workbench_dummy",
+  "menu": null
+ },
+ "immersiveengineering:balloon": {
+  "id": "immersiveengineering:balloon",
+  "state": "Block{immersiveengineering:balloon}[waterlogged=false]",
+  "block_entity": "immersiveengineering:balloon",
+  "menu": null
+ },
+ "immersiveengineering:blast_furnace": {
+  "id": "immersiveengineering:blast_furnace",
+  "state": "Block{immersiveengineering:blast_furnace}[active=true,facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:blast_furnace_dummy",
+  "menu": null
+ },
+ "immersiveengineering:blastfurnace_preheater": {
+  "id": "immersiveengineering:blastfurnace_preheater",
+  "state": "Block{immersiveengineering:blastfurnace_preheater}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:blastfurnacepreheater_master",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:blueprint_shelf": {
+  "id": "immersiveengineering:blueprint_shelf",
+  "state": "Block{immersiveengineering:blueprint_shelf}[blueprint_0=false,blueprint_1=false,blueprint_2=false,blueprint_3=false,blueprint_4=false,blueprint_5=false,blueprint_6=false,blueprint_7=false,blueprint_8=false,facing=north]",
+  "block_entity": "immersiveengineering:blueprint_shelf",
+  "menu": null
+ },
+ "immersiveengineering:bottling_machine": {
+  "id": "immersiveengineering:bottling_machine",
+  "state": "Block{immersiveengineering:bottling_machine}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:bottling_machine_dummy",
+  "menu": null
+ },
+ "immersiveengineering:breaker_switch": {
+  "id": "immersiveengineering:breaker_switch",
+  "state": "Block{immersiveengineering:breaker_switch}[active=false,facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:breakerswitch",
+  "menu": null
+ },
+ "immersiveengineering:bucket_wheel": {
+  "id": "immersiveengineering:bucket_wheel",
+  "state": "Block{immersiveengineering:bucket_wheel}[facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:bucket_wheel_dummy",
+  "menu": null
+ },
+ "immersiveengineering:capacitor_creative": {
+  "id": "immersiveengineering:capacitor_creative",
+  "state": "Block{immersiveengineering:capacitor_creative}",
+  "block_entity": "immersiveengineering:capacitorcreative",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:capacitor_hv": {
+  "id": "immersiveengineering:capacitor_hv",
+  "state": "Block{immersiveengineering:capacitor_hv}",
+  "block_entity": "immersiveengineering:capacitorhv",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 4096
+   },
+   "north": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:capacitor_lv": {
+  "id": "immersiveengineering:capacitor_lv",
+  "state": "Block{immersiveengineering:capacitor_lv}",
+  "block_entity": "immersiveengineering:capacitorlv",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 100000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 256
+   },
+   "north": {
+    "max": 100000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 100000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 100000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 100000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:capacitor_mv": {
+  "id": "immersiveengineering:capacitor_mv",
+  "state": "Block{immersiveengineering:capacitor_mv}",
+  "block_entity": "immersiveengineering:capacitormv",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:charging_station": {
+  "id": "immersiveengineering:charging_station",
+  "state": "Block{immersiveengineering:charging_station}[facing=north]",
+  "block_entity": "immersiveengineering:chargingstation",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 32000
+   },
+   "down": {
+    "max": 32000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 32000
+   },
+   "south": {
+    "max": 32000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 32000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:chunk_loader": {
+  "id": "immersiveengineering:chunk_loader",
+  "state": "Block{immersiveengineering:chunk_loader}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:chunk_loader_dummy",
+  "menu": null
+ },
+ "immersiveengineering:chute_aluminum": {
+  "id": "immersiveengineering:chute_aluminum",
+  "state": "Block{immersiveengineering:chute_aluminum}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:chute_colored_black": {
+  "id": "immersiveengineering:chute_colored_black",
+  "state": "Block{immersiveengineering:chute_colored_black}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_blue": {
+  "id": "immersiveengineering:chute_colored_blue",
+  "state": "Block{immersiveengineering:chute_colored_blue}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_brown": {
+  "id": "immersiveengineering:chute_colored_brown",
+  "state": "Block{immersiveengineering:chute_colored_brown}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_cyan": {
+  "id": "immersiveengineering:chute_colored_cyan",
+  "state": "Block{immersiveengineering:chute_colored_cyan}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_gray": {
+  "id": "immersiveengineering:chute_colored_gray",
+  "state": "Block{immersiveengineering:chute_colored_gray}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_green": {
+  "id": "immersiveengineering:chute_colored_green",
+  "state": "Block{immersiveengineering:chute_colored_green}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_light_blue": {
+  "id": "immersiveengineering:chute_colored_light_blue",
+  "state": "Block{immersiveengineering:chute_colored_light_blue}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_light_gray": {
+  "id": "immersiveengineering:chute_colored_light_gray",
+  "state": "Block{immersiveengineering:chute_colored_light_gray}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_lime": {
+  "id": "immersiveengineering:chute_colored_lime",
+  "state": "Block{immersiveengineering:chute_colored_lime}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_magenta": {
+  "id": "immersiveengineering:chute_colored_magenta",
+  "state": "Block{immersiveengineering:chute_colored_magenta}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_orange": {
+  "id": "immersiveengineering:chute_colored_orange",
+  "state": "Block{immersiveengineering:chute_colored_orange}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_pink": {
+  "id": "immersiveengineering:chute_colored_pink",
+  "state": "Block{immersiveengineering:chute_colored_pink}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_purple": {
+  "id": "immersiveengineering:chute_colored_purple",
+  "state": "Block{immersiveengineering:chute_colored_purple}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_red": {
+  "id": "immersiveengineering:chute_colored_red",
+  "state": "Block{immersiveengineering:chute_colored_red}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_white": {
+  "id": "immersiveengineering:chute_colored_white",
+  "state": "Block{immersiveengineering:chute_colored_white}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_colored_yellow": {
+  "id": "immersiveengineering:chute_colored_yellow",
+  "state": "Block{immersiveengineering:chute_colored_yellow}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "immersiveengineering:chute_copper": {
+  "id": "immersiveengineering:chute_copper",
+  "state": "Block{immersiveengineering:chute_copper}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:chute_iron": {
+  "id": "immersiveengineering:chute_iron",
+  "state": "Block{immersiveengineering:chute_iron}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:chute_steel": {
+  "id": "immersiveengineering:chute_steel",
+  "state": "Block{immersiveengineering:chute_steel}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:circuit_table": {
+  "id": "immersiveengineering:circuit_table",
+  "state": "Block{immersiveengineering:circuit_table}[facing=north,multiblockslave=false,waterlogged=false]",
+  "block_entity": "immersiveengineering:circuittable",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 32000
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:cloche": {
+  "id": "immersiveengineering:cloche",
+  "state": "Block{immersiveengineering:cloche}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:cloche_master",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:coke_oven": {
+  "id": "immersiveengineering:coke_oven",
+  "state": "Block{immersiveengineering:coke_oven}[active=true,facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:coke_oven_dummy",
+  "menu": null
+ },
+ "immersiveengineering:connector_bundled": {
+  "id": "immersiveengineering:connector_bundled",
+  "state": "Block{immersiveengineering:connector_bundled}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:connectorbundled",
+  "menu": null
+ },
+ "immersiveengineering:connector_hv": {
+  "id": "immersiveengineering:connector_hv",
+  "state": "Block{immersiveengineering:connector_hv}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:hv_conn",
+  "energy": {
+   "any": {
+    "max": 4096,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4096
+   },
+   "north": {
+    "max": 4096,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4096
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:connector_hv_relay": {
+  "id": "immersiveengineering:connector_hv_relay",
+  "state": "Block{immersiveengineering:connector_hv_relay}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:hv_relay",
+  "menu": null
+ },
+ "immersiveengineering:connector_lv": {
+  "id": "immersiveengineering:connector_lv",
+  "state": "Block{immersiveengineering:connector_lv}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:lv_conn",
+  "energy": {
+   "any": {
+    "max": 256,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   },
+   "north": {
+    "max": 256,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 256
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:connector_lv_relay": {
+  "id": "immersiveengineering:connector_lv_relay",
+  "state": "Block{immersiveengineering:connector_lv_relay}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:lv_relay",
+  "menu": null
+ },
+ "immersiveengineering:connector_mv": {
+  "id": "immersiveengineering:connector_mv",
+  "state": "Block{immersiveengineering:connector_mv}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:mv_conn",
+  "energy": {
+   "any": {
+    "max": 1024,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   },
+   "north": {
+    "max": 1024,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1024
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:connector_mv_relay": {
+  "id": "immersiveengineering:connector_mv_relay",
+  "state": "Block{immersiveengineering:connector_mv_relay}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:mv_relay",
+  "menu": null
+ },
+ "immersiveengineering:connector_probe": {
+  "id": "immersiveengineering:connector_probe",
+  "state": "Block{immersiveengineering:connector_probe}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:connectorprobe",
+  "menu": null
+ },
+ "immersiveengineering:connector_redstone": {
+  "id": "immersiveengineering:connector_redstone",
+  "state": "Block{immersiveengineering:connector_redstone}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:connectorredstone",
+  "menu": null
+ },
+ "immersiveengineering:connector_structural": {
+  "id": "immersiveengineering:connector_structural",
+  "state": "Block{immersiveengineering:connector_structural}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:connectorstructural",
+  "menu": null
+ },
+ "immersiveengineering:conveyor_basic": {
+  "id": "immersiveengineering:conveyor_basic",
+  "state": "Block{immersiveengineering:conveyor_basic}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:basic",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:conveyor_dropper": {
+  "id": "immersiveengineering:conveyor_dropper",
+  "state": "Block{immersiveengineering:conveyor_dropper}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:dropper",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:conveyor_extract": {
+  "id": "immersiveengineering:conveyor_extract",
+  "state": "Block{immersiveengineering:conveyor_extract}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:extract",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:conveyor_redstone": {
+  "id": "immersiveengineering:conveyor_redstone",
+  "state": "Block{immersiveengineering:conveyor_redstone}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:redstone",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:conveyor_splitter": {
+  "id": "immersiveengineering:conveyor_splitter",
+  "state": "Block{immersiveengineering:conveyor_splitter}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:splitter",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:conveyor_vertical": {
+  "id": "immersiveengineering:conveyor_vertical",
+  "state": "Block{immersiveengineering:conveyor_vertical}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:vertical",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:coresample": {
+  "id": "immersiveengineering:coresample",
+  "state": "Block{immersiveengineering:coresample}[facing=north]",
+  "block_entity": "immersiveengineering:coresample",
+  "menu": null
+ },
+ "immersiveengineering:craftingtable": {
+  "id": "immersiveengineering:craftingtable",
+  "state": "Block{immersiveengineering:craftingtable}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:craftingtable",
+  "items": {
+   "any": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:crate": {
+  "id": "immersiveengineering:crate",
+  "state": "Block{immersiveengineering:crate}",
+  "block_entity": "immersiveengineering:woodencrate",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:crusher": {
+  "id": "immersiveengineering:crusher",
+  "state": "Block{immersiveengineering:crusher}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:crusher_dummy",
+  "menu": null
+ },
+ "immersiveengineering:current_transformer": {
+  "id": "immersiveengineering:current_transformer",
+  "state": "Block{immersiveengineering:current_transformer}[facing=north,multiblockslave=false,waterlogged=false]",
+  "block_entity": "immersiveengineering:energymeter_master",
+  "menu": null
+ },
+ "immersiveengineering:diesel_generator": {
+  "id": "immersiveengineering:diesel_generator",
+  "state": "Block{immersiveengineering:diesel_generator}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:diesel_generator_dummy",
+  "menu": null
+ },
+ "immersiveengineering:dynamo": {
+  "id": "immersiveengineering:dynamo",
+  "state": "Block{immersiveengineering:dynamo}[facing=north]",
+  "block_entity": "immersiveengineering:dynamo",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:electric_lantern": {
+  "id": "immersiveengineering:electric_lantern",
+  "state": "Block{immersiveengineering:electric_lantern}[active=false,facing=up,waterlogged=false]",
+  "block_entity": "immersiveengineering:electriclantern",
+  "menu": null
+ },
+ "immersiveengineering:electromagnet": {
+  "id": "immersiveengineering:electromagnet",
+  "state": "Block{immersiveengineering:electromagnet}[facing=north]",
+  "block_entity": "immersiveengineering:electromagnet",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "down": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "up": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "south": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "west": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "east": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:excavator": {
+  "id": "immersiveengineering:excavator",
+  "state": "Block{immersiveengineering:excavator}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:excavator_dummy",
+  "menu": null
+ },
+ "immersiveengineering:fake_light": {
+  "id": "immersiveengineering:fake_light",
+  "state": "Block{immersiveengineering:fake_light}",
+  "block_entity": "immersiveengineering:fakelight"
+ },
+ "immersiveengineering:feedthrough": {
+  "id": "immersiveengineering:feedthrough",
+  "state": "Block{immersiveengineering:feedthrough}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:feedthrough",
+  "menu": null
+ },
+ "immersiveengineering:fermenter": {
+  "id": "immersiveengineering:fermenter",
+  "state": "Block{immersiveengineering:fermenter}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:fermenter_dummy",
+  "menu": null
+ },
+ "immersiveengineering:floodlight": {
+  "id": "immersiveengineering:floodlight",
+  "state": "Block{immersiveengineering:floodlight}[active=false,facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:floodlight",
+  "menu": null
+ },
+ "immersiveengineering:fluid_pipe": {
+  "id": "immersiveengineering:fluid_pipe",
+  "state": "Block{immersiveengineering:fluid_pipe}[waterlogged=false]",
+  "block_entity": "immersiveengineering:fluidpipe",
+  "fluid": {
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:fluid_placer": {
+  "id": "immersiveengineering:fluid_placer",
+  "state": "Block{immersiveengineering:fluid_placer}",
+  "block_entity": "immersiveengineering:fluidplacer",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:fluid_pump": {
+  "id": "immersiveengineering:fluid_pump",
+  "state": "Block{immersiveengineering:fluid_pump}[facing=north,multiblockslave=false,waterlogged=false]",
+  "block_entity": "immersiveengineering:fluidpump_master",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   }
+  },
+  "fluid": {
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:fluid_sorter": {
+  "id": "immersiveengineering:fluid_sorter",
+  "state": "Block{immersiveengineering:fluid_sorter}",
+  "block_entity": "immersiveengineering:fluidsorter",
+  "fluid": {
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:furnace_heater": {
+  "id": "immersiveengineering:furnace_heater",
+  "state": "Block{immersiveengineering:furnace_heater}[active=false,facing=north]",
+  "block_entity": "immersiveengineering:furnaceheater",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 256
+   },
+   "north": {
+    "max": 32000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 256
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:item_batcher": {
+  "id": "immersiveengineering:item_batcher",
+  "state": "Block{immersiveengineering:item_batcher}[facing=north]",
+  "block_entity": "immersiveengineering:itembatcher",
+  "items": {
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:lightning_rod": {
+  "id": "immersiveengineering:lightning_rod",
+  "state": "Block{immersiveengineering:lightning_rod}[facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:lightning_rod_dummy",
+  "menu": null
+ },
+ "immersiveengineering:logic_unit": {
+  "id": "immersiveengineering:logic_unit",
+  "state": "Block{immersiveengineering:logic_unit}[facing=north]",
+  "block_entity": "immersiveengineering:logicunit",
+  "menu": null
+ },
+ "immersiveengineering:machine_interface": {
+  "id": "immersiveengineering:machine_interface",
+  "state": "Block{immersiveengineering:machine_interface}[facing=north]",
+  "block_entity": "immersiveengineering:machineinterface",
+  "menu": null
+ },
+ "immersiveengineering:metal_barrel": {
+  "id": "immersiveengineering:metal_barrel",
+  "state": "Block{immersiveengineering:metal_barrel}",
+  "block_entity": "immersiveengineering:metalbarrel",
+  "fluid": {
+   "any": [
+    12000.0
+   ],
+   "down": [
+    12000.0
+   ],
+   "up": [
+    12000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:metal_press": {
+  "id": "immersiveengineering:metal_press",
+  "state": "Block{immersiveengineering:metal_press}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:metal_press_dummy",
+  "menu": null
+ },
+ "immersiveengineering:mixer": {
+  "id": "immersiveengineering:mixer",
+  "state": "Block{immersiveengineering:mixer}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:mixer_dummy",
+  "menu": null
+ },
+ "immersiveengineering:pipe_valve": {
+  "id": "immersiveengineering:pipe_valve",
+  "state": "Block{immersiveengineering:pipe_valve}[down=false,east=false,facing=north,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "immersiveengineering:pipevalve",
+  "fluid": {
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:post_transformer": {
+  "id": "immersiveengineering:post_transformer",
+  "state": "Block{immersiveengineering:post_transformer}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:posttransformer",
+  "menu": null
+ },
+ "immersiveengineering:radio_tower": {
+  "id": "immersiveengineering:radio_tower",
+  "state": "Block{immersiveengineering:radio_tower}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:radio_tower_dummy",
+  "menu": null
+ },
+ "immersiveengineering:razor_wire": {
+  "id": "immersiveengineering:razor_wire",
+  "state": "Block{immersiveengineering:razor_wire}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:razorwire",
+  "menu": null
+ },
+ "immersiveengineering:redstone_breaker": {
+  "id": "immersiveengineering:redstone_breaker",
+  "state": "Block{immersiveengineering:redstone_breaker}[active=false,facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:redstonebreaker",
+  "menu": null
+ },
+ "immersiveengineering:redstone_state_cell": {
+  "id": "immersiveengineering:redstone_state_cell",
+  "state": "Block{immersiveengineering:redstone_state_cell}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:redstonestatecell",
+  "menu": null
+ },
+ "immersiveengineering:redstone_switchboard": {
+  "id": "immersiveengineering:redstone_switchboard",
+  "state": "Block{immersiveengineering:redstone_switchboard}[facing=north]",
+  "block_entity": "immersiveengineering:redstoneswitchboard",
+  "menu": null
+ },
+ "immersiveengineering:redstone_timer": {
+  "id": "immersiveengineering:redstone_timer",
+  "state": "Block{immersiveengineering:redstone_timer}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:redstonetimer",
+  "menu": null
+ },
+ "immersiveengineering:refinery": {
+  "id": "immersiveengineering:refinery",
+  "state": "Block{immersiveengineering:refinery}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:refinery_dummy",
+  "menu": null
+ },
+ "immersiveengineering:reinforced_crate": {
+  "id": "immersiveengineering:reinforced_crate",
+  "state": "Block{immersiveengineering:reinforced_crate}",
+  "block_entity": "immersiveengineering:woodencrate",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:sample_drill": {
+  "id": "immersiveengineering:sample_drill",
+  "state": "Block{immersiveengineering:sample_drill}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:sampledrill_master",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   },
+   "north": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   },
+   "south": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   },
+   "west": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   },
+   "east": {
+    "max": 8000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 8000
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:sawmill": {
+  "id": "immersiveengineering:sawmill",
+  "state": "Block{immersiveengineering:sawmill}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:sawmill_dummy",
+  "menu": null
+ },
+ "immersiveengineering:shader_banner": {
+  "id": "immersiveengineering:shader_banner",
+  "state": "Block{immersiveengineering:shader_banner}[rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:shaderbanner",
+  "menu": null
+ },
+ "immersiveengineering:shader_banner_wall": {
+  "id": "immersiveengineering:shader_banner_wall",
+  "state": "Block{immersiveengineering:shader_banner_wall}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:shaderbanner",
+  "menu": null
+ },
+ "immersiveengineering:shelf": {
+  "id": "immersiveengineering:shelf",
+  "state": "Block{immersiveengineering:shelf}[facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:shelf_dummy",
+  "menu": null
+ },
+ "immersiveengineering:silo": {
+  "id": "immersiveengineering:silo",
+  "state": "Block{immersiveengineering:silo}[facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:silo_dummy",
+  "menu": null
+ },
+ "immersiveengineering:siren": {
+  "id": "immersiveengineering:siren",
+  "state": "Block{immersiveengineering:siren}[facing=north]",
+  "block_entity": "immersiveengineering:siren",
+  "menu": null
+ },
+ "immersiveengineering:sorter": {
+  "id": "immersiveengineering:sorter",
+  "state": "Block{immersiveengineering:sorter}",
+  "block_entity": "immersiveengineering:sorter",
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:squeezer": {
+  "id": "immersiveengineering:squeezer",
+  "state": "Block{immersiveengineering:squeezer}[facing=north,mirrored=true,multiblockslave=true]",
+  "block_entity": "immersiveengineering:squeezer_dummy",
+  "menu": null
+ },
+ "immersiveengineering:steel_hanging_sign": {
+  "id": "immersiveengineering:steel_hanging_sign",
+  "state": "Block{immersiveengineering:steel_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:hanging_sign",
+  "menu": null
+ },
+ "immersiveengineering:steel_sign": {
+  "id": "immersiveengineering:steel_sign",
+  "state": "Block{immersiveengineering:steel_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:sign",
+  "menu": null
+ },
+ "immersiveengineering:steel_slope": {
+  "id": "immersiveengineering:steel_slope",
+  "state": "Block{immersiveengineering:steel_slope}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:structuralarm",
+  "menu": null
+ },
+ "immersiveengineering:steel_wall_hanging_sign": {
+  "id": "immersiveengineering:steel_wall_hanging_sign",
+  "state": "Block{immersiveengineering:steel_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:hanging_sign",
+  "menu": null
+ },
+ "immersiveengineering:steel_wall_sign": {
+  "id": "immersiveengineering:steel_wall_sign",
+  "state": "Block{immersiveengineering:steel_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:sign",
+  "menu": null
+ },
+ "immersiveengineering:strip_curtain": {
+  "id": "immersiveengineering:strip_curtain",
+  "state": "Block{immersiveengineering:strip_curtain}[ceiling_attached=true,facing=north]",
+  "block_entity": "immersiveengineering:stripcurtain",
+  "menu": null
+ },
+ "immersiveengineering:tank": {
+  "id": "immersiveengineering:tank",
+  "state": "Block{immersiveengineering:tank}[facing=north,multiblockslave=true]",
+  "block_entity": "immersiveengineering:tank_dummy",
+  "menu": null
+ },
+ "immersiveengineering:tesla_coil": {
+  "id": "immersiveengineering:tesla_coil",
+  "state": "Block{immersiveengineering:tesla_coil}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:teslacoil_master",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   },
+   "down": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   },
+   "up": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   },
+   "north": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   },
+   "south": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   },
+   "west": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   },
+   "east": {
+    "max": 48000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 48000
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:thermoelectric_generator": {
+  "id": "immersiveengineering:thermoelectric_generator",
+  "state": "Block{immersiveengineering:thermoelectric_generator}",
+  "block_entity": "immersiveengineering:thermoelectricgen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:toolbox_block": {
+  "id": "immersiveengineering:toolbox_block",
+  "state": "Block{immersiveengineering:toolbox_block}[facing=north]",
+  "block_entity": "immersiveengineering:toolbox",
+  "menu": null
+ },
+ "immersiveengineering:transformer": {
+  "id": "immersiveengineering:transformer",
+  "state": "Block{immersiveengineering:transformer}[facing=north,mirrored=false,multiblockslave=false,waterlogged=false]",
+  "block_entity": "immersiveengineering:transformer",
+  "menu": null
+ },
+ "immersiveengineering:transformer_hv": {
+  "id": "immersiveengineering:transformer_hv",
+  "state": "Block{immersiveengineering:transformer_hv}[facing=north,mirrored=false,multiblockslave=false,waterlogged=false]",
+  "block_entity": "immersiveengineering:transformerhv",
+  "menu": null
+ },
+ "immersiveengineering:treated_wood_hanging_sign": {
+  "id": "immersiveengineering:treated_wood_hanging_sign",
+  "state": "Block{immersiveengineering:treated_wood_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:hanging_sign",
+  "menu": null
+ },
+ "immersiveengineering:treated_wood_sign": {
+  "id": "immersiveengineering:treated_wood_sign",
+  "state": "Block{immersiveengineering:treated_wood_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "immersiveengineering:sign",
+  "menu": null
+ },
+ "immersiveengineering:treated_wood_wall_hanging_sign": {
+  "id": "immersiveengineering:treated_wood_wall_hanging_sign",
+  "state": "Block{immersiveengineering:treated_wood_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:hanging_sign",
+  "menu": null
+ },
+ "immersiveengineering:treated_wood_wall_sign": {
+  "id": "immersiveengineering:treated_wood_wall_sign",
+  "state": "Block{immersiveengineering:treated_wood_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "immersiveengineering:sign",
+  "menu": null
+ },
+ "immersiveengineering:turntable": {
+  "id": "immersiveengineering:turntable",
+  "state": "Block{immersiveengineering:turntable}[facing=north]",
+  "block_entity": "immersiveengineering:turntable",
+  "menu": null
+ },
+ "immersiveengineering:turret_chem": {
+  "id": "immersiveengineering:turret_chem",
+  "state": "Block{immersiveengineering:turret_chem}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:turretchem_master",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "down": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "up": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "north": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:turret_gun": {
+  "id": "immersiveengineering:turret_gun",
+  "state": "Block{immersiveengineering:turret_gun}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:turretgun_master",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "down": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "up": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "north": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 16000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "immersiveengineering:watermill": {
+  "id": "immersiveengineering:watermill",
+  "state": "Block{immersiveengineering:watermill}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:watermill_master",
+  "menu": null
+ },
+ "immersiveengineering:windmill": {
+  "id": "immersiveengineering:windmill",
+  "state": "Block{immersiveengineering:windmill}[facing=north,multiblockslave=false]",
+  "block_entity": "immersiveengineering:windmill",
+  "menu": null
+ },
+ "immersiveengineering:wooden_barrel": {
+  "id": "immersiveengineering:wooden_barrel",
+  "state": "Block{immersiveengineering:wooden_barrel}",
+  "block_entity": "immersiveengineering:woodenbarrel",
+  "fluid": {
+   "any": [
+    12000.0
+   ],
+   "down": [
+    12000.0
+   ],
+   "up": [
+    12000.0
+   ]
+  },
+  "menu": null
+ },
+ "immersiveengineering:workbench": {
+  "id": "immersiveengineering:workbench",
+  "state": "Block{immersiveengineering:workbench}[facing=north,multiblockslave=false,waterlogged=false]",
+  "block_entity": "immersiveengineering:modworkbench",
+  "menu": null
+ }
+}

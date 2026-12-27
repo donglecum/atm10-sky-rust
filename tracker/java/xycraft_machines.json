@@ -1,0 +1,695 @@
+{
+ "xycraft_machines:buffer": {
+  "id": "xycraft_machines:buffer",
+  "state": "Block{xycraft_machines:buffer}[direction=down,forward=0]",
+  "block_entity": "xycraft_machines:buffer",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  }
+ },
+ "xycraft_machines:charger": {
+  "id": "xycraft_machines:charger",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:collector": {
+  "id": "xycraft_machines:collector",
+  "state": "Block{xycraft_machines:collector}[direction=down,status=success,waterlogged=false]",
+  "block_entity": "xycraft_machines:collector",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  }
+ },
+ "xycraft_machines:engineering_table": {
+  "id": "xycraft_machines:engineering_table",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:extractor": {
+  "id": "xycraft_machines:extractor",
+  "state": "Block{xycraft_machines:extractor}[direction=down,io_mode=item,status=error,waterlogged=false]",
+  "block_entity": "xycraft_machines:extractor",
+  "items": {
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "xycraft_machines:fabricator": {
+  "id": "xycraft_machines:fabricator",
+  "state": "Block{xycraft_machines:fabricator}[direction=down]",
+  "block_entity": "xycraft_machines:fabricator",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  }
+ },
+ "xycraft_machines:fluid_selector": {
+  "id": "xycraft_machines:fluid_selector",
+  "state": "Block{xycraft_machines:fluid_selector}[direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:fluid_selector",
+  "fluid": {
+   "down": [
+    1000000000.0
+   ]
+  }
+ },
+ "xycraft_machines:hydro_pump": {
+  "id": "xycraft_machines:hydro_pump",
+  "state": "Block{xycraft_machines:hydro_pump}[direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:hydro_pump",
+  "fluid": {
+   "down": [
+    1000000000.0
+   ]
+  }
+ },
+ "xycraft_machines:isolator": {
+  "id": "xycraft_machines:isolator",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:item_io": {
+  "id": "xycraft_machines:item_io",
+  "state": "Block{xycraft_machines:item_io}[axis=y,fluid_mode=fill,initialized=false]",
+  "block_entity": "xycraft_machines:item_io"
+ },
+ "xycraft_machines:item_selector": {
+  "id": "xycraft_machines:item_selector",
+  "state": "Block{xycraft_machines:item_selector}[direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:item_selector",
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     0.0
+    ]
+   }
+  }
+ },
+ "xycraft_machines:mekanical_condenser": {
+  "id": "xycraft_machines:mekanical_condenser",
+  "state": "Block{xycraft_machines:mekanical_condenser}[direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:mekanical_condenser",
+  "fluid": {
+   "down": []
+  }
+ },
+ "xycraft_machines:mekanical_evaporator": {
+  "id": "xycraft_machines:mekanical_evaporator",
+  "state": "Block{xycraft_machines:mekanical_evaporator}[direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:mekanical_evaporator",
+  "fluid": {
+   "up": [
+    1000000000.0
+   ]
+  }
+ },
+ "xycraft_machines:nitrogen_extractor": {
+  "id": "xycraft_machines:nitrogen_extractor",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:pipe_energy": {
+  "id": "xycraft_machines:pipe_energy",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:pipe_fluid": {
+  "id": "xycraft_machines:pipe_fluid",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:proto": {
+  "id": "xycraft_machines:proto",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "xycraft_machines:soaryn_box": {
+  "id": "xycraft_machines:soaryn_box",
+  "state": "Block{xycraft_machines:soaryn_box}[active_down=true,active_east=true,active_north=true,active_south=true,active_up=true,active_west=true]",
+  "block_entity": "xycraft_machines:soaryn_box",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  }
+ },
+ "xycraft_machines:stake": {
+  "id": "xycraft_machines:stake",
+  "state": "Block{xycraft_machines:stake}[connected=true,direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:stake"
+ },
+ "xycraft_machines:valve": {
+  "id": "xycraft_machines:valve",
+  "state": "Block{xycraft_machines:valve}[axis=y,fluid_balance=false,initialized=false]",
+  "block_entity": "xycraft_machines:valve"
+ },
+ "xycraft_machines:void_container": {
+  "id": "xycraft_machines:void_container",
+  "state": "Block{xycraft_machines:void_container}[direction=down,waterlogged=false]",
+  "block_entity": "xycraft_machines:void_container",
+  "energy": {
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483647
+   }
+  },
+  "fluid": {
+   "down": [
+    2147483647.0
+   ]
+  },
+  "items": {
+   "down": {
+    "slots": 64,
+    "limits": [
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0,
+     2147483647.0
+    ]
+   }
+  }
+ }
+}

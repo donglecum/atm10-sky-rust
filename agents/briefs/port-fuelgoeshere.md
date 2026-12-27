@@ -1,0 +1,15 @@
+# Task: port the ATM10 mod "Fuel Goes Here" (mod id `fuelgoeshere`) to Horizon, as a WebAssembly mod
+
+You are lead and implementer for this small mod. Follow `PROJECT/docs/03-porting-workflow.md` (steps 0–5; step 6 "deliver" is done by the lead) and `PROJECT/docs/05-testing-and-verification.md`. Also read `PROJECT/docs/01-horizon-primer.md`, `PROJECT/docs/04-java-to-horizon-cheatsheet.md`, `PROJECT/docs/06-licensing-and-clean-room.md` and `PROJECT/docs/08-troubleshooting.md` (it has the build mistakes we already made; don't repeat them).
+
+**Copy the shape of our finished port** `C:\dev\hzn\wits` (read all its files except target/ and .horizon/): its `horizon-mod.toml`, `src/lib.rs` (hooks only translate), `src/rules.rs` (game rules in plain Rust + unit tests), `PORT.md` (the 6-column behaviour table), `TASKS.md`, `NOTES.md`.
+
+Steps:
+1. **Research the behaviour** from public sources only: the mod's Modrinth and/or CurseForge page, its description, changelog, wiki, screenshots, and (if useful) the data/asset files of its jar (allowed: D-013; never class files). Find which version ATM10 uses in `PROJECT/tracker/atm10-tracker.csv` (row `fuelgoeshere`). If you have **no web access** at all, stop and hand back saying so; do not invent behaviour.
+2. Create the project: `cargo horizon-mod new C:\dev\hzn$id --template wasm --horizon 7ec3f5b46c2cd06bff377e8080bffef3e7edff19`, then copy `PROJECT/ports/_template/*` into it, and `git init` there (no commits needed).
+3. Fill `PORT.md`: one row per behaviour with evidence (`docs:` quote+URL, `observed:`, `data:`, or `assumed:` when nobody verified a number). Keep the exact 6 columns `ID | Behaviour | Evidence | Horizon home | Proof | Status`.
+4. Map each row to a Horizon hook/method that exists at the pin (`cargo horizon-mod hooks <words>`, `--all` for types). Note: a hook that is client-side vs server-side matters; the server decides gameplay. If something has no Horizon home, mark the row `blocked` and explain (don't fake it).
+5. Implement one slice at a time: rule in `src/rules.rs` with tests first, wiring in `src/lib.rs`. Keep the original mod id `fuelgoeshere` unless it contains characters Horizon refuses.
+6. All of these must pass, in this order (wasm: build BEFORE check; the build writes the [wasm] table): `cargo test`, `cargo clippy --all-targets -- -D warnings`, `cargo horizon-mod build --wasm`, `cargo horizon-mod check --uses`, `cargo horizon-mod check target/horizon-mod/fuelgoeshere.hmod`, `python %USERPROFILE%/horizon-refs/horizon/.claude/skills/port-mod-to-horizon/scripts/check_port.py .`
+7. Rows are `coded` (rule test only), never `done` — the lead play-tests in the game. In `TASKS.md` add a card "fuelgoeshere-02 play-test (lead)" listing **exact in-game test steps** for every row: commands to type, what to place/hold/do, and the exact expected result, so the lead can run them with chat commands and screenshots.
+8. If the mod's main feature can't be done at this pin, still deliver what can be done plus a clear `blocked` row, and say so in your final reply.

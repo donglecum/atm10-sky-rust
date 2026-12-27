@@ -1,0 +1,5 @@
+#!/bin/bash
+# OpenCode for T3 Code: the project's own newest copy (free models need it), with its own data, no login in it. ~/.local/bin/opencode stays untouched.
+T=$HOME/horizon/tools/opencode
+export XDG_DATA_HOME=$T/data XDG_CONFIG_HOME=$T/config XDG_STATE_HOME=$T/state XDG_CACHE_HOME=$T/cache OPENCODE_DISABLE_AUTOUPDATE=1
+exec $T/node_modules/.bin/opencode "$@"

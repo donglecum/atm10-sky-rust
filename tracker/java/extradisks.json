@@ -1,0 +1,992 @@
+{
+ "extradisks:1024k_item_storage_block": {
+  "id": "extradisks:1024k_item_storage_block",
+  "state": "Block{extradisks:1024k_item_storage_block}",
+  "block_entity": "extradisks:1024k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:1048576b_chemical_storage_block": {
+  "id": "extradisks:1048576b_chemical_storage_block",
+  "state": "Block{extradisks:1048576b_chemical_storage_block}",
+  "block_entity": "extradisks:1048576b_chemical_storage_block",
+  "menu": "refinedstorage_mekanism_integration:chemical_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:1048576b_fluid_storage_block": {
+  "id": "extradisks:1048576b_fluid_storage_block",
+  "state": "Block{extradisks:1048576b_fluid_storage_block}",
+  "block_entity": "extradisks:1048576b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:1048576k_item_storage_block": {
+  "id": "extradisks:1048576k_item_storage_block",
+  "state": "Block{extradisks:1048576k_item_storage_block}",
+  "block_entity": "extradisks:1048576k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:16384b_fluid_storage_block": {
+  "id": "extradisks:16384b_fluid_storage_block",
+  "state": "Block{extradisks:16384b_fluid_storage_block}",
+  "block_entity": "extradisks:16384b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:16384k_item_storage_block": {
+  "id": "extradisks:16384k_item_storage_block",
+  "state": "Block{extradisks:16384k_item_storage_block}",
+  "block_entity": "extradisks:16384k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:256k_item_storage_block": {
+  "id": "extradisks:256k_item_storage_block",
+  "state": "Block{extradisks:256k_item_storage_block}",
+  "block_entity": "extradisks:256k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:262144b_chemical_storage_block": {
+  "id": "extradisks:262144b_chemical_storage_block",
+  "state": "Block{extradisks:262144b_chemical_storage_block}",
+  "block_entity": "extradisks:262144b_chemical_storage_block",
+  "menu": "refinedstorage_mekanism_integration:chemical_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:262144b_fluid_storage_block": {
+  "id": "extradisks:262144b_fluid_storage_block",
+  "state": "Block{extradisks:262144b_fluid_storage_block}",
+  "block_entity": "extradisks:262144b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:262144k_item_storage_block": {
+  "id": "extradisks:262144k_item_storage_block",
+  "state": "Block{extradisks:262144k_item_storage_block}",
+  "block_entity": "extradisks:262144k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:4096k_item_storage_block": {
+  "id": "extradisks:4096k_item_storage_block",
+  "state": "Block{extradisks:4096k_item_storage_block}",
+  "block_entity": "extradisks:4096k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:65536b_chemical_storage_block": {
+  "id": "extradisks:65536b_chemical_storage_block",
+  "state": "Block{extradisks:65536b_chemical_storage_block}",
+  "block_entity": "extradisks:65536b_chemical_storage_block",
+  "menu": "refinedstorage_mekanism_integration:chemical_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:65536b_fluid_storage_block": {
+  "id": "extradisks:65536b_fluid_storage_block",
+  "state": "Block{extradisks:65536b_fluid_storage_block}",
+  "block_entity": "extradisks:65536b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:65536k_item_storage_block": {
+  "id": "extradisks:65536k_item_storage_block",
+  "state": "Block{extradisks:65536k_item_storage_block}",
+  "block_entity": "extradisks:65536k_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:8388608b_chemical_storage_block": {
+  "id": "extradisks:8388608b_chemical_storage_block",
+  "state": "Block{extradisks:8388608b_chemical_storage_block}",
+  "block_entity": "extradisks:8388608b_chemical_storage_block",
+  "menu": "refinedstorage_mekanism_integration:chemical_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:infinite_chemical_storage_block": {
+  "id": "extradisks:infinite_chemical_storage_block",
+  "state": "Block{extradisks:infinite_chemical_storage_block}",
+  "block_entity": "extradisks:infinite_chemical_storage_block",
+  "menu": "refinedstorage_mekanism_integration:chemical_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:infinite_fluid_storage_block": {
+  "id": "extradisks:infinite_fluid_storage_block",
+  "state": "Block{extradisks:infinite_fluid_storage_block}",
+  "block_entity": "extradisks:infinite_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "extradisks:infinite_item_storage_block": {
+  "id": "extradisks:infinite_item_storage_block",
+  "state": "Block{extradisks:infinite_item_storage_block}",
+  "block_entity": "extradisks:infinite_item_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ }
+}

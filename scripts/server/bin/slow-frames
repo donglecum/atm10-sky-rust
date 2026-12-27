@@ -1,0 +1,5 @@
+#!/bin/bash
+# slow-frames <seconds> [name]: on the server's running game, record and show which mod or function the render thread's TICK spends its time in
+export HZ_PIN=4d72ee1; H=~/horizon/bin/hz; P=~/horizon/target-perf/release/horizon-perf; G=~/.local/share/horizon/instances/atm10; S=${1:-30}; N=${2:-tick}
+$H profile client start --seconds $S --hz 2000 > /dev/null || $H profile client start --seconds $S >/dev/null; sleep $((S+4)); F=$(ls -t $G/reports/*.hzperf | head -1)
+$P export $F --folded --side client --out ~/horizon/work/$N.folded >/dev/null; python3 ~/horizon/bin/tick-by-mod.py ~/horizon/work/$N.folded $S

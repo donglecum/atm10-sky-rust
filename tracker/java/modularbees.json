@@ -1,0 +1,1283 @@
+{
+ "modularbees:bee_extractor": {
+  "id": "modularbees:bee_extractor",
+  "state": "BlockBeeExtractor[bee_extractor]",
+  "block_entity": "modularbees:bee_extractor",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "up": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "south": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "west": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   },
+   "east": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 80000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:me_beehive_export": {
+  "id": "modularbees:me_beehive_export",
+  "state": "BlockMEHiveExport[me_beehive_export][facing=north]",
+  "block_entity": "modularbees:me_beehive_export"
+ },
+ "modularbees:me_centrifuge_export": {
+  "id": "modularbees:me_centrifuge_export",
+  "state": "BlockMECentrifugeExport[me_centrifuge_export][facing=north]",
+  "block_entity": "modularbees:me_centrifuge_export"
+ },
+ "modularbees:me_centrifuge_import": {
+  "id": "modularbees:me_centrifuge_import",
+  "state": "BlockMECentrifugeImport[me_centrifuge_import][facing=north]",
+  "block_entity": "modularbees:me_centrifuge_import"
+ },
+ "modularbees:modular_beehive_alveary": {
+  "id": "modularbees:modular_beehive_alveary",
+  "state": "BlockBeehiveAlveary[modular_beehive_alveary]",
+  "block_entity": "modularbees:modular_beehive_alveary",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_beehive_core": {
+  "id": "modularbees:modular_beehive_core",
+  "state": "BlockModularBeehive[modular_beehive_core][facing=north]",
+  "block_entity": "modularbees:modular_beehive_core",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_beehive_feeder": {
+  "id": "modularbees:modular_beehive_feeder",
+  "state": "BlockBeehiveFeeder[modular_beehive_feeder]",
+  "block_entity": "modularbees:modular_beehive_feeder",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_beehive_overclocker": {
+  "id": "modularbees:modular_beehive_overclocker",
+  "state": "BlockBeehiveOverclocker[modular_beehive_overclocker][facing=north]",
+  "block_entity": "modularbees:modular_beehive_overclocker",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_beehive_part": {
+  "id": "modularbees:modular_beehive_part",
+  "state": "BlockBeehivePart[modular_beehive_part]",
+  "block_entity": "modularbees:modular_beehive_part"
+ },
+ "modularbees:modular_beehive_stacker": {
+  "id": "modularbees:modular_beehive_stacker",
+  "state": "BlockBeehiveStacker[modular_beehive_stacker]",
+  "block_entity": "modularbees:modular_beehive_stacker"
+ },
+ "modularbees:modular_centrifuge_core": {
+  "id": "modularbees:modular_centrifuge_core",
+  "state": "BlockModularCentrifuge[modular_centrifuge_core][facing=north]",
+  "block_entity": "modularbees:modular_centrifuge_core",
+  "fluid": {
+   "any": [
+    64000.0,
+    64000.0,
+    64000.0
+   ],
+   "down": [
+    64000.0,
+    64000.0,
+    64000.0
+   ],
+   "up": [
+    64000.0,
+    64000.0,
+    64000.0
+   ],
+   "north": [
+    64000.0,
+    64000.0,
+    64000.0
+   ],
+   "south": [
+    64000.0,
+    64000.0,
+    64000.0
+   ],
+   "west": [
+    64000.0,
+    64000.0,
+    64000.0
+   ],
+   "east": [
+    64000.0,
+    64000.0,
+    64000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_centrifuge_export": {
+  "id": "modularbees:modular_centrifuge_export",
+  "state": "BlockCentrifugeExport[modular_centrifuge_export][facing=north]",
+  "block_entity": "modularbees:modular_centrifuge_export",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  }
+ },
+ "modularbees:modular_centrifuge_gearbox": {
+  "id": "modularbees:modular_centrifuge_gearbox",
+  "state": "BlockCentrifugeGearbox[modular_centrifuge_gearbox]",
+  "block_entity": "modularbees:modular_centrifuge_gearbox",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_centrifuge_heater": {
+  "id": "modularbees:modular_centrifuge_heater",
+  "state": "BlockCentrifugeHeater[modular_centrifuge_heater][facing=north]",
+  "block_entity": "modularbees:modular_centrifuge_heater",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "down": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "up": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "south": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "west": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "east": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   }
+  }
+ },
+ "modularbees:modular_centrifuge_import": {
+  "id": "modularbees:modular_centrifuge_import",
+  "state": "BlockCentrifugeImport[modular_centrifuge_import][facing=north]",
+  "block_entity": "modularbees:modular_centrifuge_import",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_centrifuge_overclocker": {
+  "id": "modularbees:modular_centrifuge_overclocker",
+  "state": "BlockCentrifugeOverclocker[modular_centrifuge_overclocker][facing=north]",
+  "block_entity": "modularbees:modular_centrifuge_overclocker",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_centrifuge_part": {
+  "id": "modularbees:modular_centrifuge_part",
+  "state": "BlockCentrifugePart[modular_centrifuge_part]",
+  "block_entity": "modularbees:modular_centrifuge_part"
+ },
+ "modularbees:modular_dragon_hive": {
+  "id": "modularbees:modular_dragon_hive",
+  "state": "BlockBeehiveDragon[modular_dragon_hive]",
+  "block_entity": "modularbees:modular_dragon_hive",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "modularbees:modular_export": {
+  "id": "modularbees:modular_export",
+  "state": "BlockBeehiveExport[modular_export][facing=north]",
+  "block_entity": "modularbees:modular_export",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  }
+ },
+ "modularbees:modular_treater": {
+  "id": "modularbees:modular_treater",
+  "state": "BlockBeehiveTreater[modular_treater]",
+  "block_entity": "modularbees:modular_treater",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ }
+}

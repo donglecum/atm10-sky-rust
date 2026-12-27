@@ -1,0 +1,604 @@
+{
+ "envirocore:aethium_frame": {
+  "id": "envirocore:aethium_frame",
+  "state": "Block{envirocore:aethium_frame}[light_level=0]",
+  "block_entity": "envirocore:aethium_frame",
+  "menu": null
+ },
+ "envirocore:amplification_modifier": {
+  "id": "envirocore:amplification_modifier",
+  "state": "Block{envirocore:amplification_modifier}[light_level=0]",
+  "block_entity": "envirocore:amplification_modifier",
+  "menu": null
+ },
+ "envirocore:assembler": {
+  "id": "envirocore:assembler",
+  "state": "Block{envirocore:assembler}[facing=north,lit=false]",
+  "block_entity": "envirocore:assembler",
+  "energy": {
+   "any": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   },
+   "down": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   },
+   "up": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   },
+   "north": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   },
+   "south": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   },
+   "west": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   },
+   "east": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 200000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "envirocore:assembler",
+  "slots": [
+   [
+    53.0,
+    21.0
+   ],
+   [
+    53.0,
+    63.0
+   ],
+   [
+    32.0,
+    42.0
+   ],
+   [
+    74.0,
+    42.0
+   ],
+   [
+    53.0,
+    42.0
+   ],
+   [
+    134.0,
+    42.0
+   ],
+   [
+    26.0,
+    87.0
+   ],
+   [
+    44.0,
+    87.0
+   ],
+   [
+    62.0,
+    87.0
+   ],
+   [
+    80.0,
+    87.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    118.0
+   ],
+   [
+    152.0,
+    176.0
+   ],
+   36.0
+  ]
+ },
+ "envirocore:bandwidth_modifier": {
+  "id": "envirocore:bandwidth_modifier",
+  "state": "Block{envirocore:bandwidth_modifier}[light_level=0]",
+  "block_entity": "envirocore:bandwidth_modifier",
+  "menu": null
+ },
+ "envirocore:clear_structure_panel": {
+  "id": "envirocore:clear_structure_panel",
+  "state": "Block{envirocore:clear_structure_panel}[light_level=0]",
+  "block_entity": "envirocore:structure_panel",
+  "menu": null
+ },
+ "envirocore:creative_energy_source": {
+  "id": "envirocore:creative_energy_source",
+  "state": "Block{envirocore:creative_energy_source}",
+  "block_entity": "envirocore:creative_energy_source",
+  "menu": null
+ },
+ "envirocore:dimensional_modifier": {
+  "id": "envirocore:dimensional_modifier",
+  "state": "Block{envirocore:dimensional_modifier}[light_level=0]",
+  "block_entity": "envirocore:dimensional_modifier",
+  "menu": null
+ },
+ "envirocore:electrostatic_modifier": {
+  "id": "envirocore:electrostatic_modifier",
+  "state": "Block{envirocore:electrostatic_modifier}[light_level=0]",
+  "block_entity": "envirocore:electrostatic_modifier",
+  "menu": null
+ },
+ "envirocore:erodium_frame": {
+  "id": "envirocore:erodium_frame",
+  "state": "Block{envirocore:erodium_frame}[light_level=0]",
+  "block_entity": "envirocore:erodium_frame",
+  "menu": null
+ },
+ "envirocore:fe_input": {
+  "id": "envirocore:fe_input",
+  "state": "Block{envirocore:fe_input}[light_level=0]",
+  "block_entity": "envirocore:fe_input",
+  "energy": {
+   "any": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "down": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "up": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "north": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "south": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "west": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "east": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   }
+  },
+  "menu": null
+ },
+ "envirocore:fe_output": {
+  "id": "envirocore:fe_output",
+  "state": "Block{envirocore:fe_output}[light_level=0]",
+  "block_entity": "envirocore:fe_output",
+  "energy": {
+   "any": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1024,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "envirocore:frequency_modifier": {
+  "id": "envirocore:frequency_modifier",
+  "state": "Block{envirocore:frequency_modifier}[light_level=0]",
+  "block_entity": "envirocore:frequency_modifier",
+  "menu": null
+ },
+ "envirocore:interdimensional_modifier": {
+  "id": "envirocore:interdimensional_modifier",
+  "state": "Block{envirocore:interdimensional_modifier}[light_level=0]",
+  "block_entity": "envirocore:interdimensional_modifier",
+  "menu": null
+ },
+ "envirocore:ionite_frame": {
+  "id": "envirocore:ionite_frame",
+  "state": "Block{envirocore:ionite_frame}[light_level=0]",
+  "block_entity": "envirocore:ionite_frame",
+  "menu": null
+ },
+ "envirocore:item_output": {
+  "id": "envirocore:item_output",
+  "state": "Block{envirocore:item_output}[light_level=0]",
+  "block_entity": "envirocore:item_output",
+  "menu": null
+ },
+ "envirocore:kyronite_frame": {
+  "id": "envirocore:kyronite_frame",
+  "state": "Block{envirocore:kyronite_frame}[light_level=0]",
+  "block_entity": "envirocore:kyronite_frame",
+  "menu": null
+ },
+ "envirocore:laser_core": {
+  "id": "envirocore:laser_core",
+  "state": "Block{envirocore:laser_core}[attatched=false,facing=down,light_level=0]",
+  "block_entity": "envirocore:laser_core",
+  "menu": null
+ },
+ "envirocore:laser_lens_holder": {
+  "id": "envirocore:laser_lens_holder",
+  "state": "Block{envirocore:laser_lens_holder}[facing=down,light_level=0]",
+  "block_entity": "envirocore:laser_lens_holder",
+  "menu": null
+ },
+ "envirocore:lens_grinder": {
+  "id": "envirocore:lens_grinder",
+  "state": "Block{envirocore:lens_grinder}[facing=north,lit=false]",
+  "block_entity": "envirocore:lens_grinder",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "envirocore:lens_grinder",
+  "slots": [
+   [
+    173.0,
+    21.0
+   ],
+   [
+    173.0,
+    63.0
+   ]
+  ],
+  "player_slots": [
+   [
+    20.0,
+    98.0
+   ],
+   [
+    164.0,
+    156.0
+   ],
+   36.0
+  ]
+ },
+ "envirocore:litherite_frame": {
+  "id": "envirocore:litherite_frame",
+  "state": "Block{envirocore:litherite_frame}[light_level=0]",
+  "block_entity": "envirocore:litherite_frame",
+  "menu": null
+ },
+ "envirocore:memory_programmer": {
+  "id": "envirocore:memory_programmer",
+  "state": "Block{envirocore:memory_programmer}[facing=north,lit=false]",
+  "block_entity": "envirocore:memory_programmer",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "envirocore:memory_programmer",
+  "slots": [
+   [
+    173.0,
+    21.0
+   ],
+   [
+    173.0,
+    63.0
+   ]
+  ],
+  "player_slots": [
+   [
+    20.0,
+    98.0
+   ],
+   [
+    164.0,
+    156.0
+   ],
+   36.0
+  ]
+ },
+ "envirocore:nanorite_frame": {
+  "id": "envirocore:nanorite_frame",
+  "state": "Block{envirocore:nanorite_frame}[light_level=0]",
+  "block_entity": "envirocore:nanorite_frame",
+  "menu": null
+ },
+ "envirocore:null_io": {
+  "id": "envirocore:null_io",
+  "state": "Block{envirocore:null_io}[light_level=0]",
+  "block_entity": "envirocore:null_io",
+  "menu": null
+ },
+ "envirocore:null_modifier": {
+  "id": "envirocore:null_modifier",
+  "state": "Block{envirocore:null_modifier}[light_level=0]",
+  "block_entity": "envirocore:null_modifier",
+  "menu": null
+ },
+ "envirocore:piezo_modifier": {
+  "id": "envirocore:piezo_modifier",
+  "state": "Block{envirocore:piezo_modifier}[light_level=0]",
+  "block_entity": "envirocore:piezo_modifier",
+  "menu": null
+ },
+ "envirocore:pladium_frame": {
+  "id": "envirocore:pladium_frame",
+  "state": "Block{envirocore:pladium_frame}[light_level=0]",
+  "block_entity": "envirocore:pladium_frame",
+  "menu": null
+ },
+ "envirocore:radiant_modifier": {
+  "id": "envirocore:radiant_modifier",
+  "state": "Block{envirocore:radiant_modifier}[light_level=0]",
+  "block_entity": "envirocore:radiant_modifier",
+  "menu": null
+ },
+ "envirocore:structure_panel": {
+  "id": "envirocore:structure_panel",
+  "state": "Block{envirocore:structure_panel}[light_level=0]",
+  "block_entity": "envirocore:structure_panel",
+  "menu": null
+ },
+ "envirocore:thermal_modifier": {
+  "id": "envirocore:thermal_modifier",
+  "state": "Block{envirocore:thermal_modifier}[light_level=0]",
+  "block_entity": "envirocore:thermal_modifier",
+  "menu": null
+ },
+ "envirocore:xerothium_frame": {
+  "id": "envirocore:xerothium_frame",
+  "state": "Block{envirocore:xerothium_frame}[light_level=0]",
+  "block_entity": "envirocore:xerothium_frame",
+  "menu": null
+ }
+}

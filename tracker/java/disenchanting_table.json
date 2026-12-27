@@ -1,0 +1,34 @@
+{
+ "disenchanting_table:disenchanting_table": {
+  "id": "disenchanting_table:disenchanting_table",
+  "state": "Block{disenchanting_table:disenchanting_table}[facing=north]",
+  "block_entity": "disenchanting_table:disenchanting_table",
+  "menu": "disenchanting_table:disenchanting_menu",
+  "slots": [
+   [
+    27.0,
+    47.0
+   ],
+   [
+    76.0,
+    47.0
+   ],
+   [
+    134.0,
+    47.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

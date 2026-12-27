@@ -1,0 +1,1816 @@
+{
+ "ars_nouveau:agronomic_sourcelink": {
+  "id": "ars_nouveau:agronomic_sourcelink",
+  "state": "Block{ars_nouveau:agronomic_sourcelink}",
+  "block_entity": "ars_nouveau:agronomic_sourcelink",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:alchemical_sourcelink": {
+  "id": "ars_nouveau:alchemical_sourcelink",
+  "state": "Block{ars_nouveau:alchemical_sourcelink}",
+  "block_entity": "ars_nouveau:alchemical_sourcelink",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:alteration_table": {
+  "id": "ars_nouveau:alteration_table",
+  "state": "Block{ars_nouveau:alteration_table}[facing=north,part=foot]",
+  "block_entity": "ars_nouveau:alteration_table",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:arcane_core": {
+  "id": "ars_nouveau:arcane_core",
+  "state": "Block{ars_nouveau:arcane_core}[facing=up]",
+  "block_entity": "ars_nouveau:arcane_core",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:arcane_pedestal": {
+  "id": "ars_nouveau:arcane_pedestal",
+  "state": "Block{ars_nouveau:arcane_pedestal}[facing=up,waterlogged=false]",
+  "block_entity": "ars_nouveau:arcane_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:arcane_platform": {
+  "id": "ars_nouveau:arcane_platform",
+  "state": "Block{ars_nouveau:arcane_platform}[facing=north,waterlogged=false]",
+  "block_entity": "ars_nouveau:arcane_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:archwood_chest": {
+  "id": "ars_nouveau:archwood_chest",
+  "state": "Block{ars_nouveau:archwood_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "ars_nouveau:archwood_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "minecraft:generic_9x3",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ars_nouveau:archwood_hanging_sign": {
+  "id": "ars_nouveau:archwood_hanging_sign",
+  "state": "Block{ars_nouveau:archwood_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:archwood_hanging_wall_sign": {
+  "id": "ars_nouveau:archwood_hanging_wall_sign",
+  "state": "Block{ars_nouveau:archwood_hanging_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:archwood_sconce": {
+  "id": "ars_nouveau:archwood_sconce",
+  "state": "Block{ars_nouveau:archwood_sconce}[facing=north,level=0]",
+  "block_entity": "ars_nouveau:sconce",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:archwood_sign": {
+  "id": "ars_nouveau:archwood_sign",
+  "state": "Block{ars_nouveau:archwood_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:archwood_wall_sign": {
+  "id": "ars_nouveau:archwood_wall_sign",
+  "state": "Block{ars_nouveau:archwood_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:basic_spell_turret": {
+  "id": "ars_nouveau:basic_spell_turret",
+  "state": "Block{ars_nouveau:basic_spell_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:basic_spell_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:brazier_relay": {
+  "id": "ars_nouveau:brazier_relay",
+  "state": "Block{ars_nouveau:brazier_relay}[lit=false]",
+  "block_entity": "ars_nouveau:brazier_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:creative_source_jar": {
+  "id": "ars_nouveau:creative_source_jar",
+  "state": "Block{ars_nouveau:creative_source_jar}[fill=11,waterlogged=false]",
+  "block_entity": "ars_nouveau:creative_source_jar",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:decor_blossom": {
+  "id": "ars_nouveau:decor_blossom",
+  "state": "Block{ars_nouveau:decor_blossom}[facing=north]",
+  "block_entity": "ars_nouveau:decor_blossom",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:drygmy_stone": {
+  "id": "ars_nouveau:drygmy_stone",
+  "state": "Block{ars_nouveau:drygmy_stone}[converted=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:drygmy_stone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:enchanting_apparatus": {
+  "id": "ars_nouveau:enchanting_apparatus",
+  "state": "Block{ars_nouveau:enchanting_apparatus}[facing=up]",
+  "block_entity": "ars_nouveau:enchanting_apparatus",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:falseweave": {
+  "id": "ars_nouveau:falseweave",
+  "state": "Block{ars_nouveau:falseweave}[level=0]",
+  "block_entity": "ars_nouveau:falseweave",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:ghostweave": {
+  "id": "ars_nouveau:ghostweave",
+  "state": "Block{ars_nouveau:ghostweave}[level=0]",
+  "block_entity": "ars_nouveau:ghostweave",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:imbuement_chamber": {
+  "id": "ars_nouveau:imbuement_chamber",
+  "state": "Block{ars_nouveau:imbuement_chamber}[facing=up]",
+  "block_entity": "ars_nouveau:imbuement_chamber",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:intangible_air": {
+  "id": "ars_nouveau:intangible_air",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "ars_nouveau:item_detector": {
+  "id": "ars_nouveau:item_detector",
+  "state": "Block{ars_nouveau:item_detector}",
+  "block_entity": "ars_nouveau:item_detector",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:light_block": {
+  "id": "ars_nouveau:light_block",
+  "state": "Block{ars_nouveau:light_block}[level=0,waterlogged=false]",
+  "block_entity": "ars_nouveau:light_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:mage_block": {
+  "id": "ars_nouveau:mage_block",
+  "state": "Block{ars_nouveau:mage_block}[temporary=false]",
+  "block_entity": "ars_nouveau:mage_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:magelight_torch": {
+  "id": "ars_nouveau:magelight_torch",
+  "state": "Block{ars_nouveau:magelight_torch}[facing=north,floor=true,level=0,roof=false]",
+  "block_entity": "ars_nouveau:magelight_torch",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:mirrorweave": {
+  "id": "ars_nouveau:mirrorweave",
+  "state": "Block{ars_nouveau:mirrorweave}[level=0]",
+  "block_entity": "ars_nouveau:mirrorweave",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:mob_jar": {
+  "id": "ars_nouveau:mob_jar",
+  "state": "Block{ars_nouveau:mob_jar}[facing=north,level=0,powered=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:mob_jar",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:mycelial_sourcelink": {
+  "id": "ars_nouveau:mycelial_sourcelink",
+  "state": "Block{ars_nouveau:mycelial_sourcelink}",
+  "block_entity": "ars_nouveau:mycelial_sourcelink",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:particle_block": {
+  "id": "ars_nouveau:particle_block",
+  "state": "Block{ars_nouveau:particle_block}[waterlogged=false]",
+  "block_entity": "ars_nouveau:particle_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:planarium": {
+  "id": "ars_nouveau:planarium",
+  "state": "Block{ars_nouveau:planarium}[inverted=false]",
+  "block_entity": "ars_nouveau:planarium",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:planarium_projector": {
+  "id": "ars_nouveau:planarium_projector",
+  "state": "Block{ars_nouveau:planarium_projector}",
+  "block_entity": "ars_nouveau:planarium_projector",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:polished_sconce": {
+  "id": "ars_nouveau:polished_sconce",
+  "state": "Block{ars_nouveau:polished_sconce}[facing=north,level=0]",
+  "block_entity": "ars_nouveau:sconce",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:potion_diffuser": {
+  "id": "ars_nouveau:potion_diffuser",
+  "state": "Block{ars_nouveau:potion_diffuser}",
+  "block_entity": "ars_nouveau:potion_diffuser",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:potion_jar": {
+  "id": "ars_nouveau:potion_jar",
+  "state": "Block{ars_nouveau:potion_jar}[fill=0,waterlogged=false]",
+  "block_entity": "ars_nouveau:potion_jar",
+  "fluid": {
+   "any": [
+    25000.0
+   ],
+   "down": [
+    25000.0
+   ],
+   "up": [
+    25000.0
+   ],
+   "north": [
+    25000.0
+   ],
+   "south": [
+    25000.0
+   ],
+   "west": [
+    25000.0
+   ],
+   "east": [
+    25000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:potion_melder": {
+  "id": "ars_nouveau:potion_melder",
+  "state": "Block{ars_nouveau:potion_melder}[waterlogged=false]",
+  "block_entity": "ars_nouveau:potion_melder",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:redstone_relay": {
+  "id": "ars_nouveau:redstone_relay",
+  "state": "Block{ars_nouveau:redstone_relay}[facing=north,power=0]",
+  "block_entity": "ars_nouveau:redstone_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:relay": {
+  "id": "ars_nouveau:relay",
+  "state": "Block{ars_nouveau:relay}[waterlogged=false]",
+  "block_entity": "ars_nouveau:relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:relay_collector": {
+  "id": "ars_nouveau:relay_collector",
+  "state": "Block{ars_nouveau:relay_collector}[waterlogged=false]",
+  "block_entity": "ars_nouveau:relay_collector",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:relay_deposit": {
+  "id": "ars_nouveau:relay_deposit",
+  "state": "Block{ars_nouveau:relay_deposit}[waterlogged=false]",
+  "block_entity": "ars_nouveau:relay_deposit",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:relay_splitter": {
+  "id": "ars_nouveau:relay_splitter",
+  "state": "Block{ars_nouveau:relay_splitter}[waterlogged=false]",
+  "block_entity": "ars_nouveau:relay_splitter",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:relay_warp": {
+  "id": "ars_nouveau:relay_warp",
+  "state": "Block{ars_nouveau:relay_warp}[waterlogged=false]",
+  "block_entity": "ars_nouveau:relay_warp",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:repository": {
+  "id": "ars_nouveau:repository",
+  "state": "Block{ars_nouveau:repository}",
+  "block_entity": "ars_nouveau:repository",
+  "items": {
+   "any": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "minecraft:generic_9x6",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ],
+   [
+    8.0,
+    72.0
+   ],
+   [
+    26.0,
+    72.0
+   ],
+   [
+    44.0,
+    72.0
+   ],
+   [
+    62.0,
+    72.0
+   ],
+   [
+    80.0,
+    72.0
+   ],
+   [
+    98.0,
+    72.0
+   ],
+   [
+    116.0,
+    72.0
+   ],
+   [
+    134.0,
+    72.0
+   ],
+   [
+    152.0,
+    72.0
+   ],
+   [
+    8.0,
+    90.0
+   ],
+   [
+    26.0,
+    90.0
+   ],
+   [
+    44.0,
+    90.0
+   ],
+   [
+    62.0,
+    90.0
+   ],
+   [
+    80.0,
+    90.0
+   ],
+   [
+    98.0,
+    90.0
+   ],
+   [
+    116.0,
+    90.0
+   ],
+   [
+    134.0,
+    90.0
+   ],
+   [
+    152.0,
+    90.0
+   ],
+   [
+    8.0,
+    108.0
+   ],
+   [
+    26.0,
+    108.0
+   ],
+   [
+    44.0,
+    108.0
+   ],
+   [
+    62.0,
+    108.0
+   ],
+   [
+    80.0,
+    108.0
+   ],
+   [
+    98.0,
+    108.0
+   ],
+   [
+    116.0,
+    108.0
+   ],
+   [
+    134.0,
+    108.0
+   ],
+   [
+    152.0,
+    108.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    139.0
+   ],
+   [
+    152.0,
+    197.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ars_nouveau:repository_controller": {
+  "id": "ars_nouveau:repository_controller",
+  "state": "Block{ars_nouveau:repository_controller}[facing=north,waterlogged=false]",
+  "block_entity": "ars_nouveau:repository_controller",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:ritual_brazier": {
+  "id": "ars_nouveau:ritual_brazier",
+  "state": "Block{ars_nouveau:ritual_brazier}[lit=false]",
+  "block_entity": "ars_nouveau:ritual_brazier",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:rotating_spell_turret": {
+  "id": "ars_nouveau:rotating_spell_turret",
+  "state": "Block{ars_nouveau:rotating_spell_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:rotating_spell_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:rune": {
+  "id": "ars_nouveau:rune",
+  "state": "Block{ars_nouveau:rune}[facing=north,floor=true,powered=true]",
+  "block_entity": "ars_nouveau:rune",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:sconce": {
+  "id": "ars_nouveau:sconce",
+  "state": "Block{ars_nouveau:sconce}[facing=north,level=0]",
+  "block_entity": "ars_nouveau:sconce",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:scribes_table": {
+  "id": "ars_nouveau:scribes_table",
+  "state": "Block{ars_nouveau:scribes_table}[facing=north,part=foot]",
+  "block_entity": "ars_nouveau:scribes_table",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:scryers_crystal": {
+  "id": "ars_nouveau:scryers_crystal",
+  "state": "Block{ars_nouveau:scryers_crystal}[being_viewed=false,facing=north]",
+  "block_entity": "ars_nouveau:scryers_crystal",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:scryers_oculus": {
+  "id": "ars_nouveau:scryers_oculus",
+  "state": "Block{ars_nouveau:scryers_oculus}",
+  "block_entity": "ars_nouveau:scryers_oculus",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:sky_block": {
+  "id": "ars_nouveau:sky_block",
+  "state": "Block{ars_nouveau:sky_block}[level=15]",
+  "block_entity": "ars_nouveau:sky_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:source_jar": {
+  "id": "ars_nouveau:source_jar",
+  "state": "Block{ars_nouveau:source_jar}[fill=0,waterlogged=false]",
+  "block_entity": "ars_nouveau:source_jar",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:sourcestone_sconce": {
+  "id": "ars_nouveau:sourcestone_sconce",
+  "state": "Block{ars_nouveau:sourcestone_sconce}[facing=north,level=0]",
+  "block_entity": "ars_nouveau:sconce",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:spell_sensor": {
+  "id": "ars_nouveau:spell_sensor",
+  "state": "Block{ars_nouveau:spell_sensor}[sculk_sensor_phase=inactive]",
+  "block_entity": "ars_nouveau:spell_sensor",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:spell_turret": {
+  "id": "ars_nouveau:spell_turret",
+  "state": "Block{ars_nouveau:spell_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:spell_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:storage_lectern": {
+  "id": "ars_nouveau:storage_lectern",
+  "state": "Block{ars_nouveau:storage_lectern}[facing=north]",
+  "block_entity": "ars_nouveau:storage_lectern",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "ars_nouveau:storage_lectern",
+  "slots": [
+   [
+    126.0,
+    107.0
+   ],
+   [
+    32.0,
+    89.0
+   ],
+   [
+    50.0,
+    89.0
+   ],
+   [
+    68.0,
+    89.0
+   ],
+   [
+    32.0,
+    107.0
+   ],
+   [
+    50.0,
+    107.0
+   ],
+   [
+    68.0,
+    107.0
+   ],
+   [
+    32.0,
+    125.0
+   ],
+   [
+    50.0,
+    125.0
+   ],
+   [
+    68.0,
+    125.0
+   ]
+  ],
+  "player_slots": [
+   [
+    13.0,
+    157.0
+   ],
+   [
+    157.0,
+    215.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ars_nouveau:temporary_block": {
+  "id": "ars_nouveau:temporary_block",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "ars_nouveau:temporary_light_block": {
+  "id": "ars_nouveau:temporary_light_block",
+  "state": "Block{ars_nouveau:temporary_light_block}[level=0,waterlogged=false]",
+  "block_entity": "ars_nouveau:temporary_light_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:timer_spell_turret": {
+  "id": "ars_nouveau:timer_spell_turret",
+  "state": "Block{ars_nouveau:timer_spell_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:timer_spell_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:vitalic_sourcelink": {
+  "id": "ars_nouveau:vitalic_sourcelink",
+  "state": "Block{ars_nouveau:vitalic_sourcelink}",
+  "block_entity": "ars_nouveau:vitalic_sourcelink",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:volcanic_sourcelink": {
+  "id": "ars_nouveau:volcanic_sourcelink",
+  "state": "Block{ars_nouveau:volcanic_sourcelink}",
+  "block_entity": "ars_nouveau:volcanic_sourcelink",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:whirlisprig_flower": {
+  "id": "ars_nouveau:whirlisprig_flower",
+  "state": "Block{ars_nouveau:whirlisprig_flower}[converted=false,waterlogged=false]",
+  "block_entity": "ars_nouveau:whirlisprig_flower",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_nouveau:wixie_cauldron": {
+  "id": "ars_nouveau:wixie_cauldron",
+  "state": "Block{ars_nouveau:wixie_cauldron}[converted=false,filled=false]",
+  "block_entity": "ars_nouveau:wixie_cauldron",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

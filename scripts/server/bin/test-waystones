@@ -1,0 +1,16 @@
+#!/bin/bash
+# test-waystones <instance> <world>: places two waystones by hand, names them, restarts, and travels between them.
+hz=~/horizon/bin/hz; c(){ $hz command "$1" | grep -oE '"chat".*' | cut -c1-140; sleep 0.4; }
+o(){ $hz interact $1 | grep -oE '"screen":"[a-z]*"|"error":"[^"]*"'; sleep 1; $hz ui | grep -oE '"label":"[^"]*"' | tr '\n' ' '; echo; }
+esc(){ $hz ui | grep -q '"label"' && $hz key esc tap >/dev/null 2>&1; sleep 0.5; }
+name(){ c "/tp @s -$(($1-1)).5 91 -2.5 0 10"; o "-$1 91 0"; $hz click-at 300 100 >/dev/null; for i in $(seq 20); do $hz key backspace tap >/dev/null; done; $hz type "$2" >/dev/null; $hz click save >/dev/null; sleep 1; esc; }
+c "/fill -40 90 -10 -10 90 20 minecraft:stone"; c "/fill -40 91 -10 -10 95 20 minecraft:air"
+c "/tp @s -24.5 91 -6.5 0 20"; c "/clear @s"; c "/give @s waystones:waystone 2"; sleep 0.6; $hz select waystones:waystone
+for x in 22 12; do c "/tp @s -$((x-1)).5 91 -2.5 0 20"; $hz place -$x 91 0 | cut -c1-160; sleep 0.5; done
+c "/clear @s"
+name 22 Home; name 12 Far
+$hz state | grep -oE '"screen":"[a-z]*"' | tail -1
+echo "-- reopen"; o "-12 91 0"; esc
+~/horizon/bin/hz-quit-timed; ~/horizon/bin/hz-start "$1" "$2"
+echo "-- after restart"; c "/tp @s -11.5 91 -2.5 0 10"; o "-12 91 0"; ~/horizon/bin/hz-shot way-$1 >/dev/null
+$hz click home | cut -c1-120; sleep 2; $hz state | grep -oE '"position":\[[^]]*\]'

@@ -1,0 +1,11775 @@
+{
+ "botanypots:black_concrete_botany_pot": {
+  "id": "botanypots:black_concrete_botany_pot",
+  "state": "Block{botanypots:black_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_concrete_hopper_botany_pot": {
+  "id": "botanypots:black_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:black_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_concrete_waxed_botany_pot": {
+  "id": "botanypots:black_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:black_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_glazed_terracotta_botany_pot": {
+  "id": "botanypots:black_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:black_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:black_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:black_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:black_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:black_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_terracotta_botany_pot": {
+  "id": "botanypots:black_terracotta_botany_pot",
+  "state": "Block{botanypots:black_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_terracotta_hopper_botany_pot": {
+  "id": "botanypots:black_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:black_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:black_terracotta_waxed_botany_pot": {
+  "id": "botanypots:black_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:black_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_concrete_botany_pot": {
+  "id": "botanypots:blue_concrete_botany_pot",
+  "state": "Block{botanypots:blue_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_concrete_hopper_botany_pot": {
+  "id": "botanypots:blue_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:blue_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_concrete_waxed_botany_pot": {
+  "id": "botanypots:blue_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:blue_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_glazed_terracotta_botany_pot": {
+  "id": "botanypots:blue_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:blue_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:blue_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:blue_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:blue_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:blue_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_terracotta_botany_pot": {
+  "id": "botanypots:blue_terracotta_botany_pot",
+  "state": "Block{botanypots:blue_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_terracotta_hopper_botany_pot": {
+  "id": "botanypots:blue_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:blue_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:blue_terracotta_waxed_botany_pot": {
+  "id": "botanypots:blue_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:blue_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:bricks_botany_pot": {
+  "id": "botanypots:bricks_botany_pot",
+  "state": "Block{botanypots:bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:bricks_hopper_botany_pot": {
+  "id": "botanypots:bricks_hopper_botany_pot",
+  "state": "Block{botanypots:bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:bricks_waxed_botany_pot": {
+  "id": "botanypots:bricks_waxed_botany_pot",
+  "state": "Block{botanypots:bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_concrete_botany_pot": {
+  "id": "botanypots:brown_concrete_botany_pot",
+  "state": "Block{botanypots:brown_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_concrete_hopper_botany_pot": {
+  "id": "botanypots:brown_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:brown_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_concrete_waxed_botany_pot": {
+  "id": "botanypots:brown_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:brown_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_glazed_terracotta_botany_pot": {
+  "id": "botanypots:brown_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:brown_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:brown_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:brown_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:brown_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:brown_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_terracotta_botany_pot": {
+  "id": "botanypots:brown_terracotta_botany_pot",
+  "state": "Block{botanypots:brown_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_terracotta_hopper_botany_pot": {
+  "id": "botanypots:brown_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:brown_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:brown_terracotta_waxed_botany_pot": {
+  "id": "botanypots:brown_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:brown_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_concrete_botany_pot": {
+  "id": "botanypots:cyan_concrete_botany_pot",
+  "state": "Block{botanypots:cyan_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_concrete_hopper_botany_pot": {
+  "id": "botanypots:cyan_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:cyan_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_concrete_waxed_botany_pot": {
+  "id": "botanypots:cyan_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:cyan_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_glazed_terracotta_botany_pot": {
+  "id": "botanypots:cyan_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:cyan_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:cyan_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:cyan_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:cyan_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:cyan_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_terracotta_botany_pot": {
+  "id": "botanypots:cyan_terracotta_botany_pot",
+  "state": "Block{botanypots:cyan_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_terracotta_hopper_botany_pot": {
+  "id": "botanypots:cyan_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:cyan_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:cyan_terracotta_waxed_botany_pot": {
+  "id": "botanypots:cyan_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:cyan_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:deepslate_bricks_botany_pot": {
+  "id": "botanypots:deepslate_bricks_botany_pot",
+  "state": "Block{botanypots:deepslate_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:deepslate_bricks_hopper_botany_pot": {
+  "id": "botanypots:deepslate_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:deepslate_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:deepslate_bricks_waxed_botany_pot": {
+  "id": "botanypots:deepslate_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:deepslate_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:end_stone_bricks_botany_pot": {
+  "id": "botanypots:end_stone_bricks_botany_pot",
+  "state": "Block{botanypots:end_stone_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:end_stone_bricks_hopper_botany_pot": {
+  "id": "botanypots:end_stone_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:end_stone_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:end_stone_bricks_waxed_botany_pot": {
+  "id": "botanypots:end_stone_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:end_stone_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_concrete_botany_pot": {
+  "id": "botanypots:gray_concrete_botany_pot",
+  "state": "Block{botanypots:gray_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_concrete_hopper_botany_pot": {
+  "id": "botanypots:gray_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:gray_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_concrete_waxed_botany_pot": {
+  "id": "botanypots:gray_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:gray_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_glazed_terracotta_botany_pot": {
+  "id": "botanypots:gray_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:gray_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:gray_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:gray_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:gray_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:gray_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_terracotta_botany_pot": {
+  "id": "botanypots:gray_terracotta_botany_pot",
+  "state": "Block{botanypots:gray_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_terracotta_hopper_botany_pot": {
+  "id": "botanypots:gray_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:gray_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:gray_terracotta_waxed_botany_pot": {
+  "id": "botanypots:gray_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:gray_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_concrete_botany_pot": {
+  "id": "botanypots:green_concrete_botany_pot",
+  "state": "Block{botanypots:green_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_concrete_hopper_botany_pot": {
+  "id": "botanypots:green_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:green_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_concrete_waxed_botany_pot": {
+  "id": "botanypots:green_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:green_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_glazed_terracotta_botany_pot": {
+  "id": "botanypots:green_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:green_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:green_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:green_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:green_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:green_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_terracotta_botany_pot": {
+  "id": "botanypots:green_terracotta_botany_pot",
+  "state": "Block{botanypots:green_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_terracotta_hopper_botany_pot": {
+  "id": "botanypots:green_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:green_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:green_terracotta_waxed_botany_pot": {
+  "id": "botanypots:green_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:green_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_concrete_botany_pot": {
+  "id": "botanypots:light_blue_concrete_botany_pot",
+  "state": "Block{botanypots:light_blue_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_concrete_hopper_botany_pot": {
+  "id": "botanypots:light_blue_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:light_blue_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_concrete_waxed_botany_pot": {
+  "id": "botanypots:light_blue_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:light_blue_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_glazed_terracotta_botany_pot": {
+  "id": "botanypots:light_blue_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:light_blue_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:light_blue_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:light_blue_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:light_blue_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:light_blue_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_terracotta_botany_pot": {
+  "id": "botanypots:light_blue_terracotta_botany_pot",
+  "state": "Block{botanypots:light_blue_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_terracotta_hopper_botany_pot": {
+  "id": "botanypots:light_blue_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:light_blue_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_blue_terracotta_waxed_botany_pot": {
+  "id": "botanypots:light_blue_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:light_blue_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_concrete_botany_pot": {
+  "id": "botanypots:light_gray_concrete_botany_pot",
+  "state": "Block{botanypots:light_gray_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_concrete_hopper_botany_pot": {
+  "id": "botanypots:light_gray_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:light_gray_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_concrete_waxed_botany_pot": {
+  "id": "botanypots:light_gray_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:light_gray_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_glazed_terracotta_botany_pot": {
+  "id": "botanypots:light_gray_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:light_gray_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:light_gray_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:light_gray_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:light_gray_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:light_gray_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_terracotta_botany_pot": {
+  "id": "botanypots:light_gray_terracotta_botany_pot",
+  "state": "Block{botanypots:light_gray_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_terracotta_hopper_botany_pot": {
+  "id": "botanypots:light_gray_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:light_gray_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:light_gray_terracotta_waxed_botany_pot": {
+  "id": "botanypots:light_gray_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:light_gray_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_concrete_botany_pot": {
+  "id": "botanypots:lime_concrete_botany_pot",
+  "state": "Block{botanypots:lime_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_concrete_hopper_botany_pot": {
+  "id": "botanypots:lime_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:lime_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_concrete_waxed_botany_pot": {
+  "id": "botanypots:lime_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:lime_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_glazed_terracotta_botany_pot": {
+  "id": "botanypots:lime_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:lime_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:lime_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:lime_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:lime_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:lime_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_terracotta_botany_pot": {
+  "id": "botanypots:lime_terracotta_botany_pot",
+  "state": "Block{botanypots:lime_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_terracotta_hopper_botany_pot": {
+  "id": "botanypots:lime_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:lime_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:lime_terracotta_waxed_botany_pot": {
+  "id": "botanypots:lime_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:lime_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_concrete_botany_pot": {
+  "id": "botanypots:magenta_concrete_botany_pot",
+  "state": "Block{botanypots:magenta_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_concrete_hopper_botany_pot": {
+  "id": "botanypots:magenta_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:magenta_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_concrete_waxed_botany_pot": {
+  "id": "botanypots:magenta_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:magenta_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_glazed_terracotta_botany_pot": {
+  "id": "botanypots:magenta_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:magenta_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:magenta_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:magenta_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:magenta_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:magenta_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_terracotta_botany_pot": {
+  "id": "botanypots:magenta_terracotta_botany_pot",
+  "state": "Block{botanypots:magenta_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_terracotta_hopper_botany_pot": {
+  "id": "botanypots:magenta_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:magenta_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:magenta_terracotta_waxed_botany_pot": {
+  "id": "botanypots:magenta_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:magenta_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:mossy_stone_bricks_botany_pot": {
+  "id": "botanypots:mossy_stone_bricks_botany_pot",
+  "state": "Block{botanypots:mossy_stone_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:mossy_stone_bricks_hopper_botany_pot": {
+  "id": "botanypots:mossy_stone_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:mossy_stone_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:mossy_stone_bricks_waxed_botany_pot": {
+  "id": "botanypots:mossy_stone_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:mossy_stone_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:mud_bricks_botany_pot": {
+  "id": "botanypots:mud_bricks_botany_pot",
+  "state": "Block{botanypots:mud_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:mud_bricks_hopper_botany_pot": {
+  "id": "botanypots:mud_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:mud_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:mud_bricks_waxed_botany_pot": {
+  "id": "botanypots:mud_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:mud_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:nether_bricks_botany_pot": {
+  "id": "botanypots:nether_bricks_botany_pot",
+  "state": "Block{botanypots:nether_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:nether_bricks_hopper_botany_pot": {
+  "id": "botanypots:nether_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:nether_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:nether_bricks_waxed_botany_pot": {
+  "id": "botanypots:nether_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:nether_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_concrete_botany_pot": {
+  "id": "botanypots:orange_concrete_botany_pot",
+  "state": "Block{botanypots:orange_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_concrete_hopper_botany_pot": {
+  "id": "botanypots:orange_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:orange_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_concrete_waxed_botany_pot": {
+  "id": "botanypots:orange_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:orange_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_glazed_terracotta_botany_pot": {
+  "id": "botanypots:orange_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:orange_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:orange_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:orange_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:orange_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:orange_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_terracotta_botany_pot": {
+  "id": "botanypots:orange_terracotta_botany_pot",
+  "state": "Block{botanypots:orange_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_terracotta_hopper_botany_pot": {
+  "id": "botanypots:orange_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:orange_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:orange_terracotta_waxed_botany_pot": {
+  "id": "botanypots:orange_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:orange_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_concrete_botany_pot": {
+  "id": "botanypots:pink_concrete_botany_pot",
+  "state": "Block{botanypots:pink_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_concrete_hopper_botany_pot": {
+  "id": "botanypots:pink_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:pink_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_concrete_waxed_botany_pot": {
+  "id": "botanypots:pink_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:pink_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_glazed_terracotta_botany_pot": {
+  "id": "botanypots:pink_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:pink_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:pink_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:pink_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:pink_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:pink_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_terracotta_botany_pot": {
+  "id": "botanypots:pink_terracotta_botany_pot",
+  "state": "Block{botanypots:pink_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_terracotta_hopper_botany_pot": {
+  "id": "botanypots:pink_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:pink_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:pink_terracotta_waxed_botany_pot": {
+  "id": "botanypots:pink_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:pink_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:polished_blackstone_bricks_botany_pot": {
+  "id": "botanypots:polished_blackstone_bricks_botany_pot",
+  "state": "Block{botanypots:polished_blackstone_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:polished_blackstone_bricks_hopper_botany_pot": {
+  "id": "botanypots:polished_blackstone_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:polished_blackstone_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:polished_blackstone_bricks_waxed_botany_pot": {
+  "id": "botanypots:polished_blackstone_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:polished_blackstone_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:prismarine_bricks_botany_pot": {
+  "id": "botanypots:prismarine_bricks_botany_pot",
+  "state": "Block{botanypots:prismarine_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:prismarine_bricks_hopper_botany_pot": {
+  "id": "botanypots:prismarine_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:prismarine_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:prismarine_bricks_waxed_botany_pot": {
+  "id": "botanypots:prismarine_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:prismarine_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_concrete_botany_pot": {
+  "id": "botanypots:purple_concrete_botany_pot",
+  "state": "Block{botanypots:purple_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_concrete_hopper_botany_pot": {
+  "id": "botanypots:purple_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:purple_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_concrete_waxed_botany_pot": {
+  "id": "botanypots:purple_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:purple_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_glazed_terracotta_botany_pot": {
+  "id": "botanypots:purple_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:purple_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:purple_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:purple_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:purple_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:purple_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_terracotta_botany_pot": {
+  "id": "botanypots:purple_terracotta_botany_pot",
+  "state": "Block{botanypots:purple_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_terracotta_hopper_botany_pot": {
+  "id": "botanypots:purple_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:purple_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:purple_terracotta_waxed_botany_pot": {
+  "id": "botanypots:purple_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:purple_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:quartz_bricks_botany_pot": {
+  "id": "botanypots:quartz_bricks_botany_pot",
+  "state": "Block{botanypots:quartz_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:quartz_bricks_hopper_botany_pot": {
+  "id": "botanypots:quartz_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:quartz_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:quartz_bricks_waxed_botany_pot": {
+  "id": "botanypots:quartz_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:quartz_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_concrete_botany_pot": {
+  "id": "botanypots:red_concrete_botany_pot",
+  "state": "Block{botanypots:red_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_concrete_hopper_botany_pot": {
+  "id": "botanypots:red_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:red_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_concrete_waxed_botany_pot": {
+  "id": "botanypots:red_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:red_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_glazed_terracotta_botany_pot": {
+  "id": "botanypots:red_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:red_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:red_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:red_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:red_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:red_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_nether_bricks_botany_pot": {
+  "id": "botanypots:red_nether_bricks_botany_pot",
+  "state": "Block{botanypots:red_nether_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_nether_bricks_hopper_botany_pot": {
+  "id": "botanypots:red_nether_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:red_nether_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_nether_bricks_waxed_botany_pot": {
+  "id": "botanypots:red_nether_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:red_nether_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_terracotta_botany_pot": {
+  "id": "botanypots:red_terracotta_botany_pot",
+  "state": "Block{botanypots:red_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_terracotta_hopper_botany_pot": {
+  "id": "botanypots:red_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:red_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:red_terracotta_waxed_botany_pot": {
+  "id": "botanypots:red_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:red_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:stone_bricks_botany_pot": {
+  "id": "botanypots:stone_bricks_botany_pot",
+  "state": "Block{botanypots:stone_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:stone_bricks_hopper_botany_pot": {
+  "id": "botanypots:stone_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:stone_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:stone_bricks_waxed_botany_pot": {
+  "id": "botanypots:stone_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:stone_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:terracotta_botany_pot": {
+  "id": "botanypots:terracotta_botany_pot",
+  "state": "Block{botanypots:terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:terracotta_hopper_botany_pot": {
+  "id": "botanypots:terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:terracotta_waxed_botany_pot": {
+  "id": "botanypots:terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:tuff_bricks_botany_pot": {
+  "id": "botanypots:tuff_bricks_botany_pot",
+  "state": "Block{botanypots:tuff_bricks_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:tuff_bricks_hopper_botany_pot": {
+  "id": "botanypots:tuff_bricks_hopper_botany_pot",
+  "state": "Block{botanypots:tuff_bricks_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:tuff_bricks_waxed_botany_pot": {
+  "id": "botanypots:tuff_bricks_waxed_botany_pot",
+  "state": "Block{botanypots:tuff_bricks_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_concrete_botany_pot": {
+  "id": "botanypots:white_concrete_botany_pot",
+  "state": "Block{botanypots:white_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_concrete_hopper_botany_pot": {
+  "id": "botanypots:white_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:white_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_concrete_waxed_botany_pot": {
+  "id": "botanypots:white_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:white_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_glazed_terracotta_botany_pot": {
+  "id": "botanypots:white_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:white_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:white_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:white_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:white_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:white_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_terracotta_botany_pot": {
+  "id": "botanypots:white_terracotta_botany_pot",
+  "state": "Block{botanypots:white_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_terracotta_hopper_botany_pot": {
+  "id": "botanypots:white_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:white_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:white_terracotta_waxed_botany_pot": {
+  "id": "botanypots:white_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:white_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_concrete_botany_pot": {
+  "id": "botanypots:yellow_concrete_botany_pot",
+  "state": "Block{botanypots:yellow_concrete_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_concrete_hopper_botany_pot": {
+  "id": "botanypots:yellow_concrete_hopper_botany_pot",
+  "state": "Block{botanypots:yellow_concrete_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_concrete_waxed_botany_pot": {
+  "id": "botanypots:yellow_concrete_waxed_botany_pot",
+  "state": "Block{botanypots:yellow_concrete_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_glazed_terracotta_botany_pot": {
+  "id": "botanypots:yellow_glazed_terracotta_botany_pot",
+  "state": "Block{botanypots:yellow_glazed_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_glazed_terracotta_hopper_botany_pot": {
+  "id": "botanypots:yellow_glazed_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:yellow_glazed_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_glazed_terracotta_waxed_botany_pot": {
+  "id": "botanypots:yellow_glazed_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:yellow_glazed_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_terracotta_botany_pot": {
+  "id": "botanypots:yellow_terracotta_botany_pot",
+  "state": "Block{botanypots:yellow_terracotta_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_terracotta_hopper_botany_pot": {
+  "id": "botanypots:yellow_terracotta_hopper_botany_pot",
+  "state": "Block{botanypots:yellow_terracotta_hopper_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:hopper_pot_menu",
+  "slots": [
+   [
+    44.0,
+    48.0
+   ],
+   [
+    44.0,
+    22.0
+   ],
+   [
+    18.0,
+    35.0
+   ],
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "botanypots:yellow_terracotta_waxed_botany_pot": {
+  "id": "botanypots:yellow_terracotta_waxed_botany_pot",
+  "state": "Block{botanypots:yellow_terracotta_waxed_botany_pot}[facing=north,level=0,waterlogged=false]",
+  "block_entity": "botanypots:botany_pot",
+  "items": {
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "botanypots:basic_pot_menu",
+  "slots": [
+   [
+    80.0,
+    48.0
+   ],
+   [
+    80.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

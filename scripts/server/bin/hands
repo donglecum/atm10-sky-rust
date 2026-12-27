@@ -1,0 +1,7 @@
+#!/bin/bash
+# hands: helpers for hands-on tests, source it:  . ~/horizon/bin/hands   -> c "/command", hold <item> [n], click X Y Z, w <seconds>
+export HZ_PIN=fe2aeab; H=~/horizon/bin/hz; w(){ python3 -c "import time;time.sleep($1)"; }
+c(){ $H command "$1" | python3 -c "import json,sys; d=json.load(sys.stdin); print('  ',' | '.join(d.get('chat',[]))[:420] or d)"; }
+hold(){ $H close >/dev/null 2>&1; $H command "/clear" >/dev/null; $H command "/give @s $1 ${2:-1}" >/dev/null; $H select 1 >/dev/null; w 0.6; }
+empty(){ $H close >/dev/null 2>&1; $H command "/clear" >/dev/null; $H select 1 >/dev/null; w 0.6; }
+click(){ $H command "/tp @s $(($1)).5 $2 $(($3-2)).3 0 40" >/dev/null; w 0.6; $H interact $1 $2 $3 | python3 -c "import json,sys; d=json.load(sys.stdin); print('   click:',d.get('screen'),d.get('error',''),d.get('inventory_change'))"; w 0.6; }

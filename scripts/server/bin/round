@@ -1,0 +1,9 @@
+#!/bin/bash
+# round [note]: build, open the base world on the server (stops at a crash), then update the PC, first start (warm-up), normal start, frame rates there
+cd "$REPO"; N=${1:-round}
+~/horizon/bin/full-check NORMAL1 quick > ~/horizon/work/fc-round.log 2>&1; R=$?; grep -E '^server:|could not open|CRASH|^error|build exit [1-9]' ~/horizon/work/fc-round.log | cut -c1-250; [ $R = 0 ] || { echo "STOPPED at the server"; exit 1; }
+~/horizon/bin/pc-hz quit >/dev/null 2>&1; sleep 12; ~/horizon/bin/pc-sync > ~/horizon/nb-pc.log 2>&1; grep -q "build exit 0" ~/horizon/nb-pc.log || { tail -8 ~/horizon/nb-pc.log | cut -c1-300; exit 1; }
+~/horizon/bin/pc-hz options-set cloudRange 48 >/dev/null 2>&1
+echo "-- first start"; ~/horizon/bin/pc-start NORMAL1 900 | tail -2; ~/horizon/bin/pc-hz options-set cloudRange 48 | cut -c1-100; sleep 20; ~/horizon/bin/pc-hz quit >/dev/null 2>&1; sleep 12
+echo "-- normal start"; ~/horizon/bin/pc-start NORMAL1 900 | tail -2; sleep 90; ~/horizon/bin/pc-fps "$N" | grep -v window | cut -c1-170
+for v in "0 5" "180 0"; do ~/horizon/bin/pc-hz command "/tp @s 24 101 1.5 $v" >/dev/null; sleep 5; echo "minute at $v: $(~/horizon/bin/pc-raw 60 | head -1)"; done

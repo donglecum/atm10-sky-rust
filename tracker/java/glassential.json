@@ -1,0 +1,82 @@
+{
+ "glassential:clear_fluid_fake_glass": {
+  "id": "glassential:clear_fluid_fake_glass",
+  "state": "Block{glassential:clear_fluid_fake_glass}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "glassential:clear_fluid_glass"
+ },
+ "glassential:clear_fluid_glass": {
+  "id": "glassential:clear_fluid_glass",
+  "state": "Block{glassential:clear_fluid_glass}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "glassential:clear_fluid_glass"
+ },
+ "glassential:colorable_glass": {
+  "id": "glassential:colorable_glass",
+  "state": "Block{glassential:colorable_glass}[dark=false,invisible=false,lit=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_glass_door": {
+  "id": "glassential:colorable_glass_door",
+  "state": "Block{glassential:colorable_glass_door}[dark=false,facing=north,half=lower,hinge=left,invisible=false,lit=false,open=false,powered=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_glass_pane": {
+  "id": "glassential:colorable_glass_pane",
+  "state": "Block{glassential:colorable_glass_pane}[dark=false,east=false,invisible=false,lit=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_glass_slab": {
+  "id": "glassential:colorable_glass_slab",
+  "state": "Block{glassential:colorable_glass_slab}[dark=false,invisible=false,lit=false,type=bottom,waterlogged=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_glass_stairs": {
+  "id": "glassential:colorable_glass_stairs",
+  "state": "Block{glassential:colorable_glass_stairs}[dark=false,facing=north,half=bottom,invisible=false,lit=false,shape=straight,waterlogged=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_glass_trapdoor": {
+  "id": "glassential:colorable_glass_trapdoor",
+  "state": "Block{glassential:colorable_glass_trapdoor}[dark=false,facing=north,half=bottom,invisible=false,lit=false,open=false,powered=false,waterlogged=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_stained_glass": {
+  "id": "glassential:colorable_stained_glass",
+  "state": "Block{glassential:colorable_stained_glass}[dark=false,invisible=false,lit=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_stained_glass_door": {
+  "id": "glassential:colorable_stained_glass_door",
+  "state": "Block{glassential:colorable_stained_glass_door}[dark=false,facing=north,half=lower,hinge=left,invisible=false,lit=false,open=false,powered=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_stained_glass_pane": {
+  "id": "glassential:colorable_stained_glass_pane",
+  "state": "Block{glassential:colorable_stained_glass_pane}[dark=false,east=false,invisible=false,lit=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_stained_glass_slab": {
+  "id": "glassential:colorable_stained_glass_slab",
+  "state": "Block{glassential:colorable_stained_glass_slab}[dark=false,invisible=false,lit=false,type=bottom,waterlogged=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_stained_glass_stairs": {
+  "id": "glassential:colorable_stained_glass_stairs",
+  "state": "Block{glassential:colorable_stained_glass_stairs}[dark=false,facing=north,half=bottom,invisible=false,lit=false,shape=straight,waterlogged=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:colorable_stained_glass_trapdoor": {
+  "id": "glassential:colorable_stained_glass_trapdoor",
+  "state": "Block{glassential:colorable_stained_glass_trapdoor}[dark=false,facing=north,half=bottom,invisible=false,lit=false,open=false,powered=false,waterlogged=false]",
+  "block_entity": "glassential:colorable_glass"
+ },
+ "glassential:one_way_glass": {
+  "id": "glassential:one_way_glass",
+  "state": "Block{glassential:one_way_glass}[opaque_face=north]",
+  "block_entity": "glassential:one_way_glass"
+ },
+ "glassential:tinted_one_way_glass": {
+  "id": "glassential:tinted_one_way_glass",
+  "state": "Block{glassential:tinted_one_way_glass}[opaque_face=north]",
+  "block_entity": "glassential:one_way_glass"
+ }
+}

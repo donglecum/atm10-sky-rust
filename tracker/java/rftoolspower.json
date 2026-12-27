@@ -1,0 +1,2915 @@
+{
+ "rftoolspower:blazing_agitator": {
+  "id": "rftoolspower:blazing_agitator",
+  "state": "Block{rftoolspower:blazing_agitator}",
+  "block_entity": "rftoolspower:blazing_agitator",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:blazing_agitator",
+  "slots": [
+   [
+    28,
+    7
+   ],
+   [
+    46,
+    7
+   ],
+   [
+    64,
+    7
+   ],
+   [
+    28,
+    25
+   ],
+   [
+    46,
+    25
+   ],
+   [
+    64,
+    25
+   ],
+   [
+    28,
+    43
+   ],
+   [
+    46,
+    43
+   ],
+   [
+    64,
+    43
+   ],
+   [
+    117,
+    7
+   ],
+   [
+    135,
+    7
+   ],
+   [
+    153,
+    7
+   ],
+   [
+    117,
+    25
+   ],
+   [
+    135,
+    25
+   ],
+   [
+    153,
+    25
+   ],
+   [
+    117,
+    43
+   ],
+   [
+    135,
+    43
+   ],
+   [
+    153,
+    43
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:blazing_generator": {
+  "id": "rftoolspower:blazing_generator",
+  "state": "Block{rftoolspower:blazing_generator}[facing=north,working=true]",
+  "block_entity": "rftoolspower:blazing_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:blazing_generator",
+  "slots": [
+   [
+    10,
+    7
+   ],
+   [
+    82,
+    7
+   ],
+   [
+    10,
+    43
+   ],
+   [
+    82,
+    43
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:blazing_infuser": {
+  "id": "rftoolspower:blazing_infuser",
+  "state": "Block{rftoolspower:blazing_infuser}[facing=north]",
+  "block_entity": "rftoolspower:blazing_infuser",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 100
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:blazing_infuser",
+  "slots": [
+   [
+    46,
+    7
+   ],
+   [
+    100,
+    7
+   ],
+   [
+    46,
+    25
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:cell1": {
+  "id": "rftoolspower:cell1",
+  "state": "Block{rftoolspower:cell1}[lower=false,upper=false]",
+  "block_entity": "rftoolspower:cell1",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "rftoolspower:cell2": {
+  "id": "rftoolspower:cell2",
+  "state": "Block{rftoolspower:cell2}[lower=false,upper=false]",
+  "block_entity": "rftoolspower:cell2",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "rftoolspower:cell3": {
+  "id": "rftoolspower:cell3",
+  "state": "Block{rftoolspower:cell3}[lower=false,upper=false]",
+  "block_entity": "rftoolspower:cell3",
+  "energy": {
+   "any": {
+    "max": 20000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 20000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 20000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 20000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 20000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 20000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 20000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "rftoolspower:coalgenerator": {
+  "id": "rftoolspower:coalgenerator",
+  "state": "Block{rftoolspower:coalgenerator}[facing=north,lit=true]",
+  "block_entity": "rftoolspower:coalgenerator",
+  "energy": {
+   "any": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:coalgenerator",
+  "slots": [
+   [
+    82,
+    24
+   ],
+   [
+    118,
+    24
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:dimensionalcell": {
+  "id": "rftoolspower:dimensionalcell",
+  "state": "Block{rftoolspower:dimensionalcell}[down=none,east=none,north=none,south=none,up=none,west=none]",
+  "block_entity": "rftoolspower:dimensionalcell",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:dimensionalcell",
+  "slots": [
+   [
+    28,
+    8
+   ],
+   [
+    64,
+    30
+   ],
+   [
+    64,
+    8
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:dimensionalcell_advanced": {
+  "id": "rftoolspower:dimensionalcell_advanced",
+  "state": "Block{rftoolspower:dimensionalcell_advanced}[down=none,east=none,north=none,south=none,up=none,west=none]",
+  "block_entity": "rftoolspower:dimensionalcell_advanced",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:dimensionalcell",
+  "slots": [
+   [
+    28,
+    8
+   ],
+   [
+    64,
+    30
+   ],
+   [
+    64,
+    8
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:dimensionalcell_creative": {
+  "id": "rftoolspower:dimensionalcell_creative",
+  "state": "Block{rftoolspower:dimensionalcell_creative}[down=none,east=none,north=none,south=none,up=none,west=none]",
+  "block_entity": "rftoolspower:dimensionalcell_creative",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 4000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:dimensionalcell",
+  "slots": [
+   [
+    28,
+    8
+   ],
+   [
+    64,
+    30
+   ],
+   [
+    64,
+    8
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:dimensionalcell_simple": {
+  "id": "rftoolspower:dimensionalcell_simple",
+  "state": "Block{rftoolspower:dimensionalcell_simple}[down=none,east=none,north=none,south=none,up=none,west=none]",
+  "block_entity": "rftoolspower:dimensionalcell_simple",
+  "energy": {
+   "any": {
+    "max": 250000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 250000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 250000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 250000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 250000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 250000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 250000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:dimensionalcell",
+  "slots": [
+   [
+    28,
+    8
+   ],
+   [
+    64,
+    30
+   ],
+   [
+    64,
+    8
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:ender_monitor": {
+  "id": "rftoolspower:ender_monitor",
+  "state": "Block{rftoolspower:ender_monitor}[logic_facing=down_tonorth]",
+  "block_entity": "rftoolspower:ender_monitor",
+  "menu": "rftoolspower:ender_monitor",
+  "slots": [],
+  "player_slots": []
+ },
+ "rftoolspower:endergenic": {
+  "id": "rftoolspower:endergenic",
+  "state": "Block{rftoolspower:endergenic}",
+  "block_entity": "rftoolspower:endergenic",
+  "energy": {
+   "any": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 5000000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "rftoolspower:endergenic",
+  "slots": [],
+  "player_slots": []
+ },
+ "rftoolspower:pearl_injector": {
+  "id": "rftoolspower:pearl_injector",
+  "state": "Block{rftoolspower:pearl_injector}[facing=north]",
+  "block_entity": "rftoolspower:pearl_injector",
+  "items": {
+   "any": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 18,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolspower:pearl_injector",
+  "slots": [
+   [
+    10,
+    25
+   ],
+   [
+    28,
+    25
+   ],
+   [
+    46,
+    25
+   ],
+   [
+    64,
+    25
+   ],
+   [
+    82,
+    25
+   ],
+   [
+    100,
+    25
+   ],
+   [
+    118,
+    25
+   ],
+   [
+    136,
+    25
+   ],
+   [
+    154,
+    25
+   ],
+   [
+    10,
+    43
+   ],
+   [
+    28,
+    43
+   ],
+   [
+    46,
+    43
+   ],
+   [
+    64,
+    43
+   ],
+   [
+    82,
+    43
+   ],
+   [
+    100,
+    43
+   ],
+   [
+    118,
+    43
+   ],
+   [
+    136,
+    43
+   ],
+   [
+    154,
+    43
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolspower:power_level": {
+  "id": "rftoolspower:power_level",
+  "state": "Block{rftoolspower:power_level}[logic_facing=down_tonorth]",
+  "block_entity": "rftoolspower:power_level",
+  "menu": null
+ },
+ "rftoolspower:power_monitor": {
+  "id": "rftoolspower:power_monitor",
+  "state": "Block{rftoolspower:power_monitor}[level=0,logic_facing=down_tonorth]",
+  "block_entity": "rftoolspower:power_monitor",
+  "menu": "rftoolspower:power_monitor",
+  "slots": [],
+  "player_slots": []
+ }
+}

@@ -1,0 +1,141 @@
+{
+ "starbunclemania:cooking_pot_wixie_cauldron": {
+  "id": "starbunclemania:cooking_pot_wixie_cauldron",
+  "state": "Block{starbunclemania:cooking_pot_wixie_cauldron}[converted=false,facing=north,filled=false,support=none]",
+  "block_entity": "starbunclemania:cooking_pot_wixie_cauldron_tile"
+ },
+ "starbunclemania:cutting_wixie_cauldron": {
+  "id": "starbunclemania:cutting_wixie_cauldron",
+  "state": "Block{starbunclemania:cutting_wixie_cauldron}[converted=false,facing=north,filled=false]",
+  "block_entity": "starbunclemania:cutting_wixie_cauldron_tile"
+ },
+ "starbunclemania:fluid_jar": {
+  "id": "starbunclemania:fluid_jar",
+  "state": "Block{starbunclemania:fluid_jar}",
+  "block_entity": "starbunclemania:fluid_jar_tile",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  }
+ },
+ "starbunclemania:fluid_sourcelink": {
+  "id": "starbunclemania:fluid_sourcelink",
+  "state": "Block{starbunclemania:fluid_sourcelink}",
+  "block_entity": "starbunclemania:fluid_sourcelink_tile",
+  "fluid": {
+   "any": [
+    6000.0
+   ],
+   "down": [
+    6000.0
+   ],
+   "up": [
+    6000.0
+   ],
+   "north": [
+    6000.0
+   ],
+   "south": [
+    6000.0
+   ],
+   "west": [
+    6000.0
+   ],
+   "east": [
+    6000.0
+   ]
+  }
+ },
+ "starbunclemania:mixer_wixie_cauldron": {
+  "id": "starbunclemania:mixer_wixie_cauldron",
+  "state": "Block{starbunclemania:mixer_wixie_cauldron}[converted=false,filled=false]",
+  "block_entity": "starbunclemania:mixer_wixie_cauldron_tile",
+  "fluid": {
+   "any": [
+    10000.0,
+    10000.0
+   ],
+   "down": [
+    10000.0,
+    10000.0
+   ],
+   "up": [
+    10000.0,
+    10000.0
+   ],
+   "north": [
+    10000.0,
+    10000.0
+   ],
+   "south": [
+    10000.0,
+    10000.0
+   ],
+   "west": [
+    10000.0,
+    10000.0
+   ],
+   "east": [
+    10000.0,
+    10000.0
+   ]
+  }
+ },
+ "starbunclemania:smelting_wixie_cauldron": {
+  "id": "starbunclemania:smelting_wixie_cauldron",
+  "state": "Block{starbunclemania:smelting_wixie_cauldron}[converted=false,facing=north,filled=false]",
+  "block_entity": "starbunclemania:smelting_wixie_cauldron_tile"
+ },
+ "starbunclemania:source_condenser": {
+  "id": "starbunclemania:source_condenser",
+  "state": "Block{starbunclemania:source_condenser}",
+  "block_entity": "starbunclemania:source_condenser_tile",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  }
+ },
+ "starbunclemania:stonecutting_wixie_cauldron": {
+  "id": "starbunclemania:stonecutting_wixie_cauldron",
+  "state": "Block{starbunclemania:stonecutting_wixie_cauldron}[converted=false,facing=north,filled=false]",
+  "block_entity": "starbunclemania:stonecutting_wixie_cauldron_tile"
+ }
+}

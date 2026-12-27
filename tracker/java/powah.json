@@ -1,0 +1,8833 @@
+{
+ "powah:ender_cell_basic": {
+  "id": "powah:ender_cell_basic",
+  "state": "Block{powah:ender_cell_basic}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_cell_blazing": {
+  "id": "powah:ender_cell_blazing",
+  "state": "Block{powah:ender_cell_blazing}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_cell_hardened": {
+  "id": "powah:ender_cell_hardened",
+  "state": "Block{powah:ender_cell_hardened}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_cell_niotic": {
+  "id": "powah:ender_cell_niotic",
+  "state": "Block{powah:ender_cell_niotic}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_cell_nitro": {
+  "id": "powah:ender_cell_nitro",
+  "state": "Block{powah:ender_cell_nitro}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_cell_spirited": {
+  "id": "powah:ender_cell_spirited",
+  "state": "Block{powah:ender_cell_spirited}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_cell_starter": {
+  "id": "powah:ender_cell_starter",
+  "state": "Block{powah:ender_cell_starter}",
+  "block_entity": "powah:ender_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_basic": {
+  "id": "powah:ender_gate_basic",
+  "state": "Block{powah:ender_gate_basic}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_blazing": {
+  "id": "powah:ender_gate_blazing",
+  "state": "Block{powah:ender_gate_blazing}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_hardened": {
+  "id": "powah:ender_gate_hardened",
+  "state": "Block{powah:ender_gate_hardened}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_niotic": {
+  "id": "powah:ender_gate_niotic",
+  "state": "Block{powah:ender_gate_niotic}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_nitro": {
+  "id": "powah:ender_gate_nitro",
+  "state": "Block{powah:ender_gate_nitro}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_spirited": {
+  "id": "powah:ender_gate_spirited",
+  "state": "Block{powah:ender_gate_spirited}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:ender_gate_starter": {
+  "id": "powah:ender_gate_starter",
+  "state": "Block{powah:ender_gate_starter}[facing=north,waterlogged=false]",
+  "block_entity": "powah:ender_gate",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:ender_cell",
+  "slots": [
+   [
+    0,
+    1000
+   ],
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    82
+   ],
+   [
+    152,
+    140
+   ],
+   36
+  ]
+ },
+ "powah:energizing_orb": {
+  "id": "powah:energizing_orb",
+  "state": "Block{powah:energizing_orb}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_orb",
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     64.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_basic": {
+  "id": "powah:energizing_rod_basic",
+  "state": "Block{powah:energizing_rod_basic}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_blazing": {
+  "id": "powah:energizing_rod_blazing",
+  "state": "Block{powah:energizing_rod_blazing}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_hardened": {
+  "id": "powah:energizing_rod_hardened",
+  "state": "Block{powah:energizing_rod_hardened}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_niotic": {
+  "id": "powah:energizing_rod_niotic",
+  "state": "Block{powah:energizing_rod_niotic}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_nitro": {
+  "id": "powah:energizing_rod_nitro",
+  "state": "Block{powah:energizing_rod_nitro}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_spirited": {
+  "id": "powah:energizing_rod_spirited",
+  "state": "Block{powah:energizing_rod_spirited}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energizing_rod_starter": {
+  "id": "powah:energizing_rod_starter",
+  "state": "Block{powah:energizing_rod_starter}[facing=down,waterlogged=false]",
+  "block_entity": "powah:energizing_rod",
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "powah:energy_cable_basic": {
+  "id": "powah:energy_cable_basic",
+  "state": "Block{powah:energy_cable_basic}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cable_blazing": {
+  "id": "powah:energy_cable_blazing",
+  "state": "Block{powah:energy_cable_blazing}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cable_hardened": {
+  "id": "powah:energy_cable_hardened",
+  "state": "Block{powah:energy_cable_hardened}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cable_niotic": {
+  "id": "powah:energy_cable_niotic",
+  "state": "Block{powah:energy_cable_niotic}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cable_nitro": {
+  "id": "powah:energy_cable_nitro",
+  "state": "Block{powah:energy_cable_nitro}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cable_spirited": {
+  "id": "powah:energy_cable_spirited",
+  "state": "Block{powah:energy_cable_spirited}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cable_starter": {
+  "id": "powah:energy_cable_starter",
+  "state": "Block{powah:energy_cable_starter}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "powah:energy_cable",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "powah:energy_cell_basic": {
+  "id": "powah:energy_cell_basic",
+  "state": "Block{powah:energy_cell_basic}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_blazing": {
+  "id": "powah:energy_cell_blazing",
+  "state": "Block{powah:energy_cell_blazing}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_creative": {
+  "id": "powah:energy_cell_creative",
+  "state": "Block{powah:energy_cell_creative}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_hardened": {
+  "id": "powah:energy_cell_hardened",
+  "state": "Block{powah:energy_cell_hardened}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_niotic": {
+  "id": "powah:energy_cell_niotic",
+  "state": "Block{powah:energy_cell_niotic}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_nitro": {
+  "id": "powah:energy_cell_nitro",
+  "state": "Block{powah:energy_cell_nitro}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_spirited": {
+  "id": "powah:energy_cell_spirited",
+  "state": "Block{powah:energy_cell_spirited}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_cell_starter": {
+  "id": "powah:energy_cell_starter",
+  "state": "Block{powah:energy_cell_starter}[waterlogged=false]",
+  "block_entity": "powah:energy_cell",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:energy_cell",
+  "slots": [
+   [
+    4,
+    4
+   ],
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_basic": {
+  "id": "powah:energy_discharger_basic",
+  "state": "Block{powah:energy_discharger_basic}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_blazing": {
+  "id": "powah:energy_discharger_blazing",
+  "state": "Block{powah:energy_discharger_blazing}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_hardened": {
+  "id": "powah:energy_discharger_hardened",
+  "state": "Block{powah:energy_discharger_hardened}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_niotic": {
+  "id": "powah:energy_discharger_niotic",
+  "state": "Block{powah:energy_discharger_niotic}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_nitro": {
+  "id": "powah:energy_discharger_nitro",
+  "state": "Block{powah:energy_discharger_nitro}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_spirited": {
+  "id": "powah:energy_discharger_spirited",
+  "state": "Block{powah:energy_discharger_spirited}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_discharger_starter": {
+  "id": "powah:energy_discharger_starter",
+  "state": "Block{powah:energy_discharger_starter}[facing=north]",
+  "block_entity": "powah:energy_discharger",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 7,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:discharger",
+  "slots": [
+   [
+    5,
+    54
+   ],
+   [
+    30,
+    54
+   ],
+   [
+    55,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    105,
+    54
+   ],
+   [
+    130,
+    54
+   ],
+   [
+    155,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_basic": {
+  "id": "powah:energy_hopper_basic",
+  "state": "Block{powah:energy_hopper_basic}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_blazing": {
+  "id": "powah:energy_hopper_blazing",
+  "state": "Block{powah:energy_hopper_blazing}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_hardened": {
+  "id": "powah:energy_hopper_hardened",
+  "state": "Block{powah:energy_hopper_hardened}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_niotic": {
+  "id": "powah:energy_hopper_niotic",
+  "state": "Block{powah:energy_hopper_niotic}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_nitro": {
+  "id": "powah:energy_hopper_nitro",
+  "state": "Block{powah:energy_hopper_nitro}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_spirited": {
+  "id": "powah:energy_hopper_spirited",
+  "state": "Block{powah:energy_hopper_spirited}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:energy_hopper_starter": {
+  "id": "powah:energy_hopper_starter",
+  "state": "Block{powah:energy_hopper_starter}[facing=north]",
+  "block_entity": "powah:energy_hopper",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:energy_hopper",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:furnator_basic": {
+  "id": "powah:furnator_basic",
+  "state": "Block{powah:furnator_basic}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:furnator_blazing": {
+  "id": "powah:furnator_blazing",
+  "state": "Block{powah:furnator_blazing}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:furnator_hardened": {
+  "id": "powah:furnator_hardened",
+  "state": "Block{powah:furnator_hardened}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:furnator_niotic": {
+  "id": "powah:furnator_niotic",
+  "state": "Block{powah:furnator_niotic}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:furnator_nitro": {
+  "id": "powah:furnator_nitro",
+  "state": "Block{powah:furnator_nitro}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:furnator_spirited": {
+  "id": "powah:furnator_spirited",
+  "state": "Block{powah:furnator_spirited}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:furnator_starter": {
+  "id": "powah:furnator_starter",
+  "state": "Block{powah:furnator_starter}[facing=north,waterlogged=false]",
+  "block_entity": "powah:furnator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "powah:furnator",
+  "slots": [
+   [
+    4,
+    54
+   ],
+   [
+    87,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_basic": {
+  "id": "powah:magmator_basic",
+  "state": "Block{powah:magmator_basic}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_blazing": {
+  "id": "powah:magmator_blazing",
+  "state": "Block{powah:magmator_blazing}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_hardened": {
+  "id": "powah:magmator_hardened",
+  "state": "Block{powah:magmator_hardened}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_niotic": {
+  "id": "powah:magmator_niotic",
+  "state": "Block{powah:magmator_niotic}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_nitro": {
+  "id": "powah:magmator_nitro",
+  "state": "Block{powah:magmator_nitro}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_spirited": {
+  "id": "powah:magmator_spirited",
+  "state": "Block{powah:magmator_spirited}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:magmator_starter": {
+  "id": "powah:magmator_starter",
+  "state": "Block{powah:magmator_starter}[facing=north,lit=false]",
+  "block_entity": "powah:magmator",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:magmator",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_basic": {
+  "id": "powah:player_transmitter_basic",
+  "state": "Block{powah:player_transmitter_basic}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_blazing": {
+  "id": "powah:player_transmitter_blazing",
+  "state": "Block{powah:player_transmitter_blazing}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_hardened": {
+  "id": "powah:player_transmitter_hardened",
+  "state": "Block{powah:player_transmitter_hardened}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_niotic": {
+  "id": "powah:player_transmitter_niotic",
+  "state": "Block{powah:player_transmitter_niotic}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_nitro": {
+  "id": "powah:player_transmitter_nitro",
+  "state": "Block{powah:player_transmitter_nitro}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_spirited": {
+  "id": "powah:player_transmitter_spirited",
+  "state": "Block{powah:player_transmitter_spirited}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:player_transmitter_starter": {
+  "id": "powah:player_transmitter_starter",
+  "state": "Block{powah:player_transmitter_starter}[top=false]",
+  "block_entity": "powah:player_transmitter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:player_transmitter",
+  "slots": [
+   [
+    4,
+    29
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:reactor_basic": {
+  "id": "powah:reactor_basic",
+  "state": "Block{powah:reactor_basic}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:reactor_blazing": {
+  "id": "powah:reactor_blazing",
+  "state": "Block{powah:reactor_blazing}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:reactor_hardened": {
+  "id": "powah:reactor_hardened",
+  "state": "Block{powah:reactor_hardened}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:reactor_niotic": {
+  "id": "powah:reactor_niotic",
+  "state": "Block{powah:reactor_niotic}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:reactor_nitro": {
+  "id": "powah:reactor_nitro",
+  "state": "Block{powah:reactor_nitro}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:reactor_spirited": {
+  "id": "powah:reactor_spirited",
+  "state": "Block{powah:reactor_spirited}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:reactor_starter": {
+  "id": "powah:reactor_starter",
+  "state": "Block{powah:reactor_starter}[core=false]",
+  "block_entity": "powah:reactor_part",
+  "menu": null
+ },
+ "powah:solar_panel_basic": {
+  "id": "powah:solar_panel_basic",
+  "state": "Block{powah:solar_panel_basic}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:solar_panel_blazing": {
+  "id": "powah:solar_panel_blazing",
+  "state": "Block{powah:solar_panel_blazing}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:solar_panel_hardened": {
+  "id": "powah:solar_panel_hardened",
+  "state": "Block{powah:solar_panel_hardened}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:solar_panel_niotic": {
+  "id": "powah:solar_panel_niotic",
+  "state": "Block{powah:solar_panel_niotic}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:solar_panel_nitro": {
+  "id": "powah:solar_panel_nitro",
+  "state": "Block{powah:solar_panel_nitro}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:solar_panel_spirited": {
+  "id": "powah:solar_panel_spirited",
+  "state": "Block{powah:solar_panel_spirited}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:solar_panel_starter": {
+  "id": "powah:solar_panel_starter",
+  "state": "Block{powah:solar_panel_starter}[east=true,north=true,south=true,waterlogged=false,west=true]",
+  "block_entity": "powah:solar_panel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "energy": {
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "powah:solar",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    59
+   ],
+   [
+    152,
+    117
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_basic": {
+  "id": "powah:thermo_generator_basic",
+  "state": "Block{powah:thermo_generator_basic}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_blazing": {
+  "id": "powah:thermo_generator_blazing",
+  "state": "Block{powah:thermo_generator_blazing}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_hardened": {
+  "id": "powah:thermo_generator_hardened",
+  "state": "Block{powah:thermo_generator_hardened}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_niotic": {
+  "id": "powah:thermo_generator_niotic",
+  "state": "Block{powah:thermo_generator_niotic}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_nitro": {
+  "id": "powah:thermo_generator_nitro",
+  "state": "Block{powah:thermo_generator_nitro}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_spirited": {
+  "id": "powah:thermo_generator_spirited",
+  "state": "Block{powah:thermo_generator_spirited}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "powah:thermo_generator_starter": {
+  "id": "powah:thermo_generator_starter",
+  "state": "Block{powah:thermo_generator_starter}",
+  "block_entity": "powah:thermo_gen",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 0,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "powah:thermo",
+  "slots": [
+   [
+    4,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ }
+}

@@ -1,0 +1,357 @@
+{
+ "mob_grinding_utils:absorption_hopper": {
+  "id": "mob_grinding_utils:absorption_hopper",
+  "state": "Block{mob_grinding_utils:absorption_hopper}",
+  "block_entity": "mob_grinding_utils:absorption_hopper",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 17,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  }
+ },
+ "mob_grinding_utils:fan": {
+  "id": "mob_grinding_utils:fan",
+  "state": "Block{mob_grinding_utils:fan}[facing=north,powered=false]",
+  "block_entity": "mob_grinding_utils:fan"
+ },
+ "mob_grinding_utils:jumbo_tank": {
+  "id": "mob_grinding_utils:jumbo_tank",
+  "state": "Block{mob_grinding_utils:jumbo_tank}",
+  "block_entity": "mob_grinding_utils:jumbo_tank",
+  "fluid": {
+   "any": [
+    1024000.0
+   ],
+   "down": [
+    1024000.0
+   ],
+   "up": [
+    1024000.0
+   ],
+   "north": [
+    1024000.0
+   ],
+   "south": [
+    1024000.0
+   ],
+   "west": [
+    1024000.0
+   ],
+   "east": [
+    1024000.0
+   ]
+  }
+ },
+ "mob_grinding_utils:saw": {
+  "id": "mob_grinding_utils:saw",
+  "state": "Block{mob_grinding_utils:saw}[facing=north,powered=false]",
+  "block_entity": "mob_grinding_utils:saw"
+ },
+ "mob_grinding_utils:tank": {
+  "id": "mob_grinding_utils:tank",
+  "state": "Block{mob_grinding_utils:tank}",
+  "block_entity": "mob_grinding_utils:tank",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  }
+ },
+ "mob_grinding_utils:tank_sink": {
+  "id": "mob_grinding_utils:tank_sink",
+  "state": "Block{mob_grinding_utils:tank_sink}",
+  "block_entity": "mob_grinding_utils:tank_sink",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  }
+ },
+ "mob_grinding_utils:xp_tap": {
+  "id": "mob_grinding_utils:xp_tap",
+  "state": "Block{mob_grinding_utils:xp_tap}[facing=north,powered=false]",
+  "block_entity": "mob_grinding_utils:xp_tap"
+ },
+ "mob_grinding_utils:xpsolidifier": {
+  "id": "mob_grinding_utils:xpsolidifier",
+  "state": "Block{mob_grinding_utils:xpsolidifier}[facing=north]",
+  "block_entity": "mob_grinding_utils:xpsolidifier",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ }
+}

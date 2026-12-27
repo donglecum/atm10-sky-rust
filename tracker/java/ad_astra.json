@@ -1,0 +1,2060 @@
+{
+ "ad_astra:airlock": {
+  "id": "ad_astra:airlock",
+  "state": "Block{ad_astra:airlock}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:black_flag": {
+  "id": "ad_astra:black_flag",
+  "state": "Block{ad_astra:black_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:blue_flag": {
+  "id": "ad_astra:blue_flag",
+  "state": "Block{ad_astra:blue_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:brown_flag": {
+  "id": "ad_astra:brown_flag",
+  "state": "Block{ad_astra:brown_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:cable_duct": {
+  "id": "ad_astra:cable_duct",
+  "state": "Block{ad_astra:cable_duct}[connected_down=none,connected_east=none,connected_north=none,connected_south=none,connected_up=none,connected_west=none,waterlogged=false]",
+  "block_entity": "ad_astra:cable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ad_astra:calorite_sliding_door": {
+  "id": "ad_astra:calorite_sliding_door",
+  "state": "Block{ad_astra:calorite_sliding_door}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:coal_generator": {
+  "id": "ad_astra:coal_generator",
+  "state": "Block{ad_astra:coal_generator}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:coal_generator",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "menu": "ad_astra:coal_generator_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    77.0,
+    71.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    107.0
+   ],
+   [
+    152.0,
+    165.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:compressor": {
+  "id": "ad_astra:compressor",
+  "state": "Block{ad_astra:compressor}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:compressor",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000
+   }
+  },
+  "menu": "ad_astra:compressor_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    47.0,
+    58.0
+   ],
+   [
+    95.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    114.0
+   ],
+   [
+    156.0,
+    172.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:cryo_freezer": {
+  "id": "ad_astra:cryo_freezer",
+  "state": "Block{ad_astra:cryo_freezer}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:cryo_freezer",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "menu": "ad_astra:cryo_freezer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    70.0
+   ],
+   [
+    113.0,
+    42.0
+   ],
+   [
+    113.0,
+    70.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:cyan_flag": {
+  "id": "ad_astra:cyan_flag",
+  "state": "Block{ad_astra:cyan_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:cryo_freezer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    70.0
+   ],
+   [
+    113.0,
+    42.0
+   ],
+   [
+    113.0,
+    70.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:desh_cable": {
+  "id": "ad_astra:desh_cable",
+  "state": "Block{ad_astra:desh_cable}[connected_down=none,connected_east=none,connected_north=none,connected_south=none,connected_up=none,connected_west=none,waterlogged=false]",
+  "block_entity": "ad_astra:cable",
+  "menu": "ad_astra:cryo_freezer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    70.0
+   ],
+   [
+    113.0,
+    42.0
+   ],
+   [
+    113.0,
+    70.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:desh_fluid_pipe": {
+  "id": "ad_astra:desh_fluid_pipe",
+  "state": "Block{ad_astra:desh_fluid_pipe}[connected_down=none,connected_east=none,connected_north=none,connected_south=none,connected_up=none,connected_west=none,waterlogged=false]",
+  "block_entity": "ad_astra:fluid_pipe",
+  "menu": "ad_astra:cryo_freezer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    70.0
+   ],
+   [
+    113.0,
+    42.0
+   ],
+   [
+    113.0,
+    70.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:desh_sliding_door": {
+  "id": "ad_astra:desh_sliding_door",
+  "state": "Block{ad_astra:desh_sliding_door}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:earth_globe": {
+  "id": "ad_astra:earth_globe",
+  "state": "Block{ad_astra:earth_globe}[powered=false,waterlogged=false]",
+  "block_entity": "ad_astra:globe",
+  "menu": "ad_astra:cryo_freezer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    70.0
+   ],
+   [
+    113.0,
+    42.0
+   ],
+   [
+    113.0,
+    70.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:energizer": {
+  "id": "ad_astra:energizer",
+  "state": "Block{ad_astra:energizer}[facing=north,lit=false,power=0,powered=false]",
+  "block_entity": "ad_astra:energizer",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "down": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "up": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "south": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "west": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "east": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   }
+  },
+  "menu": "ad_astra:cryo_freezer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    70.0
+   ],
+   [
+    113.0,
+    42.0
+   ],
+   [
+    113.0,
+    70.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:etrionic_blast_furnace": {
+  "id": "ad_astra:etrionic_blast_furnace",
+  "state": "Block{ad_astra:etrionic_blast_furnace}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:etreonic_blast_furnace",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   }
+  },
+  "menu": "ad_astra:etrionic_blast_furnace_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    38.0
+   ],
+   [
+    47.0,
+    38.0
+   ],
+   [
+    29.0,
+    58.0
+   ],
+   [
+    47.0,
+    58.0
+   ],
+   [
+    101.0,
+    38.0
+   ],
+   [
+    119.0,
+    38.0
+   ],
+   [
+    101.0,
+    58.0
+   ],
+   [
+    119.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    114.0
+   ],
+   [
+    156.0,
+    172.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:fluid_pipe_duct": {
+  "id": "ad_astra:fluid_pipe_duct",
+  "state": "Block{ad_astra:fluid_pipe_duct}[connected_down=none,connected_east=none,connected_north=none,connected_south=none,connected_up=none,connected_west=none,waterlogged=false]",
+  "block_entity": "ad_astra:fluid_pipe",
+  "menu": "ad_astra:etrionic_blast_furnace_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    38.0
+   ],
+   [
+    47.0,
+    38.0
+   ],
+   [
+    29.0,
+    58.0
+   ],
+   [
+    47.0,
+    58.0
+   ],
+   [
+    101.0,
+    38.0
+   ],
+   [
+    119.0,
+    38.0
+   ],
+   [
+    101.0,
+    58.0
+   ],
+   [
+    119.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    114.0
+   ],
+   [
+    156.0,
+    172.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:fuel_refinery": {
+  "id": "ad_astra:fuel_refinery",
+  "state": "Block{ad_astra:fuel_refinery}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:fuel_refinery",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   }
+  },
+  "fluid": {
+   "any": [
+    3000.0,
+    3000.0
+   ],
+   "down": [
+    3000.0,
+    3000.0
+   ],
+   "up": [
+    3000.0,
+    3000.0
+   ],
+   "north": [
+    3000.0,
+    3000.0
+   ],
+   "south": [
+    3000.0,
+    3000.0
+   ],
+   "west": [
+    3000.0,
+    3000.0
+   ],
+   "east": [
+    3000.0,
+    3000.0
+   ]
+  },
+  "menu": "ad_astra:fuel_refinery_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:glacio_globe": {
+  "id": "ad_astra:glacio_globe",
+  "state": "Block{ad_astra:glacio_globe}[powered=false,waterlogged=false]",
+  "block_entity": "ad_astra:globe",
+  "menu": "ad_astra:fuel_refinery_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:gravity_normalizer": {
+  "id": "ad_astra:gravity_normalizer",
+  "state": "Block{ad_astra:gravity_normalizer}[face=floor,facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:gravity_normalizer",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   }
+  },
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:gray_flag": {
+  "id": "ad_astra:gray_flag",
+  "state": "Block{ad_astra:gray_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:green_flag": {
+  "id": "ad_astra:green_flag",
+  "state": "Block{ad_astra:green_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:iron_sliding_door": {
+  "id": "ad_astra:iron_sliding_door",
+  "state": "Block{ad_astra:iron_sliding_door}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:light_blue_flag": {
+  "id": "ad_astra:light_blue_flag",
+  "state": "Block{ad_astra:light_blue_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:light_gray_flag": {
+  "id": "ad_astra:light_gray_flag",
+  "state": "Block{ad_astra:light_gray_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:lime_flag": {
+  "id": "ad_astra:lime_flag",
+  "state": "Block{ad_astra:lime_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:magenta_flag": {
+  "id": "ad_astra:magenta_flag",
+  "state": "Block{ad_astra:magenta_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:mars_globe": {
+  "id": "ad_astra:mars_globe",
+  "state": "Block{ad_astra:mars_globe}[powered=false,waterlogged=false]",
+  "block_entity": "ad_astra:globe",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:mercury_globe": {
+  "id": "ad_astra:mercury_globe",
+  "state": "Block{ad_astra:mercury_globe}[powered=false,waterlogged=false]",
+  "block_entity": "ad_astra:globe",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:moon_globe": {
+  "id": "ad_astra:moon_globe",
+  "state": "Block{ad_astra:moon_globe}[powered=false,waterlogged=false]",
+  "block_entity": "ad_astra:globe",
+  "menu": "ad_astra:gravity_normalizer_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    12.0,
+    130.0
+   ],
+   [
+    156.0,
+    188.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:nasa_workbench": {
+  "id": "ad_astra:nasa_workbench",
+  "state": "Block{ad_astra:nasa_workbench}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:nasa_workbench",
+  "menu": "ad_astra:nasa_workbench_menu",
+  "slots": [
+   [
+    56.0,
+    20.0
+   ],
+   [
+    47.0,
+    38.0
+   ],
+   [
+    65.0,
+    38.0
+   ],
+   [
+    47.0,
+    56.0
+   ],
+   [
+    65.0,
+    56.0
+   ],
+   [
+    47.0,
+    74.0
+   ],
+   [
+    65.0,
+    74.0
+   ],
+   [
+    29.0,
+    92.0
+   ],
+   [
+    47.0,
+    92.0
+   ],
+   [
+    65.0,
+    92.0
+   ],
+   [
+    83.0,
+    92.0
+   ],
+   [
+    29.0,
+    110.0
+   ],
+   [
+    56.0,
+    110.0
+   ],
+   [
+    83.0,
+    110.0
+   ],
+   [
+    129.0,
+    56.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    142.0
+   ],
+   [
+    152.0,
+    200.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:orange_flag": {
+  "id": "ad_astra:orange_flag",
+  "state": "Block{ad_astra:orange_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:nasa_workbench_menu",
+  "slots": [
+   [
+    56.0,
+    20.0
+   ],
+   [
+    47.0,
+    38.0
+   ],
+   [
+    65.0,
+    38.0
+   ],
+   [
+    47.0,
+    56.0
+   ],
+   [
+    65.0,
+    56.0
+   ],
+   [
+    47.0,
+    74.0
+   ],
+   [
+    65.0,
+    74.0
+   ],
+   [
+    29.0,
+    92.0
+   ],
+   [
+    47.0,
+    92.0
+   ],
+   [
+    65.0,
+    92.0
+   ],
+   [
+    83.0,
+    92.0
+   ],
+   [
+    29.0,
+    110.0
+   ],
+   [
+    56.0,
+    110.0
+   ],
+   [
+    83.0,
+    110.0
+   ],
+   [
+    129.0,
+    56.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    142.0
+   ],
+   [
+    152.0,
+    200.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:ostrum_fluid_pipe": {
+  "id": "ad_astra:ostrum_fluid_pipe",
+  "state": "Block{ad_astra:ostrum_fluid_pipe}[connected_down=none,connected_east=none,connected_north=none,connected_south=none,connected_up=none,connected_west=none,waterlogged=false]",
+  "block_entity": "ad_astra:fluid_pipe",
+  "menu": "ad_astra:nasa_workbench_menu",
+  "slots": [
+   [
+    56.0,
+    20.0
+   ],
+   [
+    47.0,
+    38.0
+   ],
+   [
+    65.0,
+    38.0
+   ],
+   [
+    47.0,
+    56.0
+   ],
+   [
+    65.0,
+    56.0
+   ],
+   [
+    47.0,
+    74.0
+   ],
+   [
+    65.0,
+    74.0
+   ],
+   [
+    29.0,
+    92.0
+   ],
+   [
+    47.0,
+    92.0
+   ],
+   [
+    65.0,
+    92.0
+   ],
+   [
+    83.0,
+    92.0
+   ],
+   [
+    29.0,
+    110.0
+   ],
+   [
+    56.0,
+    110.0
+   ],
+   [
+    83.0,
+    110.0
+   ],
+   [
+    129.0,
+    56.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    142.0
+   ],
+   [
+    152.0,
+    200.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:ostrum_sliding_door": {
+  "id": "ad_astra:ostrum_sliding_door",
+  "state": "Block{ad_astra:ostrum_sliding_door}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:oxygen_distributor": {
+  "id": "ad_astra:oxygen_distributor",
+  "state": "Block{ad_astra:oxygen_distributor}[face=floor,facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:oxygen_distributor",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   }
+  },
+  "fluid": {
+   "any": [
+    3000.0,
+    3000.0
+   ],
+   "down": [
+    3000.0,
+    3000.0
+   ],
+   "up": [
+    3000.0,
+    3000.0
+   ],
+   "north": [
+    3000.0,
+    3000.0
+   ],
+   "south": [
+    3000.0,
+    3000.0
+   ],
+   "west": [
+    3000.0,
+    3000.0
+   ],
+   "east": [
+    3000.0,
+    3000.0
+   ]
+  },
+  "menu": "ad_astra:oxygen_distributor_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    17.0,
+    82.0
+   ],
+   [
+    17.0,
+    112.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    162.0
+   ],
+   [
+    152.0,
+    220.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:oxygen_loader": {
+  "id": "ad_astra:oxygen_loader",
+  "state": "Block{ad_astra:oxygen_loader}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:oxygen_loader",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   }
+  },
+  "fluid": {
+   "any": [
+    3000.0,
+    3000.0
+   ],
+   "down": [
+    3000.0,
+    3000.0
+   ],
+   "up": [
+    3000.0,
+    3000.0
+   ],
+   "north": [
+    3000.0,
+    3000.0
+   ],
+   "south": [
+    3000.0,
+    3000.0
+   ],
+   "west": [
+    3000.0,
+    3000.0
+   ],
+   "east": [
+    3000.0,
+    3000.0
+   ]
+  },
+  "menu": "ad_astra:oxygen_loader_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:oxygen_sensor": {
+  "id": "ad_astra:oxygen_sensor",
+  "state": "Block{ad_astra:oxygen_sensor}[detection_type=oxygen,facing=north,inverted=false,lit=false,powered=false]",
+  "block_entity": "ad_astra:detector",
+  "menu": "ad_astra:oxygen_loader_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:pink_flag": {
+  "id": "ad_astra:pink_flag",
+  "state": "Block{ad_astra:pink_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:oxygen_loader_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:purple_flag": {
+  "id": "ad_astra:purple_flag",
+  "state": "Block{ad_astra:purple_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:oxygen_loader_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:radio": {
+  "id": "ad_astra:radio",
+  "state": "Block{ad_astra:radio}[facing=north]",
+  "block_entity": "ad_astra:radio",
+  "menu": "ad_astra:oxygen_loader_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:red_flag": {
+  "id": "ad_astra:red_flag",
+  "state": "Block{ad_astra:red_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:oxygen_loader_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    12.0,
+    22.0
+   ],
+   [
+    12.0,
+    52.0
+   ],
+   [
+    127.0,
+    22.0
+   ],
+   [
+    127.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:reinforced_door": {
+  "id": "ad_astra:reinforced_door",
+  "state": "Block{ad_astra:reinforced_door}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:solar_panel": {
+  "id": "ad_astra:solar_panel",
+  "state": "Block{ad_astra:solar_panel}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:solar_panel",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 49984
+   }
+  },
+  "menu": "ad_astra:solar_panel_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:steel_cable": {
+  "id": "ad_astra:steel_cable",
+  "state": "Block{ad_astra:steel_cable}[connected_down=none,connected_east=none,connected_north=none,connected_south=none,connected_up=none,connected_west=none,waterlogged=false]",
+  "block_entity": "ad_astra:cable",
+  "menu": "ad_astra:solar_panel_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:steel_sliding_door": {
+  "id": "ad_astra:steel_sliding_door",
+  "state": "Block{ad_astra:steel_sliding_door}[facing=north,locked=false,open=false,part=bottom,powered=false]",
+  "block_entity": "ad_astra:sliding_door",
+  "menu_error": "JavaException: java.lang.IllegalArgumentException: Cannot get property BooleanProperty{name=open, clazz=class java.lang.Boolean, values=[true, false]} as it does not exist in Block{minecraft:air}",
+  "menu": null
+ },
+ "ad_astra:venus_globe": {
+  "id": "ad_astra:venus_globe",
+  "state": "Block{ad_astra:venus_globe}[powered=false,waterlogged=false]",
+  "block_entity": "ad_astra:globe",
+  "menu": "ad_astra:solar_panel_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:water_pump": {
+  "id": "ad_astra:water_pump",
+  "state": "Block{ad_astra:water_pump}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra:water_pump",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 50000
+   }
+  },
+  "fluid": {
+   "any": [
+    5000.0
+   ],
+   "down": [
+    5000.0
+   ],
+   "up": [
+    5000.0
+   ],
+   "north": [
+    5000.0
+   ],
+   "south": [
+    5000.0
+   ],
+   "west": [
+    5000.0
+   ],
+   "east": [
+    5000.0
+   ]
+  },
+  "menu": "ad_astra:water_pump_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    109.0
+   ],
+   [
+    152.0,
+    167.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:white_flag": {
+  "id": "ad_astra:white_flag",
+  "state": "Block{ad_astra:white_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:water_pump_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    109.0
+   ],
+   [
+    152.0,
+    167.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra:yellow_flag": {
+  "id": "ad_astra:yellow_flag",
+  "state": "Block{ad_astra:yellow_flag}[facing=north,half=lower,waterlogged=false]",
+  "block_entity": "ad_astra:flag",
+  "menu": "ad_astra:water_pump_menu",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    109.0
+   ],
+   [
+    152.0,
+    167.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

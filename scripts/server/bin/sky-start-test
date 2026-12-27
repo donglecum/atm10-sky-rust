@@ -1,0 +1,22 @@
+#!/bin/bash
+# sky-start-test: the first minutes on a sky island, in the running game: pebbles from dirt, cobblestone from pebbles, hammer cobble -> gravel, sieve
+export HZ_PIN=4d72ee1; hz="timeout 40 $HOME/horizon/bin/hz"; c(){ $hz command "$1" | cut -c1-${2:-200}; }; q(){ $hz "$@" >/dev/null 2>&1; }
+q close; c "/gamemode creative" >/dev/null; c "/fill -6 120 -6 8 126 8 minecraft:air" >/dev/null; c "/clear" >/dev/null; q tp 0.5 120 -2.5; c "/gamemode survival" >/dev/null; c "/gamerule spawn_mobs false" >/dev/null; c "/kill @e[type=minecraft:item]" >/dev/null; c "/setblock 0 120 0 minecraft:dirt" >/dev/null
+count(){ $hz inventory | python3 -c "import json,sys; print({k:v for k,v in json.load(sys.stdin)['counts'].items()})"; }
+ground(){ $hz entities | python3 -c "
+import json,sys,collections; d=json.load(sys.stdin); c=collections.Counter()
+for e in d['entities']:
+    if e.get('kind')=='item' or 'item' in str(e.get('type')): c[str(e.get('item') or e.get('stack') or e.get('type'))[:60]]+=1
+print(dict(c))"; }
+q select 9; q interact 0 120 0; for i in $(seq 1 24); do q interact 0 120 0 --sneak; done; sleep 1.5; echo "24 sneak clicks on dirt: $(count)"
+c "/clear" >/dev/null; c "/give @s exdeorum:stone_pebble 4" >/dev/null; q open-inventory; sleep .5; q click-slot 0; for s in 100 101 102 103; do q click-slot $s right; done; sleep .4; q click-slot 200 shift; sleep .3; q close; echo "4 stone pebbles in the hand grid: $(count)"
+put(){ c "/setblock 0 120 0 minecraft:air" >/dev/null; c "/kill @e[type=minecraft:item]" >/dev/null; c "/clear" >/dev/null; c "/setblock 0 120 0 $1" >/dev/null; q tp 0.5 120 -1.5; }
+hold(){ c "/item replace entity @s hotbar.$1 with $2" >/dev/null; }
+data(){ c "/data get block 0 120 0" 600 | sed 's/.*block data: //; s/"\],"ok.*//; s/\\//g'; }
+for h in wooden_hammer; do put minecraft:cobblestone; hold 0 exdeorum:$h; q select 1; $hz break 0 120 0 | python3 -c "import json,sys; d=json.load(sys.stdin); print('$h on cobblestone: ticks',d.get('ticks'),'drops',d.get('drops'),'picked up',d.get('picked_up'))"; done
+put exdeorum:oak_sieve; hold 0 exdeorum:string_mesh; hold 1 "minecraft:gravel 16"; q select 1; q interact 0 120 0; echo "mesh put in, hand: $(count) sieve: $(data)"; q select 2; for i in $(seq 1 80); do q interact 0 120 0; done; sleep 1; for p in "0.5 121 0.5" "0.5 120 -1.5"; do q tp $p; sleep .7; done; echo "16 gravel, 80 clicks: $(count)"
+q select 9; q interact 0 120 0 --sneak; sleep .6; echo "sneaking with the empty hand takes the mesh: $(count | grep -o 'string_mesh.: [0-9]*')"
+q select 1; hold 0 exdeorum:iron_mesh; c "/enchant @s minecraft:fortune 3" >/dev/null; q interact 0 120 0; c "/clear" >/dev/null; c "/setblock 0 120 0 minecraft:air destroy" >/dev/null; sleep .5; for p in "0.5 120 0.5" "0.5 120 -1.5"; do q tp $p; sleep .7; done; echo "sieve broken: $(count) $(c '/data get entity @s Inventory[0].components' 200)"
+put exdeorum:oak_barrel; hold 0 "minecraft:oak_sapling 20"; q select 1; for i in $(seq 1 14); do q interact 0 120 0; done; echo "14 saplings clicked into the barrel, left: $(count) $(data)"; sleep 14; echo "after 14 s: $(data)"; q interact 0 120 0; sleep .7; echo "taken out: $(count)"
+hold 1 minecraft:water_bucket; q select 2; q interact 0 120 0; echo "water bucket: $(count) $(data)"; q interact 0 120 0; echo "and back: $(count)"
+put exdeorum:porcelain_crucible; c "/setblock 0 119 0 minecraft:magma_block" >/dev/null; c "/setblock 0 119 0 minecraft:lava" >/dev/null; hold 0 "minecraft:cobblestone 10"; q select 1; for i in $(seq 1 6); do q interact 0 120 0; done; echo "6 cobblestone clicked in over lava, left: $(count) $(data)"; sleep 10; echo "after 10 s: $(data)"; c "/setblock 0 119 0 minecraft:smooth_stone" >/dev/null; c "/gamemode creative" >/dev/null

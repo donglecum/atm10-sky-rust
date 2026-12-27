@@ -1,0 +1,61 @@
+{
+ "sauce:arcane_plinth": {
+  "id": "sauce:arcane_plinth",
+  "state": "Block{sauce:arcane_plinth}[facing=up,waterlogged=false]",
+  "block_entity": "sauce:arcane_plinth_tile",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "sauce:source_jar_core": {
+  "id": "sauce:source_jar_core",
+  "state": "Block{sauce:source_jar_core}[formed=false]",
+  "block_entity": "sauce:big_source_jar"
+ },
+ "sauce:source_jar_valve": {
+  "id": "sauce:source_jar_valve",
+  "state": "Block{sauce:source_jar_valve}[formed=false]",
+  "block_entity": "sauce:big_source_jar_valve"
+ }
+}

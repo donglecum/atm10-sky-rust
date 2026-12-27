@@ -1,0 +1,22 @@
+{
+ "energymeter:meter": {
+  "id": "energymeter:meter",
+  "state": "Block{energymeter:meter}[bottom=down,facing=north,redstone=false]",
+  "block_entity": "energymeter:meter",
+  "energy": {
+   "any": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "energymeter:meter",
+  "slots": [],
+  "player_slots": []
+ },
+ "energymeter:monitor": {
+  "id": "energymeter:monitor",
+  "state": "Block{energymeter:monitor}[bottom=down,controller=false,facing=north,horizontal=none,multiblock_type=normal,vertical=none]"
+ }
+}

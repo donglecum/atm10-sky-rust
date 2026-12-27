@@ -1,0 +1,9 @@
+#!/bin/bash
+# singularity-test: the Quantum Compressor in the running game: 25,000 iron through a hopper, ultimate catalyst, power given by command
+export HZ_PIN=4d72ee1; hz="timeout 40 $HOME/horizon/bin/hz"; c(){ $hz command "$1" | cut -c1-${2:-200}; }; q(){ c "$1" >/dev/null; }
+q "/gamemode creative"; q "/fill -6 120 -6 8 126 8 minecraft:air"; $hz tp 0.5 120 -3 >/dev/null; q "/setblock 0 120 0 extendedcrafting:compressor"
+d(){ c "/data get block 0 120 0" 900 | grep -oE 'buffer_count: -?[0-9]+|progress: [0-9]+|energy: [0-9]+|needed: [0-9]+|count: [0-9]+, Slot: .b, id: .."[a-z_:]+|singularity_id[^,}]*' | tr '\n' ' '; echo; }
+q "/item replace block 0 120 0 container.0 with extendedcrafting:ultimate_catalyst"; q "/item replace block 0 120 0 container.1 with minecraft:iron_ingot 64"; sleep .6; echo "first stack: $(d)"
+q "/data merge block 0 120 0 {buffer_count:24900}"; sleep .3; q "/item replace block 0 120 0 container.1 with minecraft:iron_ingot 64"; sleep .5; q "/item replace block 0 120 0 container.1 with minecraft:iron_ingot 64"; sleep .5; echo "over 25,000, no power: $(d)"
+q "/data merge block 0 120 0 {energy:3000000}"; sleep 5; echo "5 s with 3,000,000 FE: $(d)"; sleep 23; echo "28 s: $(d)"
+q "/data merge block 0 120 0 {buffer_count:25000,buffer_item:\"minecraft:gold_ingot\",energy:3000000}"; sleep 2; echo "gold while the iron singularity lies there: $(d)"

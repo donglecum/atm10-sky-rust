@@ -1,0 +1,5 @@
+#!/bin/bash
+# jv-c "command" ...: run commands in the Java reference game as the player (kubejs/look_do.json, read once a second; nothing is typed). Waits until each was taken.
+I=~/.local/share/horizon/instances/atm10-java; F=$I/kubejs/look_do.json; K=$I/logs/kubejs/server.log
+for c in "$@"; do A=$(grep -ac LOOKDO $K); python3 -c 'import json,sys,time,os; t=sys.argv[1]+".new"; json.dump({"n":int(time.time()*1000)%10**9,"cmd":sys.argv[2].lstrip("/")},open(t,"w")); os.replace(t,sys.argv[1])' $F "$c"
+for i in $(seq 300); do [ $(grep -ac LOOKDO $K) -gt $A ] && break; sleep 1; done; done

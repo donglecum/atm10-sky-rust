@@ -1,0 +1,62 @@
+{
+ "tombstone:decorative_grave_cross": {
+  "id": "tombstone:decorative_grave_cross",
+  "state": "Block{tombstone:decorative_grave_cross}[facing=north,is_engraved=false,model_texture=0,soul_type=none,waterlogged=false]",
+  "block_entity": "tombstone:tile_decorative_grave"
+ },
+ "tombstone:decorative_grave_normal": {
+  "id": "tombstone:decorative_grave_normal",
+  "state": "Block{tombstone:decorative_grave_normal}[facing=north,is_engraved=false,model_texture=0,soul_type=none,waterlogged=false]",
+  "block_entity": "tombstone:tile_decorative_grave"
+ },
+ "tombstone:decorative_grave_original": {
+  "id": "tombstone:decorative_grave_original",
+  "state": "Block{tombstone:decorative_grave_original}[facing=north,is_engraved=false,model_texture=0,soul_type=none,waterlogged=false]",
+  "block_entity": "tombstone:tile_decorative_grave"
+ },
+ "tombstone:decorative_grave_simple": {
+  "id": "tombstone:decorative_grave_simple",
+  "state": "Block{tombstone:decorative_grave_simple}[facing=north,is_engraved=false,model_texture=0,soul_type=none,waterlogged=false]",
+  "block_entity": "tombstone:tile_decorative_grave"
+ },
+ "tombstone:decorative_subaraki_grave": {
+  "id": "tombstone:decorative_subaraki_grave",
+  "state": "Block{tombstone:decorative_subaraki_grave}[facing=north,is_engraved=false,model_texture=0,soul_type=none,waterlogged=false]",
+  "block_entity": "tombstone:tile_decorative_grave"
+ },
+ "tombstone:decorative_tombstone": {
+  "id": "tombstone:decorative_tombstone",
+  "state": "Block{tombstone:decorative_tombstone}[facing=north,is_engraved=false,model_texture=0,soul_type=none,waterlogged=false]",
+  "block_entity": "tombstone:tile_decorative_grave"
+ },
+ "tombstone:grave_cross": {
+  "id": "tombstone:grave_cross",
+  "state": "Block{tombstone:grave_cross}[facing=north,model_texture=0,waterlogged=false]",
+  "block_entity": "tombstone:tile_grave"
+ },
+ "tombstone:grave_normal": {
+  "id": "tombstone:grave_normal",
+  "state": "Block{tombstone:grave_normal}[facing=north,model_texture=0,waterlogged=false]",
+  "block_entity": "tombstone:tile_grave"
+ },
+ "tombstone:grave_original": {
+  "id": "tombstone:grave_original",
+  "state": "Block{tombstone:grave_original}[facing=north,model_texture=0,waterlogged=false]",
+  "block_entity": "tombstone:tile_grave"
+ },
+ "tombstone:grave_simple": {
+  "id": "tombstone:grave_simple",
+  "state": "Block{tombstone:grave_simple}[facing=north,model_texture=0,waterlogged=false]",
+  "block_entity": "tombstone:tile_grave"
+ },
+ "tombstone:subaraki_grave": {
+  "id": "tombstone:subaraki_grave",
+  "state": "Block{tombstone:subaraki_grave}[facing=north,model_texture=0,waterlogged=false]",
+  "block_entity": "tombstone:tile_grave"
+ },
+ "tombstone:tombstone": {
+  "id": "tombstone:tombstone",
+  "state": "Block{tombstone:tombstone}[facing=north,model_texture=0,waterlogged=false]",
+  "block_entity": "tombstone:tile_grave"
+ }
+}

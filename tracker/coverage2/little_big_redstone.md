@@ -1,0 +1,38 @@
+# little_big_redstone: 32 of 85 ids missing, 0 exist without the recipe the original has
+
+## Missing ids
+little_big_redstone:black_floppy_disk
+little_big_redstone:black_sticky_note
+little_big_redstone:blue_floppy_disk
+little_big_redstone:blue_sticky_note
+little_big_redstone:brown_floppy_disk
+little_big_redstone:brown_sticky_note
+little_big_redstone:cyan_floppy_disk
+little_big_redstone:cyan_sticky_note
+little_big_redstone:gray_floppy_disk
+little_big_redstone:gray_sticky_note
+little_big_redstone:green_floppy_disk
+little_big_redstone:green_sticky_note
+little_big_redstone:light_blue_floppy_disk
+little_big_redstone:light_blue_sticky_note
+little_big_redstone:light_gray_floppy_disk
+little_big_redstone:light_gray_sticky_note
+little_big_redstone:lime_floppy_disk
+little_big_redstone:lime_sticky_note
+little_big_redstone:magenta_floppy_disk
+little_big_redstone:magenta_sticky_note
+little_big_redstone:orange_floppy_disk
+little_big_redstone:orange_sticky_note
+little_big_redstone:pink_floppy_disk
+little_big_redstone:pink_sticky_note
+little_big_redstone:purple_floppy_disk
+little_big_redstone:purple_sticky_note
+little_big_redstone:red_floppy_disk
+little_big_redstone:red_sticky_note
+little_big_redstone:white_floppy_disk
+little_big_redstone:white_sticky_note
+little_big_redstone:yellow_floppy_disk
+little_big_redstone:yellow_sticky_note
+
+## Exist, but nothing makes them (the original has a recipe)
+

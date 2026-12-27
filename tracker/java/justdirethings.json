@@ -1,0 +1,6039 @@
+{
+ "justdirethings:blockbreakert1": {
+  "id": "justdirethings:blockbreakert1",
+  "state": "Block{justdirethings:blockbreakert1}[active=true,facing=north]",
+  "block_entity": "justdirethings:blockbreakert1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:blockbreakert1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:blockbreakert2": {
+  "id": "justdirethings:blockbreakert2",
+  "state": "Block{justdirethings:blockbreakert2}[facing=north]",
+  "block_entity": "justdirethings:blockbreakert2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:blockbreakert2_container",
+  "slots": [
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:blockplacert1": {
+  "id": "justdirethings:blockplacert1",
+  "state": "Block{justdirethings:blockplacert1}[facing=north]",
+  "block_entity": "justdirethings:blockplacert1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:blockplacert1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:blockplacert2": {
+  "id": "justdirethings:blockplacert2",
+  "state": "Block{justdirethings:blockplacert2}[facing=north]",
+  "block_entity": "justdirethings:blockplacert2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:blockplacert2_container",
+  "slots": [
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:blockswappert1": {
+  "id": "justdirethings:blockswappert1",
+  "state": "Block{justdirethings:blockswappert1}[facing=north]",
+  "block_entity": "justdirethings:blockswappert1",
+  "menu": "justdirethings:blockswappert1_container",
+  "slots": [
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:blockswappert2": {
+  "id": "justdirethings:blockswappert2",
+  "state": "Block{justdirethings:blockswappert2}[facing=north]",
+  "block_entity": "justdirethings:blockswappert2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "menu": "justdirethings:blockswappert2_container",
+  "slots": [
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:clickert1": {
+  "id": "justdirethings:clickert1",
+  "state": "Block{justdirethings:clickert1}[facing=north]",
+  "block_entity": "justdirethings:clickert1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:clickert1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:clickert2": {
+  "id": "justdirethings:clickert2",
+  "state": "Block{justdirethings:clickert2}[facing=north]",
+  "block_entity": "justdirethings:clickert2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:clickert2_container",
+  "slots": [
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:droppert1": {
+  "id": "justdirethings:droppert1",
+  "state": "Block{justdirethings:droppert1}[facing=north]",
+  "block_entity": "justdirethings:droppert1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:droppert1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:droppert2": {
+  "id": "justdirethings:droppert2",
+  "state": "Block{justdirethings:droppert2}[facing=north]",
+  "block_entity": "justdirethings:droppert2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:droppert2_container",
+  "slots": [
+   [
+    62,
+    -1
+   ],
+   [
+    80,
+    -1
+   ],
+   [
+    98,
+    -1
+   ],
+   [
+    62,
+    17
+   ],
+   [
+    80,
+    17
+   ],
+   [
+    98,
+    17
+   ],
+   [
+    62,
+    35
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    98,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:eclipsegateblock": {
+  "id": "justdirethings:eclipsegateblock",
+  "state": "Block{justdirethings:eclipsegateblock}",
+  "block_entity": "justdirethings:eclipsegatebe",
+  "menu": null
+ },
+ "justdirethings:energytransmitter": {
+  "id": "justdirethings:energytransmitter",
+  "state": "Block{justdirethings:energytransmitter}[facing=north]",
+  "block_entity": "justdirethings:energytransmitter",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "justdirethings:energytransmitter_container",
+  "slots": [
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:experienceholder": {
+  "id": "justdirethings:experienceholder",
+  "state": "Block{justdirethings:experienceholder}[facing=north]",
+  "block_entity": "justdirethings:experienceholder",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": "justdirethings:experienceholder_container",
+  "slots": [
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:fluidcollectort1": {
+  "id": "justdirethings:fluidcollectort1",
+  "state": "Block{justdirethings:fluidcollectort1}[facing=north]",
+  "block_entity": "justdirethings:fluidcollectort1",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:fluidcollectort1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:fluidcollectort2": {
+  "id": "justdirethings:fluidcollectort2",
+  "state": "Block{justdirethings:fluidcollectort2}[facing=north]",
+  "block_entity": "justdirethings:fluidcollectort2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:fluidcollectort2_container",
+  "slots": [
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:fluidplacert1": {
+  "id": "justdirethings:fluidplacert1",
+  "state": "Block{justdirethings:fluidplacert1}[facing=north]",
+  "block_entity": "justdirethings:fluidplacert1",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:fluidplacert1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:fluidplacert2": {
+  "id": "justdirethings:fluidplacert2",
+  "state": "Block{justdirethings:fluidplacert2}[facing=north]",
+  "block_entity": "justdirethings:fluidplacert2",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:fluidplacert2_container",
+  "slots": [
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:generatorfluidt1": {
+  "id": "justdirethings:generatorfluidt1",
+  "state": "Block{justdirethings:generatorfluidt1}",
+  "block_entity": "justdirethings:generatorfluidt1",
+  "energy": {
+   "any": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 5000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:generatorfluidt1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:generatort1": {
+  "id": "justdirethings:generatort1",
+  "state": "Block{justdirethings:generatort1}",
+  "block_entity": "justdirethings:generatort1",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:generatort1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:gooblock_tier1": {
+  "id": "justdirethings:gooblock_tier1",
+  "state": "Block{justdirethings:gooblock_tier1}[alive=false]",
+  "block_entity": "justdirethings:gooblock_tier1",
+  "menu": null
+ },
+ "justdirethings:gooblock_tier2": {
+  "id": "justdirethings:gooblock_tier2",
+  "state": "Block{justdirethings:gooblock_tier2}[alive=false]",
+  "block_entity": "justdirethings:gooblock_tier2",
+  "menu": null
+ },
+ "justdirethings:gooblock_tier3": {
+  "id": "justdirethings:gooblock_tier3",
+  "state": "Block{justdirethings:gooblock_tier3}[alive=false]",
+  "block_entity": "justdirethings:gooblock_tier3",
+  "menu": null
+ },
+ "justdirethings:gooblock_tier4": {
+  "id": "justdirethings:gooblock_tier4",
+  "state": "Block{justdirethings:gooblock_tier4}[alive=false]",
+  "block_entity": "justdirethings:gooblock_tier4",
+  "menu": null
+ },
+ "justdirethings:goosoil_tier3": {
+  "id": "justdirethings:goosoil_tier3",
+  "state": "Block{justdirethings:goosoil_tier3}[moisture=0]",
+  "block_entity": "justdirethings:goosoilbe",
+  "menu": null
+ },
+ "justdirethings:goosoil_tier4": {
+  "id": "justdirethings:goosoil_tier4",
+  "state": "Block{justdirethings:goosoil_tier4}[moisture=0]",
+  "block_entity": "justdirethings:goosoilbe",
+  "menu": null
+ },
+ "justdirethings:inventory_holder": {
+  "id": "justdirethings:inventory_holder",
+  "state": "Block{justdirethings:inventory_holder}",
+  "block_entity": "justdirethings:inventory_holder",
+  "items": {
+   "any": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 41,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "justdirethings:inventoryholder_container",
+  "slots": [
+   [
+    8,
+    -8
+   ],
+   [
+    26,
+    -8
+   ],
+   [
+    44,
+    -8
+   ],
+   [
+    62,
+    -8
+   ],
+   [
+    80,
+    -8
+   ],
+   [
+    98,
+    -8
+   ],
+   [
+    116,
+    -8
+   ],
+   [
+    134,
+    -8
+   ],
+   [
+    152,
+    -8
+   ],
+   [
+    8,
+    10
+   ],
+   [
+    26,
+    10
+   ],
+   [
+    44,
+    10
+   ],
+   [
+    62,
+    10
+   ],
+   [
+    80,
+    10
+   ],
+   [
+    98,
+    10
+   ],
+   [
+    116,
+    10
+   ],
+   [
+    134,
+    10
+   ],
+   [
+    152,
+    10
+   ],
+   [
+    8,
+    28
+   ],
+   [
+    26,
+    28
+   ],
+   [
+    44,
+    28
+   ],
+   [
+    62,
+    28
+   ],
+   [
+    80,
+    28
+   ],
+   [
+    98,
+    28
+   ],
+   [
+    116,
+    28
+   ],
+   [
+    134,
+    28
+   ],
+   [
+    152,
+    28
+   ],
+   [
+    8,
+    50
+   ],
+   [
+    26,
+    50
+   ],
+   [
+    44,
+    50
+   ],
+   [
+    62,
+    50
+   ],
+   [
+    80,
+    50
+   ],
+   [
+    98,
+    50
+   ],
+   [
+    116,
+    50
+   ],
+   [
+    134,
+    50
+   ],
+   [
+    152,
+    50
+   ],
+   [
+    44,
+    -28
+   ],
+   [
+    62,
+    -28
+   ],
+   [
+    80,
+    -28
+   ],
+   [
+    98,
+    -28
+   ],
+   [
+    116,
+    -28
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    138
+   ],
+   [
+    26,
+    138
+   ],
+   [
+    44,
+    138
+   ],
+   [
+    62,
+    138
+   ],
+   [
+    80,
+    138
+   ],
+   [
+    98,
+    138
+   ],
+   [
+    116,
+    138
+   ],
+   [
+    134,
+    138
+   ],
+   [
+    152,
+    138
+   ],
+   [
+    8,
+    160
+   ],
+   [
+    26,
+    160
+   ],
+   [
+    44,
+    160
+   ],
+   [
+    62,
+    160
+   ],
+   [
+    80,
+    160
+   ],
+   [
+    98,
+    160
+   ],
+   [
+    116,
+    160
+   ],
+   [
+    134,
+    160
+   ],
+   [
+    152,
+    160
+   ]
+  ],
+  "player_slots": [
+   [
+    44,
+    82
+   ],
+   [
+    116,
+    82
+   ],
+   5
+  ]
+ },
+ "justdirethings:itemcollector": {
+  "id": "justdirethings:itemcollector",
+  "state": "Block{justdirethings:itemcollector}[facing=north]",
+  "block_entity": "justdirethings:itemcollectorbe",
+  "menu": "justdirethings:item_collector_container",
+  "slots": [
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:paradoxmachine": {
+  "id": "justdirethings:paradoxmachine",
+  "state": "Block{justdirethings:paradoxmachine}[facing=north]",
+  "block_entity": "justdirethings:paradoxmachine",
+  "energy": {
+   "any": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   },
+   "down": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   },
+   "up": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   },
+   "north": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   },
+   "south": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   },
+   "west": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   },
+   "east": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 10000000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": "justdirethings:paradoxmachine_container",
+  "slots": [
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:playeraccessor": {
+  "id": "justdirethings:playeraccessor",
+  "state": "Block{justdirethings:playeraccessor}",
+  "block_entity": "justdirethings:playeraccessorbe",
+  "menu": "justdirethings:playeraccessor_container",
+  "slots": [
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:sensort1": {
+  "id": "justdirethings:sensort1",
+  "state": "Block{justdirethings:sensort1}[facing=north]",
+  "block_entity": "justdirethings:sensort1be",
+  "menu": "justdirethings:sensort1_container",
+  "slots": [
+   [
+    80,
+    13
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ },
+ "justdirethings:sensort2": {
+  "id": "justdirethings:sensort2",
+  "state": "Block{justdirethings:sensort2}[facing=north]",
+  "block_entity": "justdirethings:sensort2be",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "menu": "justdirethings:sensort2_container",
+  "slots": [
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    84
+   ],
+   [
+    26,
+    84
+   ],
+   [
+    44,
+    84
+   ],
+   [
+    62,
+    84
+   ],
+   [
+    80,
+    84
+   ],
+   [
+    98,
+    84
+   ],
+   [
+    116,
+    84
+   ],
+   [
+    134,
+    84
+   ],
+   [
+    152,
+    84
+   ],
+   [
+    8,
+    102
+   ],
+   [
+    26,
+    102
+   ],
+   [
+    44,
+    102
+   ],
+   [
+    62,
+    102
+   ],
+   [
+    80,
+    102
+   ],
+   [
+    98,
+    102
+   ],
+   [
+    116,
+    102
+   ],
+   [
+    134,
+    102
+   ],
+   [
+    152,
+    102
+   ],
+   [
+    8,
+    120
+   ],
+   [
+    26,
+    120
+   ],
+   [
+    44,
+    120
+   ],
+   [
+    62,
+    120
+   ],
+   [
+    80,
+    120
+   ],
+   [
+    98,
+    120
+   ],
+   [
+    116,
+    120
+   ],
+   [
+    134,
+    120
+   ],
+   [
+    152,
+    120
+   ],
+   [
+    8,
+    142
+   ],
+   [
+    26,
+    142
+   ],
+   [
+    44,
+    142
+   ],
+   [
+    62,
+    142
+   ],
+   [
+    80,
+    142
+   ],
+   [
+    98,
+    142
+   ],
+   [
+    116,
+    142
+   ],
+   [
+    134,
+    142
+   ],
+   [
+    152,
+    142
+   ]
+  ],
+  "player_slots": []
+ }
+}

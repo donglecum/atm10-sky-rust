@@ -1,0 +1,3 @@
+#!/bin/bash
+# jv-x <xdotool args...>: input to the Java game on :78, e.g. jv-x key e ; jv-x mousemove 800 450 click 1 ; jv-x type "/give @s x"
+DISPLAY=:78 xdotool "$@"

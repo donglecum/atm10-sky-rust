@@ -1,0 +1,47 @@
+# extradisks: 10 of 58 ids missing, 32 exist without the recipe the original has
+
+## Missing ids
+extradisks:1048576b_chemical_storage_block
+extradisks:1048576b_chemical_storage_disk
+extradisks:262144b_chemical_storage_block
+extradisks:262144b_chemical_storage_disk
+extradisks:65536b_chemical_storage_block
+extradisks:65536b_chemical_storage_disk
+extradisks:8388608b_chemical_storage_block
+extradisks:8388608b_chemical_storage_disk
+extradisks:infinite_chemical_storage_block
+extradisks:infinite_chemical_storage_disk
+
+## Exist, but nothing makes them (the original has a recipe)
+extradisks:1024k_item_storage_disk
+extradisks:1024k_item_storage_part
+extradisks:1048576b_chemical_storage_part
+extradisks:1048576b_fluid_storage_part
+extradisks:1048576k_item_storage_disk
+extradisks:1048576k_item_storage_part
+extradisks:16384b_fluid_storage_block
+extradisks:16384b_fluid_storage_disk
+extradisks:16384b_fluid_storage_part
+extradisks:16384k_item_storage_disk
+extradisks:16384k_item_storage_part
+extradisks:256k_item_storage_block
+extradisks:256k_item_storage_disk
+extradisks:256k_item_storage_part
+extradisks:262144b_chemical_storage_part
+extradisks:262144b_fluid_storage_part
+extradisks:262144k_item_storage_disk
+extradisks:262144k_item_storage_part
+extradisks:4096k_item_storage_disk
+extradisks:4096k_item_storage_part
+extradisks:65536b_chemical_storage_part
+extradisks:65536b_fluid_storage_part
+extradisks:65536k_item_storage_disk
+extradisks:65536k_item_storage_part
+extradisks:8388608b_chemical_storage_part
+extradisks:advanced_machine_casing
+extradisks:advanced_storage_housing
+extradisks:infinite_chemical_storage_part
+extradisks:infinite_fluid_storage_part
+extradisks:infinite_item_storage_disk
+extradisks:infinite_item_storage_part
+extradisks:raw_withering_processor

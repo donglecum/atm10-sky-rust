@@ -1,0 +1,1790 @@
+{
+ "reliquary:alkahestry_altar": {
+  "id": "reliquary:alkahestry_altar",
+  "state": "Block{reliquary:alkahestry_altar}[active=false]",
+  "block_entity": "reliquary:alkahestry_altar",
+  "menu": null
+ },
+ "reliquary:apothecary_cauldron": {
+  "id": "reliquary:apothecary_cauldron",
+  "state": "Block{reliquary:apothecary_cauldron}[level=0]",
+  "block_entity": "reliquary:apothecary_cauldron",
+  "menu": null
+ },
+ "reliquary:apothecary_mortar": {
+  "id": "reliquary:apothecary_mortar",
+  "state": "Block{reliquary:apothecary_mortar}[facing=north]",
+  "block_entity": "reliquary:apothecary_mortar",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "reliquary:pedestals/black_pedestal": {
+  "id": "reliquary:pedestals/black_pedestal",
+  "state": "Block{reliquary:pedestals/black_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/blue_pedestal": {
+  "id": "reliquary:pedestals/blue_pedestal",
+  "state": "Block{reliquary:pedestals/blue_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/brown_pedestal": {
+  "id": "reliquary:pedestals/brown_pedestal",
+  "state": "Block{reliquary:pedestals/brown_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/cyan_pedestal": {
+  "id": "reliquary:pedestals/cyan_pedestal",
+  "state": "Block{reliquary:pedestals/cyan_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/gray_pedestal": {
+  "id": "reliquary:pedestals/gray_pedestal",
+  "state": "Block{reliquary:pedestals/gray_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/green_pedestal": {
+  "id": "reliquary:pedestals/green_pedestal",
+  "state": "Block{reliquary:pedestals/green_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/light_blue_pedestal": {
+  "id": "reliquary:pedestals/light_blue_pedestal",
+  "state": "Block{reliquary:pedestals/light_blue_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/light_gray_pedestal": {
+  "id": "reliquary:pedestals/light_gray_pedestal",
+  "state": "Block{reliquary:pedestals/light_gray_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/lime_pedestal": {
+  "id": "reliquary:pedestals/lime_pedestal",
+  "state": "Block{reliquary:pedestals/lime_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/magenta_pedestal": {
+  "id": "reliquary:pedestals/magenta_pedestal",
+  "state": "Block{reliquary:pedestals/magenta_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/orange_pedestal": {
+  "id": "reliquary:pedestals/orange_pedestal",
+  "state": "Block{reliquary:pedestals/orange_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/black_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/black_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/black_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/blue_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/blue_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/blue_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/brown_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/brown_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/brown_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/cyan_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/cyan_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/cyan_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/gray_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/gray_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/gray_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/green_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/green_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/green_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/light_blue_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/light_blue_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/light_blue_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/light_gray_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/light_gray_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/light_gray_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/lime_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/lime_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/lime_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/magenta_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/magenta_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/magenta_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/orange_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/orange_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/orange_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/pink_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/pink_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/pink_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/purple_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/purple_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/purple_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/red_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/red_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/red_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/white_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/white_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/white_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/passive/yellow_passive_pedestal": {
+  "id": "reliquary:pedestals/passive/yellow_passive_pedestal",
+  "state": "Block{reliquary:pedestals/passive/yellow_passive_pedestal}[facing=north,waterlogged=false]",
+  "block_entity": "reliquary:passive_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/pink_pedestal": {
+  "id": "reliquary:pedestals/pink_pedestal",
+  "state": "Block{reliquary:pedestals/pink_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/purple_pedestal": {
+  "id": "reliquary:pedestals/purple_pedestal",
+  "state": "Block{reliquary:pedestals/purple_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/red_pedestal": {
+  "id": "reliquary:pedestals/red_pedestal",
+  "state": "Block{reliquary:pedestals/red_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/white_pedestal": {
+  "id": "reliquary:pedestals/white_pedestal",
+  "state": "Block{reliquary:pedestals/white_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "reliquary:pedestals/yellow_pedestal": {
+  "id": "reliquary:pedestals/yellow_pedestal",
+  "state": "Block{reliquary:pedestals/yellow_pedestal}[enabled=false,facing=north,waterlogged=true]",
+  "block_entity": "reliquary:pedestal",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ }
+}

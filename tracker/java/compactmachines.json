@@ -1,0 +1,14 @@
+{
+ "compactmachines:machine": {
+  "id": "compactmachines:machine",
+  "state": "Block{compactmachines:machine}",
+  "block_entity": "compactmachines:machine",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "compactmachines:new_machine": {
+  "id": "compactmachines:new_machine",
+  "state": "Block{compactmachines:new_machine}",
+  "block_entity": "compactmachines:new_machine",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

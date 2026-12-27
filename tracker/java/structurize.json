@@ -1,0 +1,7 @@
+{
+ "structurize:blocktagsubstitution": {
+  "id": "structurize:blocktagsubstitution",
+  "state": "Block{structurize:blocktagsubstitution}",
+  "block_entity": "structurize:tagsubstitution"
+ }
+}

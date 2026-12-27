@@ -1,0 +1,34 @@
+# Rust / Horizon mod build output
+target/
+**/target/
+.horizon/
+*.hmod
+*.hpack
+build.log
+
+# Never commit these
+*.jar
+mod-jars/
+references/
+horizon-refs/
+.env
+*.key
+*.minisign.key
+accounts.json
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# screenshots from server tests
+shots/
+*.png
+
+# Each port is its own git repository (D-003)
+mods-src/
+recovered/
+__pycache__/
+tracker/ours/sheets

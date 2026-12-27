@@ -1,0 +1,7 @@
+{
+ "torchmaster:feral_flare_lantern": {
+  "id": "torchmaster:feral_flare_lantern",
+  "state": "Block{torchmaster:feral_flare_lantern}[facing=south]",
+  "block_entity": "torchmaster:feral_flare_lantern"
+ }
+}

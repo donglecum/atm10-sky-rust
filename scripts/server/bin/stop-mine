@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+"""stop-mine <name>...: stops running scripts of ~/horizon/bin by file name (world-check, slim-build, hz-start, jv-tour ...). Never matches the shell that calls it."""
+import os, signal, sys
+B = os.path.expanduser("~/horizon/bin/"); me = {os.getpid(), os.getppid()}
+for p in filter(str.isdigit, os.listdir("/proc")):
+    try: a = open(f"/proc/{p}/cmdline").read().split("\0")
+    except OSError: continue
+    if int(p) not in me and any(x in (B + n, "~/horizon/bin/" + n) for x in a[:3] for n in sys.argv[1:]): print("stopped", p, a[:3]); os.kill(int(p), signal.SIGTERM)

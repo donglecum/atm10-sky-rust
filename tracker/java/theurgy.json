@@ -1,0 +1,958 @@
+{
+ "theurgy:calcination_oven": {
+  "id": "theurgy:calcination_oven",
+  "state": "Block{theurgy:calcination_oven}[half=lower,lit=false]",
+  "block_entity": "theurgy:calcination_oven",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:caloric_flux_emitter": {
+  "id": "theurgy:caloric_flux_emitter",
+  "state": "Block{theurgy:caloric_flux_emitter}[enabled=true,facing=up]",
+  "block_entity": "theurgy:caloric_flux_emitter",
+  "menu": null
+ },
+ "theurgy:digestion_vat": {
+  "id": "theurgy:digestion_vat",
+  "state": "Block{theurgy:digestion_vat}[facing=north,open=true]",
+  "block_entity": "theurgy:digestion_vat",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:distiller": {
+  "id": "theurgy:distiller",
+  "state": "Block{theurgy:distiller}[half=lower,lit=false]",
+  "block_entity": "theurgy:distiller",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:fermentation_vat": {
+  "id": "theurgy:fermentation_vat",
+  "state": "Block{theurgy:fermentation_vat}[facing=north,has_output=false,open=true]",
+  "block_entity": "theurgy:fermentation_vat",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:incubator": {
+  "id": "theurgy:incubator",
+  "state": "Block{theurgy:incubator}[east=false,half=lower,north=false,south=false,west=false]",
+  "block_entity": "theurgy:incubator",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:incubator_mercury_vessel": {
+  "id": "theurgy:incubator_mercury_vessel",
+  "state": "Block{theurgy:incubator_mercury_vessel}",
+  "block_entity": "theurgy:incubator_mercury_vessel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:incubator_salt_vessel": {
+  "id": "theurgy:incubator_salt_vessel",
+  "state": "Block{theurgy:incubator_salt_vessel}",
+  "block_entity": "theurgy:incubator_salt_vessel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:incubator_sulfur_vessel": {
+  "id": "theurgy:incubator_sulfur_vessel",
+  "state": "Block{theurgy:incubator_sulfur_vessel}",
+  "block_entity": "theurgy:incubator_sulfur_vessel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:liquefaction_cauldron": {
+  "id": "theurgy:liquefaction_cauldron",
+  "state": "Block{theurgy:liquefaction_cauldron}[half=lower,lit=false]",
+  "block_entity": "theurgy:liquefaction_cauldron",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:logistics_fluid_extractor": {
+  "id": "theurgy:logistics_fluid_extractor",
+  "state": "Block{theurgy:logistics_fluid_extractor}[facing=up,has_filter=false]",
+  "block_entity": "theurgy:logistics_fluid_extractor",
+  "menu": null
+ },
+ "theurgy:logistics_fluid_inserter": {
+  "id": "theurgy:logistics_fluid_inserter",
+  "state": "Block{theurgy:logistics_fluid_inserter}[facing=up,has_filter=false]",
+  "block_entity": "theurgy:logistics_fluid_inserter",
+  "menu": null
+ },
+ "theurgy:logistics_item_extractor": {
+  "id": "theurgy:logistics_item_extractor",
+  "state": "Block{theurgy:logistics_item_extractor}[facing=up,has_filter=false]",
+  "block_entity": "theurgy:logistics_item_extractor",
+  "menu": null
+ },
+ "theurgy:logistics_item_inserter": {
+  "id": "theurgy:logistics_item_inserter",
+  "state": "Block{theurgy:logistics_item_inserter}[facing=up,has_filter=false]",
+  "block_entity": "theurgy:logistics_item_inserter",
+  "menu": null
+ },
+ "theurgy:mercury_catalyst": {
+  "id": "theurgy:mercury_catalyst",
+  "state": "Block{theurgy:mercury_catalyst}[enabled=true]",
+  "block_entity": "theurgy:mercury_catalyst",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:pyromantic_brazier": {
+  "id": "theurgy:pyromantic_brazier",
+  "state": "Block{theurgy:pyromantic_brazier}[lit=false]",
+  "block_entity": "theurgy:pyromantic_brazier",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:reformation_result_pedestal": {
+  "id": "theurgy:reformation_result_pedestal",
+  "state": "Block{theurgy:reformation_result_pedestal}",
+  "block_entity": "theurgy:reformation_result_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:reformation_source_pedestal": {
+  "id": "theurgy:reformation_source_pedestal",
+  "state": "Block{theurgy:reformation_source_pedestal}",
+  "block_entity": "theurgy:reformation_source_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:reformation_target_pedestal": {
+  "id": "theurgy:reformation_target_pedestal",
+  "state": "Block{theurgy:reformation_target_pedestal}",
+  "block_entity": "theurgy:reformation_target_pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:sal_ammoniac_accumulator": {
+  "id": "theurgy:sal_ammoniac_accumulator",
+  "state": "Block{theurgy:sal_ammoniac_accumulator}",
+  "block_entity": "theurgy:sal_ammoniac_accumulator",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "theurgy:sal_ammoniac_tank": {
+  "id": "theurgy:sal_ammoniac_tank",
+  "state": "Block{theurgy:sal_ammoniac_tank}",
+  "block_entity": "theurgy:sal_ammoniac_tank",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "menu": null
+ },
+ "theurgy:sulfuric_flux_emitter": {
+  "id": "theurgy:sulfuric_flux_emitter",
+  "state": "Block{theurgy:sulfuric_flux_emitter}[facing=up]",
+  "block_entity": "theurgy:sulfuric_flux_emitter",
+  "menu": null
+ }
+}

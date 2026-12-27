@@ -1,0 +1,27 @@
+{
+ "pipez:energy_pipe": {
+  "id": "pipez:energy_pipe",
+  "state": "Block{pipez:energy_pipe}[down=false,east=false,has_data=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "menu": null
+ },
+ "pipez:fluid_pipe": {
+  "id": "pipez:fluid_pipe",
+  "state": "Block{pipez:fluid_pipe}[down=false,east=false,has_data=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "menu": null
+ },
+ "pipez:gas_pipe": {
+  "id": "pipez:gas_pipe",
+  "state": "Block{pipez:gas_pipe}[down=false,east=false,has_data=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "menu": null
+ },
+ "pipez:item_pipe": {
+  "id": "pipez:item_pipe",
+  "state": "Block{pipez:item_pipe}[down=false,east=false,has_data=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "menu": null
+ },
+ "pipez:universal_pipe": {
+  "id": "pipez:universal_pipe",
+  "state": "Block{pipez:universal_pipe}[down=false,east=false,has_data=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "menu": null
+ }
+}

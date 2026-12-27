@@ -1,0 +1,7 @@
+{
+ "merequester:requester": {
+  "id": "merequester:requester",
+  "state": "RequesterBlock[requester][active=false,facing=north,spin=0]",
+  "block_entity": "merequester:requester"
+ }
+}

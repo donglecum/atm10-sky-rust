@@ -1,0 +1,194 @@
+{
+ "comforts:hammock_black": {
+  "id": "comforts:hammock_black",
+  "state": "Block{comforts:hammock_black}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_blue": {
+  "id": "comforts:hammock_blue",
+  "state": "Block{comforts:hammock_blue}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_brown": {
+  "id": "comforts:hammock_brown",
+  "state": "Block{comforts:hammock_brown}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_cyan": {
+  "id": "comforts:hammock_cyan",
+  "state": "Block{comforts:hammock_cyan}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_gray": {
+  "id": "comforts:hammock_gray",
+  "state": "Block{comforts:hammock_gray}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_green": {
+  "id": "comforts:hammock_green",
+  "state": "Block{comforts:hammock_green}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_light_blue": {
+  "id": "comforts:hammock_light_blue",
+  "state": "Block{comforts:hammock_light_blue}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_light_gray": {
+  "id": "comforts:hammock_light_gray",
+  "state": "Block{comforts:hammock_light_gray}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_lime": {
+  "id": "comforts:hammock_lime",
+  "state": "Block{comforts:hammock_lime}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_magenta": {
+  "id": "comforts:hammock_magenta",
+  "state": "Block{comforts:hammock_magenta}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_orange": {
+  "id": "comforts:hammock_orange",
+  "state": "Block{comforts:hammock_orange}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_pink": {
+  "id": "comforts:hammock_pink",
+  "state": "Block{comforts:hammock_pink}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_purple": {
+  "id": "comforts:hammock_purple",
+  "state": "Block{comforts:hammock_purple}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_red": {
+  "id": "comforts:hammock_red",
+  "state": "Block{comforts:hammock_red}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_white": {
+  "id": "comforts:hammock_white",
+  "state": "Block{comforts:hammock_white}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:hammock_yellow": {
+  "id": "comforts:hammock_yellow",
+  "state": "Block{comforts:hammock_yellow}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:hammock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_black": {
+  "id": "comforts:sleeping_bag_black",
+  "state": "Block{comforts:sleeping_bag_black}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_blue": {
+  "id": "comforts:sleeping_bag_blue",
+  "state": "Block{comforts:sleeping_bag_blue}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_brown": {
+  "id": "comforts:sleeping_bag_brown",
+  "state": "Block{comforts:sleeping_bag_brown}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_cyan": {
+  "id": "comforts:sleeping_bag_cyan",
+  "state": "Block{comforts:sleeping_bag_cyan}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_gray": {
+  "id": "comforts:sleeping_bag_gray",
+  "state": "Block{comforts:sleeping_bag_gray}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_green": {
+  "id": "comforts:sleeping_bag_green",
+  "state": "Block{comforts:sleeping_bag_green}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_light_blue": {
+  "id": "comforts:sleeping_bag_light_blue",
+  "state": "Block{comforts:sleeping_bag_light_blue}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_light_gray": {
+  "id": "comforts:sleeping_bag_light_gray",
+  "state": "Block{comforts:sleeping_bag_light_gray}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_lime": {
+  "id": "comforts:sleeping_bag_lime",
+  "state": "Block{comforts:sleeping_bag_lime}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_magenta": {
+  "id": "comforts:sleeping_bag_magenta",
+  "state": "Block{comforts:sleeping_bag_magenta}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_orange": {
+  "id": "comforts:sleeping_bag_orange",
+  "state": "Block{comforts:sleeping_bag_orange}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_pink": {
+  "id": "comforts:sleeping_bag_pink",
+  "state": "Block{comforts:sleeping_bag_pink}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_purple": {
+  "id": "comforts:sleeping_bag_purple",
+  "state": "Block{comforts:sleeping_bag_purple}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_red": {
+  "id": "comforts:sleeping_bag_red",
+  "state": "Block{comforts:sleeping_bag_red}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_white": {
+  "id": "comforts:sleeping_bag_white",
+  "state": "Block{comforts:sleeping_bag_white}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "comforts:sleeping_bag_yellow": {
+  "id": "comforts:sleeping_bag_yellow",
+  "state": "Block{comforts:sleeping_bag_yellow}[facing=north,occupied=false,part=foot,waterlogged=false]",
+  "block_entity": "comforts:sleeping_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

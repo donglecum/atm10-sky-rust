@@ -1,0 +1,37 @@
+# supplementaries: 19 of 282 ids missing, 13 exist without the recipe the original has
+
+## Missing ids
+supplementaries:bomb_blue_projectile
+supplementaries:bomb_projectile
+supplementaries:copper_sconce
+supplementaries:copper_wall_sconce
+supplementaries:exposed_copper_sconce
+supplementaries:exposed_copper_wall_sconce
+supplementaries:oxidized_copper_sconce
+supplementaries:oxidized_copper_wall_sconce
+supplementaries:redstone_lantern
+supplementaries:waxed_copper_sconce
+supplementaries:waxed_copper_wall_sconce
+supplementaries:waxed_exposed_copper_sconce
+supplementaries:waxed_exposed_copper_wall_sconce
+supplementaries:waxed_oxidized_copper_sconce
+supplementaries:waxed_oxidized_copper_wall_sconce
+supplementaries:waxed_weathered_copper_sconce
+supplementaries:waxed_weathered_copper_wall_sconce
+supplementaries:weathered_copper_sconce
+supplementaries:weathered_copper_wall_sconce
+
+## Exist, but nothing makes them (the original has a recipe)
+supplementaries:ash
+supplementaries:candle_holder_cupric
+supplementaries:candle_holder_ender
+supplementaries:candle_holder_soul
+supplementaries:candle_holder_spectacle
+supplementaries:flax_seeds
+supplementaries:lumisene
+supplementaries:rope_arrow
+supplementaries:sconce_ender
+supplementaries:sconce_glow
+supplementaries:sconce_green
+supplementaries:sconce_nether_brass
+supplementaries:suspicious_gravel_bricks

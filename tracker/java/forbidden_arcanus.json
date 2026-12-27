@@ -1,0 +1,173 @@
+{
+ "forbidden_arcanus:arcane_crystal_obelisk": {
+  "id": "forbidden_arcanus:arcane_crystal_obelisk",
+  "state": "Block{forbidden_arcanus:arcane_crystal_obelisk}[active=false,part=lower,waterlogged=false]",
+  "menu": null
+ },
+ "forbidden_arcanus:aurealic_obsidian_skull": {
+  "id": "forbidden_arcanus:aurealic_obsidian_skull",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "forbidden_arcanus:aurealic_obsidian_wall_skull": {
+  "id": "forbidden_arcanus:aurealic_obsidian_wall_skull",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "forbidden_arcanus:black_hole": {
+  "id": "forbidden_arcanus:black_hole",
+  "state": "Block{forbidden_arcanus:black_hole}",
+  "block_entity": "forbidden_arcanus:black_hole"
+ },
+ "forbidden_arcanus:clibano_center": {
+  "id": "forbidden_arcanus:clibano_center",
+  "state": "Block{forbidden_arcanus:clibano_center}[facing=north,type=side]",
+  "block_entity": "forbidden_arcanus:clibano",
+  "menu": null
+ },
+ "forbidden_arcanus:clibano_corner": {
+  "id": "forbidden_arcanus:clibano_corner",
+  "state": "Block{forbidden_arcanus:clibano_corner}[bottom=true,facing=north]",
+  "block_entity": "forbidden_arcanus:clibano",
+  "menu": null
+ },
+ "forbidden_arcanus:clibano_main_part": {
+  "id": "forbidden_arcanus:clibano_main_part",
+  "state": "Block{forbidden_arcanus:clibano_main_part}",
+  "block_entity": "forbidden_arcanus:clibano_main",
+  "menu": null
+ },
+ "forbidden_arcanus:clibano_side_horizontal": {
+  "id": "forbidden_arcanus:clibano_side_horizontal",
+  "state": "Block{forbidden_arcanus:clibano_side_horizontal}[facing=north,mirrored=false,type=off]",
+  "block_entity": "forbidden_arcanus:clibano",
+  "menu": null
+ },
+ "forbidden_arcanus:clibano_side_vertical": {
+  "id": "forbidden_arcanus:clibano_side_vertical",
+  "state": "Block{forbidden_arcanus:clibano_side_vertical}[facing=north,mirrored=false,type=off]",
+  "block_entity": "forbidden_arcanus:clibano",
+  "menu": null
+ },
+ "forbidden_arcanus:corrupted_arcane_crystal_obelisk": {
+  "id": "forbidden_arcanus:corrupted_arcane_crystal_obelisk",
+  "state": "Block{forbidden_arcanus:corrupted_arcane_crystal_obelisk}[active=false,part=lower,waterlogged=false]",
+  "menu": null
+ },
+ "forbidden_arcanus:cracked_obsidian_skull": {
+  "id": "forbidden_arcanus:cracked_obsidian_skull",
+  "state": "Block{forbidden_arcanus:cracked_obsidian_skull}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:cracked_obsidian_wall_skull": {
+  "id": "forbidden_arcanus:cracked_obsidian_wall_skull",
+  "state": "Block{forbidden_arcanus:cracked_obsidian_wall_skull}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:darkstone_pedestal": {
+  "id": "forbidden_arcanus:darkstone_pedestal",
+  "state": "Block{forbidden_arcanus:darkstone_pedestal}[waterlogged=false]",
+  "block_entity": "forbidden_arcanus:pedestal",
+  "menu": null
+ },
+ "forbidden_arcanus:essence_utrem_jar": {
+  "id": "forbidden_arcanus:essence_utrem_jar",
+  "state": "Block{forbidden_arcanus:essence_utrem_jar}[essence_type=aureal,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:essence_utrem_jar"
+ },
+ "forbidden_arcanus:eternal_obsidian_skull": {
+  "id": "forbidden_arcanus:eternal_obsidian_skull",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "forbidden_arcanus:eternal_obsidian_wall_skull": {
+  "id": "forbidden_arcanus:eternal_obsidian_wall_skull",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "forbidden_arcanus:fading_obsidian_skull": {
+  "id": "forbidden_arcanus:fading_obsidian_skull",
+  "state": "Block{forbidden_arcanus:fading_obsidian_skull}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:fading_obsidian_wall_skull": {
+  "id": "forbidden_arcanus:fading_obsidian_wall_skull",
+  "state": "Block{forbidden_arcanus:fading_obsidian_wall_skull}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:fragmented_obsidian_skull": {
+  "id": "forbidden_arcanus:fragmented_obsidian_skull",
+  "state": "Block{forbidden_arcanus:fragmented_obsidian_skull}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:fragmented_obsidian_wall_skull": {
+  "id": "forbidden_arcanus:fragmented_obsidian_wall_skull",
+  "state": "Block{forbidden_arcanus:fragmented_obsidian_wall_skull}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:hephaestus_forge_tier_1": {
+  "id": "forbidden_arcanus:hephaestus_forge_tier_1",
+  "state": "Block{forbidden_arcanus:hephaestus_forge_tier_1}[activated=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:hephaestus_forge",
+  "menu": null
+ },
+ "forbidden_arcanus:hephaestus_forge_tier_2": {
+  "id": "forbidden_arcanus:hephaestus_forge_tier_2",
+  "state": "Block{forbidden_arcanus:hephaestus_forge_tier_2}[activated=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:hephaestus_forge",
+  "menu": null
+ },
+ "forbidden_arcanus:hephaestus_forge_tier_3": {
+  "id": "forbidden_arcanus:hephaestus_forge_tier_3",
+  "state": "Block{forbidden_arcanus:hephaestus_forge_tier_3}[activated=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:hephaestus_forge",
+  "menu": null
+ },
+ "forbidden_arcanus:hephaestus_forge_tier_4": {
+  "id": "forbidden_arcanus:hephaestus_forge_tier_4",
+  "state": "Block{forbidden_arcanus:hephaestus_forge_tier_4}[activated=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:hephaestus_forge",
+  "menu": null
+ },
+ "forbidden_arcanus:hephaestus_forge_tier_5": {
+  "id": "forbidden_arcanus:hephaestus_forge_tier_5",
+  "state": "Block{forbidden_arcanus:hephaestus_forge_tier_5}[activated=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:hephaestus_forge",
+  "menu": null
+ },
+ "forbidden_arcanus:magnetized_darkstone_pedestal": {
+  "id": "forbidden_arcanus:magnetized_darkstone_pedestal",
+  "state": "Block{forbidden_arcanus:magnetized_darkstone_pedestal}[waterlogged=false]",
+  "block_entity": "forbidden_arcanus:pedestal",
+  "menu": null
+ },
+ "forbidden_arcanus:obsidian_skull": {
+  "id": "forbidden_arcanus:obsidian_skull",
+  "state": "Block{forbidden_arcanus:obsidian_skull}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:obsidian_wall_skull": {
+  "id": "forbidden_arcanus:obsidian_wall_skull",
+  "state": "Block{forbidden_arcanus:obsidian_wall_skull}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:obsidian_skull",
+  "menu": null
+ },
+ "forbidden_arcanus:quantum_injector": {
+  "id": "forbidden_arcanus:quantum_injector",
+  "state": "Block{forbidden_arcanus:quantum_injector}[enabled=false,waterlogged=false]",
+  "block_entity": "forbidden_arcanus:quantum_injector",
+  "menu": null
+ },
+ "forbidden_arcanus:research_desk": {
+  "id": "forbidden_arcanus:research_desk",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ }
+}

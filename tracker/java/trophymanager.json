@@ -1,0 +1,7 @@
+{
+ "trophymanager:trophy": {
+  "id": "trophymanager:trophy",
+  "state": "Block{trophymanager:trophy}[facing=north,waterlogged=false]",
+  "block_entity": "trophymanager:trophy"
+ }
+}

@@ -1,0 +1,82 @@
+{
+ "interdimensionalwirelesstransmitter:black_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:black_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:black_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:blue_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:blue_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:blue_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:brown_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:brown_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:brown_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:cyan_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:cyan_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:cyan_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:gray_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:gray_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:gray_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:green_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:green_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:green_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:light_gray_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:light_gray_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:light_gray_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:lime_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:lime_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:lime_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:magenta_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:magenta_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:magenta_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:orange_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:orange_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:orange_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:pink_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:pink_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:pink_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:purple_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:purple_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:purple_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:red_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:red_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:red_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:white_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:white_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:white_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ },
+ "interdimensionalwirelesstransmitter:yellow_interdimensional_wireless_transmitter": {
+  "id": "interdimensionalwirelesstransmitter:yellow_interdimensional_wireless_transmitter",
+  "state": "Block{interdimensionalwirelesstransmitter:yellow_interdimensional_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "interdimensionalwirelesstransmitter:interdimensional_wireless_transmitter"
+ }
+}

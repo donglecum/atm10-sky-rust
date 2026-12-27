@@ -1,0 +1,242 @@
+{
+ "quarryplus:adv_pump": {
+  "id": "quarryplus:adv_pump",
+  "state": "Block{quarryplus:adv_pump}[working=false]",
+  "block_entity": "quarryplus:adv_pump",
+  "energy": {
+   "any": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "down": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "up": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "north": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "south": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "west": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   },
+   "east": {
+    "max": 1024,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1024
+   }
+  },
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  }
+ },
+ "quarryplus:adv_quarry": {
+  "id": "quarryplus:adv_quarry",
+  "state": "Block{quarryplus:adv_quarry}[facing=north,working=false]",
+  "block_entity": "quarryplus:adv_quarry",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "quarryplus:chunk_marker": {
+  "id": "quarryplus:chunk_marker",
+  "state": "Block{quarryplus:chunk_marker}",
+  "block_entity": "quarryplus:chunk_marker"
+ },
+ "quarryplus:creative_generator": {
+  "id": "quarryplus:creative_generator",
+  "state": "Block{quarryplus:creative_generator}[level=15]",
+  "block_entity": "quarryplus:creative_generator"
+ },
+ "quarryplus:flexible_marker": {
+  "id": "quarryplus:flexible_marker",
+  "state": "Block{quarryplus:flexible_marker}",
+  "block_entity": "quarryplus:flexible_marker"
+ },
+ "quarryplus:marker": {
+  "id": "quarryplus:marker",
+  "state": "Block{quarryplus:marker}[facing=up]",
+  "block_entity": "quarryplus:marker"
+ },
+ "quarryplus:mover": {
+  "id": "quarryplus:mover",
+  "state": "Block{quarryplus:mover}",
+  "block_entity": "quarryplus:mover"
+ },
+ "quarryplus:placer_plus": {
+  "id": "quarryplus:placer_plus",
+  "state": "Block{quarryplus:placer_plus}[facing=north,triggered=false]",
+  "block_entity": "quarryplus:placer_plus"
+ },
+ "quarryplus:quarry": {
+  "id": "quarryplus:quarry",
+  "state": "Block{quarryplus:quarry}[facing=north,working=false]",
+  "block_entity": "quarryplus:quarry",
+  "energy": {
+   "any": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 10000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   }
+  }
+ },
+ "quarryplus:remote_placer": {
+  "id": "quarryplus:remote_placer",
+  "state": "Block{quarryplus:remote_placer}[triggered=false]",
+  "block_entity": "quarryplus:remote_placer"
+ },
+ "quarryplus:solid_fuel_quarry": {
+  "id": "quarryplus:solid_fuel_quarry",
+  "state": "Block{quarryplus:solid_fuel_quarry}[facing=north,working=false]",
+  "block_entity": "quarryplus:solid_fuel_quarry",
+  "energy": {
+   "any": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,46 @@
+# sgearmetalworks: 28 of 93 ids missing, 13 exist without the recipe the original has
+
+## Missing ids
+sgearmetalworks:molten_alexandrite
+sgearmetalworks:molten_ammolite
+sgearmetalworks:molten_aquamarine
+sgearmetalworks:molten_azure_electrum
+sgearmetalworks:molten_azure_silver
+sgearmetalworks:molten_black_diamond
+sgearmetalworks:molten_blaze_gold
+sgearmetalworks:molten_carnelian
+sgearmetalworks:molten_citrine
+sgearmetalworks:molten_crimson_iron
+sgearmetalworks:molten_crimson_steel
+sgearmetalworks:molten_garnet
+sgearmetalworks:molten_heliodor
+sgearmetalworks:molten_iolite
+sgearmetalworks:molten_kyanite
+sgearmetalworks:molten_moldavite
+sgearmetalworks:molten_opal
+sgearmetalworks:molten_pearl
+sgearmetalworks:molten_peridot
+sgearmetalworks:molten_rose_quartz
+sgearmetalworks:molten_ruby
+sgearmetalworks:molten_sapphire
+sgearmetalworks:molten_tanzanite
+sgearmetalworks:molten_topaz
+sgearmetalworks:molten_turquoise
+sgearmetalworks:molten_tyrian_steel
+sgearmetalworks:molten_uru_metal
+sgearmetalworks:molten_white_diamond
+
+## Exist, but nothing makes them (the original has a recipe)
+sgearmetalworks:bracelet_cast
+sgearmetalworks:katana_cast
+sgearmetalworks:knife_cast
+sgearmetalworks:machete_cast
+sgearmetalworks:mattock_cast
+sgearmetalworks:necklace_cast
+sgearmetalworks:paxel_cast
+sgearmetalworks:prospector_hammer_cast
+sgearmetalworks:ring_cast
+sgearmetalworks:saw_cast
+sgearmetalworks:slingshot_cast
+sgearmetalworks:spear_cast
+sgearmetalworks:tip_cast

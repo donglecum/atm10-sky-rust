@@ -1,0 +1,49 @@
+# Task: port the ATM10 mod `<ID>` to Horizon as a WebAssembly mod (generic port brief)
+
+You are lead and implementer for this mod. Follow `PROJECT/docs/03-porting-workflow.md` (steps 0-5; step 6 "deliver" is the lead's) and `PROJECT/docs/05-testing-and-verification.md`. Read `PROJECT/docs/01-horizon-primer.md`, `docs/04-java-to-horizon-cheatsheet.md`, `docs/06-licensing-and-clean-room.md` and **`docs/08-troubleshooting.md` (the solved-problems log: read all of it; it lists the pin's traps: every wasm hook call has a 100 ms budget, `register_ticket_controller` panics in wasm, attachments need `&mut dyn ServerHost`, client->server payloads must be `play_to_server`, listener priority attribute, etc.)**.
+
+Copy the shape of our finished ports: `$HOME/hzn/wits` (small, clean) and `$HOME/hzn/ftbessentials` (commands, config, attachments, scheduled tasks). Verified API snippets for many needs (payloads, screens, drawing, items, tags, inventory, rewards, commands, attachments): `$HOME/hzn/ftbquests/API-MAP.md`.
+
+Steps:
+1. **Behaviour research, public sources only**: Modrinth/CurseForge page, wiki, changelog, screenshots. ATM10's version is in `PROJECT/tracker/atm10-tracker.csv` (row `<ID>`). You MAY download that version's jar into a new folder `$HOME/hzn/_downloads/<ID>/` and use ONLY its data/asset files (lang, textures, models, recipes, tags, loot tables, configs) (D-013); extract with Python `zipfile` skipping `.class`. Never open `.class` files, never read the mod's source code (D-001). If you have no web access at all, stop and say so.
+2. `cargo horizon-mod new $HOME/hzn/<ID> --template wasm --horizon 7ec3f5b46c2cd06bff377e8080bffef3e7edff19`, copy `PROJECT/ports/_template/*` in, `git init`. Keep the original mod id.
+3. PORT.md: one row per behaviour, 6 columns `ID | Behaviour | Evidence | Horizon home | Proof | Status`, Evidence `docs:` quote+URL / `data:` file / `observed:` / `assumed:`.
+4. Map each row to hooks/methods that exist at the pin: `cargo horizon-mod hooks <words>` (`--all` for types/methods) inside the project, the SDK in `.horizon/sdk/api/crates/horizon-mod-vocab/src/`, and the modding book `$REFS/horizon/docs/modding/src/`. No Horizon home -> row `blocked` with the reason. Content (blocks/items/recipes/textures/lang) goes under `data/` and `assets/` in 26.3 formats (see the book's content-mods pages; item models need `assets/<ns>/items/<id>.json`).
+5. Implement in slices: rules in plain Rust with tests first (`src/rules.rs`), wiring in `src/lib.rs`. Every hook call well under 100 ms (no unbounded loops over players/entities/blocks per tick).
+6. Checks, in order: `cargo test`, `cargo clippy --all-targets -- -D warnings`, `cargo horizon-mod build --wasm` (first build 5-7 min: long timeout), `cargo horizon-mod check --uses`, `cargo horizon-mod check target/horizon-mod/<ID>.hmod`, `python $REFS/horizon/.claude/skills/port-mod-to-horizon/scripts/check_port.py .`
+7. Rows `coded` (never `done`: the lead plays). TASKS.md card "<ID>-02 play-test (lead)" with exact in-game steps per row (commands, items to give, what to look at, expected result), written so they can be run with chat commands and screenshots.
+
+Hard-won rules at this pin (read before coding; details in docs/08):
+- Never attach one part struct with both `r.block_part` and `r.block_entity_part`: a block-entity part is already added to every block of its kind, and the duplicate crashes the game at load ("attached ... twice"). For blocks with a block entity use only `block_entity_part` (its `BlockPart` hooks such as `use_without_item` still fire).
+- A mod block opens its declared menu only if you implement `use_without_item` -> `player.open_menu(host, host.block_entity(level, pos))`.
+- Player attachments are lost on single-player quit (BUG-0005): mirror per-player state to `world_data_files()` (pattern: `$HOME/hzn/waystones/src/store.rs`).
+- `DrawContext::text` colours are ARGB (`0xFFRRGGBB`); `0xFFFFFF` is invisible.
+- `LevelRef::set_block` returns `Ok(false)` for an unchanged write; that is not a failure.
+- Block-part click hooks did not fire on a `minecraft:wheat`-templated block: use the global `Hooks::right_click_block` / `use_item_on_block` there.
+- 26.3 recipe ingredients are plain id strings or `#tag`, never `{"item": ...}` objects.
+- Files under `data/minecraft/tags/**` must list plain ids, not `#yourmod:tag` references (they fail to load at this pin). Run `python -I PROJECT/scripts/expand_vanilla_tag_refs.py <port dir> <ns>` after generating data.
+- Block-entity storage: answer `Changed` on the first `block_entity_tick` **of every load**, or the engine never writes back the padded slot list (menus show the hotbar twice / slots missing). An empty container saves no items, so a saved "sized" flag is wrong after a reload: copy `PROJECT/ports/_shared/sizing.rs` (BUG-0007).
+- Mod `damage_type` and `painting_variant` entries are not in the server registry when tags load at this pin: in vanilla tags write them as `{"id": "<ns>:<id>", "required": false}` (or leave them out), else the whole vanilla tag fails.
+- `living_drops`: `event.player` is the dying player's own UUID, NOT the killer. The killer is `event.source.causing` (entity id, 0 = none).
+- A mob's melee hit has `source.causing = attacker` and `source.direct = 0` (not the attacker) in damage hooks at this pin: never require `causing == direct`; treat `direct > 0 && direct != causing` as a projectile.
+- An item that acts when right-clicked on a block: do it in `Hooks::right_click_block` (server: act, set `*event.cancellation_result` and return `Flow::Cancel`; client: when holding your item, cancel with `InteractionResult::Success`). `ItemPart::use_on` alone loses to a container's own use (a chest opens) and, when the client answers None, the click continues into `use_item` too (entangled: a sneak "clear" in `use_item` wiped the selection `use_on` had just made).
+- Never call `run_command` from a hook on a big pack if you can avoid it: one command took >100 ms and stopped the whole mod (dummmmmmy). Use the entity/level/item API.
+- port-test has NO `c:` tags; atm10-community has them. Code that needs `#c:...` must also work (or fail softly) without them.
+- Blocks the Java mod draws with a block-entity renderer have a `builtin/entity` model in the jar: they render as the missing texture. Build a static block model from the jar textures (textures outside `block/`/`item/` need an `assets/minecraft/atlases/blocks.json` directory source). See `$HOME/hzn/mob_grinding_utils/scripts/fix_blank_models.py`.
+- The same goes for jar item definitions with `"type": "minecraft:special"` and a mod renderer type (chests, tackle boxes): Horizon logs "unknown special model type" and the item is invisible. Point them at a plain `minecraft:model` (aquaculture).
+- Use 26.3 ids only (`minecraft:spawner`, not `mob_spawner`): an unknown id in `block_key`/`item_key` crashes the game at load. Mod enchantments in vanilla tags need `required: false` too.
+- A block entity cannot be read from a hook that runs inside its own tick (e.g. a spawner in `finalize_spawn`): defer to `server_tick`.
+- The sound type `minecraft:grass` is `minecraft:short_grass` at 26.3. `data/neoforge/*` and other mods' namespaces are refused by the content fence.
+- `start_riding` refuses mod entities: for seats summon `minecraft:interaction` and `/ride` (see `$HOME/hzn/mcwfurnitures`).
+- A blockless menu opened with `open_mod_menu` is not reachable (`host.menu`, `container_menu`) in the same call or from a payload handler: queue the work and do it in `server_tick` (BUG-0008, `$HOME/hzn/rechiseled`).
+- A payload id may be registered for ONE direction only: `play_to_client` and `play_to_server` with the same id crash the game at load ("duplicate payload registration"). Use two ids, e.g. `<ns>:state` and `<ns>:action` (logisticsnetworks).
+- `recipes_of_type` can silently return an empty list on a big pack (BUG-0006): never rely on it alone.
+- Screens must fit 400x225 GUI pixels (1280x720 at GUI scale 3), player inventory included. A screen without player inventory: set `inventory_x/inventory_y` to -10000.
+- Lang strings use `%1$s` / `%s` at 26.3 even when the jar had `%d`: format both.
+- 26.3 has no `minecraft:unbreakable` component (one such item file is rejected, and code asking for that item then crashes the game): remove `minecraft:max_damage`/`minecraft:damage` instead. Worldgen: `minecraft:random_offset {xz_spread,y_spread}` is `minecraft:offset {x,y,z}` at 26.3 (allthemodium).
+- A recipe whose `neoforge:conditions` names a condition Horizon does not know makes the game refuse to start (a mod-registered condition did not take effect for productivebees). Strip or pre-evaluate such conditions at build time; `neoforge:tag_empty` is unknown too (that file is only left out). Command usages need `<name:kind>` (e.g. `<bee:id>`); a bare `<bee>` is refused.
+- Every lang value must be a plain string: some jars (Resourceful Lib mods) have list/object rich-text values, and ONE such value makes the game drop the whole lang file (all names show raw keys). Flatten them (tempad).
+- Never read registries (`registry_entries`, `registry_entry`, tag lookups) inside `tags_updated` or other reload hooks: the host traps in the Reloading phase and stops the whole mod. Clear caches there; rebuild lazily on first use.
+- `merge_data` cannot delete: writing `{key: {}}` merges into the old value. To clear a block-entity key, read `data()`, remove the key, `replace_data`.
+- The whole pack shares ~15,800 block-texture layers (one per distinct texture a model references). Do not add entity textures to the blocks atlas unless needed, and never reference textures you do not use.
+- `run_mod_command` is called for EVERY mod command: return `Flow::Continue` unless `literals.first()` is your own command root, or you swallow other mods' commands.

@@ -1,0 +1,2685 @@
+{
+ "rftoolsbuilder:builder": {
+  "id": "rftoolsbuilder:builder",
+  "state": "Block{rftoolsbuilder:builder}[facing=north]",
+  "block_entity": "rftoolsbuilder:builder",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:builder",
+  "slots": [
+   [
+    100,
+    10
+   ],
+   [
+    84,
+    46
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:composer": {
+  "id": "rftoolsbuilder:composer",
+  "state": "Block{rftoolsbuilder:composer}[facing=north]",
+  "block_entity": "rftoolsbuilder:composer",
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 19,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:composer",
+  "slots": [
+   [
+    98,
+    200
+   ],
+   [
+    165,
+    142
+   ],
+   [
+    183,
+    142
+   ],
+   [
+    201,
+    142
+   ],
+   [
+    219,
+    142
+   ],
+   [
+    237,
+    142
+   ],
+   [
+    255,
+    142
+   ],
+   [
+    273,
+    142
+   ],
+   [
+    291,
+    142
+   ],
+   [
+    309,
+    142
+   ],
+   [
+    165,
+    160
+   ],
+   [
+    183,
+    160
+   ],
+   [
+    201,
+    160
+   ],
+   [
+    219,
+    160
+   ],
+   [
+    237,
+    160
+   ],
+   [
+    255,
+    160
+   ],
+   [
+    273,
+    160
+   ],
+   [
+    291,
+    160
+   ],
+   [
+    309,
+    160
+   ],
+   [
+    165,
+    178
+   ],
+   [
+    183,
+    178
+   ],
+   [
+    201,
+    178
+   ],
+   [
+    219,
+    178
+   ],
+   [
+    237,
+    178
+   ],
+   [
+    255,
+    178
+   ],
+   [
+    273,
+    178
+   ],
+   [
+    291,
+    178
+   ],
+   [
+    309,
+    178
+   ],
+   [
+    165,
+    200
+   ],
+   [
+    183,
+    200
+   ],
+   [
+    201,
+    200
+   ],
+   [
+    219,
+    200
+   ],
+   [
+    237,
+    200
+   ],
+   [
+    255,
+    200
+   ],
+   [
+    273,
+    200
+   ],
+   [
+    291,
+    200
+   ],
+   [
+    309,
+    200
+   ],
+   [
+    98,
+    7
+   ],
+   [
+    116,
+    7
+   ],
+   [
+    98,
+    25
+   ],
+   [
+    116,
+    25
+   ],
+   [
+    98,
+    43
+   ],
+   [
+    116,
+    43
+   ],
+   [
+    98,
+    61
+   ],
+   [
+    116,
+    61
+   ],
+   [
+    98,
+    79
+   ],
+   [
+    116,
+    79
+   ],
+   [
+    98,
+    97
+   ],
+   [
+    116,
+    97
+   ],
+   [
+    98,
+    115
+   ],
+   [
+    116,
+    115
+   ],
+   [
+    98,
+    133
+   ],
+   [
+    116,
+    133
+   ],
+   [
+    98,
+    151
+   ],
+   [
+    116,
+    151
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:invisible_mover": {
+  "id": "rftoolsbuilder:invisible_mover",
+  "state": "Block{rftoolsbuilder:invisible_mover}",
+  "block_entity": "rftoolsbuilder:invisible_mover",
+  "menu": null
+ },
+ "rftoolsbuilder:mover": {
+  "id": "rftoolsbuilder:mover",
+  "state": "Block{rftoolsbuilder:mover}",
+  "block_entity": "rftoolsbuilder:mover",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:mover",
+  "slots": [
+   [
+    154,
+    11
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:mover_control": {
+  "id": "rftoolsbuilder:mover_control",
+  "state": "Block{rftoolsbuilder:mover_control}[facing=north,horizfacing=north]",
+  "menu": null
+ },
+ "rftoolsbuilder:mover_control2": {
+  "id": "rftoolsbuilder:mover_control2",
+  "state": "Block{rftoolsbuilder:mover_control2}[facing=north,horizfacing=north]",
+  "menu": null
+ },
+ "rftoolsbuilder:mover_control3": {
+  "id": "rftoolsbuilder:mover_control3",
+  "state": "Block{rftoolsbuilder:mover_control3}[facing=north,horizfacing=north]",
+  "menu": null
+ },
+ "rftoolsbuilder:mover_control4": {
+  "id": "rftoolsbuilder:mover_control4",
+  "state": "Block{rftoolsbuilder:mover_control4}[facing=north,horizfacing=north]",
+  "menu": null
+ },
+ "rftoolsbuilder:mover_controller": {
+  "id": "rftoolsbuilder:mover_controller",
+  "state": "Block{rftoolsbuilder:mover_controller}[facing=north]",
+  "block_entity": "rftoolsbuilder:mover_controller",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   }
+  },
+  "menu": "rftoolsbuilder:mover_controller",
+  "slots": [],
+  "player_slots": []
+ },
+ "rftoolsbuilder:mover_status": {
+  "id": "rftoolsbuilder:mover_status",
+  "state": "Block{rftoolsbuilder:mover_status}[facing=north,horizfacing=north]",
+  "menu": null
+ },
+ "rftoolsbuilder:projector": {
+  "id": "rftoolsbuilder:projector",
+  "state": "Block{rftoolsbuilder:projector}[facing=north]",
+  "block_entity": "rftoolsbuilder:projector",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:projector",
+  "slots": [
+   [
+    95,
+    7
+   ],
+   [
+    165,
+    142
+   ],
+   [
+    183,
+    142
+   ],
+   [
+    201,
+    142
+   ],
+   [
+    219,
+    142
+   ],
+   [
+    237,
+    142
+   ],
+   [
+    255,
+    142
+   ],
+   [
+    273,
+    142
+   ],
+   [
+    291,
+    142
+   ],
+   [
+    309,
+    142
+   ],
+   [
+    165,
+    160
+   ],
+   [
+    183,
+    160
+   ],
+   [
+    201,
+    160
+   ],
+   [
+    219,
+    160
+   ],
+   [
+    237,
+    160
+   ],
+   [
+    255,
+    160
+   ],
+   [
+    273,
+    160
+   ],
+   [
+    291,
+    160
+   ],
+   [
+    309,
+    160
+   ],
+   [
+    165,
+    178
+   ],
+   [
+    183,
+    178
+   ],
+   [
+    201,
+    178
+   ],
+   [
+    219,
+    178
+   ],
+   [
+    237,
+    178
+   ],
+   [
+    255,
+    178
+   ],
+   [
+    273,
+    178
+   ],
+   [
+    291,
+    178
+   ],
+   [
+    309,
+    178
+   ],
+   [
+    165,
+    200
+   ],
+   [
+    183,
+    200
+   ],
+   [
+    201,
+    200
+   ],
+   [
+    219,
+    200
+   ],
+   [
+    237,
+    200
+   ],
+   [
+    255,
+    200
+   ],
+   [
+    273,
+    200
+   ],
+   [
+    291,
+    200
+   ],
+   [
+    309,
+    200
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:scanner": {
+  "id": "rftoolsbuilder:scanner",
+  "state": "Block{rftoolsbuilder:scanner}[facing=north]",
+  "block_entity": "rftoolsbuilder:scanner",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:scanner",
+  "slots": [
+   [
+    15,
+    7
+   ],
+   [
+    15,
+    200
+   ],
+   [
+    35,
+    7
+   ],
+   [
+    55,
+    7
+   ],
+   [
+    85,
+    142
+   ],
+   [
+    103,
+    142
+   ],
+   [
+    121,
+    142
+   ],
+   [
+    139,
+    142
+   ],
+   [
+    157,
+    142
+   ],
+   [
+    175,
+    142
+   ],
+   [
+    193,
+    142
+   ],
+   [
+    211,
+    142
+   ],
+   [
+    229,
+    142
+   ],
+   [
+    85,
+    160
+   ],
+   [
+    103,
+    160
+   ],
+   [
+    121,
+    160
+   ],
+   [
+    139,
+    160
+   ],
+   [
+    157,
+    160
+   ],
+   [
+    175,
+    160
+   ],
+   [
+    193,
+    160
+   ],
+   [
+    211,
+    160
+   ],
+   [
+    229,
+    160
+   ],
+   [
+    85,
+    178
+   ],
+   [
+    103,
+    178
+   ],
+   [
+    121,
+    178
+   ],
+   [
+    139,
+    178
+   ],
+   [
+    157,
+    178
+   ],
+   [
+    175,
+    178
+   ],
+   [
+    193,
+    178
+   ],
+   [
+    211,
+    178
+   ],
+   [
+    229,
+    178
+   ],
+   [
+    85,
+    200
+   ],
+   [
+    103,
+    200
+   ],
+   [
+    121,
+    200
+   ],
+   [
+    139,
+    200
+   ],
+   [
+    157,
+    200
+   ],
+   [
+    175,
+    200
+   ],
+   [
+    193,
+    200
+   ],
+   [
+    211,
+    200
+   ],
+   [
+    229,
+    200
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:shield_block1": {
+  "id": "rftoolsbuilder:shield_block1",
+  "state": "Block{rftoolsbuilder:shield_block1}",
+  "block_entity": "rftoolsbuilder:shield_block1",
+  "energy": {
+   "any": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:shield",
+  "slots": [
+   [
+    26,
+    142
+   ],
+   [
+    26,
+    200
+   ],
+   [
+    229,
+    118
+   ],
+   [
+    85,
+    142
+   ],
+   [
+    103,
+    142
+   ],
+   [
+    121,
+    142
+   ],
+   [
+    139,
+    142
+   ],
+   [
+    157,
+    142
+   ],
+   [
+    175,
+    142
+   ],
+   [
+    193,
+    142
+   ],
+   [
+    211,
+    142
+   ],
+   [
+    229,
+    142
+   ],
+   [
+    85,
+    160
+   ],
+   [
+    103,
+    160
+   ],
+   [
+    121,
+    160
+   ],
+   [
+    139,
+    160
+   ],
+   [
+    157,
+    160
+   ],
+   [
+    175,
+    160
+   ],
+   [
+    193,
+    160
+   ],
+   [
+    211,
+    160
+   ],
+   [
+    229,
+    160
+   ],
+   [
+    85,
+    178
+   ],
+   [
+    103,
+    178
+   ],
+   [
+    121,
+    178
+   ],
+   [
+    139,
+    178
+   ],
+   [
+    157,
+    178
+   ],
+   [
+    175,
+    178
+   ],
+   [
+    193,
+    178
+   ],
+   [
+    211,
+    178
+   ],
+   [
+    229,
+    178
+   ],
+   [
+    85,
+    200
+   ],
+   [
+    103,
+    200
+   ],
+   [
+    121,
+    200
+   ],
+   [
+    139,
+    200
+   ],
+   [
+    157,
+    200
+   ],
+   [
+    175,
+    200
+   ],
+   [
+    193,
+    200
+   ],
+   [
+    211,
+    200
+   ],
+   [
+    229,
+    200
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:shield_block2": {
+  "id": "rftoolsbuilder:shield_block2",
+  "state": "Block{rftoolsbuilder:shield_block2}",
+  "block_entity": "rftoolsbuilder:shield_block2",
+  "energy": {
+   "any": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:shield",
+  "slots": [
+   [
+    26,
+    142
+   ],
+   [
+    26,
+    200
+   ],
+   [
+    229,
+    118
+   ],
+   [
+    85,
+    142
+   ],
+   [
+    103,
+    142
+   ],
+   [
+    121,
+    142
+   ],
+   [
+    139,
+    142
+   ],
+   [
+    157,
+    142
+   ],
+   [
+    175,
+    142
+   ],
+   [
+    193,
+    142
+   ],
+   [
+    211,
+    142
+   ],
+   [
+    229,
+    142
+   ],
+   [
+    85,
+    160
+   ],
+   [
+    103,
+    160
+   ],
+   [
+    121,
+    160
+   ],
+   [
+    139,
+    160
+   ],
+   [
+    157,
+    160
+   ],
+   [
+    175,
+    160
+   ],
+   [
+    193,
+    160
+   ],
+   [
+    211,
+    160
+   ],
+   [
+    229,
+    160
+   ],
+   [
+    85,
+    178
+   ],
+   [
+    103,
+    178
+   ],
+   [
+    121,
+    178
+   ],
+   [
+    139,
+    178
+   ],
+   [
+    157,
+    178
+   ],
+   [
+    175,
+    178
+   ],
+   [
+    193,
+    178
+   ],
+   [
+    211,
+    178
+   ],
+   [
+    229,
+    178
+   ],
+   [
+    85,
+    200
+   ],
+   [
+    103,
+    200
+   ],
+   [
+    121,
+    200
+   ],
+   [
+    139,
+    200
+   ],
+   [
+    157,
+    200
+   ],
+   [
+    175,
+    200
+   ],
+   [
+    193,
+    200
+   ],
+   [
+    211,
+    200
+   ],
+   [
+    229,
+    200
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:shield_block3": {
+  "id": "rftoolsbuilder:shield_block3",
+  "state": "Block{rftoolsbuilder:shield_block3}",
+  "block_entity": "rftoolsbuilder:shield_block3",
+  "energy": {
+   "any": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "down": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "up": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "north": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "south": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "west": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   },
+   "east": {
+    "max": 600000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 10000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:shield",
+  "slots": [
+   [
+    26,
+    142
+   ],
+   [
+    26,
+    200
+   ],
+   [
+    229,
+    118
+   ],
+   [
+    85,
+    142
+   ],
+   [
+    103,
+    142
+   ],
+   [
+    121,
+    142
+   ],
+   [
+    139,
+    142
+   ],
+   [
+    157,
+    142
+   ],
+   [
+    175,
+    142
+   ],
+   [
+    193,
+    142
+   ],
+   [
+    211,
+    142
+   ],
+   [
+    229,
+    142
+   ],
+   [
+    85,
+    160
+   ],
+   [
+    103,
+    160
+   ],
+   [
+    121,
+    160
+   ],
+   [
+    139,
+    160
+   ],
+   [
+    157,
+    160
+   ],
+   [
+    175,
+    160
+   ],
+   [
+    193,
+    160
+   ],
+   [
+    211,
+    160
+   ],
+   [
+    229,
+    160
+   ],
+   [
+    85,
+    178
+   ],
+   [
+    103,
+    178
+   ],
+   [
+    121,
+    178
+   ],
+   [
+    139,
+    178
+   ],
+   [
+    157,
+    178
+   ],
+   [
+    175,
+    178
+   ],
+   [
+    193,
+    178
+   ],
+   [
+    211,
+    178
+   ],
+   [
+    229,
+    178
+   ],
+   [
+    85,
+    200
+   ],
+   [
+    103,
+    200
+   ],
+   [
+    121,
+    200
+   ],
+   [
+    139,
+    200
+   ],
+   [
+    157,
+    200
+   ],
+   [
+    175,
+    200
+   ],
+   [
+    193,
+    200
+   ],
+   [
+    211,
+    200
+   ],
+   [
+    229,
+    200
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:shield_block4": {
+  "id": "rftoolsbuilder:shield_block4",
+  "state": "Block{rftoolsbuilder:shield_block4}",
+  "block_entity": "rftoolsbuilder:shield_block4",
+  "energy": {
+   "any": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   },
+   "down": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   },
+   "up": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   },
+   "north": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   },
+   "south": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   },
+   "west": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   },
+   "east": {
+    "max": 1200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 30000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:shield",
+  "slots": [
+   [
+    26,
+    142
+   ],
+   [
+    26,
+    200
+   ],
+   [
+    229,
+    118
+   ],
+   [
+    85,
+    142
+   ],
+   [
+    103,
+    142
+   ],
+   [
+    121,
+    142
+   ],
+   [
+    139,
+    142
+   ],
+   [
+    157,
+    142
+   ],
+   [
+    175,
+    142
+   ],
+   [
+    193,
+    142
+   ],
+   [
+    211,
+    142
+   ],
+   [
+    229,
+    142
+   ],
+   [
+    85,
+    160
+   ],
+   [
+    103,
+    160
+   ],
+   [
+    121,
+    160
+   ],
+   [
+    139,
+    160
+   ],
+   [
+    157,
+    160
+   ],
+   [
+    175,
+    160
+   ],
+   [
+    193,
+    160
+   ],
+   [
+    211,
+    160
+   ],
+   [
+    229,
+    160
+   ],
+   [
+    85,
+    178
+   ],
+   [
+    103,
+    178
+   ],
+   [
+    121,
+    178
+   ],
+   [
+    139,
+    178
+   ],
+   [
+    157,
+    178
+   ],
+   [
+    175,
+    178
+   ],
+   [
+    193,
+    178
+   ],
+   [
+    211,
+    178
+   ],
+   [
+    229,
+    178
+   ],
+   [
+    85,
+    200
+   ],
+   [
+    103,
+    200
+   ],
+   [
+    121,
+    200
+   ],
+   [
+    139,
+    200
+   ],
+   [
+    157,
+    200
+   ],
+   [
+    175,
+    200
+   ],
+   [
+    193,
+    200
+   ],
+   [
+    211,
+    200
+   ],
+   [
+    229,
+    200
+   ]
+  ],
+  "player_slots": []
+ },
+ "rftoolsbuilder:shielding_cutout": {
+  "id": "rftoolsbuilder:shielding_cutout",
+  "state": "Block{rftoolsbuilder:shielding_cutout}[bh=false,bi=false,bp=false,bplay=false,dh=false,di=false,dp=false,dplay=false,opaque=true,render=invisible]",
+  "block_entity": "rftoolsbuilder:shielding",
+  "menu": null
+ },
+ "rftoolsbuilder:shielding_solid": {
+  "id": "rftoolsbuilder:shielding_solid",
+  "state": "Block{rftoolsbuilder:shielding_solid}[bh=false,bi=false,bp=false,bplay=false,dh=false,di=false,dp=false,dplay=false,opaque=true,render=invisible]",
+  "block_entity": "rftoolsbuilder:shielding",
+  "menu": null
+ },
+ "rftoolsbuilder:shielding_translucent": {
+  "id": "rftoolsbuilder:shielding_translucent",
+  "state": "Block{rftoolsbuilder:shielding_translucent}[bh=false,bi=false,bp=false,bplay=false,dh=false,di=false,dp=false,dplay=false,opaque=true,render=invisible]",
+  "block_entity": "rftoolsbuilder:shielding",
+  "menu": null
+ },
+ "rftoolsbuilder:space_chamber": {
+  "id": "rftoolsbuilder:space_chamber",
+  "state": "Block{rftoolsbuilder:space_chamber}[facing=north]",
+  "menu": null
+ },
+ "rftoolsbuilder:space_chamber_controller": {
+  "id": "rftoolsbuilder:space_chamber_controller",
+  "state": "Block{rftoolsbuilder:space_chamber_controller}",
+  "block_entity": "rftoolsbuilder:space_chamber_controller",
+  "menu": null
+ },
+ "rftoolsbuilder:vehicle_builder": {
+  "id": "rftoolsbuilder:vehicle_builder",
+  "state": "Block{rftoolsbuilder:vehicle_builder}[facing=north]",
+  "block_entity": "rftoolsbuilder:vehicle_builder",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "rftoolsbuilder:vehicle_builder",
+  "slots": [
+   [
+    64,
+    24
+   ],
+   [
+    154,
+    24
+   ],
+   [
+    10,
+    70
+   ],
+   [
+    28,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    64,
+    70
+   ],
+   [
+    82,
+    70
+   ],
+   [
+    100,
+    70
+   ],
+   [
+    118,
+    70
+   ],
+   [
+    136,
+    70
+   ],
+   [
+    154,
+    70
+   ],
+   [
+    10,
+    88
+   ],
+   [
+    28,
+    88
+   ],
+   [
+    46,
+    88
+   ],
+   [
+    64,
+    88
+   ],
+   [
+    82,
+    88
+   ],
+   [
+    100,
+    88
+   ],
+   [
+    118,
+    88
+   ],
+   [
+    136,
+    88
+   ],
+   [
+    154,
+    88
+   ],
+   [
+    10,
+    106
+   ],
+   [
+    28,
+    106
+   ],
+   [
+    46,
+    106
+   ],
+   [
+    64,
+    106
+   ],
+   [
+    82,
+    106
+   ],
+   [
+    100,
+    106
+   ],
+   [
+    118,
+    106
+   ],
+   [
+    136,
+    106
+   ],
+   [
+    154,
+    106
+   ],
+   [
+    10,
+    128
+   ],
+   [
+    28,
+    128
+   ],
+   [
+    46,
+    128
+   ],
+   [
+    64,
+    128
+   ],
+   [
+    82,
+    128
+   ],
+   [
+    100,
+    128
+   ],
+   [
+    118,
+    128
+   ],
+   [
+    136,
+    128
+   ],
+   [
+    154,
+    128
+   ]
+  ],
+  "player_slots": []
+ }
+}

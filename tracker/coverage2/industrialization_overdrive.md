@@ -1,0 +1,15 @@
+# industrialization_overdrive: 9 of 11 ids missing, 0 exist without the recipe the original has
+
+## Missing ids
+industrialization_overdrive:me_fluid_input_hatch
+industrialization_overdrive:me_fluid_output_hatch
+industrialization_overdrive:me_item_input_hatch
+industrialization_overdrive:me_item_output_hatch
+industrialization_overdrive:me_mixed_input_hatch
+industrialization_overdrive:me_mixed_output_hatch
+industrialization_overdrive:multi_processing_array
+industrialization_overdrive:upgrade_stacker
+industrialization_overdrive:vajra
+
+## Exist, but nothing makes them (the original has a recipe)
+

@@ -1,0 +1,24 @@
+# allthearcanistgear: 7 of 20 ids missing, 12 exist without the recipe the original has
+
+## Missing ids
+allthearcanistgear:allthemodium_spell_book
+allthearcanistgear:thread_flight
+allthearcanistgear:thread_spectral_sight
+allthearcanistgear:thread_truesight
+allthearcanistgear:thread_vitality
+allthearcanistgear:unobtainium_spell_book
+allthearcanistgear:vibranium_spell_book
+
+## Exist, but nothing makes them (the original has a recipe)
+allthearcanistgear:allthemodium_boots
+allthearcanistgear:allthemodium_hat
+allthearcanistgear:allthemodium_leggings
+allthearcanistgear:allthemodium_robes
+allthearcanistgear:unobtainium_boots
+allthearcanistgear:unobtainium_hat
+allthearcanistgear:unobtainium_leggings
+allthearcanistgear:unobtainium_robes
+allthearcanistgear:vibranium_boots
+allthearcanistgear:vibranium_hat
+allthearcanistgear:vibranium_leggings
+allthearcanistgear:vibranium_robes

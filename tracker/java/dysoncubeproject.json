@@ -1,0 +1,72 @@
+{
+ "dysoncubeproject:em_railejector_controller": {
+  "id": "dysoncubeproject:em_railejector_controller",
+  "state": "Block{dysoncubeproject:em_railejector_controller}",
+  "block_entity": "dysoncubeproject:em_railejector_controller",
+  "energy": {
+   "down": {
+    "max": 400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 400000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [
+   [
+    7.0,
+    42.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ },
+ "dysoncubeproject:multiblock_structure": {
+  "id": "dysoncubeproject:multiblock_structure",
+  "state": "Block{dysoncubeproject:multiblock_structure}",
+  "block_entity": "dysoncubeproject:multiblock_structure"
+ },
+ "dysoncubeproject:ray_receiver_controller": {
+  "id": "dysoncubeproject:ray_receiver_controller",
+  "state": "Block{dysoncubeproject:ray_receiver_controller}",
+  "block_entity": "dysoncubeproject:ray_receiver_controller",
+  "energy": {
+   "down": {
+    "max": 100000000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "titanium:addon_container",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    102.0
+   ],
+   [
+    152.0,
+    160.0
+   ],
+   36.0
+  ]
+ }
+}

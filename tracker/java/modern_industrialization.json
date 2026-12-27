@@ -1,0 +1,12152 @@
+{
+ "modern_industrialization:advanced_fluid_input_hatch": {
+  "id": "modern_industrialization:advanced_fluid_input_hatch",
+  "state": "Block{modern_industrialization:advanced_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:advanced_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:advanced_fluid_output_hatch": {
+  "id": "modern_industrialization:advanced_fluid_output_hatch",
+  "state": "Block{modern_industrialization:advanced_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:advanced_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:advanced_item_input_hatch": {
+  "id": "modern_industrialization:advanced_item_input_hatch",
+  "state": "Block{modern_industrialization:advanced_item_input_hatch}",
+  "block_entity": "modern_industrialization:advanced_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    71,
+    30
+   ],
+   [
+    89,
+    30
+   ],
+   [
+    71,
+    48
+   ],
+   [
+    89,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:advanced_item_output_hatch": {
+  "id": "modern_industrialization:advanced_item_output_hatch",
+  "state": "Block{modern_industrialization:advanced_item_output_hatch}",
+  "block_entity": "modern_industrialization:advanced_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    71,
+    30
+   ],
+   [
+    89,
+    30
+   ],
+   [
+    71,
+    48
+   ],
+   [
+    89,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:advanced_large_steam_boiler": {
+  "id": "modern_industrialization:advanced_large_steam_boiler",
+  "state": "Block{modern_industrialization:advanced_large_steam_boiler}",
+  "block_entity": "modern_industrialization:advanced_large_steam_boiler",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:aluminum_barrel": {
+  "id": "modern_industrialization:aluminum_barrel",
+  "state": "Block{modern_industrialization:aluminum_barrel}",
+  "block_entity": "modern_industrialization:aluminum_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:aluminum_tank": {
+  "id": "modern_industrialization:aluminum_tank",
+  "state": "Block{modern_industrialization:aluminum_tank}",
+  "block_entity": "modern_industrialization:aluminum_tank",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:assembler": {
+  "id": "modern_industrialization:assembler",
+  "state": "Block{modern_industrialization:assembler}",
+  "block_entity": "modern_industrialization:assembler",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 12,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    42,
+    27
+   ],
+   [
+    60,
+    27
+   ],
+   [
+    78,
+    27
+   ],
+   [
+    42,
+    45
+   ],
+   [
+    60,
+    45
+   ],
+   [
+    78,
+    45
+   ],
+   [
+    42,
+    63
+   ],
+   [
+    60,
+    63
+   ],
+   [
+    78,
+    63
+   ],
+   [
+    139,
+    27
+   ],
+   [
+    139,
+    45
+   ],
+   [
+    139,
+    63
+   ],
+   [
+    98,
+    27
+   ],
+   [
+    116,
+    27
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    104
+   ],
+   [
+    152,
+    162
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_energy_input_hatch": {
+  "id": "modern_industrialization:atomic_energy_input_hatch",
+  "state": "Block{modern_industrialization:atomic_energy_input_hatch}",
+  "block_entity": "modern_industrialization:atomic_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   },
+   "down": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   },
+   "up": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   },
+   "north": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   },
+   "south": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   },
+   "west": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   },
+   "east": {
+    "max": 614400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 614400
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_energy_output_hatch": {
+  "id": "modern_industrialization:atomic_energy_output_hatch",
+  "state": "Block{modern_industrialization:atomic_energy_output_hatch}",
+  "block_entity": "modern_industrialization:atomic_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 614400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_fluid_input_hatch": {
+  "id": "modern_industrialization:atomic_fluid_input_hatch",
+  "state": "Block{modern_industrialization:atomic_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:atomic_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    4096000.0
+   ],
+   "down": [
+    4096000.0
+   ],
+   "up": [
+    4096000.0
+   ],
+   "north": [
+    4096000.0
+   ],
+   "south": [
+    4096000.0
+   ],
+   "west": [
+    4096000.0
+   ],
+   "east": [
+    4096000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_fluid_output_hatch": {
+  "id": "modern_industrialization:atomic_fluid_output_hatch",
+  "state": "Block{modern_industrialization:atomic_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:atomic_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    4096000.0
+   ],
+   "down": [
+    4096000.0
+   ],
+   "up": [
+    4096000.0
+   ],
+   "north": [
+    4096000.0
+   ],
+   "south": [
+    4096000.0
+   ],
+   "west": [
+    4096000.0
+   ],
+   "east": [
+    4096000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_item_input_hatch": {
+  "id": "modern_industrialization:atomic_item_input_hatch",
+  "state": "Block{modern_industrialization:atomic_item_input_hatch}",
+  "block_entity": "modern_industrialization:atomic_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    8,
+    17
+   ],
+   [
+    26,
+    17
+   ],
+   [
+    44,
+    17
+   ],
+   [
+    62,
+    17
+   ],
+   [
+    80,
+    17
+   ],
+   [
+    8,
+    35
+   ],
+   [
+    26,
+    35
+   ],
+   [
+    44,
+    35
+   ],
+   [
+    62,
+    35
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    53
+   ],
+   [
+    26,
+    53
+   ],
+   [
+    44,
+    53
+   ],
+   [
+    62,
+    53
+   ],
+   [
+    80,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_item_output_hatch": {
+  "id": "modern_industrialization:atomic_item_output_hatch",
+  "state": "Block{modern_industrialization:atomic_item_output_hatch}",
+  "block_entity": "modern_industrialization:atomic_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    8,
+    17
+   ],
+   [
+    26,
+    17
+   ],
+   [
+    44,
+    17
+   ],
+   [
+    62,
+    17
+   ],
+   [
+    80,
+    17
+   ],
+   [
+    8,
+    35
+   ],
+   [
+    26,
+    35
+   ],
+   [
+    44,
+    35
+   ],
+   [
+    62,
+    35
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    53
+   ],
+   [
+    26,
+    53
+   ],
+   [
+    44,
+    53
+   ],
+   [
+    62,
+    53
+   ],
+   [
+    80,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_lv_transformer": {
+  "id": "modern_industrialization:atomic_lv_transformer",
+  "state": "Block{modern_industrialization:atomic_lv_transformer}",
+  "block_entity": "modern_industrialization:atomic_lv_transformer",
+  "energy": {
+   "any": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "south": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_mv_transformer": {
+  "id": "modern_industrialization:atomic_mv_transformer",
+  "state": "Block{modern_industrialization:atomic_mv_transformer}",
+  "block_entity": "modern_industrialization:atomic_mv_transformer",
+  "energy": {
+   "any": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   },
+   "down": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   },
+   "up": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   },
+   "north": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   },
+   "west": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   },
+   "east": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:atomic_storage_unit": {
+  "id": "modern_industrialization:atomic_storage_unit",
+  "state": "Block{modern_industrialization:atomic_storage_unit}",
+  "block_entity": "modern_industrialization:atomic_storage_unit",
+  "energy": {
+   "any": {
+    "max": 102400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400000
+   },
+   "down": {
+    "max": 102400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400000
+   },
+   "up": {
+    "max": 102400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400000
+   },
+   "north": {
+    "max": 102400000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 102400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400000
+   },
+   "west": {
+    "max": 102400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400000
+   },
+   "east": {
+    "max": 102400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400000
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:auto_empowerer": {
+  "id": "modern_industrialization:auto_empowerer",
+  "state": "Block{modern_industrialization:auto_empowerer}",
+  "block_entity": "modern_industrialization:auto_empowerer",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:auto_enchanting_apparatus": {
+  "id": "modern_industrialization:auto_enchanting_apparatus",
+  "state": "Block{modern_industrialization:auto_enchanting_apparatus}",
+  "block_entity": "modern_industrialization:auto_enchanting_apparatus",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:auto_fermenting_press": {
+  "id": "modern_industrialization:auto_fermenting_press",
+  "state": "Block{modern_industrialization:auto_fermenting_press}",
+  "block_entity": "modern_industrialization:auto_fermenting_press",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:auto_forge": {
+  "id": "modern_industrialization:auto_forge",
+  "state": "Block{modern_industrialization:auto_forge}",
+  "block_entity": "modern_industrialization:auto_forge",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:auto_reconstructor": {
+  "id": "modern_industrialization:auto_reconstructor",
+  "state": "Block{modern_industrialization:auto_reconstructor}",
+  "block_entity": "modern_industrialization:auto_reconstructor",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_barrel": {
+  "id": "modern_industrialization:bronze_barrel",
+  "state": "Block{modern_industrialization:bronze_barrel}",
+  "block_entity": "modern_industrialization:bronze_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:bronze_boiler": {
+  "id": "modern_industrialization:bronze_boiler",
+  "state": "Block{modern_industrialization:bronze_boiler}",
+  "block_entity": "modern_industrialization:bronze_boiler",
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    15,
+    32
+   ],
+   [
+    50,
+    32
+   ],
+   [
+    134,
+    32
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_compressor": {
+  "id": "modern_industrialization:bronze_compressor",
+  "state": "Block{modern_industrialization:bronze_compressor}",
+  "block_entity": "modern_industrialization:bronze_compressor",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_cutting_machine": {
+  "id": "modern_industrialization:bronze_cutting_machine",
+  "state": "Block{modern_industrialization:bronze_cutting_machine}",
+  "block_entity": "modern_industrialization:bronze_cutting_machine",
+  "fluid": {
+   "any": [
+    2000.0,
+    16000.0
+   ],
+   "down": [
+    2000.0,
+    16000.0
+   ],
+   "up": [
+    2000.0,
+    16000.0
+   ],
+   "north": [
+    2000.0,
+    16000.0
+   ],
+   "south": [
+    2000.0,
+    16000.0
+   ],
+   "west": [
+    2000.0,
+    16000.0
+   ],
+   "east": [
+    2000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    60,
+    35
+   ],
+   [
+    120,
+    35
+   ],
+   [
+    12,
+    35
+   ],
+   [
+    40,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_fluid_input_hatch": {
+  "id": "modern_industrialization:bronze_fluid_input_hatch",
+  "state": "Block{modern_industrialization:bronze_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:bronze_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_fluid_output_hatch": {
+  "id": "modern_industrialization:bronze_fluid_output_hatch",
+  "state": "Block{modern_industrialization:bronze_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:bronze_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_furnace": {
+  "id": "modern_industrialization:bronze_furnace",
+  "state": "Block{modern_industrialization:bronze_furnace}",
+  "block_entity": "modern_industrialization:bronze_furnace",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_item_input_hatch": {
+  "id": "modern_industrialization:bronze_item_input_hatch",
+  "state": "Block{modern_industrialization:bronze_item_input_hatch}",
+  "block_entity": "modern_industrialization:bronze_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_item_output_hatch": {
+  "id": "modern_industrialization:bronze_item_output_hatch",
+  "state": "Block{modern_industrialization:bronze_item_output_hatch}",
+  "block_entity": "modern_industrialization:bronze_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_macerator": {
+  "id": "modern_industrialization:bronze_macerator",
+  "state": "Block{modern_industrialization:bronze_macerator}",
+  "block_entity": "modern_industrialization:bronze_macerator",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    27
+   ],
+   [
+    120,
+    27
+   ],
+   [
+    102,
+    45
+   ],
+   [
+    120,
+    45
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_mixer": {
+  "id": "modern_industrialization:bronze_mixer",
+  "state": "Block{modern_industrialization:bronze_mixer}",
+  "block_entity": "modern_industrialization:bronze_mixer",
+  "fluid": {
+   "any": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    2000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    62,
+    27
+   ],
+   [
+    80,
+    27
+   ],
+   [
+    62,
+    45
+   ],
+   [
+    80,
+    45
+   ],
+   [
+    129,
+    27
+   ],
+   [
+    129,
+    45
+   ],
+   [
+    12,
+    35
+   ],
+   [
+    42,
+    27
+   ],
+   [
+    42,
+    45
+   ],
+   [
+    149,
+    27
+   ],
+   [
+    149,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:bronze_tank": {
+  "id": "modern_industrialization:bronze_tank",
+  "state": "Block{modern_industrialization:bronze_tank}",
+  "block_entity": "modern_industrialization:bronze_tank",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:bronze_water_pump": {
+  "id": "modern_industrialization:bronze_water_pump",
+  "state": "Block{modern_industrialization:bronze_water_pump}",
+  "block_entity": "modern_industrialization:bronze_water_pump",
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    21,
+    30
+   ],
+   [
+    110,
+    30
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:centrifuge": {
+  "id": "modern_industrialization:centrifuge",
+  "state": "Block{modern_industrialization:centrifuge}",
+  "block_entity": "modern_industrialization:centrifuge",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    42,
+    27
+   ],
+   [
+    93,
+    27
+   ],
+   [
+    111,
+    27
+   ],
+   [
+    93,
+    45
+   ],
+   [
+    111,
+    45
+   ],
+   [
+    42,
+    45
+   ],
+   [
+    131,
+    27
+   ],
+   [
+    149,
+    27
+   ],
+   [
+    131,
+    45
+   ],
+   [
+    149,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:chemical_reactor": {
+  "id": "modern_industrialization:chemical_reactor",
+  "state": "Block{modern_industrialization:chemical_reactor}",
+  "block_entity": "modern_industrialization:chemical_reactor",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ],
+   "down": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ],
+   "up": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ],
+   "north": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ],
+   "south": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ],
+   "west": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ],
+   "east": [
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0,
+    24000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    30,
+    27
+   ],
+   [
+    48,
+    27
+   ],
+   [
+    66,
+    27
+   ],
+   [
+    116,
+    27
+   ],
+   [
+    134,
+    27
+   ],
+   [
+    152,
+    27
+   ],
+   [
+    30,
+    47
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ],
+   [
+    116,
+    47
+   ],
+   [
+    134,
+    47
+   ],
+   [
+    152,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:coke_oven": {
+  "id": "modern_industrialization:coke_oven",
+  "state": "Block{modern_industrialization:coke_oven}",
+  "block_entity": "modern_industrialization:coke_oven",
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:configurable_chest": {
+  "id": "modern_industrialization:configurable_chest",
+  "state": "Block{modern_industrialization:configurable_chest}",
+  "block_entity": "modern_industrialization:configurable_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    8,
+    30
+   ],
+   [
+    26,
+    30
+   ],
+   [
+    44,
+    30
+   ],
+   [
+    62,
+    30
+   ],
+   [
+    80,
+    30
+   ],
+   [
+    98,
+    30
+   ],
+   [
+    116,
+    30
+   ],
+   [
+    134,
+    30
+   ],
+   [
+    152,
+    30
+   ],
+   [
+    8,
+    48
+   ],
+   [
+    26,
+    48
+   ],
+   [
+    44,
+    48
+   ],
+   [
+    62,
+    48
+   ],
+   [
+    80,
+    48
+   ],
+   [
+    98,
+    48
+   ],
+   [
+    116,
+    48
+   ],
+   [
+    134,
+    48
+   ],
+   [
+    152,
+    48
+   ],
+   [
+    8,
+    66
+   ],
+   [
+    26,
+    66
+   ],
+   [
+    44,
+    66
+   ],
+   [
+    62,
+    66
+   ],
+   [
+    80,
+    66
+   ],
+   [
+    98,
+    66
+   ],
+   [
+    116,
+    66
+   ],
+   [
+    134,
+    66
+   ],
+   [
+    152,
+    66
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:configurable_tank": {
+  "id": "modern_industrialization:configurable_tank",
+  "state": "Block{modern_industrialization:configurable_tank}",
+  "block_entity": "modern_industrialization:configurable_tank",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    68,
+    20
+   ],
+   [
+    86,
+    20
+   ],
+   [
+    104,
+    20
+   ],
+   [
+    68,
+    38
+   ],
+   [
+    86,
+    38
+   ],
+   [
+    104,
+    38
+   ],
+   [
+    68,
+    56
+   ],
+   [
+    86,
+    56
+   ],
+   [
+    104,
+    56
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    88
+   ],
+   [
+    152,
+    146
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:creative_barrel": {
+  "id": "modern_industrialization:creative_barrel",
+  "state": "Block{modern_industrialization:creative_barrel}",
+  "block_entity": "modern_industrialization:creative_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:creative_storage_unit": {
+  "id": "modern_industrialization:creative_storage_unit",
+  "state": "Block{modern_industrialization:creative_storage_unit}",
+  "block_entity": "modern_industrialization:creative_storage_unit",
+  "energy": {
+   "any": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": -16,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:creative_tank": {
+  "id": "modern_industrialization:creative_tank",
+  "state": "Block{modern_industrialization:creative_tank}",
+  "block_entity": "modern_industrialization:creative_tank",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:distillation_tower": {
+  "id": "modern_industrialization:distillation_tower",
+  "state": "Block{modern_industrialization:distillation_tower}",
+  "block_entity": "modern_industrialization:distillation_tower",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:distillery": {
+  "id": "modern_industrialization:distillery",
+  "state": "Block{modern_industrialization:distillery}",
+  "block_entity": "modern_industrialization:distillery",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_blast_furnace": {
+  "id": "modern_industrialization:electric_blast_furnace",
+  "state": "Block{modern_industrialization:electric_blast_furnace}",
+  "block_entity": "modern_industrialization:electric_blast_furnace",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_compressor": {
+  "id": "modern_industrialization:electric_compressor",
+  "state": "Block{modern_industrialization:electric_compressor}",
+  "block_entity": "modern_industrialization:electric_compressor",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_cutting_machine": {
+  "id": "modern_industrialization:electric_cutting_machine",
+  "state": "Block{modern_industrialization:electric_cutting_machine}",
+  "block_entity": "modern_industrialization:electric_cutting_machine",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    60,
+    35
+   ],
+   [
+    120,
+    35
+   ],
+   [
+    40,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_furnace": {
+  "id": "modern_industrialization:electric_furnace",
+  "state": "Block{modern_industrialization:electric_furnace}",
+  "block_entity": "modern_industrialization:electric_furnace",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_macerator": {
+  "id": "modern_industrialization:electric_macerator",
+  "state": "Block{modern_industrialization:electric_macerator}",
+  "block_entity": "modern_industrialization:electric_macerator",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    27
+   ],
+   [
+    120,
+    27
+   ],
+   [
+    102,
+    45
+   ],
+   [
+    120,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_mixer": {
+  "id": "modern_industrialization:electric_mixer",
+  "state": "Block{modern_industrialization:electric_mixer}",
+  "block_entity": "modern_industrialization:electric_mixer",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    62,
+    27
+   ],
+   [
+    80,
+    27
+   ],
+   [
+    62,
+    45
+   ],
+   [
+    80,
+    45
+   ],
+   [
+    129,
+    27
+   ],
+   [
+    129,
+    45
+   ],
+   [
+    42,
+    27
+   ],
+   [
+    42,
+    45
+   ],
+   [
+    149,
+    27
+   ],
+   [
+    149,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_packer": {
+  "id": "modern_industrialization:electric_packer",
+  "state": "Block{modern_industrialization:electric_packer}",
+  "block_entity": "modern_industrialization:electric_packer",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    18
+   ],
+   [
+    56,
+    36
+   ],
+   [
+    56,
+    54
+   ],
+   [
+    102,
+    36
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    96
+   ],
+   [
+    152,
+    154
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_quarry": {
+  "id": "modern_industrialization:electric_quarry",
+  "state": "Block{modern_industrialization:electric_quarry}",
+  "block_entity": "modern_industrialization:electric_quarry",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_unpacker": {
+  "id": "modern_industrialization:electric_unpacker",
+  "state": "Block{modern_industrialization:electric_unpacker}",
+  "block_entity": "modern_industrialization:electric_unpacker",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    36
+   ],
+   [
+    102,
+    27
+   ],
+   [
+    102,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_water_pump": {
+  "id": "modern_industrialization:electric_water_pump",
+  "state": "Block{modern_industrialization:electric_water_pump}",
+  "block_entity": "modern_industrialization:electric_water_pump",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    110,
+    30
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electric_wiremill": {
+  "id": "modern_industrialization:electric_wiremill",
+  "state": "Block{modern_industrialization:electric_wiremill}",
+  "block_entity": "modern_industrialization:electric_wiremill",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:electrolyzer": {
+  "id": "modern_industrialization:electrolyzer",
+  "state": "Block{modern_industrialization:electrolyzer}",
+  "block_entity": "modern_industrialization:electrolyzer",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    42,
+    27
+   ],
+   [
+    93,
+    27
+   ],
+   [
+    111,
+    27
+   ],
+   [
+    93,
+    45
+   ],
+   [
+    111,
+    45
+   ],
+   [
+    42,
+    47
+   ],
+   [
+    131,
+    27
+   ],
+   [
+    149,
+    27
+   ],
+   [
+    131,
+    45
+   ],
+   [
+    149,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:ev_energy_input_hatch": {
+  "id": "modern_industrialization:ev_energy_input_hatch",
+  "state": "Block{modern_industrialization:ev_energy_input_hatch}",
+  "block_entity": "modern_industrialization:ev_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   },
+   "down": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   },
+   "up": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   },
+   "north": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   },
+   "south": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   },
+   "west": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   },
+   "east": {
+    "max": 78643200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 78643200
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:ev_energy_output_hatch": {
+  "id": "modern_industrialization:ev_energy_output_hatch",
+  "state": "Block{modern_industrialization:ev_energy_output_hatch}",
+  "block_entity": "modern_industrialization:ev_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 78643200,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:ev_hv_transformer": {
+  "id": "modern_industrialization:ev_hv_transformer",
+  "state": "Block{modern_industrialization:ev_hv_transformer}",
+  "block_entity": "modern_industrialization:ev_hv_transformer",
+  "energy": {
+   "any": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   },
+   "south": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:ev_runic_transformer": {
+  "id": "modern_industrialization:ev_runic_transformer",
+  "state": "Block{modern_industrialization:ev_runic_transformer}",
+  "block_entity": "modern_industrialization:ev_runic_transformer",
+  "energy": {
+   "any": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "down": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "up": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "north": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "west": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "east": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:ev_storage_unit": {
+  "id": "modern_industrialization:ev_storage_unit",
+  "state": "Block{modern_industrialization:ev_storage_unit}",
+  "block_entity": "modern_industrialization:ev_storage_unit",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:ev_superconductor_transformer": {
+  "id": "modern_industrialization:ev_superconductor_transformer",
+  "state": "Block{modern_industrialization:ev_superconductor_transformer}",
+  "block_entity": "modern_industrialization:ev_superconductor_transformer",
+  "energy": {
+   "any": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "down": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "up": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "north": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "west": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "east": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:fusion_reactor": {
+  "id": "modern_industrialization:fusion_reactor",
+  "state": "Block{modern_industrialization:fusion_reactor}",
+  "block_entity": "modern_industrialization:fusion_reactor",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:heat_exchanger": {
+  "id": "modern_industrialization:heat_exchanger",
+  "state": "Block{modern_industrialization:heat_exchanger}",
+  "block_entity": "modern_industrialization:heat_exchanger",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:high_pressure_advanced_large_steam_boiler": {
+  "id": "modern_industrialization:high_pressure_advanced_large_steam_boiler",
+  "state": "Block{modern_industrialization:high_pressure_advanced_large_steam_boiler}",
+  "block_entity": "modern_industrialization:high_pressure_advanced_large_steam_boiler",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:high_pressure_large_steam_boiler": {
+  "id": "modern_industrialization:high_pressure_large_steam_boiler",
+  "state": "Block{modern_industrialization:high_pressure_large_steam_boiler}",
+  "block_entity": "modern_industrialization:high_pressure_large_steam_boiler",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:highly_advanced_fluid_input_hatch": {
+  "id": "modern_industrialization:highly_advanced_fluid_input_hatch",
+  "state": "Block{modern_industrialization:highly_advanced_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:highly_advanced_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    1024000.0
+   ],
+   "down": [
+    1024000.0
+   ],
+   "up": [
+    1024000.0
+   ],
+   "north": [
+    1024000.0
+   ],
+   "south": [
+    1024000.0
+   ],
+   "west": [
+    1024000.0
+   ],
+   "east": [
+    1024000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:highly_advanced_fluid_output_hatch": {
+  "id": "modern_industrialization:highly_advanced_fluid_output_hatch",
+  "state": "Block{modern_industrialization:highly_advanced_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:highly_advanced_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    1024000.0
+   ],
+   "down": [
+    1024000.0
+   ],
+   "up": [
+    1024000.0
+   ],
+   "north": [
+    1024000.0
+   ],
+   "south": [
+    1024000.0
+   ],
+   "west": [
+    1024000.0
+   ],
+   "east": [
+    1024000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:highly_advanced_item_input_hatch": {
+  "id": "modern_industrialization:highly_advanced_item_input_hatch",
+  "state": "Block{modern_industrialization:highly_advanced_item_input_hatch}",
+  "block_entity": "modern_industrialization:highly_advanced_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    98,
+    18
+   ],
+   [
+    116,
+    18
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    98,
+    36
+   ],
+   [
+    116,
+    36
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:highly_advanced_item_output_hatch": {
+  "id": "modern_industrialization:highly_advanced_item_output_hatch",
+  "state": "Block{modern_industrialization:highly_advanced_item_output_hatch}",
+  "block_entity": "modern_industrialization:highly_advanced_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    98,
+    18
+   ],
+   [
+    116,
+    18
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    98,
+    36
+   ],
+   [
+    116,
+    36
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_diesel_generator": {
+  "id": "modern_industrialization:hv_diesel_generator",
+  "state": "Block{modern_industrialization:hv_diesel_generator}",
+  "block_entity": "modern_industrialization:hv_diesel_generator",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "energy": {
+   "north": {
+    "max": 960000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_energy_input_hatch": {
+  "id": "modern_industrialization:hv_energy_input_hatch",
+  "state": "Block{modern_industrialization:hv_energy_input_hatch}",
+  "block_entity": "modern_industrialization:hv_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   },
+   "down": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   },
+   "up": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   },
+   "north": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   },
+   "south": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   },
+   "west": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   },
+   "east": {
+    "max": 9830400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 9830400
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_energy_output_hatch": {
+  "id": "modern_industrialization:hv_energy_output_hatch",
+  "state": "Block{modern_industrialization:hv_energy_output_hatch}",
+  "block_entity": "modern_industrialization:hv_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 9830400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_ev_transformer": {
+  "id": "modern_industrialization:hv_ev_transformer",
+  "state": "Block{modern_industrialization:hv_ev_transformer}",
+  "block_entity": "modern_industrialization:hv_ev_transformer",
+  "energy": {
+   "any": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   },
+   "down": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   },
+   "up": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   },
+   "north": {
+    "max": 3276800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   },
+   "west": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   },
+   "east": {
+    "max": 3276800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 3276800
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_mv_transformer": {
+  "id": "modern_industrialization:hv_mv_transformer",
+  "state": "Block{modern_industrialization:hv_mv_transformer}",
+  "block_entity": "modern_industrialization:hv_mv_transformer",
+  "energy": {
+   "any": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   },
+   "south": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_steam_turbine": {
+  "id": "modern_industrialization:hv_steam_turbine",
+  "state": "Block{modern_industrialization:hv_steam_turbine}",
+  "block_entity": "modern_industrialization:hv_steam_turbine",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "energy": {
+   "north": {
+    "max": 819200,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:hv_storage_unit": {
+  "id": "modern_industrialization:hv_storage_unit",
+  "state": "Block{modern_industrialization:hv_storage_unit}",
+  "block_entity": "modern_industrialization:hv_storage_unit",
+  "energy": {
+   "any": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1638400000
+   },
+   "down": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1638400000
+   },
+   "up": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1638400000
+   },
+   "north": {
+    "max": 1638400000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1638400000
+   },
+   "west": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1638400000
+   },
+   "east": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1638400000
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:implosion_compressor": {
+  "id": "modern_industrialization:implosion_compressor",
+  "state": "Block{modern_industrialization:implosion_compressor}",
+  "block_entity": "modern_industrialization:implosion_compressor",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:iron_barrel": {
+  "id": "modern_industrialization:iron_barrel",
+  "state": "Block{modern_industrialization:iron_barrel}",
+  "block_entity": "modern_industrialization:iron_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:iron_tank": {
+  "id": "modern_industrialization:iron_tank",
+  "state": "Block{modern_industrialization:iron_tank}",
+  "block_entity": "modern_industrialization:iron_tank",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:large_diesel_generator": {
+  "id": "modern_industrialization:large_diesel_generator",
+  "state": "Block{modern_industrialization:large_diesel_generator}",
+  "block_entity": "modern_industrialization:large_diesel_generator",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:large_steam_boiler": {
+  "id": "modern_industrialization:large_steam_boiler",
+  "state": "Block{modern_industrialization:large_steam_boiler}",
+  "block_entity": "modern_industrialization:large_steam_boiler",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:large_steam_turbine": {
+  "id": "modern_industrialization:large_steam_turbine",
+  "state": "Block{modern_industrialization:large_steam_turbine}",
+  "block_entity": "modern_industrialization:large_steam_turbine",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:large_tank": {
+  "id": "modern_industrialization:large_tank",
+  "state": "Block{modern_industrialization:large_tank}",
+  "block_entity": "modern_industrialization:large_tank",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:large_tank_hatch": {
+  "id": "modern_industrialization:large_tank_hatch",
+  "state": "Block{modern_industrialization:large_tank_hatch}",
+  "block_entity": "modern_industrialization:large_tank_hatch",
+  "fluid": {
+   "any": [
+    0.0
+   ],
+   "down": [
+    0.0
+   ],
+   "up": [
+    0.0
+   ],
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ],
+   "west": [
+    0.0
+   ],
+   "east": [
+    0.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:lv_atomic_transformer": {
+  "id": "modern_industrialization:lv_atomic_transformer",
+  "state": "Block{modern_industrialization:lv_atomic_transformer}",
+  "block_entity": "modern_industrialization:lv_atomic_transformer",
+  "energy": {
+   "any": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "down": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "up": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "north": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "west": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "east": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:lv_diesel_generator": {
+  "id": "modern_industrialization:lv_diesel_generator",
+  "state": "Block{modern_industrialization:lv_diesel_generator}",
+  "block_entity": "modern_industrialization:lv_diesel_generator",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "energy": {
+   "north": {
+    "max": 64000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:lv_energy_input_hatch": {
+  "id": "modern_industrialization:lv_energy_input_hatch",
+  "state": "Block{modern_industrialization:lv_energy_input_hatch}",
+  "block_entity": "modern_industrialization:lv_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   },
+   "down": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   },
+   "up": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   },
+   "north": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   },
+   "south": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   },
+   "west": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   },
+   "east": {
+    "max": 307200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 307200
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:lv_energy_output_hatch": {
+  "id": "modern_industrialization:lv_energy_output_hatch",
+  "state": "Block{modern_industrialization:lv_energy_output_hatch}",
+  "block_entity": "modern_industrialization:lv_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 307200,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:lv_mv_transformer": {
+  "id": "modern_industrialization:lv_mv_transformer",
+  "state": "Block{modern_industrialization:lv_mv_transformer}",
+  "block_entity": "modern_industrialization:lv_mv_transformer",
+  "energy": {
+   "any": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "down": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "up": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "north": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "west": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "east": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:lv_steam_turbine": {
+  "id": "modern_industrialization:lv_steam_turbine",
+  "state": "Block{modern_industrialization:lv_steam_turbine}",
+  "block_entity": "modern_industrialization:lv_steam_turbine",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "energy": {
+   "north": {
+    "max": 51200,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:lv_storage_unit": {
+  "id": "modern_industrialization:lv_storage_unit",
+  "state": "Block{modern_industrialization:lv_storage_unit}",
+  "block_entity": "modern_industrialization:lv_storage_unit",
+  "energy": {
+   "any": {
+    "max": 51200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200000
+   },
+   "down": {
+    "max": 51200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200000
+   },
+   "up": {
+    "max": 51200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200000
+   },
+   "north": {
+    "max": 51200000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 51200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200000
+   },
+   "west": {
+    "max": 51200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200000
+   },
+   "east": {
+    "max": 51200000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200000
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_atomic_transformer": {
+  "id": "modern_industrialization:mv_atomic_transformer",
+  "state": "Block{modern_industrialization:mv_atomic_transformer}",
+  "block_entity": "modern_industrialization:mv_atomic_transformer",
+  "energy": {
+   "any": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 204800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800
+   },
+   "south": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_diesel_generator": {
+  "id": "modern_industrialization:mv_diesel_generator",
+  "state": "Block{modern_industrialization:mv_diesel_generator}",
+  "block_entity": "modern_industrialization:mv_diesel_generator",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "energy": {
+   "north": {
+    "max": 192000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_energy_input_hatch": {
+  "id": "modern_industrialization:mv_energy_input_hatch",
+  "state": "Block{modern_industrialization:mv_energy_input_hatch}",
+  "block_entity": "modern_industrialization:mv_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   },
+   "down": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   },
+   "up": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   },
+   "north": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   },
+   "south": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   },
+   "west": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   },
+   "east": {
+    "max": 1228800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1228800
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_energy_output_hatch": {
+  "id": "modern_industrialization:mv_energy_output_hatch",
+  "state": "Block{modern_industrialization:mv_energy_output_hatch}",
+  "block_entity": "modern_industrialization:mv_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 1228800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_hv_transformer": {
+  "id": "modern_industrialization:mv_hv_transformer",
+  "state": "Block{modern_industrialization:mv_hv_transformer}",
+  "block_entity": "modern_industrialization:mv_hv_transformer",
+  "energy": {
+   "any": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   },
+   "down": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   },
+   "up": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   },
+   "north": {
+    "max": 409600,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   },
+   "west": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   },
+   "east": {
+    "max": 409600,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 409600
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_lv_transformer": {
+  "id": "modern_industrialization:mv_lv_transformer",
+  "state": "Block{modern_industrialization:mv_lv_transformer}",
+  "block_entity": "modern_industrialization:mv_lv_transformer",
+  "energy": {
+   "any": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 102400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 102400
+   },
+   "south": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 102400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_steam_turbine": {
+  "id": "modern_industrialization:mv_steam_turbine",
+  "state": "Block{modern_industrialization:mv_steam_turbine}",
+  "block_entity": "modern_industrialization:mv_steam_turbine",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "energy": {
+   "north": {
+    "max": 204800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    25,
+    38
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:mv_storage_unit": {
+  "id": "modern_industrialization:mv_storage_unit",
+  "state": "Block{modern_industrialization:mv_storage_unit}",
+  "block_entity": "modern_industrialization:mv_storage_unit",
+  "energy": {
+   "any": {
+    "max": 204800000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800000
+   },
+   "down": {
+    "max": 204800000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800000
+   },
+   "up": {
+    "max": 204800000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800000
+   },
+   "north": {
+    "max": 204800000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 204800000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800000
+   },
+   "west": {
+    "max": 204800000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800000
+   },
+   "east": {
+    "max": 204800000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 204800000
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:nuclear_fluid_hatch": {
+  "id": "modern_industrialization:nuclear_fluid_hatch",
+  "state": "Block{modern_industrialization:nuclear_fluid_hatch}",
+  "block_entity": "modern_industrialization:nuclear_fluid_hatch",
+  "fluid": {
+   "up": [
+    64000.0,
+    64000.0,
+    64000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    68,
+    31
+   ],
+   [
+    98,
+    22
+   ],
+   [
+    98,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:nuclear_item_hatch": {
+  "id": "modern_industrialization:nuclear_item_hatch",
+  "state": "Block{modern_industrialization:nuclear_item_hatch}",
+  "block_entity": "modern_industrialization:nuclear_item_hatch",
+  "items": {
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    68,
+    31
+   ],
+   [
+    98,
+    22
+   ],
+   [
+    98,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:nuclear_reactor": {
+  "id": "modern_industrialization:nuclear_reactor",
+  "state": "Block{modern_industrialization:nuclear_reactor}",
+  "block_entity": "modern_industrialization:nuclear_reactor",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    174
+   ],
+   [
+    152,
+    232
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:oil_drilling_rig": {
+  "id": "modern_industrialization:oil_drilling_rig",
+  "state": "Block{modern_industrialization:oil_drilling_rig}",
+  "block_entity": "modern_industrialization:oil_drilling_rig",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:pipe": {
+  "id": "modern_industrialization:pipe",
+  "state": "Block{modern_industrialization:pipe}[camouflaged=false,transparent=false,waterlogged=false]",
+  "block_entity": "modern_industrialization:pipe",
+  "menu": null
+ },
+ "modern_industrialization:plasma_turbine": {
+  "id": "modern_industrialization:plasma_turbine",
+  "state": "Block{modern_industrialization:plasma_turbine}",
+  "block_entity": "modern_industrialization:plasma_turbine",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:polarizer": {
+  "id": "modern_industrialization:polarizer",
+  "state": "Block{modern_industrialization:polarizer}",
+  "block_entity": "modern_industrialization:polarizer",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 51200
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ],
+   [
+    182,
+    79
+   ],
+   [
+    56,
+    23
+   ],
+   [
+    56,
+    41
+   ],
+   [
+    102,
+    32
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:pressurizer": {
+  "id": "modern_industrialization:pressurizer",
+  "state": "Block{modern_industrialization:pressurizer}",
+  "block_entity": "modern_industrialization:pressurizer",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:quantum_barrel": {
+  "id": "modern_industrialization:quantum_barrel",
+  "state": "Block{modern_industrialization:quantum_barrel}",
+  "block_entity": "modern_industrialization:quantum_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:quantum_tank": {
+  "id": "modern_industrialization:quantum_tank",
+  "state": "Block{modern_industrialization:quantum_tank}",
+  "block_entity": "modern_industrialization:quantum_tank",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:replicator": {
+  "id": "modern_industrialization:replicator",
+  "state": "Block{modern_industrialization:replicator}",
+  "block_entity": "modern_industrialization:replicator",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    60,
+    35
+   ],
+   [
+    115,
+    35
+   ],
+   [
+    35,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_crucible": {
+  "id": "modern_industrialization:runic_crucible",
+  "state": "Block{modern_industrialization:runic_crucible}",
+  "block_entity": "modern_industrialization:runic_crucible",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_enchanter": {
+  "id": "modern_industrialization:runic_enchanter",
+  "state": "Block{modern_industrialization:runic_enchanter}",
+  "block_entity": "modern_industrialization:runic_enchanter",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_energy_input_hatch": {
+  "id": "modern_industrialization:runic_energy_input_hatch",
+  "state": "Block{modern_industrialization:runic_energy_input_hatch}",
+  "block_entity": "modern_industrialization:runic_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_energy_output_hatch": {
+  "id": "modern_industrialization:runic_energy_output_hatch",
+  "state": "Block{modern_industrialization:runic_energy_output_hatch}",
+  "block_entity": "modern_industrialization:runic_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_ev_transformer": {
+  "id": "modern_industrialization:runic_ev_transformer",
+  "state": "Block{modern_industrialization:runic_ev_transformer}",
+  "block_entity": "modern_industrialization:runic_ev_transformer",
+  "energy": {
+   "any": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "south": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_fluid_input_hatch": {
+  "id": "modern_industrialization:runic_fluid_input_hatch",
+  "state": "Block{modern_industrialization:runic_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:runic_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    4096000.0
+   ],
+   "down": [
+    4096000.0
+   ],
+   "up": [
+    4096000.0
+   ],
+   "north": [
+    4096000.0
+   ],
+   "south": [
+    4096000.0
+   ],
+   "west": [
+    4096000.0
+   ],
+   "east": [
+    4096000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_fluid_output_hatch": {
+  "id": "modern_industrialization:runic_fluid_output_hatch",
+  "state": "Block{modern_industrialization:runic_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:runic_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    4096000.0
+   ],
+   "down": [
+    4096000.0
+   ],
+   "up": [
+    4096000.0
+   ],
+   "north": [
+    4096000.0
+   ],
+   "south": [
+    4096000.0
+   ],
+   "west": [
+    4096000.0
+   ],
+   "east": [
+    4096000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_item_input_hatch": {
+  "id": "modern_industrialization:runic_item_input_hatch",
+  "state": "Block{modern_industrialization:runic_item_input_hatch}",
+  "block_entity": "modern_industrialization:runic_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    8,
+    17
+   ],
+   [
+    26,
+    17
+   ],
+   [
+    44,
+    17
+   ],
+   [
+    62,
+    17
+   ],
+   [
+    80,
+    17
+   ],
+   [
+    8,
+    35
+   ],
+   [
+    26,
+    35
+   ],
+   [
+    44,
+    35
+   ],
+   [
+    62,
+    35
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    53
+   ],
+   [
+    26,
+    53
+   ],
+   [
+    44,
+    53
+   ],
+   [
+    62,
+    53
+   ],
+   [
+    80,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_item_output_hatch": {
+  "id": "modern_industrialization:runic_item_output_hatch",
+  "state": "Block{modern_industrialization:runic_item_output_hatch}",
+  "block_entity": "modern_industrialization:runic_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 15,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    8,
+    17
+   ],
+   [
+    26,
+    17
+   ],
+   [
+    44,
+    17
+   ],
+   [
+    62,
+    17
+   ],
+   [
+    80,
+    17
+   ],
+   [
+    8,
+    35
+   ],
+   [
+    26,
+    35
+   ],
+   [
+    44,
+    35
+   ],
+   [
+    62,
+    35
+   ],
+   [
+    80,
+    35
+   ],
+   [
+    8,
+    53
+   ],
+   [
+    26,
+    53
+   ],
+   [
+    44,
+    53
+   ],
+   [
+    62,
+    53
+   ],
+   [
+    80,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_storage_unit": {
+  "id": "modern_industrialization:runic_storage_unit",
+  "state": "Block{modern_industrialization:runic_storage_unit}",
+  "block_entity": "modern_industrialization:runic_storage_unit",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:runic_superconductor_transformer": {
+  "id": "modern_industrialization:runic_superconductor_transformer",
+  "state": "Block{modern_industrialization:runic_superconductor_transformer}",
+  "block_entity": "modern_industrialization:runic_superconductor_transformer",
+  "energy": {
+   "any": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   },
+   "down": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   },
+   "up": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   },
+   "north": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   },
+   "west": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   },
+   "east": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:stainless_steel_barrel": {
+  "id": "modern_industrialization:stainless_steel_barrel",
+  "state": "Block{modern_industrialization:stainless_steel_barrel}",
+  "block_entity": "modern_industrialization:stainless_steel_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     131072.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:stainless_steel_tank": {
+  "id": "modern_industrialization:stainless_steel_tank",
+  "state": "Block{modern_industrialization:stainless_steel_tank}",
+  "block_entity": "modern_industrialization:stainless_steel_tank",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:star_altar": {
+  "id": "modern_industrialization:star_altar",
+  "state": "Block{modern_industrialization:star_altar}",
+  "block_entity": "modern_industrialization:star_altar",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steam_blast_furnace": {
+  "id": "modern_industrialization:steam_blast_furnace",
+  "state": "Block{modern_industrialization:steam_blast_furnace}",
+  "block_entity": "modern_industrialization:steam_blast_furnace",
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steam_quarry": {
+  "id": "modern_industrialization:steam_quarry",
+  "state": "Block{modern_industrialization:steam_quarry}",
+  "block_entity": "modern_industrialization:steam_quarry",
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_barrel": {
+  "id": "modern_industrialization:steel_barrel",
+  "state": "Block{modern_industrialization:steel_barrel}",
+  "block_entity": "modern_industrialization:steel_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:steel_boiler": {
+  "id": "modern_industrialization:steel_boiler",
+  "state": "Block{modern_industrialization:steel_boiler}",
+  "block_entity": "modern_industrialization:steel_boiler",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    15,
+    32
+   ],
+   [
+    50,
+    32
+   ],
+   [
+    134,
+    32
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_compressor": {
+  "id": "modern_industrialization:steel_compressor",
+  "state": "Block{modern_industrialization:steel_compressor}",
+  "block_entity": "modern_industrialization:steel_compressor",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_cutting_machine": {
+  "id": "modern_industrialization:steel_cutting_machine",
+  "state": "Block{modern_industrialization:steel_cutting_machine}",
+  "block_entity": "modern_industrialization:steel_cutting_machine",
+  "fluid": {
+   "any": [
+    4000.0,
+    16000.0
+   ],
+   "down": [
+    4000.0,
+    16000.0
+   ],
+   "up": [
+    4000.0,
+    16000.0
+   ],
+   "north": [
+    4000.0,
+    16000.0
+   ],
+   "south": [
+    4000.0,
+    16000.0
+   ],
+   "west": [
+    4000.0,
+    16000.0
+   ],
+   "east": [
+    4000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    60,
+    35
+   ],
+   [
+    120,
+    35
+   ],
+   [
+    12,
+    35
+   ],
+   [
+    40,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_fluid_input_hatch": {
+  "id": "modern_industrialization:steel_fluid_input_hatch",
+  "state": "Block{modern_industrialization:steel_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:steel_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_fluid_output_hatch": {
+  "id": "modern_industrialization:steel_fluid_output_hatch",
+  "state": "Block{modern_industrialization:steel_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:steel_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_furnace": {
+  "id": "modern_industrialization:steel_furnace",
+  "state": "Block{modern_industrialization:steel_furnace}",
+  "block_entity": "modern_industrialization:steel_furnace",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_item_input_hatch": {
+  "id": "modern_industrialization:steel_item_input_hatch",
+  "state": "Block{modern_industrialization:steel_item_input_hatch}",
+  "block_entity": "modern_industrialization:steel_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    30
+   ],
+   [
+    80,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_item_output_hatch": {
+  "id": "modern_industrialization:steel_item_output_hatch",
+  "state": "Block{modern_industrialization:steel_item_output_hatch}",
+  "block_entity": "modern_industrialization:steel_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    30
+   ],
+   [
+    80,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_macerator": {
+  "id": "modern_industrialization:steel_macerator",
+  "state": "Block{modern_industrialization:steel_macerator}",
+  "block_entity": "modern_industrialization:steel_macerator",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    27
+   ],
+   [
+    120,
+    27
+   ],
+   [
+    102,
+    45
+   ],
+   [
+    120,
+    45
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_mixer": {
+  "id": "modern_industrialization:steel_mixer",
+  "state": "Block{modern_industrialization:steel_mixer}",
+  "block_entity": "modern_industrialization:steel_mixer",
+  "fluid": {
+   "any": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    4000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    62,
+    27
+   ],
+   [
+    80,
+    27
+   ],
+   [
+    62,
+    45
+   ],
+   [
+    80,
+    45
+   ],
+   [
+    129,
+    27
+   ],
+   [
+    129,
+    45
+   ],
+   [
+    12,
+    35
+   ],
+   [
+    42,
+    27
+   ],
+   [
+    42,
+    45
+   ],
+   [
+    149,
+    27
+   ],
+   [
+    149,
+    45
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_packer": {
+  "id": "modern_industrialization:steel_packer",
+  "state": "Block{modern_industrialization:steel_packer}",
+  "block_entity": "modern_industrialization:steel_packer",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    18
+   ],
+   [
+    56,
+    36
+   ],
+   [
+    56,
+    54
+   ],
+   [
+    102,
+    36
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    96
+   ],
+   [
+    152,
+    154
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_tank": {
+  "id": "modern_industrialization:steel_tank",
+  "state": "Block{modern_industrialization:steel_tank}",
+  "block_entity": "modern_industrialization:steel_tank",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:steel_unpacker": {
+  "id": "modern_industrialization:steel_unpacker",
+  "state": "Block{modern_industrialization:steel_unpacker}",
+  "block_entity": "modern_industrialization:steel_unpacker",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    36
+   ],
+   [
+    102,
+    27
+   ],
+   [
+    102,
+    45
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_water_pump": {
+  "id": "modern_industrialization:steel_water_pump",
+  "state": "Block{modern_industrialization:steel_water_pump}",
+  "block_entity": "modern_industrialization:steel_water_pump",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    21,
+    30
+   ],
+   [
+    110,
+    30
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:steel_wiremill": {
+  "id": "modern_industrialization:steel_wiremill",
+  "state": "Block{modern_industrialization:steel_wiremill}",
+  "block_entity": "modern_industrialization:steel_wiremill",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    56,
+    35
+   ],
+   [
+    102,
+    35
+   ],
+   [
+    12,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:superconductor_energy_input_hatch": {
+  "id": "modern_industrialization:superconductor_energy_input_hatch",
+  "state": "Block{modern_industrialization:superconductor_energy_input_hatch}",
+  "block_entity": "modern_industrialization:superconductor_energy_input_hatch",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:superconductor_energy_output_hatch": {
+  "id": "modern_industrialization:superconductor_energy_output_hatch",
+  "state": "Block{modern_industrialization:superconductor_energy_output_hatch}",
+  "block_entity": "modern_industrialization:superconductor_energy_output_hatch",
+  "energy": {
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:superconductor_ev_transformer": {
+  "id": "modern_industrialization:superconductor_ev_transformer",
+  "state": "Block{modern_industrialization:superconductor_ev_transformer}",
+  "block_entity": "modern_industrialization:superconductor_ev_transformer",
+  "energy": {
+   "any": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 26214400,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 26214400
+   },
+   "south": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 26214400,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:superconductor_runic_transformer": {
+  "id": "modern_industrialization:superconductor_runic_transformer",
+  "state": "Block{modern_industrialization:superconductor_runic_transformer}",
+  "block_entity": "modern_industrialization:superconductor_runic_transformer",
+  "energy": {
+   "any": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 838860800,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 838860800
+   },
+   "south": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 838860800,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:superconductor_storage_unit": {
+  "id": "modern_industrialization:superconductor_storage_unit",
+  "state": "Block{modern_industrialization:superconductor_storage_unit}",
+  "block_entity": "modern_industrialization:superconductor_storage_unit",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "down": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "up": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "north": {
+    "max": 2147483647,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "west": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   },
+   "east": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 2147483632
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:titanium_barrel": {
+  "id": "modern_industrialization:titanium_barrel",
+  "state": "Block{modern_industrialization:titanium_barrel}",
+  "block_entity": "modern_industrialization:titanium_barrel",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     524288.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "modern_industrialization:titanium_tank": {
+  "id": "modern_industrialization:titanium_tank",
+  "state": "Block{modern_industrialization:titanium_tank}",
+  "block_entity": "modern_industrialization:titanium_tank",
+  "fluid": {
+   "any": [
+    1024000.0
+   ],
+   "down": [
+    1024000.0
+   ],
+   "up": [
+    1024000.0
+   ],
+   "north": [
+    1024000.0
+   ],
+   "south": [
+    1024000.0
+   ],
+   "west": [
+    1024000.0
+   ],
+   "east": [
+    1024000.0
+   ]
+  },
+  "menu": null
+ },
+ "modern_industrialization:turbo_fluid_input_hatch": {
+  "id": "modern_industrialization:turbo_fluid_input_hatch",
+  "state": "Block{modern_industrialization:turbo_fluid_input_hatch}",
+  "block_entity": "modern_industrialization:turbo_fluid_input_hatch",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:turbo_fluid_output_hatch": {
+  "id": "modern_industrialization:turbo_fluid_output_hatch",
+  "state": "Block{modern_industrialization:turbo_fluid_output_hatch}",
+  "block_entity": "modern_industrialization:turbo_fluid_output_hatch",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    80,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:turbo_item_input_hatch": {
+  "id": "modern_industrialization:turbo_item_input_hatch",
+  "state": "Block{modern_industrialization:turbo_item_input_hatch}",
+  "block_entity": "modern_industrialization:turbo_item_input_hatch",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    62,
+    21
+   ],
+   [
+    80,
+    21
+   ],
+   [
+    98,
+    21
+   ],
+   [
+    62,
+    39
+   ],
+   [
+    80,
+    39
+   ],
+   [
+    98,
+    39
+   ],
+   [
+    62,
+    57
+   ],
+   [
+    80,
+    57
+   ],
+   [
+    98,
+    57
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:turbo_item_output_hatch": {
+  "id": "modern_industrialization:turbo_item_output_hatch",
+  "state": "Block{modern_industrialization:turbo_item_output_hatch}",
+  "block_entity": "modern_industrialization:turbo_item_output_hatch",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    62,
+    21
+   ],
+   [
+    80,
+    21
+   ],
+   [
+    98,
+    21
+   ],
+   [
+    62,
+    39
+   ],
+   [
+    80,
+    39
+   ],
+   [
+    98,
+    39
+   ],
+   [
+    62,
+    57
+   ],
+   [
+    80,
+    57
+   ],
+   [
+    98,
+    57
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "modern_industrialization:vacuum_freezer": {
+  "id": "modern_industrialization:vacuum_freezer",
+  "state": "Block{modern_industrialization:vacuum_freezer}",
+  "block_entity": "modern_industrialization:vacuum_freezer",
+  "menu": "modern_industrialization:machine",
+  "slots": [
+   [
+    182,
+    19
+   ],
+   [
+    182,
+    39
+   ],
+   [
+    182,
+    59
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    118
+   ],
+   [
+    152,
+    176
+   ],
+   36
+  ]
+ }
+}

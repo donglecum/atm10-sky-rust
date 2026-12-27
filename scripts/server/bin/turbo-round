@@ -1,0 +1,7 @@
+#!/bin/bash
+# turbo-round "<note>" <profile name>: build the turbo mod into the pack, open the big base, measure, profile, screenshot
+export HZ_PIN=fe2aeab; [ -n "$SKIP_BUILD" ] || ~/horizon/bin/turbo-build | tail -3 | cut -c1-300; grep -E "^error" -A20 ~/horizon/nb-atm10-next.log | head -60 | cut -c1-300; grep -q "^error" ~/horizon/nb-atm10-next.log && exit 1
+~/horizon/bin/hz-quit-timed; ~/horizon/bin/next-start BASE2 700 > ~/horizon/work/start.log 2>&1; head -14 ~/horizon/work/start.log | grep -v "load cond\|replaces" | cut -c1-400
+grep -q "in world" ~/horizon/work/start.log || exit 1
+pgrep -f "bin/gpu-awake" >/dev/null || (setsid nohup ~/horizon/bin/gpu-awake 28800 >/dev/null 2>&1 < /dev/null &)
+NOTE="$1" python3 ~/horizon/bin/big-base.py atm10-next measure; ~/horizon/bin/hz command "/tp @s 48 101 1.5 0 5" >/dev/null; python3 -c "import time;time.sleep(8)"; ~/horizon/bin/prof "$2" 15 3 3; ~/horizon/bin/hz-shot "$2"

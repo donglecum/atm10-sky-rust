@@ -1,0 +1,7 @@
+#!/bin/bash
+# bases "<note>" <profile name>: measure the giant base (BASE2) and the normal base (NORMAL1; built when missing), profile inside both
+export HZ_PIN=fe2aeab; H=~/horizon/bin/hz; pgrep -f "bin/gpu-awake" >/dev/null || (setsid nohup ~/horizon/bin/gpu-awake 28800 >/dev/null 2>&1 < /dev/null &)
+[ -z "$ONLY_NORMAL" ] && { ~/horizon/bin/next-start BASE2 700 > ~/horizon/work/start.log 2>&1; grep -E "in world|CRASH" -A3 ~/horizon/work/start.log | grep -v "load cond" | cut -c1-300; NOTE="$1, giant base" python3 ~/horizon/bin/big-base.py atm10-next measure; $H command "/tp @s 48 101 1.5 0 5" >/dev/null; python3 -c "import time;time.sleep(6)"; ~/horizon/bin/prof "$2-giant" 15 3 4; ~/horizon/bin/hz-shot "$2-giant"; }
+~/horizon/bin/next-start NORMAL1 700 > ~/horizon/work/start.log 2>&1; grep -E "in world|CRASH" -A3 ~/horizon/work/start.log | grep -v "load cond" | cut -c1-300
+[ -f ~/horizon/base-NORMAL1.built ] || { python3 ~/horizon/bin/big-base.py atm10-next build small | tail -2 && $H state | grep -q position && touch ~/horizon/base-NORMAL1.built; python3 -c "import time;time.sleep(15)"; }
+NOTE="$1, normal base" python3 ~/horizon/bin/big-base.py atm10-next measure small; $H command "/tp @s 24 101 1.5 0 5" >/dev/null; python3 -c "import time;time.sleep(6)"; ~/horizon/bin/prof "$2-normal" 15 3 6; ~/horizon/bin/hz-shot "$2-normal"

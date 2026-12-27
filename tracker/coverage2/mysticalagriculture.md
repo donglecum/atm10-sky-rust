@@ -1,0 +1,24 @@
+# mysticalagriculture: 0 of 246 ids missing, 18 exist without the recipe the original has
+
+## Missing ids
+
+
+## Exist, but nothing makes them (the original has a recipe)
+mysticalagriculture:awakened_supremium_axe
+mysticalagriculture:awakened_supremium_boots
+mysticalagriculture:awakened_supremium_bow
+mysticalagriculture:awakened_supremium_chestplate
+mysticalagriculture:awakened_supremium_crossbow
+mysticalagriculture:awakened_supremium_fishing_rod
+mysticalagriculture:awakened_supremium_helmet
+mysticalagriculture:awakened_supremium_hoe
+mysticalagriculture:awakened_supremium_leggings
+mysticalagriculture:awakened_supremium_pickaxe
+mysticalagriculture:awakened_supremium_scythe
+mysticalagriculture:awakened_supremium_shears
+mysticalagriculture:awakened_supremium_shovel
+mysticalagriculture:awakened_supremium_sickle
+mysticalagriculture:awakened_supremium_sword
+mysticalagriculture:awakened_supremium_upgrade
+mysticalagriculture:awakened_supremium_watering_can
+mysticalagriculture:mystical_flower_agglomeratio

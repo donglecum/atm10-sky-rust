@@ -1,0 +1,6 @@
+#!/bin/bash
+# hz-timed-start <instance> <world>: start, print how long until the player is in the world, and the load summary.
+S=$(date +%s); ~/horizon/bin/hz-start "$1" "$2" | cut -c1-300; echo "in world after $(( $(date +%s)-S )) s"
+G=~/.local/share/horizon/instances/$1/logs/latest.log
+grep -E 'wasm mods loaded|resources loaded|content from' $G | cut -c1-230
+grep -iE "stopped its group|panick|refused|crash|past the" $G | cut -c1-260 | head -12

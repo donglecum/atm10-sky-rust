@@ -1,0 +1,3 @@
+#!/bin/bash
+# turbo-into-pack [world]: only the current atm10_turbo into the pack (nothing the helpers packed), build, open the world with drawn-vertices counting
+P="$REPO"; O=~/horizon/work/turbopack; mkdir -p $O; python3 "$P/scripts/server/pack-mod.py" "$P/mods-src/atm10_turbo" $O && cp $O/atm10_turbo.hmod ~/.local/share/horizon/instances/atm10-next/horizon-native-mods/ && NOINSTALL=1 HORIZON_COUNT_DRAWN=~/horizon/work/drawn.txt exec ~/horizon/bin/world-check ${1:-NORMAL1}

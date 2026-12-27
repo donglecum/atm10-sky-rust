@@ -1,0 +1,147 @@
+{
+ "morered:bitwise_and_gate": {
+  "id": "morered:bitwise_and_gate",
+  "state": "Block{morered:bitwise_and_gate}[facing=down,rotation=0]",
+  "block_entity": "morered:bitwise_logic_plate"
+ },
+ "morered:bitwise_diode": {
+  "id": "morered:bitwise_diode",
+  "state": "Block{morered:bitwise_diode}[facing=down,rotation=0]",
+  "block_entity": "morered:bitwise_logic_plate"
+ },
+ "morered:bitwise_not_gate": {
+  "id": "morered:bitwise_not_gate",
+  "state": "Block{morered:bitwise_not_gate}[facing=down,rotation=0]",
+  "block_entity": "morered:bitwise_logic_plate"
+ },
+ "morered:bitwise_or_gate": {
+  "id": "morered:bitwise_or_gate",
+  "state": "Block{morered:bitwise_or_gate}[facing=down,rotation=0]",
+  "block_entity": "morered:bitwise_logic_plate"
+ },
+ "morered:bitwise_xnor_gate": {
+  "id": "morered:bitwise_xnor_gate",
+  "state": "Block{morered:bitwise_xnor_gate}[facing=down,rotation=0]",
+  "block_entity": "morered:bitwise_logic_plate"
+ },
+ "morered:bitwise_xor_gate": {
+  "id": "morered:bitwise_xor_gate",
+  "state": "Block{morered:bitwise_xor_gate}[facing=down,rotation=0]",
+  "block_entity": "morered:bitwise_logic_plate"
+ },
+ "morered:black_network_cable": {
+  "id": "morered:black_network_cable",
+  "state": "Block{morered:black_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:blue_network_cable": {
+  "id": "morered:blue_network_cable",
+  "state": "Block{morered:blue_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:brown_network_cable": {
+  "id": "morered:brown_network_cable",
+  "state": "Block{morered:brown_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:bundled_cable_post": {
+  "id": "morered:bundled_cable_post",
+  "state": "Block{morered:bundled_cable_post}[facing=down,transform=identity]",
+  "block_entity": "morered:bundled_cable_post"
+ },
+ "morered:bundled_cable_relay_plate": {
+  "id": "morered:bundled_cable_relay_plate",
+  "state": "Block{morered:bundled_cable_relay_plate}[facing=down,transform=identity]",
+  "block_entity": "morered:bundled_cable_relay_plate"
+ },
+ "morered:bundled_network_cable": {
+  "id": "morered:bundled_network_cable",
+  "state": "Block{morered:bundled_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:bundled_network_cable"
+ },
+ "morered:cyan_network_cable": {
+  "id": "morered:cyan_network_cable",
+  "state": "Block{morered:cyan_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:gray_network_cable": {
+  "id": "morered:gray_network_cable",
+  "state": "Block{morered:gray_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:green_network_cable": {
+  "id": "morered:green_network_cable",
+  "state": "Block{morered:green_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:light_blue_network_cable": {
+  "id": "morered:light_blue_network_cable",
+  "state": "Block{morered:light_blue_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:light_gray_network_cable": {
+  "id": "morered:light_gray_network_cable",
+  "state": "Block{morered:light_gray_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:lime_network_cable": {
+  "id": "morered:lime_network_cable",
+  "state": "Block{morered:lime_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:magenta_network_cable": {
+  "id": "morered:magenta_network_cable",
+  "state": "Block{morered:magenta_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:orange_network_cable": {
+  "id": "morered:orange_network_cable",
+  "state": "Block{morered:orange_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:pink_network_cable": {
+  "id": "morered:pink_network_cable",
+  "state": "Block{morered:pink_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:purple_network_cable": {
+  "id": "morered:purple_network_cable",
+  "state": "Block{morered:purple_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:red_alloy_wire": {
+  "id": "morered:red_alloy_wire",
+  "state": "Block{morered:red_alloy_wire}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:wire"
+ },
+ "morered:red_network_cable": {
+  "id": "morered:red_network_cable",
+  "state": "Block{morered:red_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:redwire_post": {
+  "id": "morered:redwire_post",
+  "state": "Block{morered:redwire_post}[facing=down,power=0,transform=identity]",
+  "block_entity": "morered:redwire_post"
+ },
+ "morered:redwire_post_plate": {
+  "id": "morered:redwire_post_plate",
+  "state": "Block{morered:redwire_post_plate}[facing=down,power=0,transform=identity]",
+  "block_entity": "morered:redwire_post"
+ },
+ "morered:redwire_post_relay_plate": {
+  "id": "morered:redwire_post_relay_plate",
+  "state": "Block{morered:redwire_post_relay_plate}[facing=down,power=0,transform=identity]",
+  "block_entity": "morered:redwire_post"
+ },
+ "morered:white_network_cable": {
+  "id": "morered:white_network_cable",
+  "state": "Block{morered:white_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ },
+ "morered:yellow_network_cable": {
+  "id": "morered:yellow_network_cable",
+  "state": "Block{morered:yellow_network_cable}[down=false,east=false,north=false,south=false,transform=identity,up=false,west=false]",
+  "block_entity": "morered:colored_network_cable"
+ }
+}

@@ -1,0 +1,126 @@
+# sophisticatedcore: recipes standard ATM10 does not have
+
+## differs (120)
+- `data/sophisticatedbackpacks/recipe/anvil_upgrade.json` -> sophisticatedbackpacks:anvil_upgrade; ours [[["anvil"], 2], [["chest", "trapped_chest"], 1], [["diamond"], 1], [["iron_ingot"], 2], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/auto_smoking_upgrade_from_auto_smelting_upgrade.json` -> sophisticatedbackpacks:auto_smoking_upgrade; ours [[["acacia_log", "acacia_stripped_log", "acacia_stripped_wood", "acacia_wood", "birch_log", "birch_stripped_log", "birch_stripped_wood", "birch_wood",; original: craft
+- `data/sophisticatedbackpacks/recipe/backpack.json` -> sophisticatedbackpacks:backpack; ours [[["chest", "trapped_chest"], 1], [["leather"], 4], [["string"], 4]]; original: craft
+- `data/sophisticatedbackpacks/recipe/crafting_upgrade.json` -> sophisticatedbackpacks:crafting_upgrade; ours [[["chest", "trapped_chest"], 1], [["crafting_table"], 1], [["iron_ingot"], 2], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/deposit_upgrade.json` -> sophisticatedbackpacks:deposit_upgrade; ours [[["chest", "trapped_chest"], 1], [["iron_ingot"], 2], [["piston"], 1], [["redstone"], 2], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/everlasting_upgrade.json` -> sophisticatedbackpacks:everlasting_upgrade; ours [[["end_crystal"], 4], [["nether_star"], 4], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/inception_upgrade.json` -> sophisticatedbackpacks:inception_upgrade; ours [[["diamond"], 3], [["ender_eye"], 4], [["nether_star"], 1], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/pump_upgrade.json` -> sophisticatedbackpacks:pump_upgrade; ours [[["black_stained_glass", "blue_stained_glass", "brown_stained_glass", "cyan_stained_glass", "glass", "gray_stained_glass", "green_stained_glass", "li; original: craft
+- `data/sophisticatedbackpacks/recipe/refill_upgrade.json` -> sophisticatedbackpacks:refill_upgrade; ours [[["chest", "trapped_chest"], 1], [["ender_pearl"], 1], [["iron_ingot"], 2], [["redstone"], 2], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/restock_upgrade.json` -> sophisticatedbackpacks:restock_upgrade; ours [[["chest", "trapped_chest"], 1], [["iron_ingot"], 2], [["redstone"], 2], [["sticky_piston"], 1], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/smithing_upgrade.json` -> sophisticatedbackpacks:smithing_upgrade; ours [[["chest", "trapped_chest"], 1], [["iron_ingot"], 2], [["smithing_table"], 1], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/smoking_upgrade_from_smelting_upgrade.json` -> sophisticatedbackpacks:smoking_upgrade; ours [[["acacia_log", "acacia_stripped_log", "acacia_stripped_wood", "acacia_wood", "birch_log", "birch_stripped_log", "birch_stripped_wood", "birch_wood",; original: craft
+- `data/sophisticatedbackpacks/recipe/stack_downgrade_tier_1.json` -> sophisticatedbackpacks:stack_downgrade_tier_1; ours [[["flint"], 3], [["stick"], 5], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/stack_downgrade_tier_2.json` -> sophisticatedbackpacks:stack_downgrade_tier_2; ours [[["flint"], 4], [["stick"], 4], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/stack_downgrade_tier_3.json` -> sophisticatedbackpacks:stack_downgrade_tier_3; ours [[["flint"], 5], [["stick"], 3], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedbackpacks/recipe/tank_upgrade.json` -> sophisticatedbackpacks:tank_upgrade; ours [[["black_stained_glass", "blue_stained_glass", "brown_stained_glass", "cyan_stained_glass", "glass", "gray_stained_glass", "green_stained_glass", "li; original: craft
+- `data/sophisticatedstorage/recipe/acacia_barrel.json` -> sophisticatedstorage:barrel; ours [[["acacia_planks"], 6], [["acacia_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/acacia_chest.json` -> sophisticatedstorage:chest; ours [[["acacia_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/acacia_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["acacia_planks"], 7], [["acacia_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/acacia_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["acacia_planks"], 6], [["acacia_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/acacia_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["acacia_planks"], 5], [["acacia_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/acacia_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["acacia_planks"], 4], [["acacia_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/bamboo_barrel.json` -> sophisticatedstorage:barrel; ours [[["bamboo_planks"], 6], [["bamboo_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/bamboo_chest.json` -> sophisticatedstorage:chest; ours [[["bamboo_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/bamboo_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["bamboo_planks"], 7], [["bamboo_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/bamboo_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["bamboo_planks"], 6], [["bamboo_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/bamboo_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["bamboo_planks"], 5], [["bamboo_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/bamboo_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["bamboo_planks"], 4], [["bamboo_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/basic_tier_upgrade.json` -> sophisticatedstorage:basic_tier_upgrade; ours [[["redstone_torch"], 1], [["stick"], 4]]; original: craft
+- `data/sophisticatedstorage/recipe/basic_to_copper_tier_upgrade.json` -> sophisticatedstorage:basic_to_copper_tier_upgrade; ours [[["copper_ingot"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/basic_to_iron_tier_upgrade.json` -> sophisticatedstorage:basic_to_iron_tier_upgrade; ours [[["iron_ingot"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/birch_barrel.json` -> sophisticatedstorage:barrel; ours [[["birch_planks"], 6], [["birch_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/birch_chest.json` -> sophisticatedstorage:chest; ours [[["birch_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/birch_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["birch_planks"], 7], [["birch_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/birch_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["birch_planks"], 6], [["birch_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/birch_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["birch_planks"], 5], [["birch_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/birch_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["birch_planks"], 4], [["birch_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/black_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["black_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/blue_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["blue_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/brown_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["brown_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cherry_barrel.json` -> sophisticatedstorage:barrel; ours [[["cherry_planks"], 6], [["cherry_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cherry_chest.json` -> sophisticatedstorage:chest; ours [[["cherry_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cherry_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["cherry_planks"], 7], [["cherry_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cherry_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["cherry_planks"], 6], [["cherry_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cherry_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["cherry_planks"], 5], [["cherry_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cherry_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["cherry_planks"], 4], [["cherry_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/controller.json` -> sophisticatedstorage:controller; ours [[["andesite", "deepslate", "diorite", "granite", "stone", "tuff"], 4], [["barrel", "chest"], 1], [["comparator"], 2], [["planks"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/copper_to_iron_tier_upgrade.json` -> sophisticatedstorage:copper_to_iron_tier_upgrade; ours [[["iron_ingot"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crafting_upgrade.json` -> sophisticatedstorage:crafting_upgrade; ours [[["chest", "trapped_chest"], 1], [["crafting_table"], 1], [["iron_ingot"], 2], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crimson_barrel.json` -> sophisticatedstorage:barrel; ours [[["crimson_planks"], 6], [["crimson_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crimson_chest.json` -> sophisticatedstorage:chest; ours [[["crimson_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crimson_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["crimson_planks"], 7], [["crimson_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crimson_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["crimson_planks"], 6], [["crimson_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crimson_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["crimson_planks"], 5], [["crimson_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/crimson_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["crimson_planks"], 4], [["crimson_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/cyan_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["cyan_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/dark_oak_barrel.json` -> sophisticatedstorage:barrel; ours [[["dark_oak_planks"], 6], [["dark_oak_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/dark_oak_chest.json` -> sophisticatedstorage:chest; ours [[["dark_oak_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/dark_oak_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["dark_oak_planks"], 7], [["dark_oak_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/dark_oak_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["dark_oak_planks"], 6], [["dark_oak_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/dark_oak_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["dark_oak_planks"], 5], [["dark_oak_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/dark_oak_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["dark_oak_planks"], 4], [["dark_oak_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/diamond_to_netherite_tier_upgrade.json` -> sophisticatedstorage:diamond_to_netherite_tier_upgrade; ours [[["netherite_ingot"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/gold_to_diamond_tier_upgrade.json` -> sophisticatedstorage:gold_to_diamond_tier_upgrade; ours [[["diamond"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/gray_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["gray_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/green_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["green_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/iron_to_gold_tier_upgrade.json` -> sophisticatedstorage:iron_to_gold_tier_upgrade; ours [[["gold_ingot"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/jungle_barrel.json` -> sophisticatedstorage:barrel; ours [[["jungle_planks"], 6], [["jungle_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/jungle_chest.json` -> sophisticatedstorage:chest; ours [[["jungle_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/jungle_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["jungle_planks"], 7], [["jungle_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/jungle_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["jungle_planks"], 6], [["jungle_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/jungle_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["jungle_planks"], 5], [["jungle_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/jungle_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["jungle_planks"], 4], [["jungle_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/light_blue_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["light_blue_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/light_gray_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["light_gray_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/lime_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["lime_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/magenta_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["magenta_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/mangrove_barrel.json` -> sophisticatedstorage:barrel; ours [[["mangrove_planks"], 6], [["mangrove_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/mangrove_chest.json` -> sophisticatedstorage:chest; ours [[["mangrove_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/mangrove_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["mangrove_planks"], 7], [["mangrove_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/mangrove_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["mangrove_planks"], 6], [["mangrove_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/mangrove_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["mangrove_planks"], 5], [["mangrove_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/mangrove_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["mangrove_planks"], 4], [["mangrove_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_barrel.json` -> sophisticatedstorage:barrel; ours [[["oak_planks"], 6], [["oak_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_chest.json` -> sophisticatedstorage:chest; ours [[["oak_planks"], 8], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_chest_from_vanilla_chest.json` -> sophisticatedstorage:chest; ours [[["chest"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["oak_planks"], 7], [["oak_slab"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["oak_planks"], 6], [["oak_slab"], 2], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["oak_planks"], 5], [["oak_slab"], 3], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/oak_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["oak_planks"], 4], [["oak_slab"], 4], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/orange_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["orange_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/paintbrush.json` -> sophisticatedstorage:paintbrush; ours [[["stick"], 2], [["wool"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/pink_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["pink_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/purple_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["purple_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/red_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["red_shulker_box"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/shulker_box.json` -> sophisticatedstorage:shulker_box; ours [[["chest", "trapped_chest"], 1], [["redstone_torch"], 1], [["shulker_shell"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/shulker_box_from_vanilla_shulker_box.json` -> sophisticatedstorage:shulker_box; ours [[["redstone_torch"], 1], [["shulker_box"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_barrel.json` -> sophisticatedstorage:barrel; ours [[["redstone_torch"], 1], [["spruce_planks"], 6], [["spruce_slab"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_barrel_from_vanilla_barrel.json` -> sophisticatedstorage:barrel; ours [[["barrel"], 1], [["redstone_torch"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_chest.json` -> sophisticatedstorage:chest; ours [[["redstone_torch"], 1], [["spruce_planks"], 8]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["redstone_torch"], 1], [["spruce_planks"], 7], [["spruce_slab"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["redstone_torch"], 1], [["spruce_planks"], 6], [["spruce_slab"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["redstone_torch"], 1], [["spruce_planks"], 5], [["spruce_slab"], 3]]; original: craft
+- `data/sophisticatedstorage/recipe/spruce_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["redstone_torch"], 1], [["spruce_planks"], 4], [["spruce_slab"], 4]]; original: craft
+- `data/sophisticatedstorage/recipe/stack_downgrade_tier_1.json` -> sophisticatedstorage:stack_downgrade_tier_1; ours [[["flint"], 3], [["stick"], 5], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/stack_downgrade_tier_2.json` -> sophisticatedstorage:stack_downgrade_tier_2; ours [[["flint"], 4], [["stick"], 4], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/stack_downgrade_tier_3.json` -> sophisticatedstorage:stack_downgrade_tier_3; ours [[["flint"], 5], [["stick"], 3], [["upgrade_base"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/storage_input.json` -> sophisticatedstorage:storage_input; ours [[["andesite", "deepslate", "diorite", "granite", "stone", "tuff"], 4], [["barrel", "chest"], 1], [["gold_ingot"], 1], [["planks"], 2], [["repeater"],; original: craft
+- `data/sophisticatedstorage/recipe/storage_io.json` -> sophisticatedstorage:storage_io; ours [[["andesite", "deepslate", "diorite", "granite", "stone", "tuff"], 4], [["barrel", "chest"], 1], [["gold_ingot"], 1], [["planks"], 2], [["repeater"],; original: craft
+- `data/sophisticatedstorage/recipe/storage_link.json` -> sophisticatedstorage:storage_link; ours [[["andesite", "deepslate", "diorite", "granite", "stone", "tuff"], 1], [["ender_pearl"], 1], [["planks"], 1], [["repeater"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/storage_output.json` -> sophisticatedstorage:storage_output; ours [[["andesite", "deepslate", "diorite", "granite", "stone", "tuff"], 4], [["barrel", "chest"], 1], [["gold_ingot"], 1], [["planks"], 2], [["repeater"],; original: craft
+- `data/sophisticatedstorage/recipe/storage_tool.json` -> sophisticatedstorage:storage_tool; ours [[["ender_pearl"], 1], [["iron_ingot"], 1], [["redstone_torch"], 1], [["stick"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/warped_barrel.json` -> sophisticatedstorage:barrel; ours [[["redstone_torch"], 1], [["warped_planks"], 6], [["warped_slab"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/warped_chest.json` -> sophisticatedstorage:chest; ours [[["redstone_torch"], 1], [["warped_planks"], 8]]; original: craft
+- `data/sophisticatedstorage/recipe/warped_limited_barrel_1.json` -> sophisticatedstorage:limited_barrel_1; ours [[["redstone_torch"], 1], [["warped_planks"], 7], [["warped_slab"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/warped_limited_barrel_2.json` -> sophisticatedstorage:limited_barrel_2; ours [[["redstone_torch"], 1], [["warped_planks"], 6], [["warped_slab"], 2]]; original: craft
+- `data/sophisticatedstorage/recipe/warped_limited_barrel_3.json` -> sophisticatedstorage:limited_barrel_3; ours [[["redstone_torch"], 1], [["warped_planks"], 5], [["warped_slab"], 3]]; original: craft
+- `data/sophisticatedstorage/recipe/warped_limited_barrel_4.json` -> sophisticatedstorage:limited_barrel_4; ours [[["redstone_torch"], 1], [["warped_planks"], 4], [["warped_slab"], 4]]; original: craft
+- `data/sophisticatedstorage/recipe/white_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["redstone_torch"], 1], [["white_shulker_box"], 1]]; original: craft
+- `data/sophisticatedstorage/recipe/yellow_shulker_box_to_sophisticated.json` -> sophisticatedstorage:shulker_box; ours [[["redstone_torch"], 1], [["yellow_shulker_box"], 1]]; original: craft
+
+## shortcut (1)
+- `data/sophisticatedbackpacks/recipe/netherite_backpack.json` -> sophisticatedbackpacks:netherite_backpack; ours [["netherite_upgrade_smithing_template"], ["diamond_backpack"], ["netherite_ingot"]]; original: sophisticatedbackpacks:smithing_backpack_upgrade

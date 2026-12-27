@@ -1,0 +1,42 @@
+# draconicevolution: 0 of 182 ids missing, 36 exist without the recipe the original has
+
+## Missing ids
+
+
+## Exist, but nothing makes them (the original has a recipe)
+draconicevolution:advanced_dislocator
+draconicevolution:awakened_core
+draconicevolution:awakened_crafting_injector
+draconicevolution:chaotic_axe
+draconicevolution:chaotic_bow
+draconicevolution:chaotic_capacitor
+draconicevolution:chaotic_chestpiece
+draconicevolution:chaotic_core
+draconicevolution:chaotic_crafting_injector
+draconicevolution:chaotic_hoe
+draconicevolution:chaotic_pickaxe
+draconicevolution:chaotic_shovel
+draconicevolution:chaotic_staff
+draconicevolution:chaotic_sword
+draconicevolution:draconic_axe
+draconicevolution:draconic_bow
+draconicevolution:draconic_capacitor
+draconicevolution:draconic_chestpiece
+draconicevolution:draconic_hoe
+draconicevolution:draconic_pickaxe
+draconicevolution:draconic_shovel
+draconicevolution:draconic_staff
+draconicevolution:draconic_sword
+draconicevolution:draconium_chest
+draconicevolution:reactor_core
+draconicevolution:reactor_injector
+draconicevolution:reactor_stabilizer
+draconicevolution:wyvern_axe
+draconicevolution:wyvern_bow
+draconicevolution:wyvern_capacitor
+draconicevolution:wyvern_chestpiece
+draconicevolution:wyvern_crafting_injector
+draconicevolution:wyvern_hoe
+draconicevolution:wyvern_pickaxe
+draconicevolution:wyvern_shovel
+draconicevolution:wyvern_sword

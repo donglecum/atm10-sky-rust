@@ -1,0 +1,14 @@
+#!/bin/bash
+# rcargo <cargo arguments>: like cargo, but compiles and tests on the rented machine (same folders there; its build files stay, so the
+# second build of a mod is quick). Start it inside a mod's folder. Without the machine it runs cargo here. Nothing is copied back.
+W=~/horizon/work/vast; . ~/.cargo/env; export LC_ALL=C
+R=$PWD; while [ "$R" != / ] && [ ! -f "$R/horizon-mod.toml" ]; do R=$(dirname "$R"); done; [ "$R" = / ] && { echo "rcargo: start it inside a mod's folder (one with horizon-mod.toml)" >&2; exec cargo "$@"; } # it copies the folder it stands in: once a helper sent the whole project
+P="$REPO"; TOP=$R; EX=()
+case "$R" in */horizon/work/addon/*) TOP="$HOME/horizon/work/addon/$(sed 's#.*/work/addon/##; s#/.*##' <<< "$R")"; EX=(--exclude=/target);; esac
+S=$(cat $W/ssh2.cmd 2>/dev/null); E=${S% *}; H=${S##* }
+local_run(){ echo "rcargo: rented machine not reachable, compiling here" >&2; exec cargo "$@"; }
+[ -n "$S" ] && [ ! -f $W/no-remote ] || local_run "$@"
+$E $H "mkdir -p $(printf %q "$TOP")" 2>/dev/null && rsync -a -s --timeout=60 --delete --exclude=target --exclude=.git "${EX[@]}" -e "$E" "$TOP/" "$H:$TOP/" 2>/dev/null || local_run "$@"
+A=$(printf '%q ' "$@"); N=$(basename "$TOP")
+$E $H "cd $(printf %q "$PWD") && export PATH=/root/.cargo/bin:\$PATH CARGO_TERM_COLOR=never CARGO_TARGET_DIR=/m/target/$N RUSTC_WRAPPER= CARGO_BUILD_RUSTC_WRAPPER= CARGO_BUILD_JOBS=6 CARGO_INCREMENTAL=0 && nice cargo $A" 2> >(grep -vE "Welcome to vast|Have fun|authentication fails" >&2); C=$?
+[ $C = 255 ] && local_run "$@"; exit $C

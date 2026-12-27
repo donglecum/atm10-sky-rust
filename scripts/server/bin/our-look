@@ -1,0 +1,33 @@
+#!/usr/bin/env python3
+"""our-look <regex> [--all] [--max N]: puts each block of tracker/java on a stand in OUR running game (hz-start ...), takes a picture of it and of its menu and compares the menu's slots with the measured ones.
+tracker/ours/shots/<mod>/<block>.{world,menu}.png; tracker/ours/<mod>.md: unknown blocks, menus missing or too many, slots at other places. Skips colour variants unless --all."""
+import json, pathlib, re, subprocess, sys, time
+P = pathlib.Path("$REPO/tracker"); HZ = str(pathlib.Path.home() / "horizon/bin/hz"); A = sys.argv[1:]; RE = re.compile(A[0]); MAX = int(A[A.index("--max") + 1]) if "--max" in A else 10**6
+COL = re.compile(r"(?:^|[/_])(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)_|_(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)$")
+def hz(*a):
+    r = subprocess.run([HZ, *map(str, a)], capture_output=True, text=True)
+    try: return json.loads(r.stdout)
+    except ValueError: return {"error": (r.stderr or r.stdout).strip()[:300]}
+def say(c): return " | ".join(hz("command", c).get("chat", []))
+hz("close"); hz("options-set", "guiScale", 2); hz("options-set", "chatVisibility", "hidden")
+for c in ["/gamemode creative", "/execute in minecraft:overworld run tp @s 2.6 125 -2.2 40 25", "/gamerule doMobSpawning false", "/gamerule doDaylightCycle false", "/time set 6000", "/weather clear", "/clear", "/effect give @s minecraft:night_vision infinite 1 true"]: say(c)
+time.sleep(4); say("/fill -6 119 -6 6 119 6 minecraft:smooth_stone"); say("/fill -6 120 -6 6 125 6 minecraft:air"); say("/tp @s 2.6 120 -2.2 40 25"); time.sleep(1)
+ids = []
+for f in sorted((P / "java").glob("*.json")):
+    if f.stem != "bad": ids += [(i, d) for i, d in json.loads(f.read_text()).items() if RE.search(i) and ("--all" in A or not COL.search(i.split(":")[1]))]
+raw = "/tmp/claude-1000/our-look.png"; notes, count = {}, {}
+def shot(path, crop): hz("screenshot", raw); subprocess.run(["convert", raw, "-gravity", "center", "-crop", crop, "+repage", str(path)])
+for i, d in ids[:MAX]:
+    ns, name = i.split(":"); name = name.replace("/", "_"); o = P / "ours/shots" / ns; o.mkdir(parents=True, exist_ok=True); note = notes.setdefault(ns, []); c = count.setdefault(ns, dict.fromkeys(("blocks", "unknown", "menu same", "menu differs"), 0)); c["blocks"] += 1
+    say("/setblock 0 120 0 minecraft:air"); said = say(f"/setblock 0 120 0 {i}")
+    if re.search("nknown|xpected|nvalid", said): note.append(f"{i}: block unknown here ({said[:80]})"); c["unknown"] += 1; continue
+    time.sleep(0.25); shot(o / f"{name}.world.png", "496x448+0+0")
+    hz("interact", 0, 120, 0); time.sleep(0.25); s = hz("screen"); g = o / f"{name}.menu.png"; g.unlink(missing_ok=True)
+    kind = str(s.get("screen")); opened = kind not in ("None", "null", "none", "game", "playing", "") and "error" not in s
+    if opened: shot(g, "1000x720+0+0")
+    want = d.get("menu")
+    if "menu" in d and bool(want) != opened: note.append(f"{i}: Java {'opens ' + want if want else 'opens no menu'}, ours {'opens ' + kind if opened else 'opens none'}"); c["menu differs"] += 1
+    elif "menu" in d: c["menu same"] += 1
+    if opened: hz("close")
+for ns, l in notes.items():
+    c = count[ns]; c.pop("seen", None); (P / "ours" / f"{ns}.md").write_text(f"# {ns}: our game against the measured original ({time.strftime('%Y-%m-%d %H:%M')})\n{c}\n\n" + "\n".join(l) + "\n"); print(ns, c)

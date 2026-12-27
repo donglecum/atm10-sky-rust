@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""look-sheets [ns ...]: pairs tracker/java/shots with tracker/ours/shots into sheets original | ours: tracker/ours/sheets/<mod>/{world,menu}<n>.png (6 blocks each)"""
+import pathlib, sys
+from PIL import Image, ImageDraw
+P = pathlib.Path("$REPO/tracker")
+for u in sorted((P / "ours/shots").iterdir()):
+    ns = u.name
+    if sys.argv[1:] and ns not in sys.argv[1:]: continue
+    J = P / "java/shots" / ns; out = P / "ours/sheets" / ns; out.mkdir(parents=True, exist_ok=True); [f.unlink() for f in out.glob("*.png")]
+    for k in ("world", "menu"):
+        have = sorted(n for n in {f.name[:-len(f".{k}.png")] for f in u.glob(f"*.{k}.png")} | ({f.name[:-9] for f in J.glob("*.menu.png")} & {f.name[:-10] for f in u.glob("*.world.png")} if k == "menu" else set()) if (J / f"{n}.{k}.png").exists())
+        size = "300x270" if k == "world" else "500x380"
+        for at in range(0, len(have), 6):
+            W, H = map(int, size.split("x")); part = have[at:at + 6]; rows = (len(part) + 1) // 2
+            S = Image.new("RGB", (4 * (W + 6), rows * (H + 6)), (20, 20, 20)); w = ImageDraw.Draw(S)
+            for q, n in enumerate(part):
+                for side, d in enumerate((J, u)):
+                    x, y = (q % 2 * 2 + side) * (W + 6) + 3, q // 2 * (H + 6) + 3; f = d / f"{n}.{k}.png"
+                    if f.exists():
+                        im = Image.open(f).convert("RGB"); im.thumbnail((W, H)); S.paste(im, (x + (W - im.width) // 2, y + (H - im.height) // 2))
+                    else: w.rectangle((x, y, x + W, y + H), fill=(90, 0, 0))
+                    t = f"{('ATM10', 'OURS')[side]} {n}"; w.rectangle((x, y, x + 6 * len(t) + 6, y + 13), fill=(0, 0, 0)); w.text((x + 3, y + 1), t, fill=(255, 255, 255))
+            S.save(out / f"{k}{at // 6 + 1}.png")
+    print(ns, len(list(out.glob("*.png"))), "sheets")

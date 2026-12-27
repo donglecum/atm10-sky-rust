@@ -1,0 +1,217 @@
+{
+ "silentgems:alexandrite_redstone_teleporter": {
+  "id": "silentgems:alexandrite_redstone_teleporter",
+  "state": "Block{silentgems:alexandrite_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:alexandrite_teleporter": {
+  "id": "silentgems:alexandrite_teleporter",
+  "state": "Block{silentgems:alexandrite_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:ammolite_redstone_teleporter": {
+  "id": "silentgems:ammolite_redstone_teleporter",
+  "state": "Block{silentgems:ammolite_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:ammolite_teleporter": {
+  "id": "silentgems:ammolite_teleporter",
+  "state": "Block{silentgems:ammolite_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:aquamarine_redstone_teleporter": {
+  "id": "silentgems:aquamarine_redstone_teleporter",
+  "state": "Block{silentgems:aquamarine_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:aquamarine_teleporter": {
+  "id": "silentgems:aquamarine_teleporter",
+  "state": "Block{silentgems:aquamarine_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:black_diamond_redstone_teleporter": {
+  "id": "silentgems:black_diamond_redstone_teleporter",
+  "state": "Block{silentgems:black_diamond_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:black_diamond_teleporter": {
+  "id": "silentgems:black_diamond_teleporter",
+  "state": "Block{silentgems:black_diamond_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:carnelian_redstone_teleporter": {
+  "id": "silentgems:carnelian_redstone_teleporter",
+  "state": "Block{silentgems:carnelian_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:carnelian_teleporter": {
+  "id": "silentgems:carnelian_teleporter",
+  "state": "Block{silentgems:carnelian_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:citrine_redstone_teleporter": {
+  "id": "silentgems:citrine_redstone_teleporter",
+  "state": "Block{silentgems:citrine_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:citrine_teleporter": {
+  "id": "silentgems:citrine_teleporter",
+  "state": "Block{silentgems:citrine_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:garnet_redstone_teleporter": {
+  "id": "silentgems:garnet_redstone_teleporter",
+  "state": "Block{silentgems:garnet_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:garnet_teleporter": {
+  "id": "silentgems:garnet_teleporter",
+  "state": "Block{silentgems:garnet_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:heliodor_redstone_teleporter": {
+  "id": "silentgems:heliodor_redstone_teleporter",
+  "state": "Block{silentgems:heliodor_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:heliodor_teleporter": {
+  "id": "silentgems:heliodor_teleporter",
+  "state": "Block{silentgems:heliodor_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:iolite_redstone_teleporter": {
+  "id": "silentgems:iolite_redstone_teleporter",
+  "state": "Block{silentgems:iolite_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:iolite_teleporter": {
+  "id": "silentgems:iolite_teleporter",
+  "state": "Block{silentgems:iolite_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:kyanite_redstone_teleporter": {
+  "id": "silentgems:kyanite_redstone_teleporter",
+  "state": "Block{silentgems:kyanite_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:kyanite_teleporter": {
+  "id": "silentgems:kyanite_teleporter",
+  "state": "Block{silentgems:kyanite_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:moldavite_redstone_teleporter": {
+  "id": "silentgems:moldavite_redstone_teleporter",
+  "state": "Block{silentgems:moldavite_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:moldavite_teleporter": {
+  "id": "silentgems:moldavite_teleporter",
+  "state": "Block{silentgems:moldavite_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:opal_redstone_teleporter": {
+  "id": "silentgems:opal_redstone_teleporter",
+  "state": "Block{silentgems:opal_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:opal_teleporter": {
+  "id": "silentgems:opal_teleporter",
+  "state": "Block{silentgems:opal_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:pearl_redstone_teleporter": {
+  "id": "silentgems:pearl_redstone_teleporter",
+  "state": "Block{silentgems:pearl_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:pearl_teleporter": {
+  "id": "silentgems:pearl_teleporter",
+  "state": "Block{silentgems:pearl_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:peridot_redstone_teleporter": {
+  "id": "silentgems:peridot_redstone_teleporter",
+  "state": "Block{silentgems:peridot_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:peridot_teleporter": {
+  "id": "silentgems:peridot_teleporter",
+  "state": "Block{silentgems:peridot_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:rose_quartz_redstone_teleporter": {
+  "id": "silentgems:rose_quartz_redstone_teleporter",
+  "state": "Block{silentgems:rose_quartz_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:rose_quartz_teleporter": {
+  "id": "silentgems:rose_quartz_teleporter",
+  "state": "Block{silentgems:rose_quartz_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:ruby_redstone_teleporter": {
+  "id": "silentgems:ruby_redstone_teleporter",
+  "state": "Block{silentgems:ruby_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:ruby_teleporter": {
+  "id": "silentgems:ruby_teleporter",
+  "state": "Block{silentgems:ruby_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:sapphire_redstone_teleporter": {
+  "id": "silentgems:sapphire_redstone_teleporter",
+  "state": "Block{silentgems:sapphire_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:sapphire_teleporter": {
+  "id": "silentgems:sapphire_teleporter",
+  "state": "Block{silentgems:sapphire_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:tanzanite_redstone_teleporter": {
+  "id": "silentgems:tanzanite_redstone_teleporter",
+  "state": "Block{silentgems:tanzanite_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:tanzanite_teleporter": {
+  "id": "silentgems:tanzanite_teleporter",
+  "state": "Block{silentgems:tanzanite_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:teleporter_anchor": {
+  "id": "silentgems:teleporter_anchor",
+  "state": "Block{silentgems:teleporter_anchor}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:topaz_redstone_teleporter": {
+  "id": "silentgems:topaz_redstone_teleporter",
+  "state": "Block{silentgems:topaz_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:topaz_teleporter": {
+  "id": "silentgems:topaz_teleporter",
+  "state": "Block{silentgems:topaz_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:turquoise_redstone_teleporter": {
+  "id": "silentgems:turquoise_redstone_teleporter",
+  "state": "Block{silentgems:turquoise_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:turquoise_teleporter": {
+  "id": "silentgems:turquoise_teleporter",
+  "state": "Block{silentgems:turquoise_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:white_diamond_redstone_teleporter": {
+  "id": "silentgems:white_diamond_redstone_teleporter",
+  "state": "Block{silentgems:white_diamond_redstone_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ },
+ "silentgems:white_diamond_teleporter": {
+  "id": "silentgems:white_diamond_teleporter",
+  "state": "Block{silentgems:white_diamond_teleporter}[facing=north,triggered=false]",
+  "block_entity": "silentgems:teleporter"
+ }
+}

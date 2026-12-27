@@ -1,0 +1,12 @@
+{
+ "redstonepen:control_box": {
+  "id": "redstonepen:control_box",
+  "state": "Block{redstonepen:control_box}[facing=north,powered=false,rotation=0,state=0,waterlogged=false]",
+  "block_entity": "redstonepen:tet_control_box"
+ },
+ "redstonepen:track": {
+  "id": "redstonepen:track",
+  "state": "Block{redstonepen:track}[waterlogged=false]",
+  "block_entity": "redstonepen:tet_track"
+ }
+}

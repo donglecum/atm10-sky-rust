@@ -1,0 +1,20 @@
+{
+ "crystalix:bordered_crystalix_glass": {
+  "id": "crystalix:bordered_crystalix_glass",
+  "state": "Block{crystalix:bordered_crystalix_glass}[ghost=block_all,invisible=false,light=none,shadeless=false,transparent=true,waterlogged=false]",
+  "block_entity": "crystalix:glass_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "crystalix:clear_crystalix_glass": {
+  "id": "crystalix:clear_crystalix_glass",
+  "state": "Block{crystalix:clear_crystalix_glass}[ghost=block_all,invisible=false,light=none,shadeless=false,transparent=true,waterlogged=false]",
+  "block_entity": "crystalix:glass_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "crystalix:crystalix_glass": {
+  "id": "crystalix:crystalix_glass",
+  "state": "Block{crystalix:crystalix_glass}[ghost=block_all,invisible=false,light=none,shadeless=false,transparent=true,waterlogged=false]",
+  "block_entity": "crystalix:glass_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "rangedpumps:pump": {
+  "id": "rangedpumps:pump",
+  "state": "Block{rangedpumps:pump}",
+  "block_entity": "rangedpumps:pump",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "down": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "up": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "north": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "south": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "west": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   },
+   "east": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 32000
+   }
+  },
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  }
+ }
+}

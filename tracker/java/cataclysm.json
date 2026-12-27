@@ -1,0 +1,135 @@
+{
+ "cataclysm:abyssal_egg": {
+  "id": "cataclysm:abyssal_egg",
+  "state": "Block{cataclysm:abyssal_egg}[hatch=0,waterlogged=false]",
+  "block_entity": "cataclysm:abyssal_egg",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:altar_of_abyss": {
+  "id": "cataclysm:altar_of_abyss",
+  "state": "Block{cataclysm:altar_of_abyss}[facing=north,waterlogged=false]",
+  "block_entity": "cataclysm:altar_of_abyss",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:altar_of_amethyst": {
+  "id": "cataclysm:altar_of_amethyst",
+  "state": "Block{cataclysm:altar_of_amethyst}[facing=north]",
+  "block_entity": "cataclysm:altar_of_amethyst",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:altar_of_fire": {
+  "id": "cataclysm:altar_of_fire",
+  "state": "Block{cataclysm:altar_of_fire}",
+  "block_entity": "cataclysm:altar_of_fire",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:altar_of_void": {
+  "id": "cataclysm:altar_of_void",
+  "error": "cannot stand alone",
+  "state": "Block{minecraft:air}"
+ },
+ "cataclysm:aptrgangr_head": {
+  "id": "cataclysm:aptrgangr_head",
+  "state": "Block{cataclysm:aptrgangr_head}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "cataclysm:cataclysm_skull",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:aptrgangr_wall_head": {
+  "id": "cataclysm:aptrgangr_wall_head",
+  "state": "Block{cataclysm:aptrgangr_wall_head}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "cataclysm:cataclysm_skull",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:cursed_tombstone": {
+  "id": "cataclysm:cursed_tombstone",
+  "state": "Block{cataclysm:cursed_tombstone}[facing=north,lit=false,powered=false]",
+  "block_entity": "cataclysm:cursed_tombstone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:door_of_seal": {
+  "id": "cataclysm:door_of_seal",
+  "state": "Block{cataclysm:door_of_seal}[door_part=center,facing=north,lit=false,open=false,y_offset=0]",
+  "block_entity": "cataclysm:door_of_seal",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:draugr_head": {
+  "id": "cataclysm:draugr_head",
+  "state": "Block{cataclysm:draugr_head}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "cataclysm:cataclysm_skull",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:draugr_wall_head": {
+  "id": "cataclysm:draugr_wall_head",
+  "state": "Block{cataclysm:draugr_wall_head}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "cataclysm:cataclysm_skull",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:emp": {
+  "id": "cataclysm:emp",
+  "state": "Block{cataclysm:emp}[overload=false,powered=false,vertical_direction=up]",
+  "block_entity": "cataclysm:emp",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:goddess_statue": {
+  "id": "cataclysm:goddess_statue",
+  "state": "Block{cataclysm:goddess_statue}[facing=north,half=lower]",
+  "block_entity": "cataclysm:goddess_statue",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:kobolediator_skull": {
+  "id": "cataclysm:kobolediator_skull",
+  "state": "Block{cataclysm:kobolediator_skull}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "cataclysm:cataclysm_skull",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:kobolediator_wall_skull": {
+  "id": "cataclysm:kobolediator_wall_skull",
+  "state": "Block{cataclysm:kobolediator_wall_skull}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "cataclysm:cataclysm_skull",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:mechanical_fusion_anvil": {
+  "id": "cataclysm:mechanical_fusion_anvil",
+  "state": "Block{cataclysm:mechanical_fusion_anvil}[facing=north]",
+  "block_entity": "cataclysm:mechanical_fusion_anvil",
+  "menu": "cataclysm:weapon_fusion",
+  "slots": [
+   [
+    27.0,
+    47.0
+   ],
+   [
+    76.0,
+    47.0
+   ],
+   [
+    134.0,
+    47.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:obsidian_explosion_trap_bricks": {
+  "id": "cataclysm:obsidian_explosion_trap_bricks",
+  "state": "Block{cataclysm:obsidian_explosion_trap_bricks}[lit=false]",
+  "block_entity": "cataclysm:obsidian_explosion_trap_bricks",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "cataclysm:sandstone_ignite_trap": {
+  "id": "cataclysm:sandstone_ignite_trap",
+  "state": "Block{cataclysm:sandstone_ignite_trap}[lit=false]",
+  "block_entity": "cataclysm:sadsotne_ignite_trap",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

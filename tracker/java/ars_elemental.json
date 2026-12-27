@@ -1,0 +1,165 @@
+{
+ "ars_elemental:advanced_prism": {
+  "id": "ars_elemental:advanced_prism",
+  "state": "Block{ars_elemental:advanced_prism}[facing=north]",
+  "block_entity": "ars_elemental:advanced_prism",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:air_relay": {
+  "id": "ars_elemental:air_relay",
+  "state": "Block{ars_elemental:air_relay}[waterlogged=false]",
+  "block_entity": "ars_elemental:adv_warp_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:air_turret": {
+  "id": "ars_elemental:air_turret",
+  "state": "Block{ars_elemental:air_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "sauce:focus_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:air_upstream": {
+  "id": "ars_elemental:air_upstream",
+  "state": "Block{ars_elemental:air_upstream}",
+  "block_entity": "ars_elemental:air_upstream_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:earth_relay": {
+  "id": "ars_elemental:earth_relay",
+  "state": "Block{ars_elemental:earth_relay}[waterlogged=false]",
+  "block_entity": "ars_elemental:adv_deposit_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:earth_turret": {
+  "id": "ars_elemental:earth_turret",
+  "state": "Block{ars_elemental:earth_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "sauce:focus_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:everfull_urn": {
+  "id": "ars_elemental:everfull_urn",
+  "state": "Block{ars_elemental:everfull_urn}[facing=north]",
+  "block_entity": "ars_elemental:everfull_urn",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:fire_relay": {
+  "id": "ars_elemental:fire_relay",
+  "state": "Block{ars_elemental:fire_relay}[waterlogged=false]",
+  "block_entity": "ars_elemental:adv_collect_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:fire_turret": {
+  "id": "ars_elemental:fire_turret",
+  "state": "Block{ars_elemental:fire_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "sauce:focus_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:magma_upstream": {
+  "id": "ars_elemental:magma_upstream",
+  "state": "Block{ars_elemental:magma_upstream}",
+  "block_entity": "ars_elemental:magma_upstream_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:manipulation_turret": {
+  "id": "ars_elemental:manipulation_turret",
+  "state": "Block{ars_elemental:manipulation_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "sauce:focus_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:mermaid_rock": {
+  "id": "ars_elemental:mermaid_rock",
+  "state": "Block{ars_elemental:mermaid_rock}[converted=false,waterlogged=false]",
+  "block_entity": "ars_elemental:mermaid_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:soul_brazier": {
+  "id": "ars_elemental:soul_brazier",
+  "state": "Block{ars_elemental:soul_brazier}",
+  "block_entity": "ars_elemental:wraith_brazier",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:water_relay": {
+  "id": "ars_elemental:water_relay",
+  "state": "Block{ars_elemental:water_relay}[waterlogged=false]",
+  "block_entity": "ars_elemental:adv_splitter_relay",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:water_turret": {
+  "id": "ars_elemental:water_turret",
+  "state": "Block{ars_elemental:water_turret}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "sauce:focus_turret",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:water_upstream": {
+  "id": "ars_elemental:water_upstream",
+  "state": "Block{ars_elemental:water_upstream}",
+  "block_entity": "ars_elemental:upstream_tile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "ars_elemental:wraith_altar": {
+  "id": "ars_elemental:wraith_altar",
+  "state": "Block{ars_elemental:wraith_altar}[converted=false]",
+  "block_entity": "ars_elemental:wraith_altar",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ }
+}

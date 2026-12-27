@@ -1,0 +1,120 @@
+{
+ "fluxnetworks:basic_flux_storage": {
+  "id": "fluxnetworks:basic_flux_storage",
+  "state": "Block{fluxnetworks:basic_flux_storage}",
+  "block_entity": "fluxnetworks:basic_flux_storage"
+ },
+ "fluxnetworks:flux_controller": {
+  "id": "fluxnetworks:flux_controller",
+  "state": "Block{fluxnetworks:flux_controller}",
+  "block_entity": "fluxnetworks:flux_controller"
+ },
+ "fluxnetworks:flux_plug": {
+  "id": "fluxnetworks:flux_plug",
+  "state": "Block{fluxnetworks:flux_plug}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "fluxnetworks:flux_plug",
+  "energy": {
+   "any": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "fluxnetworks:flux_point": {
+  "id": "fluxnetworks:flux_point",
+  "state": "Block{fluxnetworks:flux_point}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "fluxnetworks:flux_point",
+  "energy": {
+   "any": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 800000,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "fluxnetworks:gargantuan_flux_storage": {
+  "id": "fluxnetworks:gargantuan_flux_storage",
+  "state": "Block{fluxnetworks:gargantuan_flux_storage}",
+  "block_entity": "fluxnetworks:gargantuan_flux_storage"
+ },
+ "fluxnetworks:herculean_flux_storage": {
+  "id": "fluxnetworks:herculean_flux_storage",
+  "state": "Block{fluxnetworks:herculean_flux_storage}",
+  "block_entity": "fluxnetworks:herculean_flux_storage"
+ }
+}

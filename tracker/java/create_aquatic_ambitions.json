@@ -1,0 +1,22 @@
+{
+ "create_aquatic_ambitions:fake_active_conduit": {
+  "id": "create_aquatic_ambitions:fake_active_conduit",
+  "state": "Block{create_aquatic_ambitions:fake_active_conduit}[waterlogged=false]",
+  "block_entity": "create_aquatic_ambitions:fake_conduit",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_aquatic_ambitions:mechanical_conduit": {
+  "id": "create_aquatic_ambitions:mechanical_conduit",
+  "state": "Block{create_aquatic_ambitions:mechanical_conduit}[conduit=idle,waterlogged=false]",
+  "block_entity": "create_aquatic_ambitions:mechanical_conduit",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

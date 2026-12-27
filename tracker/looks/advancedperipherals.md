@@ -1,0 +1,33 @@
+# advancedperipherals: looks against the original's files
+
+## menu picture missing (3)
+gui/corners_glasses
+gui/inventory_manager_gui
+gui/smart_glasses_gui
+
+## no item model (12)
+ar_controller
+book
+glasses_interface
+redstone_integrator
+turtle_chat_box_upgrade_left
+turtle_chat_box_upgrade_right
+turtle_environment_upgrade_left
+turtle_environment_upgrade_right
+turtle_geoscanner_upgrade_left
+turtle_geoscanner_upgrade_right
+turtle_player_upgrade_left
+turtle_player_upgrade_right
+
+## picture missing (11)
+block/block_reader_down
+block/distance_detector_down
+block/redstone_integrator_bottom
+block/redstone_integrator_front
+block/redstone_integrator_side
+block/redstone_integrator_top
+entity/villager/profession/computer_scientist
+entity/zombie_villager/profession/computer_scientist
+models/armor/netherite_glasses_layer_1
+models/armor/smart_glasses_layer_1
+slot/empty_glasses_slot

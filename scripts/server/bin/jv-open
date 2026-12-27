@@ -1,0 +1,7 @@
+#!/bin/bash
+# jv-open: start the Java reference game and open its first world (waits for the title picture itself; jv-ready clicked too early on 2026-12-26)
+I=~/.local/share/horizon/instances/atm10-java; X=~/horizon/bin/jv-x; echo '{"n":'$RANDOM',"cmd":"look stand"}' > $I/kubejs/look_do.json; : > $I/logs/latest.log
+~/horizon/bin/jv-start; timeout 400 bash -c "until grep -aq 'Game took .* seconds to start' $I/logs/latest.log; do sleep 2; done"; sleep 20
+W=$($X search --name "Minecraft|All The Mods" | tail -1); $X windowmove $W 0 0; $X windowsize $W 1600 900; sleep 6
+$X mousemove 680 376 click 1; sleep 10; $X mousemove 760 140 click --repeat 2 --delay 150 1
+timeout 250 bash -c "until grep -aq 'logged in with entity id' $I/logs/latest.log; do sleep 2; done" && echo "world open" || ~/horizon/bin/jv-shot now

@@ -1,0 +1,4 @@
+#!/bin/bash
+# combo <new world>: close the game, install every waiting package, repair data, build, open a new world
+export HZ_PIN=fe2aeab; ~/horizon/bin/hz-quit-timed; ~/horizon/bin/install-pending; ~/horizon/bin/repair-data
+~/horizon/bin/next-build.sh && ~/horizon/bin/next-start $1 700

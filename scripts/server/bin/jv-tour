@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""jv-tour [ns ns ...]: the whole reference run, on its own: starts the Java ATM10, measures all blocks with a block entity (tracker/java/<mod>.json),
+then shows each once and takes a picture of it and of its menu (tracker/java/shots/<mod>/<block>.{world,menu}.png) and writes down the menu's slots.
+Survives crashes and disconnects: the block at fault goes to tracker/java/bad.json and the game is started again. Pictures that exist are not taken again."""
+import json, os, pathlib, re, subprocess, sys, time
+H = pathlib.Path.home(); I = H / ".local/share/horizon/instances/atm10-java"; B = H / "horizon/bin"; T = pathlib.Path("$REPO/tracker/java"); K = I / "logs/kubejs/server.log"
+E = {**os.environ, "DISPLAY": ":78"}; T.mkdir(exist_ok=True); BAD = T / "bad.json"; bad = json.loads(BAD.read_text()) if BAD.exists() else {}
+FIRST = sys.argv[1:] or "mekanism mekanismgenerators ae2 refinedstorage enderio pipez laserio xnet sophisticatedstorage sophisticatedbackpacks industrialforegoing actuallyadditions pneumaticcraft modern_industrialization extended_industrialization oritech immersiveengineering powah bigreactors justdirethings ironfurnaces functionalstorage integrateddynamics integratedtunnels integratedterminals evilcraft waystones tempad modularrouters logisticsnetworks moderndynamics mekmm mekanistic_routers create createaddition railcraft extendedae advanced_ae megacells ae2wtlib appflux cabletiers extradisks extrastorage universalgrid rftoolsbase rftoolsutility rftoolspower rftoolsbuilder rftoolsstorage ars_nouveau occultism theurgy apotheosis apothic_enchanting silentgear mysticalagriculture productivebees botanypots".split()
+COLOUR = re.compile(r"(?:^|[/_])(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)_|_(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)$")
+SKIP_NS = {"bibliocraft", "chipped", "rechiseled", "handcrafted", "dyenamics", "dyenamicsandfriends", "copycats", "framedblocks", "mcwfurnitures", "amendments"}
+def say(*a): print(time.strftime("%H:%M:%S"), *a, flush=True)
+def pid():
+    for p in os.listdir("/proc"):
+        try:
+            if p.isdigit() and open(f"/proc/{p}/comm").read().strip() == "java" and os.readlink(f"/proc/{p}/cwd") == str(I): return int(p)
+        except OSError: pass
+def cmd(c): return subprocess.run([str(B / "jv-c"), c], timeout=400)
+def start():
+    subprocess.run([str(B / "jv-stop")]); time.sleep(3)
+    for d in ("region", "entities", "poi"):  # the corner with the test stand: a block that broke the game may be saved in it
+        (I / "saves/New World" / d / "r.0.0.mca").unlink(missing_ok=True)
+    follow.at = 0; (I / "kubejs/look_do.json").write_text('{"n":-1,"cmd":"say start"}'); subprocess.run([str(B / "jv-start")]); time.sleep(75)
+    r = subprocess.run([str(B / "jv-ready")], timeout=1500); say("Java is up" if pid() else "Java did not come up")
+def follow(stop, on, quiet):
+    """reads new log lines until `stop` matches; False when nothing came for `quiet` seconds"""
+    f = open(K, errors="replace"); f.seek(follow.at if K.stat().st_size >= follow.at else 0); last = time.time()
+    while True:
+        line = f.readline()
+        if not line:
+            if time.time() - last > quiet: return False
+            time.sleep(0.03); continue
+        follow.at = f.tell(); last = time.time(); on(line)
+        if stop in line: return True
+follow.at = 0
+def mark(): follow.at = K.stat().st_size
+def measured():
+    subprocess.run([sys.executable, str(T.parent.parent / "scripts/java/check_look.py")], stdout=subprocess.DEVNULL)
+    for f in (I / "kubejs/look").glob("*.json"):
+        d = T / f.name; new = json.loads(f.read_text())
+        if d.exists():
+            old = json.loads(d.read_text())
+            for k, v in new.items(): v.update({q: old.get(k, {})[q] for q in ("menu", "slots", "player_slots") if q in old.get(k, {}) and q not in v})
+        d.write_text(json.dumps(new, indent=1))
+if not pid(): start()
+# 1. measure
+for turn in range(8):
+    mark(); cur = [None]
+    def seen(l, cur=cur):
+        if m := re.search(r"LOOK \d+ (\S+)", l): cur[0] = m[1]
+    cmd("look dump ."); ok = follow("LOOK DONE", seen, 60); measured(); say("measured" if ok else f"stopped at {cur[0]}", len(list(T.glob("*.json"))), "mods")
+    if ok: break
+    start()
+# 2. pictures
+NO = re.compile(r'debug|_gen$|spawner|portal|copycat|chaos|display_stand|test_|grave|tomb')
+def todo():
+    out = []
+    names = sorted((f.stem for f in T.glob("*.json") if f.stem != "bad"), key=lambda n: (FIRST.index(n) if n in FIRST else 999, n))
+    for ns in names:
+        if ns in SKIP_NS or (sys.argv[1:] and ns not in FIRST): continue
+        for i, d in json.loads((T / f"{ns}.json").read_text()).items():
+            n = i.split(":")[1].replace("/", "_")
+            if i in bad or NO.search(i) or COLOUR.search(n) or (T / "shots" / ns / f"{n}.world.png").exists(): continue
+            out.append(i)
+    return out
+fails = 0
+while (ids := todo()) and fails < 12:
+    part = ids[:200]; (I / "kubejs/look_list.json").write_text(json.dumps({"ids": part})); jobs, cur, slots, hit = [], [None], {}, []
+    def on(l):
+        if m := re.search(r"SLOTS (\S+) (\{.*\})", l): slots[m[1]] = json.loads(m[2])
+        m = re.search(r"SHOT (world|menu|move|blocked) (\S+)(?: (\w+))?", l)
+        if not m: return
+        if m[1] == "blocked": hit.append(m[2]); return
+        if m[1] == "move": subprocess.run(["xdotool", "mousemove", "800", "12"], env=E); return
+        ns, name = m[2].split(":"); cur[0] = m[2]; d = T / "shots" / ns; d.mkdir(parents=True, exist_ok=True)
+        if m[1] == "menu" and m[3] == "false" and slots.get(m[2], {}).get("menu") is None and not re.search("wireless|card|node", name): pass
+        crop = "620x560+490+170" if m[1] == "world" else "1000x760+300+70"
+        jobs.append(subprocess.Popen(["import", "-display", ":78", "-window", "root", "-crop", crop, "+repage", str(d / f"{name.replace('/', '_')}.{m[1]}.png")], env=E))
+    mark(); cmd("look shoot"); ok = follow("SHOT done", on, 25)
+    for j in jobs: j.wait()
+    for i in hit: bad[i] = "does not stay on the stand"
+    if len(hit) > 20:  # something that cannot be removed stands there: these pictures show it, not the blocks
+        k = part.index(hit[0]); culprit = part[k - 1] if k else None; say("stand blocked by", culprit); [bad.pop(i, None) for i in hit]
+        if culprit: bad[culprit] = "cannot be removed from the stand"
+        for i in part[k:]:
+            for q in ("world", "menu"): (T / "shots" / i.split(":")[0] / f"{i.split(':')[1].replace('/', '_')}.{q}.png").unlink(missing_ok=True)
+        BAD.write_text(json.dumps(bad, indent=1)); start(); continue
+    BAD.write_text(json.dumps(bad, indent=1))
+    for i, s in slots.items():
+        f = T / f"{i.split(':')[0]}.json"; d = json.loads(f.read_text())
+        if i in d: d[i].update(s); d[i].pop("menu_error", None); f.write_text(json.dumps(d, indent=1))
+    say(f"{'done' if ok else 'STOPPED at ' + str(cur[0])}: {part[0]} .. {part[-1]}; {len(todo())} left")
+    if not ok:
+        fails += 1
+        if cur[0]:
+            bad[cur[0]] = "stopped the original game on the stand"; k = part.index(cur[0]) + 1
+            if k < len(part) and (T / "shots" / cur[0].split(":")[0] / f"{cur[0].split(':')[1].replace('/', '_')}.menu.png").exists(): bad[part[k]] = "stopped the original game on the stand"
+            BAD.write_text(json.dumps(bad, indent=1))
+        start()
+say("TOUR DONE", len(list((T / "shots").glob("*/*.png"))), "pictures;", len(bad), "blocks left out")

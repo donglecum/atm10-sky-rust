@@ -1,0 +1,14 @@
+{
+ "arseng:me_source_jar": {
+  "id": "arseng:me_source_jar",
+  "state": "MESourceJarBlock[me_source_jar][facing=north,waterlogged=false]",
+  "block_entity": "arseng:me_source_jar",
+  "menu": null
+ },
+ "arseng:source_acceptor": {
+  "id": "arseng:source_acceptor",
+  "state": "SourceConverterBlock[source_acceptor]",
+  "block_entity": "arseng:source_converter",
+  "menu": null
+ }
+}

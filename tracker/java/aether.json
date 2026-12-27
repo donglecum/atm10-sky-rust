@@ -1,0 +1,461 @@
+{
+ "aether:altar": {
+  "id": "aether:altar",
+  "state": "Block{aether:altar}[facing=north,lit=false]",
+  "block_entity": "aether:altar",
+  "menu": "aether:altar",
+  "slots": [
+   [
+    56.0,
+    17.0
+   ],
+   [
+    56.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "aether:chest_mimic": {
+  "id": "aether:chest_mimic",
+  "state": "Block{aether:chest_mimic}[facing=north,waterlogged=false]",
+  "block_entity": "aether:chest_mimic",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:freezer": {
+  "id": "aether:freezer",
+  "state": "Block{aether:freezer}[facing=north,lit=false]",
+  "block_entity": "aether:freezer",
+  "menu": "aether:freezer",
+  "slots": [
+   [
+    56.0,
+    17.0
+   ],
+   [
+    56.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "aether:icestone": {
+  "id": "aether:icestone",
+  "state": "Block{aether:icestone}",
+  "block_entity": "aether:icestone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:icestone_slab": {
+  "id": "aether:icestone_slab",
+  "state": "Block{aether:icestone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "aether:icestone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:icestone_stairs": {
+  "id": "aether:icestone_stairs",
+  "state": "Block{aether:icestone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "aether:icestone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:icestone_wall": {
+  "id": "aether:icestone_wall",
+  "state": "Block{aether:icestone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "aether:icestone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:incubator": {
+  "id": "aether:incubator",
+  "state": "Block{aether:incubator}[lit=false]",
+  "block_entity": "aether:incubator",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "aether:incubator",
+  "slots": [
+   [
+    73.0,
+    17.0
+   ],
+   [
+    73.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "aether:purple_flower": {
+  "id": "aether:purple_flower",
+  "state": "Block{aether:purple_flower}",
+  "block_entity": "aether:flower",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "aether:skyroot_bed": {
+  "id": "aether:skyroot_bed",
+  "state": "Block{aether:skyroot_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "aether:skyroot_bed",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:skyroot_hanging_sign": {
+  "id": "aether:skyroot_hanging_sign",
+  "state": "Block{aether:skyroot_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "aether:skyroot_hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:skyroot_sign": {
+  "id": "aether:skyroot_sign",
+  "state": "Block{aether:skyroot_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "aether:skyroot_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:skyroot_wall_hanging_sign": {
+  "id": "aether:skyroot_wall_hanging_sign",
+  "state": "Block{aether:skyroot_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "aether:skyroot_hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:skyroot_wall_sign": {
+  "id": "aether:skyroot_wall_sign",
+  "state": "Block{aether:skyroot_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "aether:skyroot_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:sun_altar": {
+  "id": "aether:sun_altar",
+  "state": "Block{aether:sun_altar}",
+  "block_entity": "aether:sun_altar",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:treasure_chest": {
+  "id": "aether:treasure_chest",
+  "state": "Block{aether:treasure_chest}[facing=north,waterlogged=false]",
+  "block_entity": "aether:treasure_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "aether:white_flower": {
+  "id": "aether:white_flower",
+  "state": "Block{aether:white_flower}",
+  "block_entity": "aether:flower",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "restrictions:attractor": {
+  "id": "restrictions:attractor",
+  "state": "Block{restrictions:attractor}[facing=north]",
+  "block_entity": "restrictions:attractor"
+ },
+ "restrictions:oneway": {
+  "id": "restrictions:oneway",
+  "state": "Block{restrictions:oneway}[facing=north]"
+ },
+ "restrictions:oneway_wall": {
+  "id": "restrictions:oneway_wall",
+  "state": "Block{restrictions:oneway_wall}[facing=north]"
+ },
+ "restrictions:pusher": {
+  "id": "restrictions:pusher",
+  "state": "Block{restrictions:pusher}[facing=north]",
+  "block_entity": "restrictions:pusher"
+ }
+}

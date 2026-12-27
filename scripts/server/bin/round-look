@@ -1,0 +1,3 @@
+#!/bin/bash
+# round-look <mods...>: build with everything in pending, open the world, then tour these mods
+~/horizon/bin/world-check NORMAL1 | tee /tmp/claude-1000/wc5; grep -q "^WORLD OPEN" /tmp/claude-1000/wc5 || exit 1; ~/horizon/bin/star-look "$@"

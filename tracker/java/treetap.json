@@ -1,0 +1,91 @@
+{
+ "treetap:ceramic_sap_collector": {
+  "id": "treetap:ceramic_sap_collector",
+  "state": "Block{treetap:ceramic_sap_collector}[facing=north]",
+  "block_entity": "treetap:sap_collector",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "treetap:sap_collector": {
+  "id": "treetap:sap_collector",
+  "state": "Block{treetap:sap_collector}[facing=north]",
+  "block_entity": "treetap:sap_collector",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "treetap:tap": {
+  "id": "treetap:tap",
+  "state": "Block{treetap:tap}[attached=false,facing=north]",
+  "block_entity": "treetap:tap"
+ },
+ "treetap:wooden_sap_collector": {
+  "id": "treetap:wooden_sap_collector",
+  "state": "Block{treetap:wooden_sap_collector}[facing=north]",
+  "block_entity": "treetap:sap_collector",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ }
+}

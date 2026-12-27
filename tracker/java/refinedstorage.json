@@ -1,0 +1,7015 @@
+{
+ "refinedstorage:1024b_fluid_storage_block": {
+  "id": "refinedstorage:1024b_fluid_storage_block",
+  "state": "Block{refinedstorage:1024b_fluid_storage_block}",
+  "block_entity": "refinedstorage:1024b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:16k_storage_block": {
+  "id": "refinedstorage:16k_storage_block",
+  "state": "Block{refinedstorage:16k_storage_block}",
+  "block_entity": "refinedstorage:16k_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:1k_storage_block": {
+  "id": "refinedstorage:1k_storage_block",
+  "state": "Block{refinedstorage:1k_storage_block}",
+  "block_entity": "refinedstorage:1k_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:256b_fluid_storage_block": {
+  "id": "refinedstorage:256b_fluid_storage_block",
+  "state": "Block{refinedstorage:256b_fluid_storage_block}",
+  "block_entity": "refinedstorage:256b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:4096b_fluid_storage_block": {
+  "id": "refinedstorage:4096b_fluid_storage_block",
+  "state": "Block{refinedstorage:4096b_fluid_storage_block}",
+  "block_entity": "refinedstorage:4096b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:4k_storage_block": {
+  "id": "refinedstorage:4k_storage_block",
+  "state": "Block{refinedstorage:4k_storage_block}",
+  "block_entity": "refinedstorage:4k_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:64b_fluid_storage_block": {
+  "id": "refinedstorage:64b_fluid_storage_block",
+  "state": "Block{refinedstorage:64b_fluid_storage_block}",
+  "block_entity": "refinedstorage:64b_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:64k_storage_block": {
+  "id": "refinedstorage:64k_storage_block",
+  "state": "Block{refinedstorage:64k_storage_block}",
+  "block_entity": "refinedstorage:64k_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:autocrafter": {
+  "id": "refinedstorage:autocrafter",
+  "state": "Block{refinedstorage:autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter",
+  "menu": "refinedstorage:autocrafter",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:autocrafter_manager": {
+  "id": "refinedstorage:autocrafter_manager",
+  "state": "Block{refinedstorage:autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager",
+  "menu": "refinedstorage:autocrafter_manager",
+  "slots": [],
+  "player_slots": [
+   [
+    0,
+    0
+   ],
+   [
+    144,
+    58
+   ],
+   36
+  ]
+ },
+ "refinedstorage:autocrafting_monitor": {
+  "id": "refinedstorage:autocrafting_monitor",
+  "state": "Block{refinedstorage:autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor",
+  "menu": "refinedstorage:autocrafting_monitor",
+  "slots": [],
+  "player_slots": []
+ },
+ "refinedstorage:black_autocrafter": {
+  "id": "refinedstorage:black_autocrafter",
+  "state": "Block{refinedstorage:black_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:black_autocrafter_manager": {
+  "id": "refinedstorage:black_autocrafter_manager",
+  "state": "Block{refinedstorage:black_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:black_autocrafting_monitor": {
+  "id": "refinedstorage:black_autocrafting_monitor",
+  "state": "Block{refinedstorage:black_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:black_cable": {
+  "id": "refinedstorage:black_cable",
+  "state": "Block{refinedstorage:black_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:black_constructor": {
+  "id": "refinedstorage:black_constructor",
+  "state": "Block{refinedstorage:black_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:black_controller": {
+  "id": "refinedstorage:black_controller",
+  "state": "Block{refinedstorage:black_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:black_crafting_grid": {
+  "id": "refinedstorage:black_crafting_grid",
+  "state": "Block{refinedstorage:black_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:black_creative_controller": {
+  "id": "refinedstorage:black_creative_controller",
+  "state": "Block{refinedstorage:black_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:black_destructor": {
+  "id": "refinedstorage:black_destructor",
+  "state": "Block{refinedstorage:black_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:black_detector": {
+  "id": "refinedstorage:black_detector",
+  "state": "Block{refinedstorage:black_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:black_disk_interface": {
+  "id": "refinedstorage:black_disk_interface",
+  "state": "Block{refinedstorage:black_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:black_exporter": {
+  "id": "refinedstorage:black_exporter",
+  "state": "Block{refinedstorage:black_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:black_external_storage": {
+  "id": "refinedstorage:black_external_storage",
+  "state": "Block{refinedstorage:black_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:black_grid": {
+  "id": "refinedstorage:black_grid",
+  "state": "Block{refinedstorage:black_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:black_importer": {
+  "id": "refinedstorage:black_importer",
+  "state": "Block{refinedstorage:black_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:black_network_receiver": {
+  "id": "refinedstorage:black_network_receiver",
+  "state": "Block{refinedstorage:black_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:black_network_transmitter": {
+  "id": "refinedstorage:black_network_transmitter",
+  "state": "Block{refinedstorage:black_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:black_pattern_grid": {
+  "id": "refinedstorage:black_pattern_grid",
+  "state": "Block{refinedstorage:black_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:black_relay": {
+  "id": "refinedstorage:black_relay",
+  "state": "Block{refinedstorage:black_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:black_security_manager": {
+  "id": "refinedstorage:black_security_manager",
+  "state": "Block{refinedstorage:black_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:black_wireless_transmitter": {
+  "id": "refinedstorage:black_wireless_transmitter",
+  "state": "Block{refinedstorage:black_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:blue_autocrafter": {
+  "id": "refinedstorage:blue_autocrafter",
+  "state": "Block{refinedstorage:blue_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:blue_autocrafter_manager": {
+  "id": "refinedstorage:blue_autocrafter_manager",
+  "state": "Block{refinedstorage:blue_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:blue_autocrafting_monitor": {
+  "id": "refinedstorage:blue_autocrafting_monitor",
+  "state": "Block{refinedstorage:blue_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:blue_cable": {
+  "id": "refinedstorage:blue_cable",
+  "state": "Block{refinedstorage:blue_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:blue_constructor": {
+  "id": "refinedstorage:blue_constructor",
+  "state": "Block{refinedstorage:blue_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:blue_controller": {
+  "id": "refinedstorage:blue_controller",
+  "state": "Block{refinedstorage:blue_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:blue_crafting_grid": {
+  "id": "refinedstorage:blue_crafting_grid",
+  "state": "Block{refinedstorage:blue_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:blue_creative_controller": {
+  "id": "refinedstorage:blue_creative_controller",
+  "state": "Block{refinedstorage:blue_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:blue_destructor": {
+  "id": "refinedstorage:blue_destructor",
+  "state": "Block{refinedstorage:blue_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:blue_detector": {
+  "id": "refinedstorage:blue_detector",
+  "state": "Block{refinedstorage:blue_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:blue_disk_interface": {
+  "id": "refinedstorage:blue_disk_interface",
+  "state": "Block{refinedstorage:blue_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:blue_exporter": {
+  "id": "refinedstorage:blue_exporter",
+  "state": "Block{refinedstorage:blue_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:blue_external_storage": {
+  "id": "refinedstorage:blue_external_storage",
+  "state": "Block{refinedstorage:blue_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:blue_grid": {
+  "id": "refinedstorage:blue_grid",
+  "state": "Block{refinedstorage:blue_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:blue_importer": {
+  "id": "refinedstorage:blue_importer",
+  "state": "Block{refinedstorage:blue_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:blue_network_receiver": {
+  "id": "refinedstorage:blue_network_receiver",
+  "state": "Block{refinedstorage:blue_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:blue_network_transmitter": {
+  "id": "refinedstorage:blue_network_transmitter",
+  "state": "Block{refinedstorage:blue_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:blue_pattern_grid": {
+  "id": "refinedstorage:blue_pattern_grid",
+  "state": "Block{refinedstorage:blue_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:blue_relay": {
+  "id": "refinedstorage:blue_relay",
+  "state": "Block{refinedstorage:blue_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:blue_security_manager": {
+  "id": "refinedstorage:blue_security_manager",
+  "state": "Block{refinedstorage:blue_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:blue_wireless_transmitter": {
+  "id": "refinedstorage:blue_wireless_transmitter",
+  "state": "Block{refinedstorage:blue_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:brown_autocrafter": {
+  "id": "refinedstorage:brown_autocrafter",
+  "state": "Block{refinedstorage:brown_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:brown_autocrafter_manager": {
+  "id": "refinedstorage:brown_autocrafter_manager",
+  "state": "Block{refinedstorage:brown_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:brown_autocrafting_monitor": {
+  "id": "refinedstorage:brown_autocrafting_monitor",
+  "state": "Block{refinedstorage:brown_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:brown_cable": {
+  "id": "refinedstorage:brown_cable",
+  "state": "Block{refinedstorage:brown_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:brown_constructor": {
+  "id": "refinedstorage:brown_constructor",
+  "state": "Block{refinedstorage:brown_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:brown_controller": {
+  "id": "refinedstorage:brown_controller",
+  "state": "Block{refinedstorage:brown_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:brown_crafting_grid": {
+  "id": "refinedstorage:brown_crafting_grid",
+  "state": "Block{refinedstorage:brown_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:brown_creative_controller": {
+  "id": "refinedstorage:brown_creative_controller",
+  "state": "Block{refinedstorage:brown_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:brown_destructor": {
+  "id": "refinedstorage:brown_destructor",
+  "state": "Block{refinedstorage:brown_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:brown_detector": {
+  "id": "refinedstorage:brown_detector",
+  "state": "Block{refinedstorage:brown_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:brown_disk_interface": {
+  "id": "refinedstorage:brown_disk_interface",
+  "state": "Block{refinedstorage:brown_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:brown_exporter": {
+  "id": "refinedstorage:brown_exporter",
+  "state": "Block{refinedstorage:brown_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:brown_external_storage": {
+  "id": "refinedstorage:brown_external_storage",
+  "state": "Block{refinedstorage:brown_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:brown_grid": {
+  "id": "refinedstorage:brown_grid",
+  "state": "Block{refinedstorage:brown_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:brown_importer": {
+  "id": "refinedstorage:brown_importer",
+  "state": "Block{refinedstorage:brown_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:brown_network_receiver": {
+  "id": "refinedstorage:brown_network_receiver",
+  "state": "Block{refinedstorage:brown_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:brown_network_transmitter": {
+  "id": "refinedstorage:brown_network_transmitter",
+  "state": "Block{refinedstorage:brown_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:brown_pattern_grid": {
+  "id": "refinedstorage:brown_pattern_grid",
+  "state": "Block{refinedstorage:brown_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:brown_relay": {
+  "id": "refinedstorage:brown_relay",
+  "state": "Block{refinedstorage:brown_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:brown_security_manager": {
+  "id": "refinedstorage:brown_security_manager",
+  "state": "Block{refinedstorage:brown_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:brown_wireless_transmitter": {
+  "id": "refinedstorage:brown_wireless_transmitter",
+  "state": "Block{refinedstorage:brown_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:cable": {
+  "id": "refinedstorage:cable",
+  "state": "Block{refinedstorage:cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable",
+  "menu": null
+ },
+ "refinedstorage:constructor": {
+  "id": "refinedstorage:constructor",
+  "state": "Block{refinedstorage:constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor",
+  "menu": "refinedstorage:constructor",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:controller": {
+  "id": "refinedstorage:controller",
+  "state": "Block{refinedstorage:controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  },
+  "menu": "refinedstorage:controller",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    107
+   ],
+   [
+    152,
+    165
+   ],
+   36
+  ]
+ },
+ "refinedstorage:crafting_grid": {
+  "id": "refinedstorage:crafting_grid",
+  "state": "Block{refinedstorage:crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid",
+  "menu": "refinedstorage:crafting_grid",
+  "slots": [
+   [
+    26,
+    -69
+   ],
+   [
+    44,
+    -69
+   ],
+   [
+    62,
+    -69
+   ],
+   [
+    26,
+    -51
+   ],
+   [
+    44,
+    -51
+   ],
+   [
+    62,
+    -51
+   ],
+   [
+    26,
+    -33
+   ],
+   [
+    44,
+    -33
+   ],
+   [
+    62,
+    -33
+   ],
+   [
+    134,
+    -51
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    0
+   ],
+   [
+    152,
+    58
+   ],
+   36
+  ]
+ },
+ "refinedstorage:creative_controller": {
+  "id": "refinedstorage:creative_controller",
+  "state": "Block{refinedstorage:creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller",
+  "menu": "refinedstorage:controller",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    107
+   ],
+   [
+    152,
+    165
+   ],
+   36
+  ]
+ },
+ "refinedstorage:creative_fluid_storage_block": {
+  "id": "refinedstorage:creative_fluid_storage_block",
+  "state": "Block{refinedstorage:creative_fluid_storage_block}",
+  "block_entity": "refinedstorage:creative_fluid_storage_block",
+  "menu": "refinedstorage:fluid_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:creative_portable_grid": {
+  "id": "refinedstorage:creative_portable_grid",
+  "state": "Block{refinedstorage:creative_portable_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:creative_portable_grid",
+  "menu": "refinedstorage:portable_grid_block",
+  "slots": [
+   [
+    -19,
+    8
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    0
+   ],
+   [
+    152,
+    58
+   ],
+   36
+  ]
+ },
+ "refinedstorage:creative_storage_block": {
+  "id": "refinedstorage:creative_storage_block",
+  "state": "Block{refinedstorage:creative_storage_block}",
+  "block_entity": "refinedstorage:creative_storage_block",
+  "menu": "refinedstorage:item_storage_block",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:cyan_autocrafter": {
+  "id": "refinedstorage:cyan_autocrafter",
+  "state": "Block{refinedstorage:cyan_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:cyan_autocrafter_manager": {
+  "id": "refinedstorage:cyan_autocrafter_manager",
+  "state": "Block{refinedstorage:cyan_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:cyan_autocrafting_monitor": {
+  "id": "refinedstorage:cyan_autocrafting_monitor",
+  "state": "Block{refinedstorage:cyan_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:cyan_cable": {
+  "id": "refinedstorage:cyan_cable",
+  "state": "Block{refinedstorage:cyan_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:cyan_constructor": {
+  "id": "refinedstorage:cyan_constructor",
+  "state": "Block{refinedstorage:cyan_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:cyan_controller": {
+  "id": "refinedstorage:cyan_controller",
+  "state": "Block{refinedstorage:cyan_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:cyan_crafting_grid": {
+  "id": "refinedstorage:cyan_crafting_grid",
+  "state": "Block{refinedstorage:cyan_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:cyan_creative_controller": {
+  "id": "refinedstorage:cyan_creative_controller",
+  "state": "Block{refinedstorage:cyan_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:cyan_destructor": {
+  "id": "refinedstorage:cyan_destructor",
+  "state": "Block{refinedstorage:cyan_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:cyan_detector": {
+  "id": "refinedstorage:cyan_detector",
+  "state": "Block{refinedstorage:cyan_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:cyan_disk_interface": {
+  "id": "refinedstorage:cyan_disk_interface",
+  "state": "Block{refinedstorage:cyan_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:cyan_exporter": {
+  "id": "refinedstorage:cyan_exporter",
+  "state": "Block{refinedstorage:cyan_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:cyan_external_storage": {
+  "id": "refinedstorage:cyan_external_storage",
+  "state": "Block{refinedstorage:cyan_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:cyan_grid": {
+  "id": "refinedstorage:cyan_grid",
+  "state": "Block{refinedstorage:cyan_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:cyan_importer": {
+  "id": "refinedstorage:cyan_importer",
+  "state": "Block{refinedstorage:cyan_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:cyan_network_receiver": {
+  "id": "refinedstorage:cyan_network_receiver",
+  "state": "Block{refinedstorage:cyan_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:cyan_network_transmitter": {
+  "id": "refinedstorage:cyan_network_transmitter",
+  "state": "Block{refinedstorage:cyan_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:cyan_pattern_grid": {
+  "id": "refinedstorage:cyan_pattern_grid",
+  "state": "Block{refinedstorage:cyan_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:cyan_relay": {
+  "id": "refinedstorage:cyan_relay",
+  "state": "Block{refinedstorage:cyan_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:cyan_security_manager": {
+  "id": "refinedstorage:cyan_security_manager",
+  "state": "Block{refinedstorage:cyan_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:cyan_wireless_transmitter": {
+  "id": "refinedstorage:cyan_wireless_transmitter",
+  "state": "Block{refinedstorage:cyan_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:destructor": {
+  "id": "refinedstorage:destructor",
+  "state": "Block{refinedstorage:destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor",
+  "menu": "refinedstorage:destructor",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:detector": {
+  "id": "refinedstorage:detector",
+  "state": "Block{refinedstorage:detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector",
+  "menu": "refinedstorage:detector",
+  "slots": [
+   [
+    116,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    106
+   ],
+   [
+    152,
+    164
+   ],
+   36
+  ]
+ },
+ "refinedstorage:disk_drive": {
+  "id": "refinedstorage:disk_drive",
+  "state": "Block{refinedstorage:disk_drive}[direction=north]",
+  "block_entity": "refinedstorage:disk_drive",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "refinedstorage:disk_drive",
+  "slots": [
+   [
+    61,
+    54
+   ],
+   [
+    79,
+    54
+   ],
+   [
+    61,
+    72
+   ],
+   [
+    79,
+    72
+   ],
+   [
+    61,
+    90
+   ],
+   [
+    79,
+    90
+   ],
+   [
+    61,
+    108
+   ],
+   [
+    79,
+    108
+   ],
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    141
+   ],
+   [
+    152,
+    199
+   ],
+   36
+  ]
+ },
+ "refinedstorage:disk_interface": {
+  "id": "refinedstorage:disk_interface",
+  "state": "Block{refinedstorage:disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "refinedstorage:disk_interface",
+  "slots": [
+   [
+    44,
+    57
+   ],
+   [
+    44,
+    75
+   ],
+   [
+    44,
+    93
+   ],
+   [
+    116,
+    57
+   ],
+   [
+    116,
+    75
+   ],
+   [
+    116,
+    93
+   ],
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    129
+   ],
+   [
+    152,
+    187
+   ],
+   36
+  ]
+ },
+ "refinedstorage:exporter": {
+  "id": "refinedstorage:exporter",
+  "state": "Block{refinedstorage:exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter",
+  "menu": "refinedstorage:exporter",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:external_storage": {
+  "id": "refinedstorage:external_storage",
+  "state": "Block{refinedstorage:external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage",
+  "menu": "refinedstorage:external_storage",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:gray_autocrafter": {
+  "id": "refinedstorage:gray_autocrafter",
+  "state": "Block{refinedstorage:gray_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:gray_autocrafter_manager": {
+  "id": "refinedstorage:gray_autocrafter_manager",
+  "state": "Block{refinedstorage:gray_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:gray_autocrafting_monitor": {
+  "id": "refinedstorage:gray_autocrafting_monitor",
+  "state": "Block{refinedstorage:gray_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:gray_controller": {
+  "id": "refinedstorage:gray_controller",
+  "state": "Block{refinedstorage:gray_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:gray_crafting_grid": {
+  "id": "refinedstorage:gray_crafting_grid",
+  "state": "Block{refinedstorage:gray_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:gray_creative_controller": {
+  "id": "refinedstorage:gray_creative_controller",
+  "state": "Block{refinedstorage:gray_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:gray_detector": {
+  "id": "refinedstorage:gray_detector",
+  "state": "Block{refinedstorage:gray_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:gray_disk_interface": {
+  "id": "refinedstorage:gray_disk_interface",
+  "state": "Block{refinedstorage:gray_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:gray_grid": {
+  "id": "refinedstorage:gray_grid",
+  "state": "Block{refinedstorage:gray_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:gray_network_receiver": {
+  "id": "refinedstorage:gray_network_receiver",
+  "state": "Block{refinedstorage:gray_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:gray_network_transmitter": {
+  "id": "refinedstorage:gray_network_transmitter",
+  "state": "Block{refinedstorage:gray_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:gray_pattern_grid": {
+  "id": "refinedstorage:gray_pattern_grid",
+  "state": "Block{refinedstorage:gray_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:gray_relay": {
+  "id": "refinedstorage:gray_relay",
+  "state": "Block{refinedstorage:gray_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:gray_security_manager": {
+  "id": "refinedstorage:gray_security_manager",
+  "state": "Block{refinedstorage:gray_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:gray_wireless_transmitter": {
+  "id": "refinedstorage:gray_wireless_transmitter",
+  "state": "Block{refinedstorage:gray_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:green_autocrafter": {
+  "id": "refinedstorage:green_autocrafter",
+  "state": "Block{refinedstorage:green_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:green_autocrafter_manager": {
+  "id": "refinedstorage:green_autocrafter_manager",
+  "state": "Block{refinedstorage:green_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:green_autocrafting_monitor": {
+  "id": "refinedstorage:green_autocrafting_monitor",
+  "state": "Block{refinedstorage:green_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:green_cable": {
+  "id": "refinedstorage:green_cable",
+  "state": "Block{refinedstorage:green_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:green_constructor": {
+  "id": "refinedstorage:green_constructor",
+  "state": "Block{refinedstorage:green_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:green_controller": {
+  "id": "refinedstorage:green_controller",
+  "state": "Block{refinedstorage:green_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:green_crafting_grid": {
+  "id": "refinedstorage:green_crafting_grid",
+  "state": "Block{refinedstorage:green_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:green_creative_controller": {
+  "id": "refinedstorage:green_creative_controller",
+  "state": "Block{refinedstorage:green_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:green_destructor": {
+  "id": "refinedstorage:green_destructor",
+  "state": "Block{refinedstorage:green_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:green_detector": {
+  "id": "refinedstorage:green_detector",
+  "state": "Block{refinedstorage:green_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:green_disk_interface": {
+  "id": "refinedstorage:green_disk_interface",
+  "state": "Block{refinedstorage:green_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:green_exporter": {
+  "id": "refinedstorage:green_exporter",
+  "state": "Block{refinedstorage:green_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:green_external_storage": {
+  "id": "refinedstorage:green_external_storage",
+  "state": "Block{refinedstorage:green_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:green_grid": {
+  "id": "refinedstorage:green_grid",
+  "state": "Block{refinedstorage:green_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:green_importer": {
+  "id": "refinedstorage:green_importer",
+  "state": "Block{refinedstorage:green_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:green_network_receiver": {
+  "id": "refinedstorage:green_network_receiver",
+  "state": "Block{refinedstorage:green_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:green_network_transmitter": {
+  "id": "refinedstorage:green_network_transmitter",
+  "state": "Block{refinedstorage:green_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:green_pattern_grid": {
+  "id": "refinedstorage:green_pattern_grid",
+  "state": "Block{refinedstorage:green_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:green_relay": {
+  "id": "refinedstorage:green_relay",
+  "state": "Block{refinedstorage:green_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:green_security_manager": {
+  "id": "refinedstorage:green_security_manager",
+  "state": "Block{refinedstorage:green_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:green_wireless_transmitter": {
+  "id": "refinedstorage:green_wireless_transmitter",
+  "state": "Block{refinedstorage:green_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:grid": {
+  "id": "refinedstorage:grid",
+  "state": "Block{refinedstorage:grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid",
+  "menu": "refinedstorage:grid",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    0
+   ],
+   [
+    152,
+    58
+   ],
+   36
+  ]
+ },
+ "refinedstorage:importer": {
+  "id": "refinedstorage:importer",
+  "state": "Block{refinedstorage:importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer",
+  "menu": "refinedstorage:importer",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:interface": {
+  "id": "refinedstorage:interface",
+  "state": "Block{refinedstorage:interface}[active=false]",
+  "block_entity": "refinedstorage:interface",
+  "energy": {
+   "any": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 9000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 1000000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "refinedstorage:interface",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    8,
+    66
+   ],
+   [
+    26,
+    66
+   ],
+   [
+    44,
+    66
+   ],
+   [
+    62,
+    66
+   ],
+   [
+    80,
+    66
+   ],
+   [
+    98,
+    66
+   ],
+   [
+    116,
+    66
+   ],
+   [
+    134,
+    66
+   ],
+   [
+    152,
+    66
+   ],
+   [
+    187,
+    6
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    100
+   ],
+   [
+    152,
+    158
+   ],
+   36
+  ]
+ },
+ "refinedstorage:light_blue_cable": {
+  "id": "refinedstorage:light_blue_cable",
+  "state": "Block{refinedstorage:light_blue_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:light_blue_constructor": {
+  "id": "refinedstorage:light_blue_constructor",
+  "state": "Block{refinedstorage:light_blue_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:light_blue_destructor": {
+  "id": "refinedstorage:light_blue_destructor",
+  "state": "Block{refinedstorage:light_blue_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:light_blue_exporter": {
+  "id": "refinedstorage:light_blue_exporter",
+  "state": "Block{refinedstorage:light_blue_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:light_blue_external_storage": {
+  "id": "refinedstorage:light_blue_external_storage",
+  "state": "Block{refinedstorage:light_blue_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:light_blue_importer": {
+  "id": "refinedstorage:light_blue_importer",
+  "state": "Block{refinedstorage:light_blue_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:light_gray_autocrafter": {
+  "id": "refinedstorage:light_gray_autocrafter",
+  "state": "Block{refinedstorage:light_gray_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:light_gray_autocrafter_manager": {
+  "id": "refinedstorage:light_gray_autocrafter_manager",
+  "state": "Block{refinedstorage:light_gray_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:light_gray_autocrafting_monitor": {
+  "id": "refinedstorage:light_gray_autocrafting_monitor",
+  "state": "Block{refinedstorage:light_gray_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:light_gray_cable": {
+  "id": "refinedstorage:light_gray_cable",
+  "state": "Block{refinedstorage:light_gray_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:light_gray_constructor": {
+  "id": "refinedstorage:light_gray_constructor",
+  "state": "Block{refinedstorage:light_gray_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:light_gray_controller": {
+  "id": "refinedstorage:light_gray_controller",
+  "state": "Block{refinedstorage:light_gray_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:light_gray_crafting_grid": {
+  "id": "refinedstorage:light_gray_crafting_grid",
+  "state": "Block{refinedstorage:light_gray_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:light_gray_creative_controller": {
+  "id": "refinedstorage:light_gray_creative_controller",
+  "state": "Block{refinedstorage:light_gray_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:light_gray_destructor": {
+  "id": "refinedstorage:light_gray_destructor",
+  "state": "Block{refinedstorage:light_gray_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:light_gray_detector": {
+  "id": "refinedstorage:light_gray_detector",
+  "state": "Block{refinedstorage:light_gray_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:light_gray_disk_interface": {
+  "id": "refinedstorage:light_gray_disk_interface",
+  "state": "Block{refinedstorage:light_gray_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:light_gray_exporter": {
+  "id": "refinedstorage:light_gray_exporter",
+  "state": "Block{refinedstorage:light_gray_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:light_gray_external_storage": {
+  "id": "refinedstorage:light_gray_external_storage",
+  "state": "Block{refinedstorage:light_gray_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:light_gray_grid": {
+  "id": "refinedstorage:light_gray_grid",
+  "state": "Block{refinedstorage:light_gray_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:light_gray_importer": {
+  "id": "refinedstorage:light_gray_importer",
+  "state": "Block{refinedstorage:light_gray_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:light_gray_network_receiver": {
+  "id": "refinedstorage:light_gray_network_receiver",
+  "state": "Block{refinedstorage:light_gray_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:light_gray_network_transmitter": {
+  "id": "refinedstorage:light_gray_network_transmitter",
+  "state": "Block{refinedstorage:light_gray_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:light_gray_pattern_grid": {
+  "id": "refinedstorage:light_gray_pattern_grid",
+  "state": "Block{refinedstorage:light_gray_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:light_gray_relay": {
+  "id": "refinedstorage:light_gray_relay",
+  "state": "Block{refinedstorage:light_gray_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:light_gray_security_manager": {
+  "id": "refinedstorage:light_gray_security_manager",
+  "state": "Block{refinedstorage:light_gray_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:light_gray_wireless_transmitter": {
+  "id": "refinedstorage:light_gray_wireless_transmitter",
+  "state": "Block{refinedstorage:light_gray_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:lime_autocrafter": {
+  "id": "refinedstorage:lime_autocrafter",
+  "state": "Block{refinedstorage:lime_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:lime_autocrafter_manager": {
+  "id": "refinedstorage:lime_autocrafter_manager",
+  "state": "Block{refinedstorage:lime_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:lime_autocrafting_monitor": {
+  "id": "refinedstorage:lime_autocrafting_monitor",
+  "state": "Block{refinedstorage:lime_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:lime_cable": {
+  "id": "refinedstorage:lime_cable",
+  "state": "Block{refinedstorage:lime_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:lime_constructor": {
+  "id": "refinedstorage:lime_constructor",
+  "state": "Block{refinedstorage:lime_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:lime_controller": {
+  "id": "refinedstorage:lime_controller",
+  "state": "Block{refinedstorage:lime_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:lime_crafting_grid": {
+  "id": "refinedstorage:lime_crafting_grid",
+  "state": "Block{refinedstorage:lime_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:lime_creative_controller": {
+  "id": "refinedstorage:lime_creative_controller",
+  "state": "Block{refinedstorage:lime_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:lime_destructor": {
+  "id": "refinedstorage:lime_destructor",
+  "state": "Block{refinedstorage:lime_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:lime_detector": {
+  "id": "refinedstorage:lime_detector",
+  "state": "Block{refinedstorage:lime_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:lime_disk_interface": {
+  "id": "refinedstorage:lime_disk_interface",
+  "state": "Block{refinedstorage:lime_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:lime_exporter": {
+  "id": "refinedstorage:lime_exporter",
+  "state": "Block{refinedstorage:lime_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:lime_external_storage": {
+  "id": "refinedstorage:lime_external_storage",
+  "state": "Block{refinedstorage:lime_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:lime_grid": {
+  "id": "refinedstorage:lime_grid",
+  "state": "Block{refinedstorage:lime_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:lime_importer": {
+  "id": "refinedstorage:lime_importer",
+  "state": "Block{refinedstorage:lime_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:lime_network_receiver": {
+  "id": "refinedstorage:lime_network_receiver",
+  "state": "Block{refinedstorage:lime_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:lime_network_transmitter": {
+  "id": "refinedstorage:lime_network_transmitter",
+  "state": "Block{refinedstorage:lime_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:lime_pattern_grid": {
+  "id": "refinedstorage:lime_pattern_grid",
+  "state": "Block{refinedstorage:lime_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:lime_relay": {
+  "id": "refinedstorage:lime_relay",
+  "state": "Block{refinedstorage:lime_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:lime_security_manager": {
+  "id": "refinedstorage:lime_security_manager",
+  "state": "Block{refinedstorage:lime_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:lime_wireless_transmitter": {
+  "id": "refinedstorage:lime_wireless_transmitter",
+  "state": "Block{refinedstorage:lime_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:magenta_autocrafter": {
+  "id": "refinedstorage:magenta_autocrafter",
+  "state": "Block{refinedstorage:magenta_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:magenta_autocrafter_manager": {
+  "id": "refinedstorage:magenta_autocrafter_manager",
+  "state": "Block{refinedstorage:magenta_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:magenta_autocrafting_monitor": {
+  "id": "refinedstorage:magenta_autocrafting_monitor",
+  "state": "Block{refinedstorage:magenta_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:magenta_cable": {
+  "id": "refinedstorage:magenta_cable",
+  "state": "Block{refinedstorage:magenta_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:magenta_constructor": {
+  "id": "refinedstorage:magenta_constructor",
+  "state": "Block{refinedstorage:magenta_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:magenta_controller": {
+  "id": "refinedstorage:magenta_controller",
+  "state": "Block{refinedstorage:magenta_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:magenta_crafting_grid": {
+  "id": "refinedstorage:magenta_crafting_grid",
+  "state": "Block{refinedstorage:magenta_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:magenta_creative_controller": {
+  "id": "refinedstorage:magenta_creative_controller",
+  "state": "Block{refinedstorage:magenta_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:magenta_destructor": {
+  "id": "refinedstorage:magenta_destructor",
+  "state": "Block{refinedstorage:magenta_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:magenta_detector": {
+  "id": "refinedstorage:magenta_detector",
+  "state": "Block{refinedstorage:magenta_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:magenta_disk_interface": {
+  "id": "refinedstorage:magenta_disk_interface",
+  "state": "Block{refinedstorage:magenta_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:magenta_exporter": {
+  "id": "refinedstorage:magenta_exporter",
+  "state": "Block{refinedstorage:magenta_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:magenta_external_storage": {
+  "id": "refinedstorage:magenta_external_storage",
+  "state": "Block{refinedstorage:magenta_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:magenta_grid": {
+  "id": "refinedstorage:magenta_grid",
+  "state": "Block{refinedstorage:magenta_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:magenta_importer": {
+  "id": "refinedstorage:magenta_importer",
+  "state": "Block{refinedstorage:magenta_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:magenta_network_receiver": {
+  "id": "refinedstorage:magenta_network_receiver",
+  "state": "Block{refinedstorage:magenta_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:magenta_network_transmitter": {
+  "id": "refinedstorage:magenta_network_transmitter",
+  "state": "Block{refinedstorage:magenta_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:magenta_pattern_grid": {
+  "id": "refinedstorage:magenta_pattern_grid",
+  "state": "Block{refinedstorage:magenta_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:magenta_relay": {
+  "id": "refinedstorage:magenta_relay",
+  "state": "Block{refinedstorage:magenta_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:magenta_security_manager": {
+  "id": "refinedstorage:magenta_security_manager",
+  "state": "Block{refinedstorage:magenta_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:magenta_wireless_transmitter": {
+  "id": "refinedstorage:magenta_wireless_transmitter",
+  "state": "Block{refinedstorage:magenta_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:network_receiver": {
+  "id": "refinedstorage:network_receiver",
+  "state": "Block{refinedstorage:network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver",
+  "menu": null
+ },
+ "refinedstorage:network_transmitter": {
+  "id": "refinedstorage:network_transmitter",
+  "state": "Block{refinedstorage:network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter",
+  "menu": "refinedstorage:network_transmitter",
+  "slots": [
+   [
+    8,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:orange_autocrafter": {
+  "id": "refinedstorage:orange_autocrafter",
+  "state": "Block{refinedstorage:orange_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:orange_autocrafter_manager": {
+  "id": "refinedstorage:orange_autocrafter_manager",
+  "state": "Block{refinedstorage:orange_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:orange_autocrafting_monitor": {
+  "id": "refinedstorage:orange_autocrafting_monitor",
+  "state": "Block{refinedstorage:orange_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:orange_cable": {
+  "id": "refinedstorage:orange_cable",
+  "state": "Block{refinedstorage:orange_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:orange_constructor": {
+  "id": "refinedstorage:orange_constructor",
+  "state": "Block{refinedstorage:orange_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:orange_controller": {
+  "id": "refinedstorage:orange_controller",
+  "state": "Block{refinedstorage:orange_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:orange_crafting_grid": {
+  "id": "refinedstorage:orange_crafting_grid",
+  "state": "Block{refinedstorage:orange_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:orange_creative_controller": {
+  "id": "refinedstorage:orange_creative_controller",
+  "state": "Block{refinedstorage:orange_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:orange_destructor": {
+  "id": "refinedstorage:orange_destructor",
+  "state": "Block{refinedstorage:orange_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:orange_detector": {
+  "id": "refinedstorage:orange_detector",
+  "state": "Block{refinedstorage:orange_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:orange_disk_interface": {
+  "id": "refinedstorage:orange_disk_interface",
+  "state": "Block{refinedstorage:orange_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:orange_exporter": {
+  "id": "refinedstorage:orange_exporter",
+  "state": "Block{refinedstorage:orange_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:orange_external_storage": {
+  "id": "refinedstorage:orange_external_storage",
+  "state": "Block{refinedstorage:orange_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:orange_grid": {
+  "id": "refinedstorage:orange_grid",
+  "state": "Block{refinedstorage:orange_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:orange_importer": {
+  "id": "refinedstorage:orange_importer",
+  "state": "Block{refinedstorage:orange_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:orange_network_receiver": {
+  "id": "refinedstorage:orange_network_receiver",
+  "state": "Block{refinedstorage:orange_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:orange_network_transmitter": {
+  "id": "refinedstorage:orange_network_transmitter",
+  "state": "Block{refinedstorage:orange_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:orange_pattern_grid": {
+  "id": "refinedstorage:orange_pattern_grid",
+  "state": "Block{refinedstorage:orange_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:orange_relay": {
+  "id": "refinedstorage:orange_relay",
+  "state": "Block{refinedstorage:orange_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:orange_security_manager": {
+  "id": "refinedstorage:orange_security_manager",
+  "state": "Block{refinedstorage:orange_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:orange_wireless_transmitter": {
+  "id": "refinedstorage:orange_wireless_transmitter",
+  "state": "Block{refinedstorage:orange_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:pattern_grid": {
+  "id": "refinedstorage:pattern_grid",
+  "state": "Block{refinedstorage:pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "refinedstorage:pattern_grid",
+  "slots": [
+   [
+    13,
+    -63
+   ],
+   [
+    31,
+    -63
+   ],
+   [
+    49,
+    -63
+   ],
+   [
+    93,
+    -63
+   ],
+   [
+    152,
+    -81
+   ],
+   [
+    152,
+    -45
+   ],
+   [
+    13,
+    -85
+   ],
+   [
+    31,
+    -85
+   ],
+   [
+    49,
+    -85
+   ],
+   [
+    13,
+    -67
+   ],
+   [
+    31,
+    -67
+   ],
+   [
+    49,
+    -67
+   ],
+   [
+    13,
+    -49
+   ],
+   [
+    31,
+    -49
+   ],
+   [
+    49,
+    -49
+   ],
+   [
+    121,
+    -67
+   ],
+   [
+    13,
+    -76
+   ],
+   [
+    31,
+    -76
+   ],
+   [
+    49,
+    -76
+   ],
+   [
+    13,
+    -58
+   ],
+   [
+    31,
+    -58
+   ],
+   [
+    49,
+    -58
+   ],
+   [
+    13,
+    -40
+   ],
+   [
+    31,
+    -40
+   ],
+   [
+    49,
+    -40
+   ],
+   [
+    13,
+    -22
+   ],
+   [
+    31,
+    -22
+   ],
+   [
+    49,
+    -22
+   ],
+   [
+    13,
+    -4
+   ],
+   [
+    31,
+    -4
+   ],
+   [
+    49,
+    -4
+   ],
+   [
+    13,
+    14
+   ],
+   [
+    31,
+    14
+   ],
+   [
+    49,
+    14
+   ],
+   [
+    13,
+    32
+   ],
+   [
+    31,
+    32
+   ],
+   [
+    49,
+    32
+   ],
+   [
+    13,
+    50
+   ],
+   [
+    31,
+    50
+   ],
+   [
+    49,
+    50
+   ],
+   [
+    13,
+    68
+   ],
+   [
+    31,
+    68
+   ],
+   [
+    49,
+    68
+   ],
+   [
+    13,
+    86
+   ],
+   [
+    31,
+    86
+   ],
+   [
+    49,
+    86
+   ],
+   [
+    13,
+    104
+   ],
+   [
+    31,
+    104
+   ],
+   [
+    49,
+    104
+   ],
+   [
+    13,
+    122
+   ],
+   [
+    31,
+    122
+   ],
+   [
+    49,
+    122
+   ],
+   [
+    13,
+    140
+   ],
+   [
+    31,
+    140
+   ],
+   [
+    49,
+    140
+   ],
+   [
+    13,
+    158
+   ],
+   [
+    31,
+    158
+   ],
+   [
+    49,
+    158
+   ],
+   [
+    13,
+    176
+   ],
+   [
+    31,
+    176
+   ],
+   [
+    49,
+    176
+   ],
+   [
+    13,
+    194
+   ],
+   [
+    31,
+    194
+   ],
+   [
+    49,
+    194
+   ],
+   [
+    13,
+    212
+   ],
+   [
+    31,
+    212
+   ],
+   [
+    49,
+    212
+   ],
+   [
+    13,
+    230
+   ],
+   [
+    31,
+    230
+   ],
+   [
+    49,
+    230
+   ],
+   [
+    13,
+    248
+   ],
+   [
+    31,
+    248
+   ],
+   [
+    49,
+    248
+   ],
+   [
+    13,
+    266
+   ],
+   [
+    31,
+    266
+   ],
+   [
+    49,
+    266
+   ],
+   [
+    13,
+    284
+   ],
+   [
+    31,
+    284
+   ],
+   [
+    49,
+    284
+   ],
+   [
+    13,
+    302
+   ],
+   [
+    31,
+    302
+   ],
+   [
+    49,
+    302
+   ],
+   [
+    13,
+    320
+   ],
+   [
+    31,
+    320
+   ],
+   [
+    49,
+    320
+   ],
+   [
+    13,
+    338
+   ],
+   [
+    31,
+    338
+   ],
+   [
+    49,
+    338
+   ],
+   [
+    13,
+    356
+   ],
+   [
+    31,
+    356
+   ],
+   [
+    49,
+    356
+   ],
+   [
+    13,
+    374
+   ],
+   [
+    31,
+    374
+   ],
+   [
+    49,
+    374
+   ],
+   [
+    13,
+    392
+   ],
+   [
+    31,
+    392
+   ],
+   [
+    49,
+    392
+   ],
+   [
+    69,
+    -76
+   ],
+   [
+    87,
+    -76
+   ],
+   [
+    105,
+    -76
+   ],
+   [
+    69,
+    -58
+   ],
+   [
+    87,
+    -58
+   ],
+   [
+    105,
+    -58
+   ],
+   [
+    69,
+    -40
+   ],
+   [
+    87,
+    -40
+   ],
+   [
+    105,
+    -40
+   ],
+   [
+    69,
+    -22
+   ],
+   [
+    87,
+    -22
+   ],
+   [
+    105,
+    -22
+   ],
+   [
+    69,
+    -4
+   ],
+   [
+    87,
+    -4
+   ],
+   [
+    105,
+    -4
+   ],
+   [
+    69,
+    14
+   ],
+   [
+    87,
+    14
+   ],
+   [
+    105,
+    14
+   ],
+   [
+    69,
+    32
+   ],
+   [
+    87,
+    32
+   ],
+   [
+    105,
+    32
+   ],
+   [
+    69,
+    50
+   ],
+   [
+    87,
+    50
+   ],
+   [
+    105,
+    50
+   ],
+   [
+    69,
+    68
+   ],
+   [
+    87,
+    68
+   ],
+   [
+    105,
+    68
+   ],
+   [
+    69,
+    86
+   ],
+   [
+    87,
+    86
+   ],
+   [
+    105,
+    86
+   ],
+   [
+    69,
+    104
+   ],
+   [
+    87,
+    104
+   ],
+   [
+    105,
+    104
+   ],
+   [
+    69,
+    122
+   ],
+   [
+    87,
+    122
+   ],
+   [
+    105,
+    122
+   ],
+   [
+    69,
+    140
+   ],
+   [
+    87,
+    140
+   ],
+   [
+    105,
+    140
+   ],
+   [
+    69,
+    158
+   ],
+   [
+    87,
+    158
+   ],
+   [
+    105,
+    158
+   ],
+   [
+    69,
+    176
+   ],
+   [
+    87,
+    176
+   ],
+   [
+    105,
+    176
+   ],
+   [
+    69,
+    194
+   ],
+   [
+    87,
+    194
+   ],
+   [
+    105,
+    194
+   ],
+   [
+    69,
+    212
+   ],
+   [
+    87,
+    212
+   ],
+   [
+    105,
+    212
+   ],
+   [
+    69,
+    230
+   ],
+   [
+    87,
+    230
+   ],
+   [
+    105,
+    230
+   ],
+   [
+    69,
+    248
+   ],
+   [
+    87,
+    248
+   ],
+   [
+    105,
+    248
+   ],
+   [
+    69,
+    266
+   ],
+   [
+    87,
+    266
+   ],
+   [
+    105,
+    266
+   ],
+   [
+    69,
+    284
+   ],
+   [
+    87,
+    284
+   ],
+   [
+    105,
+    284
+   ],
+   [
+    69,
+    302
+   ],
+   [
+    87,
+    302
+   ],
+   [
+    105,
+    302
+   ],
+   [
+    69,
+    320
+   ],
+   [
+    87,
+    320
+   ],
+   [
+    105,
+    320
+   ],
+   [
+    69,
+    338
+   ],
+   [
+    87,
+    338
+   ],
+   [
+    105,
+    338
+   ],
+   [
+    69,
+    356
+   ],
+   [
+    87,
+    356
+   ],
+   [
+    105,
+    356
+   ],
+   [
+    69,
+    374
+   ],
+   [
+    87,
+    374
+   ],
+   [
+    105,
+    374
+   ],
+   [
+    69,
+    392
+   ],
+   [
+    87,
+    392
+   ],
+   [
+    105,
+    392
+   ],
+   [
+    13,
+    -63
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    0
+   ],
+   [
+    152,
+    58
+   ],
+   36
+  ]
+ },
+ "refinedstorage:pink_autocrafter": {
+  "id": "refinedstorage:pink_autocrafter",
+  "state": "Block{refinedstorage:pink_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:pink_autocrafter_manager": {
+  "id": "refinedstorage:pink_autocrafter_manager",
+  "state": "Block{refinedstorage:pink_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:pink_autocrafting_monitor": {
+  "id": "refinedstorage:pink_autocrafting_monitor",
+  "state": "Block{refinedstorage:pink_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:pink_cable": {
+  "id": "refinedstorage:pink_cable",
+  "state": "Block{refinedstorage:pink_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:pink_constructor": {
+  "id": "refinedstorage:pink_constructor",
+  "state": "Block{refinedstorage:pink_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:pink_controller": {
+  "id": "refinedstorage:pink_controller",
+  "state": "Block{refinedstorage:pink_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:pink_crafting_grid": {
+  "id": "refinedstorage:pink_crafting_grid",
+  "state": "Block{refinedstorage:pink_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:pink_creative_controller": {
+  "id": "refinedstorage:pink_creative_controller",
+  "state": "Block{refinedstorage:pink_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:pink_destructor": {
+  "id": "refinedstorage:pink_destructor",
+  "state": "Block{refinedstorage:pink_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:pink_detector": {
+  "id": "refinedstorage:pink_detector",
+  "state": "Block{refinedstorage:pink_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:pink_disk_interface": {
+  "id": "refinedstorage:pink_disk_interface",
+  "state": "Block{refinedstorage:pink_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:pink_exporter": {
+  "id": "refinedstorage:pink_exporter",
+  "state": "Block{refinedstorage:pink_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:pink_external_storage": {
+  "id": "refinedstorage:pink_external_storage",
+  "state": "Block{refinedstorage:pink_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:pink_grid": {
+  "id": "refinedstorage:pink_grid",
+  "state": "Block{refinedstorage:pink_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:pink_importer": {
+  "id": "refinedstorage:pink_importer",
+  "state": "Block{refinedstorage:pink_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:pink_network_receiver": {
+  "id": "refinedstorage:pink_network_receiver",
+  "state": "Block{refinedstorage:pink_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:pink_network_transmitter": {
+  "id": "refinedstorage:pink_network_transmitter",
+  "state": "Block{refinedstorage:pink_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:pink_pattern_grid": {
+  "id": "refinedstorage:pink_pattern_grid",
+  "state": "Block{refinedstorage:pink_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:pink_relay": {
+  "id": "refinedstorage:pink_relay",
+  "state": "Block{refinedstorage:pink_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:pink_security_manager": {
+  "id": "refinedstorage:pink_security_manager",
+  "state": "Block{refinedstorage:pink_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:pink_wireless_transmitter": {
+  "id": "refinedstorage:pink_wireless_transmitter",
+  "state": "Block{refinedstorage:pink_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:portable_grid": {
+  "id": "refinedstorage:portable_grid",
+  "state": "Block{refinedstorage:portable_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:portable_grid",
+  "energy": {
+   "any": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 1000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   }
+  },
+  "menu": "refinedstorage:portable_grid_block",
+  "slots": [
+   [
+    -19,
+    8
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    0
+   ],
+   [
+    152,
+    58
+   ],
+   36
+  ]
+ },
+ "refinedstorage:purple_autocrafter": {
+  "id": "refinedstorage:purple_autocrafter",
+  "state": "Block{refinedstorage:purple_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:purple_autocrafter_manager": {
+  "id": "refinedstorage:purple_autocrafter_manager",
+  "state": "Block{refinedstorage:purple_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:purple_autocrafting_monitor": {
+  "id": "refinedstorage:purple_autocrafting_monitor",
+  "state": "Block{refinedstorage:purple_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:purple_cable": {
+  "id": "refinedstorage:purple_cable",
+  "state": "Block{refinedstorage:purple_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:purple_constructor": {
+  "id": "refinedstorage:purple_constructor",
+  "state": "Block{refinedstorage:purple_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:purple_controller": {
+  "id": "refinedstorage:purple_controller",
+  "state": "Block{refinedstorage:purple_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:purple_crafting_grid": {
+  "id": "refinedstorage:purple_crafting_grid",
+  "state": "Block{refinedstorage:purple_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:purple_creative_controller": {
+  "id": "refinedstorage:purple_creative_controller",
+  "state": "Block{refinedstorage:purple_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:purple_destructor": {
+  "id": "refinedstorage:purple_destructor",
+  "state": "Block{refinedstorage:purple_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:purple_detector": {
+  "id": "refinedstorage:purple_detector",
+  "state": "Block{refinedstorage:purple_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:purple_disk_interface": {
+  "id": "refinedstorage:purple_disk_interface",
+  "state": "Block{refinedstorage:purple_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:purple_exporter": {
+  "id": "refinedstorage:purple_exporter",
+  "state": "Block{refinedstorage:purple_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:purple_external_storage": {
+  "id": "refinedstorage:purple_external_storage",
+  "state": "Block{refinedstorage:purple_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:purple_grid": {
+  "id": "refinedstorage:purple_grid",
+  "state": "Block{refinedstorage:purple_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:purple_importer": {
+  "id": "refinedstorage:purple_importer",
+  "state": "Block{refinedstorage:purple_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:purple_network_receiver": {
+  "id": "refinedstorage:purple_network_receiver",
+  "state": "Block{refinedstorage:purple_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:purple_network_transmitter": {
+  "id": "refinedstorage:purple_network_transmitter",
+  "state": "Block{refinedstorage:purple_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:purple_pattern_grid": {
+  "id": "refinedstorage:purple_pattern_grid",
+  "state": "Block{refinedstorage:purple_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:purple_relay": {
+  "id": "refinedstorage:purple_relay",
+  "state": "Block{refinedstorage:purple_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:purple_security_manager": {
+  "id": "refinedstorage:purple_security_manager",
+  "state": "Block{refinedstorage:purple_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:purple_wireless_transmitter": {
+  "id": "refinedstorage:purple_wireless_transmitter",
+  "state": "Block{refinedstorage:purple_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:red_autocrafter": {
+  "id": "refinedstorage:red_autocrafter",
+  "state": "Block{refinedstorage:red_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:red_autocrafter_manager": {
+  "id": "refinedstorage:red_autocrafter_manager",
+  "state": "Block{refinedstorage:red_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:red_autocrafting_monitor": {
+  "id": "refinedstorage:red_autocrafting_monitor",
+  "state": "Block{refinedstorage:red_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:red_cable": {
+  "id": "refinedstorage:red_cable",
+  "state": "Block{refinedstorage:red_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:red_constructor": {
+  "id": "refinedstorage:red_constructor",
+  "state": "Block{refinedstorage:red_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:red_controller": {
+  "id": "refinedstorage:red_controller",
+  "state": "Block{refinedstorage:red_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:red_crafting_grid": {
+  "id": "refinedstorage:red_crafting_grid",
+  "state": "Block{refinedstorage:red_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:red_creative_controller": {
+  "id": "refinedstorage:red_creative_controller",
+  "state": "Block{refinedstorage:red_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:red_destructor": {
+  "id": "refinedstorage:red_destructor",
+  "state": "Block{refinedstorage:red_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:red_detector": {
+  "id": "refinedstorage:red_detector",
+  "state": "Block{refinedstorage:red_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:red_disk_interface": {
+  "id": "refinedstorage:red_disk_interface",
+  "state": "Block{refinedstorage:red_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:red_exporter": {
+  "id": "refinedstorage:red_exporter",
+  "state": "Block{refinedstorage:red_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:red_external_storage": {
+  "id": "refinedstorage:red_external_storage",
+  "state": "Block{refinedstorage:red_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:red_grid": {
+  "id": "refinedstorage:red_grid",
+  "state": "Block{refinedstorage:red_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:red_importer": {
+  "id": "refinedstorage:red_importer",
+  "state": "Block{refinedstorage:red_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:red_network_receiver": {
+  "id": "refinedstorage:red_network_receiver",
+  "state": "Block{refinedstorage:red_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:red_network_transmitter": {
+  "id": "refinedstorage:red_network_transmitter",
+  "state": "Block{refinedstorage:red_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:red_pattern_grid": {
+  "id": "refinedstorage:red_pattern_grid",
+  "state": "Block{refinedstorage:red_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:red_relay": {
+  "id": "refinedstorage:red_relay",
+  "state": "Block{refinedstorage:red_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:red_security_manager": {
+  "id": "refinedstorage:red_security_manager",
+  "state": "Block{refinedstorage:red_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:red_wireless_transmitter": {
+  "id": "refinedstorage:red_wireless_transmitter",
+  "state": "Block{refinedstorage:red_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:relay": {
+  "id": "refinedstorage:relay",
+  "state": "Block{refinedstorage:relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay",
+  "menu": "refinedstorage:relay",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:security_manager": {
+  "id": "refinedstorage:security_manager",
+  "state": "Block{refinedstorage:security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager",
+  "menu": "refinedstorage:security_manager",
+  "slots": [
+   [
+    8,
+    20
+   ],
+   [
+    26,
+    20
+   ],
+   [
+    44,
+    20
+   ],
+   [
+    62,
+    20
+   ],
+   [
+    80,
+    20
+   ],
+   [
+    98,
+    20
+   ],
+   [
+    116,
+    20
+   ],
+   [
+    134,
+    20
+   ],
+   [
+    152,
+    20
+   ],
+   [
+    8,
+    38
+   ],
+   [
+    26,
+    38
+   ],
+   [
+    44,
+    38
+   ],
+   [
+    62,
+    38
+   ],
+   [
+    80,
+    38
+   ],
+   [
+    98,
+    38
+   ],
+   [
+    116,
+    38
+   ],
+   [
+    134,
+    38
+   ],
+   [
+    152,
+    38
+   ],
+   [
+    174,
+    20
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    72
+   ],
+   [
+    152,
+    130
+   ],
+   36
+  ]
+ },
+ "refinedstorage:storage_monitor": {
+  "id": "refinedstorage:storage_monitor",
+  "state": "Block{refinedstorage:storage_monitor}[direction=north]",
+  "block_entity": "refinedstorage:storage_monitor",
+  "menu": null
+ },
+ "refinedstorage:white_autocrafter": {
+  "id": "refinedstorage:white_autocrafter",
+  "state": "Block{refinedstorage:white_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:white_autocrafter_manager": {
+  "id": "refinedstorage:white_autocrafter_manager",
+  "state": "Block{refinedstorage:white_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:white_autocrafting_monitor": {
+  "id": "refinedstorage:white_autocrafting_monitor",
+  "state": "Block{refinedstorage:white_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:white_cable": {
+  "id": "refinedstorage:white_cable",
+  "state": "Block{refinedstorage:white_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:white_constructor": {
+  "id": "refinedstorage:white_constructor",
+  "state": "Block{refinedstorage:white_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:white_controller": {
+  "id": "refinedstorage:white_controller",
+  "state": "Block{refinedstorage:white_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:white_crafting_grid": {
+  "id": "refinedstorage:white_crafting_grid",
+  "state": "Block{refinedstorage:white_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:white_creative_controller": {
+  "id": "refinedstorage:white_creative_controller",
+  "state": "Block{refinedstorage:white_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:white_destructor": {
+  "id": "refinedstorage:white_destructor",
+  "state": "Block{refinedstorage:white_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:white_detector": {
+  "id": "refinedstorage:white_detector",
+  "state": "Block{refinedstorage:white_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:white_disk_interface": {
+  "id": "refinedstorage:white_disk_interface",
+  "state": "Block{refinedstorage:white_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:white_exporter": {
+  "id": "refinedstorage:white_exporter",
+  "state": "Block{refinedstorage:white_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:white_external_storage": {
+  "id": "refinedstorage:white_external_storage",
+  "state": "Block{refinedstorage:white_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:white_grid": {
+  "id": "refinedstorage:white_grid",
+  "state": "Block{refinedstorage:white_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:white_importer": {
+  "id": "refinedstorage:white_importer",
+  "state": "Block{refinedstorage:white_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:white_network_receiver": {
+  "id": "refinedstorage:white_network_receiver",
+  "state": "Block{refinedstorage:white_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:white_network_transmitter": {
+  "id": "refinedstorage:white_network_transmitter",
+  "state": "Block{refinedstorage:white_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:white_pattern_grid": {
+  "id": "refinedstorage:white_pattern_grid",
+  "state": "Block{refinedstorage:white_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:white_relay": {
+  "id": "refinedstorage:white_relay",
+  "state": "Block{refinedstorage:white_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:white_security_manager": {
+  "id": "refinedstorage:white_security_manager",
+  "state": "Block{refinedstorage:white_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:white_wireless_transmitter": {
+  "id": "refinedstorage:white_wireless_transmitter",
+  "state": "Block{refinedstorage:white_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ },
+ "refinedstorage:wireless_transmitter": {
+  "id": "refinedstorage:wireless_transmitter",
+  "state": "Block{refinedstorage:wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter",
+  "menu": "refinedstorage:wireless_transmitter",
+  "slots": [
+   [
+    187,
+    6
+   ],
+   [
+    187,
+    24
+   ],
+   [
+    187,
+    42
+   ],
+   [
+    187,
+    60
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    55
+   ],
+   [
+    152,
+    113
+   ],
+   36
+  ]
+ },
+ "refinedstorage:yellow_autocrafter": {
+  "id": "refinedstorage:yellow_autocrafter",
+  "state": "Block{refinedstorage:yellow_autocrafter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter"
+ },
+ "refinedstorage:yellow_autocrafter_manager": {
+  "id": "refinedstorage:yellow_autocrafter_manager",
+  "state": "Block{refinedstorage:yellow_autocrafter_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafter_manager"
+ },
+ "refinedstorage:yellow_autocrafting_monitor": {
+  "id": "refinedstorage:yellow_autocrafting_monitor",
+  "state": "Block{refinedstorage:yellow_autocrafting_monitor}[active=false,direction=north]",
+  "block_entity": "refinedstorage:autocrafting_monitor"
+ },
+ "refinedstorage:yellow_cable": {
+  "id": "refinedstorage:yellow_cable",
+  "state": "Block{refinedstorage:yellow_cable}[waterlogged=false]",
+  "block_entity": "refinedstorage:cable"
+ },
+ "refinedstorage:yellow_constructor": {
+  "id": "refinedstorage:yellow_constructor",
+  "state": "Block{refinedstorage:yellow_constructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:constructor"
+ },
+ "refinedstorage:yellow_controller": {
+  "id": "refinedstorage:yellow_controller",
+  "state": "Block{refinedstorage:yellow_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:controller",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 50000
+   }
+  }
+ },
+ "refinedstorage:yellow_crafting_grid": {
+  "id": "refinedstorage:yellow_crafting_grid",
+  "state": "Block{refinedstorage:yellow_crafting_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:crafting_grid"
+ },
+ "refinedstorage:yellow_creative_controller": {
+  "id": "refinedstorage:yellow_creative_controller",
+  "state": "Block{refinedstorage:yellow_creative_controller}[energy_type=off]",
+  "block_entity": "refinedstorage:creative_controller"
+ },
+ "refinedstorage:yellow_destructor": {
+  "id": "refinedstorage:yellow_destructor",
+  "state": "Block{refinedstorage:yellow_destructor}[active=false,direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:destructor"
+ },
+ "refinedstorage:yellow_detector": {
+  "id": "refinedstorage:yellow_detector",
+  "state": "Block{refinedstorage:yellow_detector}[direction=north,powered=false,waterlogged=false]",
+  "block_entity": "refinedstorage:detector"
+ },
+ "refinedstorage:yellow_disk_interface": {
+  "id": "refinedstorage:yellow_disk_interface",
+  "state": "Block{refinedstorage:yellow_disk_interface}[active=false,direction=north]",
+  "block_entity": "refinedstorage:disk_interface",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:yellow_exporter": {
+  "id": "refinedstorage:yellow_exporter",
+  "state": "Block{refinedstorage:yellow_exporter}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:exporter"
+ },
+ "refinedstorage:yellow_external_storage": {
+  "id": "refinedstorage:yellow_external_storage",
+  "state": "Block{refinedstorage:yellow_external_storage}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:external_storage"
+ },
+ "refinedstorage:yellow_grid": {
+  "id": "refinedstorage:yellow_grid",
+  "state": "Block{refinedstorage:yellow_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:grid"
+ },
+ "refinedstorage:yellow_importer": {
+  "id": "refinedstorage:yellow_importer",
+  "state": "Block{refinedstorage:yellow_importer}[direction=north,waterlogged=false]",
+  "block_entity": "refinedstorage:importer"
+ },
+ "refinedstorage:yellow_network_receiver": {
+  "id": "refinedstorage:yellow_network_receiver",
+  "state": "Block{refinedstorage:yellow_network_receiver}[active=false]",
+  "block_entity": "refinedstorage:network_receiver"
+ },
+ "refinedstorage:yellow_network_transmitter": {
+  "id": "refinedstorage:yellow_network_transmitter",
+  "state": "Block{refinedstorage:yellow_network_transmitter}[state=inactive]",
+  "block_entity": "refinedstorage:network_transmitter"
+ },
+ "refinedstorage:yellow_pattern_grid": {
+  "id": "refinedstorage:yellow_pattern_grid",
+  "state": "Block{refinedstorage:yellow_pattern_grid}[active=false,direction=north]",
+  "block_entity": "refinedstorage:pattern_grid",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "refinedstorage:yellow_relay": {
+  "id": "refinedstorage:yellow_relay",
+  "state": "Block{refinedstorage:yellow_relay}[active=false,direction=north]",
+  "block_entity": "refinedstorage:relay"
+ },
+ "refinedstorage:yellow_security_manager": {
+  "id": "refinedstorage:yellow_security_manager",
+  "state": "Block{refinedstorage:yellow_security_manager}[active=false,direction=north]",
+  "block_entity": "refinedstorage:security_manager"
+ },
+ "refinedstorage:yellow_wireless_transmitter": {
+  "id": "refinedstorage:yellow_wireless_transmitter",
+  "state": "Block{refinedstorage:yellow_wireless_transmitter}[active=false,direction=north]",
+  "block_entity": "refinedstorage:wireless_transmitter"
+ }
+}

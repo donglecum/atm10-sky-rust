@@ -1,0 +1,7 @@
+{
+ "entangled:block": {
+  "id": "entangled:block",
+  "state": "Block{entangled:block}[state=unbound]",
+  "block_entity": "entangled:tile"
+ }
+}

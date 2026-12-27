@@ -1,0 +1,22 @@
+# mekanismgenerators: 9 of 35 ids missing, 8 exist without the recipe the original has
+
+## Missing ids
+mekanismgenerators:bioethanol
+mekanismgenerators:bioethanol_bucket
+mekanismgenerators:deuterium
+mekanismgenerators:deuterium_bucket
+mekanismgenerators:fusion_fuel
+mekanismgenerators:fusion_fuel_bucket
+mekanismgenerators:fusion_reactor_logic_adapter
+mekanismgenerators:tritium
+mekanismgenerators:tritium_bucket
+
+## Exist, but nothing makes them (the original has a recipe)
+mekanismgenerators:electromagnetic_coil
+mekanismgenerators:rotational_complex
+mekanismgenerators:saturating_condenser
+mekanismgenerators:turbine_blade
+mekanismgenerators:turbine_casing
+mekanismgenerators:turbine_rotor
+mekanismgenerators:turbine_valve
+mekanismgenerators:turbine_vent

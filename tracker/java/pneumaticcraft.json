@@ -1,0 +1,5405 @@
+{
+ "pneumaticcraft:advanced_air_compressor": {
+  "id": "pneumaticcraft:advanced_air_compressor",
+  "state": "Block{pneumaticcraft:advanced_air_compressor}[facing=north,on=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:advanced_air_compressor",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:advanced_air_compressor",
+  "slots": [
+   [
+    69,
+    54
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:advanced_liquid_compressor": {
+  "id": "pneumaticcraft:advanced_liquid_compressor",
+  "state": "Block{pneumaticcraft:advanced_liquid_compressor}[facing=north,on=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:advanced_liquid_compressor",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:advanced_liquid_compressor",
+  "slots": [
+   [
+    11,
+    29
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    11,
+    47
+   ],
+   [
+    29,
+    47
+   ],
+   [
+    52,
+    22
+   ],
+   [
+    52,
+    55
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:advanced_pressure_tube": {
+  "id": "pneumaticcraft:advanced_pressure_tube",
+  "state": "Block{pneumaticcraft:advanced_pressure_tube}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:advanced_pressure_tube",
+  "menu": null
+ },
+ "pneumaticcraft:aerial_interface": {
+  "id": "pneumaticcraft:aerial_interface",
+  "state": "Block{pneumaticcraft:aerial_interface}[facing=north]",
+  "block_entity": "pneumaticcraft:aerial_interface",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "items": {
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "pneumaticcraft:aerial_interface",
+  "slots": [
+   [
+    48,
+    29
+   ],
+   [
+    66,
+    29
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:air_cannon": {
+  "id": "pneumaticcraft:air_cannon",
+  "state": "Block{pneumaticcraft:air_cannon}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:air_cannon",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:air_cannon",
+  "slots": [
+   [
+    8,
+    29
+   ],
+   [
+    26,
+    29
+   ],
+   [
+    8,
+    47
+   ],
+   [
+    26,
+    47
+   ],
+   [
+    51,
+    29
+   ],
+   [
+    79,
+    40
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:air_compressor": {
+  "id": "pneumaticcraft:air_compressor",
+  "state": "Block{pneumaticcraft:air_compressor}[facing=north,on=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:air_compressor",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:air_compressor",
+  "slots": [
+   [
+    80,
+    54
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:aphorism_tile": {
+  "id": "pneumaticcraft:aphorism_tile",
+  "state": "Block{pneumaticcraft:aphorism_tile}[facing=north,invisible=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:aphorism_tile",
+  "menu": null
+ },
+ "pneumaticcraft:assembly_controller": {
+  "id": "pneumaticcraft:assembly_controller",
+  "state": "Block{pneumaticcraft:assembly_controller}[east=false,north=false,south=false,west=false]",
+  "block_entity": "pneumaticcraft:assembly_controller",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:assembly_controller",
+  "slots": [
+   [
+    74,
+    38
+   ],
+   [
+    13,
+    30
+   ],
+   [
+    31,
+    30
+   ],
+   [
+    13,
+    48
+   ],
+   [
+    31,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:assembly_drill": {
+  "id": "pneumaticcraft:assembly_drill",
+  "state": "Block{pneumaticcraft:assembly_drill}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:assembly_drill",
+  "menu": null
+ },
+ "pneumaticcraft:assembly_io_unit_export": {
+  "id": "pneumaticcraft:assembly_io_unit_export",
+  "state": "Block{pneumaticcraft:assembly_io_unit_export}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:assembly_io_unit",
+  "menu": null
+ },
+ "pneumaticcraft:assembly_io_unit_import": {
+  "id": "pneumaticcraft:assembly_io_unit_import",
+  "state": "Block{pneumaticcraft:assembly_io_unit_import}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:assembly_io_unit",
+  "menu": null
+ },
+ "pneumaticcraft:assembly_laser": {
+  "id": "pneumaticcraft:assembly_laser",
+  "state": "Block{pneumaticcraft:assembly_laser}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:assembly_laser",
+  "menu": null
+ },
+ "pneumaticcraft:assembly_platform": {
+  "id": "pneumaticcraft:assembly_platform",
+  "state": "Block{pneumaticcraft:assembly_platform}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:assembly_platform",
+  "menu": null
+ },
+ "pneumaticcraft:charging_station": {
+  "id": "pneumaticcraft:charging_station",
+  "state": "Block{pneumaticcraft:charging_station}[charge_pad=false,facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:charging_station",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:charging_station",
+  "slots": [
+   [
+    91,
+    45
+   ],
+   [
+    42,
+    35
+   ],
+   [
+    60,
+    35
+   ],
+   [
+    42,
+    53
+   ],
+   [
+    60,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    25
+   ],
+   [
+    152,
+    159
+   ],
+   41
+  ]
+ },
+ "pneumaticcraft:compressed_iron_block": {
+  "id": "pneumaticcraft:compressed_iron_block",
+  "state": "Block{pneumaticcraft:compressed_iron_block}",
+  "block_entity": "pneumaticcraft:compressed_iron_block",
+  "menu": null
+ },
+ "pneumaticcraft:creative_compressed_iron_block": {
+  "id": "pneumaticcraft:creative_compressed_iron_block",
+  "state": "Block{pneumaticcraft:creative_compressed_iron_block}",
+  "block_entity": "pneumaticcraft:creative_compressed_iron_block",
+  "menu": "pneumaticcraft:creative_compressed_iron_block",
+  "slots": [],
+  "player_slots": []
+ },
+ "pneumaticcraft:creative_compressor": {
+  "id": "pneumaticcraft:creative_compressor",
+  "state": "Block{pneumaticcraft:creative_compressor}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:creative_compressor",
+  "menu": "pneumaticcraft:creative_compressor",
+  "slots": [],
+  "player_slots": []
+ },
+ "pneumaticcraft:display_shelf": {
+  "id": "pneumaticcraft:display_shelf",
+  "state": "Block{pneumaticcraft:display_shelf}[facing=north,ne=false,nw=false,se=false,sw=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:display_table",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "pneumaticcraft:display_table": {
+  "id": "pneumaticcraft:display_table",
+  "state": "Block{pneumaticcraft:display_table}[facing=north,ne=false,nw=false,se=false,sw=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:display_table",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "pneumaticcraft:drone_interface": {
+  "id": "pneumaticcraft:drone_interface",
+  "state": "Block{pneumaticcraft:drone_interface}[connected=false,facing=north]",
+  "block_entity": "pneumaticcraft:drone_interface",
+  "menu": null
+ },
+ "pneumaticcraft:drone_redstone_emitter": {
+  "id": "pneumaticcraft:drone_redstone_emitter",
+  "state": "Block{pneumaticcraft:drone_redstone_emitter}",
+  "block_entity": "pneumaticcraft:drone_redstone_emitter"
+ },
+ "pneumaticcraft:electrostatic_compressor": {
+  "id": "pneumaticcraft:electrostatic_compressor",
+  "state": "Block{pneumaticcraft:electrostatic_compressor}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:electrostatic_compressor",
+  "menu": "pneumaticcraft:electrostatic_compressor",
+  "slots": [
+   [
+    48,
+    29
+   ],
+   [
+    66,
+    29
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:elevator_base": {
+  "id": "pneumaticcraft:elevator_base",
+  "state": "Block{pneumaticcraft:elevator_base}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:elevator_base",
+  "menu": "pneumaticcraft:elevator",
+  "slots": [
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:elevator_caller": {
+  "id": "pneumaticcraft:elevator_caller",
+  "state": "Block{pneumaticcraft:elevator_caller}[facing=north]",
+  "block_entity": "pneumaticcraft:elevator_caller",
+  "menu": null
+ },
+ "pneumaticcraft:elevator_frame": {
+  "id": "pneumaticcraft:elevator_frame",
+  "state": "Block{pneumaticcraft:elevator_frame}[ne=false,nw=false,se=false,sw=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:elevator_frame",
+  "menu": null
+ },
+ "pneumaticcraft:etching_tank": {
+  "id": "pneumaticcraft:etching_tank",
+  "state": "Block{pneumaticcraft:etching_tank}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:etching_tank",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 25,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 26,
+    "limits": [
+     99.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 26,
+    "limits": [
+     99.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 26,
+    "limits": [
+     99.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 26,
+    "limits": [
+     99.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 26,
+    "limits": [
+     99.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 26,
+    "limits": [
+     99.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:etching_tank",
+  "slots": [
+   [
+    8,
+    18
+   ],
+   [
+    26,
+    18
+   ],
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    8,
+    36
+   ],
+   [
+    26,
+    36
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    8,
+    72
+   ],
+   [
+    26,
+    72
+   ],
+   [
+    44,
+    72
+   ],
+   [
+    62,
+    72
+   ],
+   [
+    80,
+    72
+   ],
+   [
+    8,
+    90
+   ],
+   [
+    26,
+    90
+   ],
+   [
+    44,
+    90
+   ],
+   [
+    62,
+    90
+   ],
+   [
+    80,
+    90
+   ],
+   [
+    104,
+    18
+   ],
+   [
+    104,
+    90
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    125
+   ],
+   [
+    152,
+    183
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:fluid_mixer": {
+  "id": "pneumaticcraft:fluid_mixer",
+  "state": "Block{pneumaticcraft:fluid_mixer}[east=false,facing=north,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:fluid_mixer",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:fluid_mixer",
+  "slots": [
+   [
+    73,
+    67
+   ],
+   [
+    98,
+    106
+   ],
+   [
+    116,
+    106
+   ],
+   [
+    134,
+    106
+   ],
+   [
+    152,
+    106
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    130
+   ],
+   [
+    152,
+    188
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:flux_compressor": {
+  "id": "pneumaticcraft:flux_compressor",
+  "state": "Block{pneumaticcraft:flux_compressor}[active=false,facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:flux_compressor",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "menu": "pneumaticcraft:flux_compressor",
+  "slots": [
+   [
+    48,
+    29
+   ],
+   [
+    66,
+    29
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:gas_lift": {
+  "id": "pneumaticcraft:gas_lift",
+  "state": "Block{pneumaticcraft:gas_lift}[east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:gas_lift",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:gas_lift",
+  "slots": [
+   [
+    11,
+    29
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    11,
+    47
+   ],
+   [
+    29,
+    47
+   ],
+   [
+    55,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:heat_pipe": {
+  "id": "pneumaticcraft:heat_pipe",
+  "state": "Block{pneumaticcraft:heat_pipe}[down=false,east=false,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:heat_pipe",
+  "menu": null
+ },
+ "pneumaticcraft:heat_sink": {
+  "id": "pneumaticcraft:heat_sink",
+  "state": "Block{pneumaticcraft:heat_sink}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:heat_sink",
+  "menu": null
+ },
+ "pneumaticcraft:huge_tank": {
+  "id": "pneumaticcraft:huge_tank",
+  "state": "Block{pneumaticcraft:huge_tank}[down=false,up=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:huge_tank",
+  "fluid": {
+   "any": [
+    512000.0
+   ],
+   "down": [
+    512000.0
+   ],
+   "up": [
+    512000.0
+   ],
+   "north": [
+    512000.0
+   ],
+   "south": [
+    512000.0
+   ],
+   "west": [
+    512000.0
+   ],
+   "east": [
+    512000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:fluid_tank",
+  "slots": [
+   [
+    132,
+    22
+   ],
+   [
+    132,
+    55
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:kerosene_lamp": {
+  "id": "pneumaticcraft:kerosene_lamp",
+  "state": "Block{pneumaticcraft:kerosene_lamp}[connected=down,facing=north,lit=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:kerosene_lamp",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:kerosene_lamp",
+  "slots": [
+   [
+    132,
+    22
+   ],
+   [
+    132,
+    55
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:large_tank": {
+  "id": "pneumaticcraft:large_tank",
+  "state": "Block{pneumaticcraft:large_tank}[down=false,up=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:large_tank",
+  "fluid": {
+   "any": [
+    128000.0
+   ],
+   "down": [
+    128000.0
+   ],
+   "up": [
+    128000.0
+   ],
+   "north": [
+    128000.0
+   ],
+   "south": [
+    128000.0
+   ],
+   "west": [
+    128000.0
+   ],
+   "east": [
+    128000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:fluid_tank",
+  "slots": [
+   [
+    132,
+    22
+   ],
+   [
+    132,
+    55
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:liquid_compressor": {
+  "id": "pneumaticcraft:liquid_compressor",
+  "state": "Block{pneumaticcraft:liquid_compressor}[facing=north,on=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:liquid_compressor",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:liquid_compressor",
+  "slots": [
+   [
+    11,
+    29
+   ],
+   [
+    29,
+    29
+   ],
+   [
+    11,
+    47
+   ],
+   [
+    29,
+    47
+   ],
+   [
+    62,
+    22
+   ],
+   [
+    62,
+    55
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:liquid_hopper": {
+  "id": "pneumaticcraft:liquid_hopper",
+  "state": "Block{pneumaticcraft:liquid_hopper}[facing=north,input=down,waterlogged=false]",
+  "block_entity": "pneumaticcraft:liquid_hopper",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": "pneumaticcraft:liquid_hopper",
+  "slots": [
+   [
+    48,
+    29
+   ],
+   [
+    66,
+    29
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:manual_compressor": {
+  "id": "pneumaticcraft:manual_compressor",
+  "state": "Block{pneumaticcraft:manual_compressor}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:manual_compressor",
+  "menu": null
+ },
+ "pneumaticcraft:medium_tank": {
+  "id": "pneumaticcraft:medium_tank",
+  "state": "Block{pneumaticcraft:medium_tank}[down=false,up=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:medium_tank",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:fluid_tank",
+  "slots": [
+   [
+    132,
+    22
+   ],
+   [
+    132,
+    55
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:omnidirectional_hopper": {
+  "id": "pneumaticcraft:omnidirectional_hopper",
+  "state": "Block{pneumaticcraft:omnidirectional_hopper}[facing=north,input=down,waterlogged=false]",
+  "block_entity": "pneumaticcraft:omnidirectional_hopper",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:omnidirectional_hopper",
+  "slots": [
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ],
+   [
+    68,
+    36
+   ],
+   [
+    86,
+    36
+   ],
+   [
+    104,
+    36
+   ],
+   [
+    122,
+    36
+   ],
+   [
+    140,
+    36
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:pneumatic_door": {
+  "id": "pneumaticcraft:pneumatic_door",
+  "state": "Block{pneumaticcraft:pneumatic_door}[facing=north,open=false,top_door=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:pneumatic_door",
+  "menu": null
+ },
+ "pneumaticcraft:pneumatic_door_base": {
+  "id": "pneumaticcraft:pneumatic_door_base",
+  "state": "Block{pneumaticcraft:pneumatic_door_base}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:pneumatic_door_base",
+  "menu": "pneumaticcraft:pneumatic_door_base",
+  "slots": [
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:pneumatic_dynamo": {
+  "id": "pneumaticcraft:pneumatic_dynamo",
+  "state": "Block{pneumaticcraft:pneumatic_dynamo}[active=false,facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:pneumatic_dynamo",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "menu": "pneumaticcraft:pneumatic_dynamo",
+  "slots": [
+   [
+    48,
+    29
+   ],
+   [
+    66,
+    29
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:pressure_chamber_glass": {
+  "id": "pneumaticcraft:pressure_chamber_glass",
+  "state": "Block{pneumaticcraft:pressure_chamber_glass}[formed=false]",
+  "block_entity": "pneumaticcraft:pressure_chamber_wall",
+  "menu": null
+ },
+ "pneumaticcraft:pressure_chamber_interface": {
+  "id": "pneumaticcraft:pressure_chamber_interface",
+  "state": "Block{pneumaticcraft:pressure_chamber_interface}[facing=north]",
+  "block_entity": "pneumaticcraft:pressure_chamber_interface",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:pressure_chamber_interface",
+  "slots": [
+   [
+    66,
+    35
+   ],
+   [
+    20,
+    31
+   ],
+   [
+    38,
+    31
+   ],
+   [
+    20,
+    49
+   ],
+   [
+    38,
+    49
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:pressure_chamber_valve": {
+  "id": "pneumaticcraft:pressure_chamber_valve",
+  "state": "Block{pneumaticcraft:pressure_chamber_valve}[facing=north,formed=false]",
+  "block_entity": "pneumaticcraft:pressure_chamber_valve",
+  "menu": null
+ },
+ "pneumaticcraft:pressure_chamber_wall": {
+  "id": "pneumaticcraft:pressure_chamber_wall",
+  "state": "Block{pneumaticcraft:pressure_chamber_wall}[wall_state=none]",
+  "block_entity": "pneumaticcraft:pressure_chamber_wall",
+  "menu": null
+ },
+ "pneumaticcraft:pressure_tube": {
+  "id": "pneumaticcraft:pressure_tube",
+  "state": "Block{pneumaticcraft:pressure_tube}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:pressure_tube",
+  "menu": null
+ },
+ "pneumaticcraft:programmable_controller": {
+  "id": "pneumaticcraft:programmable_controller",
+  "state": "Block{pneumaticcraft:programmable_controller}[facing=north]",
+  "block_entity": "pneumaticcraft:programmable_controller",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  },
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:programmable_controller",
+  "slots": [
+   [
+    89,
+    36
+   ],
+   [
+    39,
+    28
+   ],
+   [
+    57,
+    28
+   ],
+   [
+    39,
+    46
+   ],
+   [
+    57,
+    46
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:programmer": {
+  "id": "pneumaticcraft:programmer",
+  "state": "Block{pneumaticcraft:programmer}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:programmer",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:programmer",
+  "slots": [
+   [
+    129,
+    9
+   ]
+  ],
+  "player_slots": [
+   [
+    -26,
+    123
+   ],
+   [
+    118,
+    181
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:refinery": {
+  "id": "pneumaticcraft:refinery",
+  "state": "Block{pneumaticcraft:refinery}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:refinery",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": "pneumaticcraft:refinery",
+  "slots": [],
+  "player_slots": [
+   [
+    8,
+    108
+   ],
+   [
+    152,
+    166
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:refinery_output": {
+  "id": "pneumaticcraft:refinery_output",
+  "state": "Block{pneumaticcraft:refinery_output}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:refinery_output",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "pneumaticcraft:reinforced_chest": {
+  "id": "pneumaticcraft:reinforced_chest",
+  "state": "Block{pneumaticcraft:reinforced_chest}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:reinforced_chest",
+  "items": {
+   "any": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 36,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:reinforced_chest",
+  "slots": [
+   [
+    8,
+    18
+   ],
+   [
+    26,
+    18
+   ],
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    98,
+    18
+   ],
+   [
+    116,
+    18
+   ],
+   [
+    134,
+    18
+   ],
+   [
+    152,
+    18
+   ],
+   [
+    8,
+    36
+   ],
+   [
+    26,
+    36
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    98,
+    36
+   ],
+   [
+    116,
+    36
+   ],
+   [
+    134,
+    36
+   ],
+   [
+    152,
+    36
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    8,
+    72
+   ],
+   [
+    26,
+    72
+   ],
+   [
+    44,
+    72
+   ],
+   [
+    62,
+    72
+   ],
+   [
+    80,
+    72
+   ],
+   [
+    98,
+    72
+   ],
+   [
+    116,
+    72
+   ],
+   [
+    134,
+    72
+   ],
+   [
+    152,
+    72
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    104
+   ],
+   [
+    152,
+    162
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:reinforced_pressure_chamber_valve": {
+  "id": "pneumaticcraft:reinforced_pressure_chamber_valve",
+  "state": "Block{pneumaticcraft:reinforced_pressure_chamber_valve}[facing=north,formed=false]",
+  "block_entity": "pneumaticcraft:reinforced_pressure_chamber_valve",
+  "menu": null
+ },
+ "pneumaticcraft:reinforced_pressure_tube": {
+  "id": "pneumaticcraft:reinforced_pressure_tube",
+  "state": "Block{pneumaticcraft:reinforced_pressure_tube}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:reinforced_pressure_tube",
+  "menu": null
+ },
+ "pneumaticcraft:security_station": {
+  "id": "pneumaticcraft:security_station",
+  "state": "Block{pneumaticcraft:security_station}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:security_station",
+  "items": {
+   "any": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 35,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:security_station_main",
+  "slots": [
+   [
+    17,
+    22
+   ],
+   [
+    35,
+    22
+   ],
+   [
+    53,
+    22
+   ],
+   [
+    71,
+    22
+   ],
+   [
+    89,
+    22
+   ],
+   [
+    17,
+    40
+   ],
+   [
+    35,
+    40
+   ],
+   [
+    53,
+    40
+   ],
+   [
+    71,
+    40
+   ],
+   [
+    89,
+    40
+   ],
+   [
+    17,
+    58
+   ],
+   [
+    35,
+    58
+   ],
+   [
+    53,
+    58
+   ],
+   [
+    71,
+    58
+   ],
+   [
+    89,
+    58
+   ],
+   [
+    17,
+    76
+   ],
+   [
+    35,
+    76
+   ],
+   [
+    53,
+    76
+   ],
+   [
+    71,
+    76
+   ],
+   [
+    89,
+    76
+   ],
+   [
+    17,
+    94
+   ],
+   [
+    35,
+    94
+   ],
+   [
+    53,
+    94
+   ],
+   [
+    71,
+    94
+   ],
+   [
+    89,
+    94
+   ],
+   [
+    17,
+    112
+   ],
+   [
+    35,
+    112
+   ],
+   [
+    53,
+    112
+   ],
+   [
+    71,
+    112
+   ],
+   [
+    89,
+    112
+   ],
+   [
+    17,
+    130
+   ],
+   [
+    35,
+    130
+   ],
+   [
+    53,
+    130
+   ],
+   [
+    71,
+    130
+   ],
+   [
+    89,
+    130
+   ],
+   [
+    128,
+    62
+   ],
+   [
+    146,
+    62
+   ],
+   [
+    128,
+    80
+   ],
+   [
+    146,
+    80
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    157
+   ],
+   [
+    152,
+    215
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:sentry_turret": {
+  "id": "pneumaticcraft:sentry_turret",
+  "state": "Block{pneumaticcraft:sentry_turret}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:sentry_turret",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:sentry_turret",
+  "slots": [
+   [
+    80,
+    38
+   ],
+   [
+    98,
+    38
+   ],
+   [
+    116,
+    38
+   ],
+   [
+    134,
+    38
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    102
+   ],
+   [
+    152,
+    160
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:small_tank": {
+  "id": "pneumaticcraft:small_tank",
+  "state": "Block{pneumaticcraft:small_tank}[down=false,up=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:small_tank",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:fluid_tank",
+  "slots": [
+   [
+    132,
+    22
+   ],
+   [
+    132,
+    55
+   ],
+   [
+    23,
+    29
+   ],
+   [
+    41,
+    29
+   ],
+   [
+    23,
+    47
+   ],
+   [
+    41,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:smart_chest": {
+  "id": "pneumaticcraft:smart_chest",
+  "state": "Block{pneumaticcraft:smart_chest}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:smart_chest",
+  "items": {
+   "any": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 72,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:smart_chest",
+  "slots": [
+   [
+    8,
+    18
+   ],
+   [
+    26,
+    18
+   ],
+   [
+    44,
+    18
+   ],
+   [
+    62,
+    18
+   ],
+   [
+    80,
+    18
+   ],
+   [
+    98,
+    18
+   ],
+   [
+    116,
+    18
+   ],
+   [
+    134,
+    18
+   ],
+   [
+    152,
+    18
+   ],
+   [
+    170,
+    18
+   ],
+   [
+    188,
+    18
+   ],
+   [
+    206,
+    18
+   ],
+   [
+    8,
+    36
+   ],
+   [
+    26,
+    36
+   ],
+   [
+    44,
+    36
+   ],
+   [
+    62,
+    36
+   ],
+   [
+    80,
+    36
+   ],
+   [
+    98,
+    36
+   ],
+   [
+    116,
+    36
+   ],
+   [
+    134,
+    36
+   ],
+   [
+    152,
+    36
+   ],
+   [
+    170,
+    36
+   ],
+   [
+    188,
+    36
+   ],
+   [
+    206,
+    36
+   ],
+   [
+    8,
+    54
+   ],
+   [
+    26,
+    54
+   ],
+   [
+    44,
+    54
+   ],
+   [
+    62,
+    54
+   ],
+   [
+    80,
+    54
+   ],
+   [
+    98,
+    54
+   ],
+   [
+    116,
+    54
+   ],
+   [
+    134,
+    54
+   ],
+   [
+    152,
+    54
+   ],
+   [
+    170,
+    54
+   ],
+   [
+    188,
+    54
+   ],
+   [
+    206,
+    54
+   ],
+   [
+    8,
+    72
+   ],
+   [
+    26,
+    72
+   ],
+   [
+    44,
+    72
+   ],
+   [
+    62,
+    72
+   ],
+   [
+    80,
+    72
+   ],
+   [
+    98,
+    72
+   ],
+   [
+    116,
+    72
+   ],
+   [
+    134,
+    72
+   ],
+   [
+    152,
+    72
+   ],
+   [
+    170,
+    72
+   ],
+   [
+    188,
+    72
+   ],
+   [
+    206,
+    72
+   ],
+   [
+    8,
+    90
+   ],
+   [
+    26,
+    90
+   ],
+   [
+    44,
+    90
+   ],
+   [
+    62,
+    90
+   ],
+   [
+    80,
+    90
+   ],
+   [
+    98,
+    90
+   ],
+   [
+    116,
+    90
+   ],
+   [
+    134,
+    90
+   ],
+   [
+    152,
+    90
+   ],
+   [
+    170,
+    90
+   ],
+   [
+    188,
+    90
+   ],
+   [
+    206,
+    90
+   ],
+   [
+    8,
+    108
+   ],
+   [
+    26,
+    108
+   ],
+   [
+    44,
+    108
+   ],
+   [
+    62,
+    108
+   ],
+   [
+    80,
+    108
+   ],
+   [
+    98,
+    108
+   ],
+   [
+    116,
+    108
+   ],
+   [
+    134,
+    108
+   ],
+   [
+    152,
+    108
+   ],
+   [
+    170,
+    108
+   ],
+   [
+    188,
+    108
+   ],
+   [
+    206,
+    108
+   ],
+   [
+    187,
+    148
+   ],
+   [
+    205,
+    148
+   ],
+   [
+    187,
+    166
+   ],
+   [
+    205,
+    166
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    130
+   ],
+   [
+    152,
+    188
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:solar_compressor": {
+  "id": "pneumaticcraft:solar_compressor",
+  "state": "Block{pneumaticcraft:solar_compressor}[bounding=false,facing=north]",
+  "block_entity": "pneumaticcraft:solar_compressor",
+  "menu": "pneumaticcraft:solar_compressor",
+  "slots": [
+   [
+    48,
+    29
+   ],
+   [
+    66,
+    29
+   ],
+   [
+    48,
+    47
+   ],
+   [
+    66,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:tag_workbench": {
+  "id": "pneumaticcraft:tag_workbench",
+  "state": "Block{pneumaticcraft:tag_workbench}[facing=north,ne=false,nw=false,se=false,sw=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:tag_workbench",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     64.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:tag_workbench",
+  "slots": [
+   [
+    8,
+    18
+   ],
+   [
+    123,
+    18
+   ],
+   [
+    206,
+    18
+   ]
+  ],
+  "player_slots": [
+   [
+    34,
+    174
+   ],
+   [
+    178,
+    232
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:thermal_compressor": {
+  "id": "pneumaticcraft:thermal_compressor",
+  "state": "Block{pneumaticcraft:thermal_compressor}[waterlogged=false]",
+  "block_entity": "pneumaticcraft:thermal_compressor",
+  "menu": "pneumaticcraft:thermal_compressor",
+  "slots": [
+   [
+    12,
+    29
+   ],
+   [
+    30,
+    29
+   ],
+   [
+    12,
+    47
+   ],
+   [
+    30,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:thermopneumatic_processing_plant": {
+  "id": "pneumaticcraft:thermopneumatic_processing_plant",
+  "state": "Block{pneumaticcraft:thermopneumatic_processing_plant}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:thermopneumatic_processing_plant",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:thermopneumatic_processing_plant",
+  "slots": [
+   [
+    98,
+    106
+   ],
+   [
+    116,
+    106
+   ],
+   [
+    134,
+    106
+   ],
+   [
+    152,
+    106
+   ],
+   [
+    38,
+    19
+   ],
+   [
+    53,
+    67
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    130
+   ],
+   [
+    152,
+    188
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:tube_junction": {
+  "id": "pneumaticcraft:tube_junction",
+  "state": "Block{pneumaticcraft:tube_junction}[axis=y,waterlogged=false]",
+  "block_entity": "pneumaticcraft:tube_junction",
+  "menu": null
+ },
+ "pneumaticcraft:universal_sensor": {
+  "id": "pneumaticcraft:universal_sensor",
+  "state": "Block{pneumaticcraft:universal_sensor}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:universal_sensor",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:universal_sensor",
+  "slots": [
+   [
+    19,
+    108
+   ],
+   [
+    37,
+    108
+   ],
+   [
+    19,
+    126
+   ],
+   [
+    37,
+    126
+   ],
+   [
+    29,
+    72
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    157
+   ],
+   [
+    152,
+    215
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:uv_light_box": {
+  "id": "pneumaticcraft:uv_light_box",
+  "state": "Block{pneumaticcraft:uv_light_box}[facing=north,lit=false,loaded=false,waterlogged=false]",
+  "block_entity": "pneumaticcraft:uv_light_box",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:uv_light_box",
+  "slots": [
+   [
+    11,
+    22
+   ],
+   [
+    49,
+    22
+   ],
+   [
+    98,
+    90
+   ],
+   [
+    116,
+    90
+   ],
+   [
+    134,
+    90
+   ],
+   [
+    152,
+    90
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    114
+   ],
+   [
+    152,
+    172
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:vacuum_pump": {
+  "id": "pneumaticcraft:vacuum_pump",
+  "state": "Block{pneumaticcraft:vacuum_pump}[facing=north,waterlogged=false]",
+  "block_entity": "pneumaticcraft:vacuum_pump",
+  "menu": "pneumaticcraft:vacuum_pump",
+  "slots": [
+   [
+    71,
+    29
+   ],
+   [
+    89,
+    29
+   ],
+   [
+    71,
+    47
+   ],
+   [
+    89,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:vacuum_trap": {
+  "id": "pneumaticcraft:vacuum_trap",
+  "state": "Block{pneumaticcraft:vacuum_trap}[down=false,east=false,facing=north,north=false,open=false,powered=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:vacuum_trap",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": "pneumaticcraft:vacuum_trap",
+  "slots": [
+   [
+    62,
+    38
+   ],
+   [
+    8,
+    29
+   ],
+   [
+    26,
+    29
+   ],
+   [
+    8,
+    47
+   ],
+   [
+    26,
+    47
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "pneumaticcraft:vortex_tube": {
+  "id": "pneumaticcraft:vortex_tube",
+  "state": "Block{pneumaticcraft:vortex_tube}[down=false,east=false,facing=north,north=false,south=false,up=false,waterlogged=false,west=false]",
+  "block_entity": "pneumaticcraft:vortex_tube",
+  "menu": null
+ }
+}

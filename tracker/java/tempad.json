@@ -1,0 +1,125 @@
+{
+ "tempad:chronomark": {
+  "id": "tempad:chronomark",
+  "state": "Block{tempad:chronomark}[facing=north,up=true]",
+  "block_entity": "tempad:chronomark",
+  "menu": null
+ },
+ "tempad:metronome": {
+  "id": "tempad:metronome",
+  "state": "Block{tempad:metronome}",
+  "block_entity": "tempad:metronome",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "tempad:timedoor_marker": {
+  "id": "tempad:timedoor_marker",
+  "state": "Block{tempad:timedoor_marker}[facing=north,up=true]",
+  "block_entity": "tempad:timedoor_marker",
+  "menu": null
+ },
+ "tempad:timedoor_projector": {
+  "id": "tempad:timedoor_projector",
+  "state": "Block{tempad:timedoor_projector}[facing=north,has_card=false,triggered=false]",
+  "block_entity": "tempad:timedoor_projector",
+  "menu": null
+ },
+ "tempad:workstation": {
+  "id": "tempad:workstation",
+  "state": "Block{tempad:workstation}[facing=north,has_tape=false]",
+  "block_entity": "tempad:workstation",
+  "menu": null
+ }
+}

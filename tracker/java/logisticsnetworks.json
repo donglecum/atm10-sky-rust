@@ -1,0 +1,23 @@
+{
+ "logisticsnetworks:computer": {
+  "id": "logisticsnetworks:computer",
+  "state": "Block{logisticsnetworks:computer}[facing=north,main=true]",
+  "block_entity": "logisticsnetworks:computer",
+  "menu": "logisticsnetworks:computer_menu",
+  "slots": [
+   [
+    291,
+    8
+   ]
+  ],
+  "player_slots": []
+ },
+ "logisticsnetworks:server_rack": {
+  "id": "logisticsnetworks:server_rack",
+  "state": "Block{logisticsnetworks:server_rack}[facing=north,main=true]",
+  "block_entity": "logisticsnetworks:server_rack",
+  "menu": "logisticsnetworks:server_rack_menu",
+  "slots": [],
+  "player_slots": []
+ }
+}

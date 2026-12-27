@@ -1,0 +1,8 @@
+#!/bin/bash
+# jv-start: start the Java ATM10 reference (instance atm10-java) on virtual screen :78 (1600x900).
+# Software OpenGL (Mesa) under Xvfb: slow, for looking at GUIs. Log: ~/horizon/jv-play.log
+L=~/horizon/launcher/horizon-launcher
+pgrep -f "Xvfb :78" >/dev/null || { setsid nohup Xvfb :78 -screen 0 1600x900x24 -nolisten tcp > ~/horizon/xvfb78.log 2>&1 < /dev/null & sleep 2; }
+export DISPLAY=:78
+setsid nohup $L play --instance atm10-java "$@" > ~/horizon/jv-play.log 2>&1 < /dev/null &
+echo started

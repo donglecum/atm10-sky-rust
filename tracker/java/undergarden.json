@@ -1,0 +1,173 @@
+{
+ "undergarden:ancient_root_hanging_sign": {
+  "id": "undergarden:ancient_root_hanging_sign",
+  "state": "Block{undergarden:ancient_root_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:ancient_root_sign": {
+  "id": "undergarden:ancient_root_sign",
+  "state": "Block{undergarden:ancient_root_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:ancient_root_wall_hanging_sign": {
+  "id": "undergarden:ancient_root_wall_hanging_sign",
+  "state": "Block{undergarden:ancient_root_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:ancient_root_wall_sign": {
+  "id": "undergarden:ancient_root_wall_sign",
+  "state": "Block{undergarden:ancient_root_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:denizen_totem": {
+  "id": "undergarden:denizen_totem",
+  "state": "Block{undergarden:denizen_totem}[active=false]",
+  "block_entity": "undergarden:denizen_totem"
+ },
+ "undergarden:depthrock_bed": {
+  "id": "undergarden:depthrock_bed",
+  "state": "Block{undergarden:depthrock_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "undergarden:depthrock_bed"
+ },
+ "undergarden:depthrock_pot": {
+  "id": "undergarden:depthrock_pot",
+  "state": "Block{undergarden:depthrock_pot}",
+  "block_entity": "undergarden:depthrock_pot"
+ },
+ "undergarden:grongle_hanging_sign": {
+  "id": "undergarden:grongle_hanging_sign",
+  "state": "Block{undergarden:grongle_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:grongle_sign": {
+  "id": "undergarden:grongle_sign",
+  "state": "Block{undergarden:grongle_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:grongle_wall_hanging_sign": {
+  "id": "undergarden:grongle_wall_hanging_sign",
+  "state": "Block{undergarden:grongle_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:grongle_wall_sign": {
+  "id": "undergarden:grongle_wall_sign",
+  "state": "Block{undergarden:grongle_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:gronglet": {
+  "id": "undergarden:gronglet",
+  "state": "Block{undergarden:gronglet}[facing=up]",
+  "block_entity": "undergarden:gronglet"
+ },
+ "undergarden:infuser": {
+  "id": "undergarden:infuser",
+  "state": "Block{undergarden:infuser}[state=inactive]",
+  "block_entity": "undergarden:infuser",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "undergarden:rogdoric_gronglet": {
+  "id": "undergarden:rogdoric_gronglet",
+  "state": "Block{undergarden:rogdoric_gronglet}[facing=up]",
+  "block_entity": "undergarden:gronglet"
+ },
+ "undergarden:smog_vent": {
+  "id": "undergarden:smog_vent",
+  "state": "Block{undergarden:smog_vent}",
+  "block_entity": "undergarden:smog_vent"
+ },
+ "undergarden:smogstem_hanging_sign": {
+  "id": "undergarden:smogstem_hanging_sign",
+  "state": "Block{undergarden:smogstem_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:smogstem_sign": {
+  "id": "undergarden:smogstem_sign",
+  "state": "Block{undergarden:smogstem_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:smogstem_wall_hanging_sign": {
+  "id": "undergarden:smogstem_wall_hanging_sign",
+  "state": "Block{undergarden:smogstem_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:smogstem_wall_sign": {
+  "id": "undergarden:smogstem_wall_sign",
+  "state": "Block{undergarden:smogstem_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:utheric_gronglet": {
+  "id": "undergarden:utheric_gronglet",
+  "state": "Block{undergarden:utheric_gronglet}[facing=up]",
+  "block_entity": "undergarden:gronglet"
+ },
+ "undergarden:wigglewood_hanging_sign": {
+  "id": "undergarden:wigglewood_hanging_sign",
+  "state": "Block{undergarden:wigglewood_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:wigglewood_sign": {
+  "id": "undergarden:wigglewood_sign",
+  "state": "Block{undergarden:wigglewood_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ },
+ "undergarden:wigglewood_wall_hanging_sign": {
+  "id": "undergarden:wigglewood_wall_hanging_sign",
+  "state": "Block{undergarden:wigglewood_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:hanging_sign"
+ },
+ "undergarden:wigglewood_wall_sign": {
+  "id": "undergarden:wigglewood_wall_sign",
+  "state": "Block{undergarden:wigglewood_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "minecraft:sign"
+ }
+}

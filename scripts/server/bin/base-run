@@ -1,0 +1,7 @@
+#!/bin/bash
+# base-run <world> <note>: start atm10-next, build the big base in a new world (or reuse it), measure
+export HZ_PIN=fe2aeab NOTE="$2"; NEW=1; [ -d ~/.local/share/horizon/instances/atm10-next/saves/$1 ] && [ -f ~/horizon/base-$1.built ] && NEW=0
+pgrep -x Xvfb >/dev/null || { setsid nohup Xvfb :77 -screen 0 1280x720x24 -nolisten tcp > ~/horizon/xvfb.log 2>&1 < /dev/null & sleep 2; }
+~/horizon/bin/next-start $1 700 > /tmp/claude-1000/base-start.txt || { head -5 /tmp/claude-1000/base-start.txt; exit 1; }; head -1 /tmp/claude-1000/base-start.txt
+[ $NEW = 1 ] && { python3 ~/horizon/bin/big-base.py atm10-next build && touch ~/horizon/base-$1.built || exit 1; sleep 20; }
+python3 ~/horizon/bin/big-base.py atm10-next measure; ~/horizon/bin/hz-shot base-$1; uptime

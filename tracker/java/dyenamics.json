@@ -1,0 +1,2558 @@
+{
+ "dyenamics:amber_banner": {
+  "id": "dyenamics:amber_banner",
+  "state": "Block{dyenamics:amber_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:amber_bed": {
+  "id": "dyenamics:amber_bed",
+  "state": "Block{dyenamics:amber_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:amber_shulker_box": {
+  "id": "dyenamics:amber_shulker_box",
+  "state": "Block{dyenamics:amber_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:amber_wall_banner": {
+  "id": "dyenamics:amber_wall_banner",
+  "state": "Block{dyenamics:amber_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:aquamarine_banner": {
+  "id": "dyenamics:aquamarine_banner",
+  "state": "Block{dyenamics:aquamarine_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:aquamarine_bed": {
+  "id": "dyenamics:aquamarine_bed",
+  "state": "Block{dyenamics:aquamarine_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:aquamarine_shulker_box": {
+  "id": "dyenamics:aquamarine_shulker_box",
+  "state": "Block{dyenamics:aquamarine_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:aquamarine_wall_banner": {
+  "id": "dyenamics:aquamarine_wall_banner",
+  "state": "Block{dyenamics:aquamarine_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:bubblegum_banner": {
+  "id": "dyenamics:bubblegum_banner",
+  "state": "Block{dyenamics:bubblegum_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:bubblegum_bed": {
+  "id": "dyenamics:bubblegum_bed",
+  "state": "Block{dyenamics:bubblegum_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:bubblegum_shulker_box": {
+  "id": "dyenamics:bubblegum_shulker_box",
+  "state": "Block{dyenamics:bubblegum_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:bubblegum_wall_banner": {
+  "id": "dyenamics:bubblegum_wall_banner",
+  "state": "Block{dyenamics:bubblegum_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:cherenkov_banner": {
+  "id": "dyenamics:cherenkov_banner",
+  "state": "Block{dyenamics:cherenkov_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:cherenkov_bed": {
+  "id": "dyenamics:cherenkov_bed",
+  "state": "Block{dyenamics:cherenkov_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:cherenkov_shulker_box": {
+  "id": "dyenamics:cherenkov_shulker_box",
+  "state": "Block{dyenamics:cherenkov_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:cherenkov_wall_banner": {
+  "id": "dyenamics:cherenkov_wall_banner",
+  "state": "Block{dyenamics:cherenkov_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:conifer_banner": {
+  "id": "dyenamics:conifer_banner",
+  "state": "Block{dyenamics:conifer_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:conifer_bed": {
+  "id": "dyenamics:conifer_bed",
+  "state": "Block{dyenamics:conifer_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:conifer_shulker_box": {
+  "id": "dyenamics:conifer_shulker_box",
+  "state": "Block{dyenamics:conifer_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:conifer_wall_banner": {
+  "id": "dyenamics:conifer_wall_banner",
+  "state": "Block{dyenamics:conifer_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:fluorescent_banner": {
+  "id": "dyenamics:fluorescent_banner",
+  "state": "Block{dyenamics:fluorescent_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:fluorescent_bed": {
+  "id": "dyenamics:fluorescent_bed",
+  "state": "Block{dyenamics:fluorescent_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:fluorescent_shulker_box": {
+  "id": "dyenamics:fluorescent_shulker_box",
+  "state": "Block{dyenamics:fluorescent_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:fluorescent_wall_banner": {
+  "id": "dyenamics:fluorescent_wall_banner",
+  "state": "Block{dyenamics:fluorescent_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:honey_banner": {
+  "id": "dyenamics:honey_banner",
+  "state": "Block{dyenamics:honey_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:honey_bed": {
+  "id": "dyenamics:honey_bed",
+  "state": "Block{dyenamics:honey_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:honey_shulker_box": {
+  "id": "dyenamics:honey_shulker_box",
+  "state": "Block{dyenamics:honey_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:honey_wall_banner": {
+  "id": "dyenamics:honey_wall_banner",
+  "state": "Block{dyenamics:honey_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:icy_blue_banner": {
+  "id": "dyenamics:icy_blue_banner",
+  "state": "Block{dyenamics:icy_blue_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:icy_blue_bed": {
+  "id": "dyenamics:icy_blue_bed",
+  "state": "Block{dyenamics:icy_blue_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:icy_blue_shulker_box": {
+  "id": "dyenamics:icy_blue_shulker_box",
+  "state": "Block{dyenamics:icy_blue_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:icy_blue_wall_banner": {
+  "id": "dyenamics:icy_blue_wall_banner",
+  "state": "Block{dyenamics:icy_blue_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:lavender_banner": {
+  "id": "dyenamics:lavender_banner",
+  "state": "Block{dyenamics:lavender_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:lavender_bed": {
+  "id": "dyenamics:lavender_bed",
+  "state": "Block{dyenamics:lavender_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:lavender_shulker_box": {
+  "id": "dyenamics:lavender_shulker_box",
+  "state": "Block{dyenamics:lavender_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:lavender_wall_banner": {
+  "id": "dyenamics:lavender_wall_banner",
+  "state": "Block{dyenamics:lavender_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:maroon_banner": {
+  "id": "dyenamics:maroon_banner",
+  "state": "Block{dyenamics:maroon_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:maroon_bed": {
+  "id": "dyenamics:maroon_bed",
+  "state": "Block{dyenamics:maroon_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:maroon_shulker_box": {
+  "id": "dyenamics:maroon_shulker_box",
+  "state": "Block{dyenamics:maroon_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:maroon_wall_banner": {
+  "id": "dyenamics:maroon_wall_banner",
+  "state": "Block{dyenamics:maroon_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:mint_banner": {
+  "id": "dyenamics:mint_banner",
+  "state": "Block{dyenamics:mint_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:mint_bed": {
+  "id": "dyenamics:mint_bed",
+  "state": "Block{dyenamics:mint_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:mint_shulker_box": {
+  "id": "dyenamics:mint_shulker_box",
+  "state": "Block{dyenamics:mint_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:mint_wall_banner": {
+  "id": "dyenamics:mint_wall_banner",
+  "state": "Block{dyenamics:mint_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:navy_banner": {
+  "id": "dyenamics:navy_banner",
+  "state": "Block{dyenamics:navy_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:navy_bed": {
+  "id": "dyenamics:navy_bed",
+  "state": "Block{dyenamics:navy_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:navy_shulker_box": {
+  "id": "dyenamics:navy_shulker_box",
+  "state": "Block{dyenamics:navy_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:navy_wall_banner": {
+  "id": "dyenamics:navy_wall_banner",
+  "state": "Block{dyenamics:navy_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:peach_banner": {
+  "id": "dyenamics:peach_banner",
+  "state": "Block{dyenamics:peach_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:peach_bed": {
+  "id": "dyenamics:peach_bed",
+  "state": "Block{dyenamics:peach_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:peach_shulker_box": {
+  "id": "dyenamics:peach_shulker_box",
+  "state": "Block{dyenamics:peach_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:peach_wall_banner": {
+  "id": "dyenamics:peach_wall_banner",
+  "state": "Block{dyenamics:peach_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:persimmon_banner": {
+  "id": "dyenamics:persimmon_banner",
+  "state": "Block{dyenamics:persimmon_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:persimmon_bed": {
+  "id": "dyenamics:persimmon_bed",
+  "state": "Block{dyenamics:persimmon_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:persimmon_shulker_box": {
+  "id": "dyenamics:persimmon_shulker_box",
+  "state": "Block{dyenamics:persimmon_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:persimmon_wall_banner": {
+  "id": "dyenamics:persimmon_wall_banner",
+  "state": "Block{dyenamics:persimmon_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:rose_banner": {
+  "id": "dyenamics:rose_banner",
+  "state": "Block{dyenamics:rose_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:rose_bed": {
+  "id": "dyenamics:rose_bed",
+  "state": "Block{dyenamics:rose_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:rose_shulker_box": {
+  "id": "dyenamics:rose_shulker_box",
+  "state": "Block{dyenamics:rose_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:rose_wall_banner": {
+  "id": "dyenamics:rose_wall_banner",
+  "state": "Block{dyenamics:rose_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:spring_green_banner": {
+  "id": "dyenamics:spring_green_banner",
+  "state": "Block{dyenamics:spring_green_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:spring_green_bed": {
+  "id": "dyenamics:spring_green_bed",
+  "state": "Block{dyenamics:spring_green_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:spring_green_shulker_box": {
+  "id": "dyenamics:spring_green_shulker_box",
+  "state": "Block{dyenamics:spring_green_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:spring_green_wall_banner": {
+  "id": "dyenamics:spring_green_wall_banner",
+  "state": "Block{dyenamics:spring_green_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:ultramarine_banner": {
+  "id": "dyenamics:ultramarine_banner",
+  "state": "Block{dyenamics:ultramarine_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:ultramarine_bed": {
+  "id": "dyenamics:ultramarine_bed",
+  "state": "Block{dyenamics:ultramarine_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:ultramarine_shulker_box": {
+  "id": "dyenamics:ultramarine_shulker_box",
+  "state": "Block{dyenamics:ultramarine_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:ultramarine_wall_banner": {
+  "id": "dyenamics:ultramarine_wall_banner",
+  "state": "Block{dyenamics:ultramarine_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:wine_banner": {
+  "id": "dyenamics:wine_banner",
+  "state": "Block{dyenamics:wine_banner}[rotation=0]",
+  "block_entity": "dyenamics:banner"
+ },
+ "dyenamics:wine_bed": {
+  "id": "dyenamics:wine_bed",
+  "state": "Block{dyenamics:wine_bed}[facing=north,occupied=false,part=foot]",
+  "block_entity": "dyenamics:bed"
+ },
+ "dyenamics:wine_shulker_box": {
+  "id": "dyenamics:wine_shulker_box",
+  "state": "Block{dyenamics:wine_shulker_box}[facing=up]",
+  "block_entity": "dyenamics:shulker_box",
+  "menu": "minecraft:shulker_box",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "dyenamics:wine_wall_banner": {
+  "id": "dyenamics:wine_wall_banner",
+  "state": "Block{dyenamics:wine_wall_banner}[facing=north]",
+  "block_entity": "dyenamics:banner"
+ }
+}

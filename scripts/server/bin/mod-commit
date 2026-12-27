@@ -1,0 +1,5 @@
+#!/bin/bash
+# mod-commit <mod folder> "<message>" <paths...>: commit in a mod's own repository under that repository's author
+cd "$1" || exit 1; M=$2; shift 2; git -c user.name="$(git log -1 --format=%an)" -c user.email="$(git log -1 --format=%ae)" commit -qm "$M
+
+Co-Authored-By: Claude Code <noreply@anthropic.com>" -- "$@"; git log --oneline | head -1

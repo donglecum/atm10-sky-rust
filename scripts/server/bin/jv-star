@@ -1,0 +1,5 @@
+#!/bin/bash
+# after the running jv-tour: pictures of the original for all other mods the ATM Star needs, then the Java game is closed
+until grep -q "JOB ENDED" ~/horizon/work/jvtour.out; do sleep 10; done
+~/horizon/bin/jv-tour hostilenetworks ironfurnaces xnet reliquary rftoolsbase rftoolsutility forbidden_arcanus industrialforegoing megacells advanced_ae ae2wtlib mysticalagriculture mysticalagradditions productivebees enderio allthemodium mekanism mekanismgenerators ae2 create occultism ars_nouveau draconicevolution
+~/horizon/bin/jv-stop

@@ -1,0 +1,3216 @@
+{
+ "functionalstorage:acacia_1": {
+  "id": "functionalstorage:acacia_1",
+  "state": "Block{functionalstorage:acacia_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:acacia_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:acacia_2": {
+  "id": "functionalstorage:acacia_2",
+  "state": "Block{functionalstorage:acacia_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:acacia_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:acacia_4": {
+  "id": "functionalstorage:acacia_4",
+  "state": "Block{functionalstorage:acacia_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:acacia_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:armory_cabinet": {
+  "id": "functionalstorage:armory_cabinet",
+  "state": "Block{functionalstorage:armory_cabinet}[subfacing=north]",
+  "block_entity": "functionalstorage:armory_cabinet",
+  "items": {
+   "any": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4096,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "functionalstorage:armory_cabinet",
+  "slots": [
+   [
+    8,
+    19
+   ],
+   [
+    26,
+    19
+   ],
+   [
+    44,
+    19
+   ],
+   [
+    62,
+    19
+   ],
+   [
+    80,
+    19
+   ],
+   [
+    98,
+    19
+   ],
+   [
+    116,
+    19
+   ],
+   [
+    134,
+    19
+   ],
+   [
+    8,
+    37
+   ],
+   [
+    26,
+    37
+   ],
+   [
+    44,
+    37
+   ],
+   [
+    62,
+    37
+   ],
+   [
+    80,
+    37
+   ],
+   [
+    98,
+    37
+   ],
+   [
+    116,
+    37
+   ],
+   [
+    134,
+    37
+   ],
+   [
+    8,
+    55
+   ],
+   [
+    26,
+    55
+   ],
+   [
+    44,
+    55
+   ],
+   [
+    62,
+    55
+   ],
+   [
+    80,
+    55
+   ],
+   [
+    98,
+    55
+   ],
+   [
+    116,
+    55
+   ],
+   [
+    134,
+    55
+   ],
+   [
+    8,
+    73
+   ],
+   [
+    26,
+    73
+   ],
+   [
+    44,
+    73
+   ],
+   [
+    62,
+    73
+   ],
+   [
+    80,
+    73
+   ],
+   [
+    98,
+    73
+   ],
+   [
+    116,
+    73
+   ],
+   [
+    134,
+    73
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    102
+   ],
+   [
+    152,
+    160
+   ],
+   36
+  ]
+ },
+ "functionalstorage:birch_1": {
+  "id": "functionalstorage:birch_1",
+  "state": "Block{functionalstorage:birch_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:birch_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:birch_2": {
+  "id": "functionalstorage:birch_2",
+  "state": "Block{functionalstorage:birch_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:birch_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:birch_4": {
+  "id": "functionalstorage:birch_4",
+  "state": "Block{functionalstorage:birch_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:birch_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:cherry_1": {
+  "id": "functionalstorage:cherry_1",
+  "state": "Block{functionalstorage:cherry_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:cherry_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:cherry_2": {
+  "id": "functionalstorage:cherry_2",
+  "state": "Block{functionalstorage:cherry_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:cherry_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:cherry_4": {
+  "id": "functionalstorage:cherry_4",
+  "state": "Block{functionalstorage:cherry_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:cherry_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:compacting_drawer": {
+  "id": "functionalstorage:compacting_drawer",
+  "state": "Block{functionalstorage:compacting_drawer}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:compacting_drawer",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:compacting_framed_drawer": {
+  "id": "functionalstorage:compacting_framed_drawer",
+  "state": "Block{functionalstorage:compacting_framed_drawer}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:compacting_framed_drawer",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     41472.0,
+     41472.0,
+     41472.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:controller_extension": {
+  "id": "functionalstorage:controller_extension",
+  "state": "Block{functionalstorage:controller_extension}[locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:controller_extension",
+  "menu": null
+ },
+ "functionalstorage:crimson_1": {
+  "id": "functionalstorage:crimson_1",
+  "state": "Block{functionalstorage:crimson_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:crimson_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:crimson_2": {
+  "id": "functionalstorage:crimson_2",
+  "state": "Block{functionalstorage:crimson_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:crimson_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:crimson_4": {
+  "id": "functionalstorage:crimson_4",
+  "state": "Block{functionalstorage:crimson_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:crimson_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:dark_oak_1": {
+  "id": "functionalstorage:dark_oak_1",
+  "state": "Block{functionalstorage:dark_oak_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:dark_oak_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:dark_oak_2": {
+  "id": "functionalstorage:dark_oak_2",
+  "state": "Block{functionalstorage:dark_oak_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:dark_oak_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:dark_oak_4": {
+  "id": "functionalstorage:dark_oak_4",
+  "state": "Block{functionalstorage:dark_oak_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:dark_oak_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:ender_drawer": {
+  "id": "functionalstorage:ender_drawer",
+  "state": "Block{functionalstorage:ender_drawer}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:ender_drawer",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:fluid_1": {
+  "id": "functionalstorage:fluid_1",
+  "state": "Block{functionalstorage:fluid_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:fluid_1",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "menu": null
+ },
+ "functionalstorage:fluid_2": {
+  "id": "functionalstorage:fluid_2",
+  "state": "Block{functionalstorage:fluid_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:fluid_2",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "functionalstorage:fluid_4": {
+  "id": "functionalstorage:fluid_4",
+  "state": "Block{functionalstorage:fluid_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:fluid_4",
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ]
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_1": {
+  "id": "functionalstorage:framed_1",
+  "state": "Block{functionalstorage:framed_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_2": {
+  "id": "functionalstorage:framed_2",
+  "state": "Block{functionalstorage:framed_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_4": {
+  "id": "functionalstorage:framed_4",
+  "state": "Block{functionalstorage:framed_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_controller_extension": {
+  "id": "functionalstorage:framed_controller_extension",
+  "state": "Block{functionalstorage:framed_controller_extension}[locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_controller_extension",
+  "menu": null
+ },
+ "functionalstorage:framed_fluid_1": {
+  "id": "functionalstorage:framed_fluid_1",
+  "state": "Block{functionalstorage:framed_fluid_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_fluid_1",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_fluid_2": {
+  "id": "functionalstorage:framed_fluid_2",
+  "state": "Block{functionalstorage:framed_fluid_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_fluid_2",
+  "fluid": {
+   "any": [
+    16000.0,
+    16000.0
+   ],
+   "down": [
+    16000.0,
+    16000.0
+   ],
+   "up": [
+    16000.0,
+    16000.0
+   ],
+   "north": [
+    16000.0,
+    16000.0
+   ],
+   "south": [
+    16000.0,
+    16000.0
+   ],
+   "west": [
+    16000.0,
+    16000.0
+   ],
+   "east": [
+    16000.0,
+    16000.0
+   ]
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_fluid_4": {
+  "id": "functionalstorage:framed_fluid_4",
+  "state": "Block{functionalstorage:framed_fluid_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_fluid_4",
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "up": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "north": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "south": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "west": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ],
+   "east": [
+    8000.0,
+    8000.0,
+    8000.0,
+    8000.0
+   ]
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_simple_compacting_drawer": {
+  "id": "functionalstorage:framed_simple_compacting_drawer",
+  "state": "Block{functionalstorage:framed_simple_compacting_drawer}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_simple_compacting_drawer",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:framed_storage_controller": {
+  "id": "functionalstorage:framed_storage_controller",
+  "state": "Block{functionalstorage:framed_storage_controller}[locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:framed_storage_controller",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:jungle_1": {
+  "id": "functionalstorage:jungle_1",
+  "state": "Block{functionalstorage:jungle_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:jungle_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:jungle_2": {
+  "id": "functionalstorage:jungle_2",
+  "state": "Block{functionalstorage:jungle_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:jungle_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:jungle_4": {
+  "id": "functionalstorage:jungle_4",
+  "state": "Block{functionalstorage:jungle_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:jungle_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:mangrove_1": {
+  "id": "functionalstorage:mangrove_1",
+  "state": "Block{functionalstorage:mangrove_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:mangrove_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:mangrove_2": {
+  "id": "functionalstorage:mangrove_2",
+  "state": "Block{functionalstorage:mangrove_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:mangrove_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:mangrove_4": {
+  "id": "functionalstorage:mangrove_4",
+  "state": "Block{functionalstorage:mangrove_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:mangrove_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:oak_1": {
+  "id": "functionalstorage:oak_1",
+  "state": "Block{functionalstorage:oak_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:oak_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:oak_2": {
+  "id": "functionalstorage:oak_2",
+  "state": "Block{functionalstorage:oak_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:oak_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:oak_4": {
+  "id": "functionalstorage:oak_4",
+  "state": "Block{functionalstorage:oak_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:oak_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:simple_compacting_drawer": {
+  "id": "functionalstorage:simple_compacting_drawer",
+  "state": "Block{functionalstorage:simple_compacting_drawer}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:simple_compacting_drawer",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     4608.0,
+     4608.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:spruce_1": {
+  "id": "functionalstorage:spruce_1",
+  "state": "Block{functionalstorage:spruce_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:spruce_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:spruce_2": {
+  "id": "functionalstorage:spruce_2",
+  "state": "Block{functionalstorage:spruce_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:spruce_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:spruce_4": {
+  "id": "functionalstorage:spruce_4",
+  "state": "Block{functionalstorage:spruce_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:spruce_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:storage_controller": {
+  "id": "functionalstorage:storage_controller",
+  "state": "Block{functionalstorage:storage_controller}[locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:storage_controller",
+  "fluid": {
+   "any": [],
+   "down": [],
+   "up": [],
+   "north": [],
+   "south": [],
+   "west": [],
+   "east": []
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:warped_1": {
+  "id": "functionalstorage:warped_1",
+  "state": "Block{functionalstorage:warped_1}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:warped_1",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2048.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:warped_2": {
+  "id": "functionalstorage:warped_2",
+  "state": "Block{functionalstorage:warped_2}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:warped_2",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1024.0,
+     1024.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "functionalstorage:warped_4": {
+  "id": "functionalstorage:warped_4",
+  "state": "Block{functionalstorage:warped_4}[facing=down,locked=false,subfacing=north]",
+  "block_entity": "functionalstorage:warped_4",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     512.0,
+     512.0,
+     512.0,
+     512.0
+    ]
+   }
+  },
+  "menu": null
+ }
+}

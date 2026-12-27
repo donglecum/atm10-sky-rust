@@ -1,0 +1,266 @@
+{
+ "domum_ornamentum:blockpaperwall": {
+  "id": "domum_ornamentum:blockpaperwall",
+  "state": "Block{domum_ornamentum:blockpaperwall}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:blockpillar": {
+  "id": "domum_ornamentum:blockpillar",
+  "state": "Block{domum_ornamentum:blockpillar}[column=full_pillar]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:blocktiledpaperwall": {
+  "id": "domum_ornamentum:blocktiledpaperwall",
+  "state": "Block{domum_ornamentum:blocktiledpaperwall}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:blockypillar": {
+  "id": "domum_ornamentum:blockypillar",
+  "state": "Block{domum_ornamentum:blockypillar}[column=full_pillar]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:center_light": {
+  "id": "domum_ornamentum:center_light",
+  "state": "Block{domum_ornamentum:center_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:crossed_light": {
+  "id": "domum_ornamentum:crossed_light",
+  "state": "Block{domum_ornamentum:crossed_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:dark_brick": {
+  "id": "domum_ornamentum:dark_brick",
+  "state": "Block{domum_ornamentum:dark_brick}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:dark_brick_stair": {
+  "id": "domum_ornamentum:dark_brick_stair",
+  "state": "Block{domum_ornamentum:dark_brick_stair}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:double_crossed": {
+  "id": "domum_ornamentum:double_crossed",
+  "state": "Block{domum_ornamentum:double_crossed}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:down_gated": {
+  "id": "domum_ornamentum:down_gated",
+  "state": "Block{domum_ornamentum:down_gated}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:dynamic_timberframe": {
+  "id": "domum_ornamentum:dynamic_timberframe",
+  "state": "Block{domum_ornamentum:dynamic_timberframe}",
+  "block_entity": "domum_ornamentum:dynamic_timberframe",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:fancy_door": {
+  "id": "domum_ornamentum:fancy_door",
+  "state": "Block{domum_ornamentum:fancy_door}[facing=north,half=lower,hinge=left,open=false,powered=false,type=full]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:fancy_light": {
+  "id": "domum_ornamentum:fancy_light",
+  "state": "Block{domum_ornamentum:fancy_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:fancy_trapdoors": {
+  "id": "domum_ornamentum:fancy_trapdoors",
+  "state": "Block{domum_ornamentum:fancy_trapdoors}[facing=north,half=bottom,open=false,powered=false,type=full,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:four_light": {
+  "id": "domum_ornamentum:four_light",
+  "state": "Block{domum_ornamentum:four_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:framed": {
+  "id": "domum_ornamentum:framed",
+  "state": "Block{domum_ornamentum:framed}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:framed_light": {
+  "id": "domum_ornamentum:framed_light",
+  "state": "Block{domum_ornamentum:framed_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:horizontal_light": {
+  "id": "domum_ornamentum:horizontal_light",
+  "state": "Block{domum_ornamentum:horizontal_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:horizontal_plain": {
+  "id": "domum_ornamentum:horizontal_plain",
+  "state": "Block{domum_ornamentum:horizontal_plain}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:light_brick": {
+  "id": "domum_ornamentum:light_brick",
+  "state": "Block{domum_ornamentum:light_brick}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:light_brick_stair": {
+  "id": "domum_ornamentum:light_brick_stair",
+  "state": "Block{domum_ornamentum:light_brick_stair}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:one_crossed_lr": {
+  "id": "domum_ornamentum:one_crossed_lr",
+  "state": "Block{domum_ornamentum:one_crossed_lr}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:one_crossed_rl": {
+  "id": "domum_ornamentum:one_crossed_rl",
+  "state": "Block{domum_ornamentum:one_crossed_rl}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:panel": {
+  "id": "domum_ornamentum:panel",
+  "state": "Block{domum_ornamentum:panel}[facing=north,half=top,open=true,type=full,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:plain": {
+  "id": "domum_ornamentum:plain",
+  "state": "Block{domum_ornamentum:plain}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:post": {
+  "id": "domum_ornamentum:post",
+  "state": "Block{domum_ornamentum:post}[conditional=true,facing=north,type=plain,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:shingle": {
+  "id": "domum_ornamentum:shingle",
+  "state": "Block{domum_ornamentum:shingle}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:shingle_flat": {
+  "id": "domum_ornamentum:shingle_flat",
+  "state": "Block{domum_ornamentum:shingle_flat}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:shingle_flat_lower": {
+  "id": "domum_ornamentum:shingle_flat_lower",
+  "state": "Block{domum_ornamentum:shingle_flat_lower}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:shingle_slab": {
+  "id": "domum_ornamentum:shingle_slab",
+  "state": "Block{domum_ornamentum:shingle_slab}[facing=north,shape=top,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:shingle_steep": {
+  "id": "domum_ornamentum:shingle_steep",
+  "state": "Block{domum_ornamentum:shingle_steep}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:shingle_steep_lower": {
+  "id": "domum_ornamentum:shingle_steep_lower",
+  "state": "Block{domum_ornamentum:shingle_steep_lower}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:side_framed": {
+  "id": "domum_ornamentum:side_framed",
+  "state": "Block{domum_ornamentum:side_framed}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:side_framed_horizontal": {
+  "id": "domum_ornamentum:side_framed_horizontal",
+  "state": "Block{domum_ornamentum:side_framed_horizontal}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:squarepillar": {
+  "id": "domum_ornamentum:squarepillar",
+  "state": "Block{domum_ornamentum:squarepillar}[column=full_pillar]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:up_gated": {
+  "id": "domum_ornamentum:up_gated",
+  "state": "Block{domum_ornamentum:up_gated}[facing=north]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_doors_compat": {
+  "id": "domum_ornamentum:vanilla_doors_compat",
+  "state": "Block{domum_ornamentum:vanilla_doors_compat}[facing=north,half=lower,hinge=left,open=false,powered=false,type=full]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_fence_compat": {
+  "id": "domum_ornamentum:vanilla_fence_compat",
+  "state": "Block{domum_ornamentum:vanilla_fence_compat}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_fence_gate_compat": {
+  "id": "domum_ornamentum:vanilla_fence_gate_compat",
+  "state": "Block{domum_ornamentum:vanilla_fence_gate_compat}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_slab_compat": {
+  "id": "domum_ornamentum:vanilla_slab_compat",
+  "state": "Block{domum_ornamentum:vanilla_slab_compat}[type=bottom,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_stairs_compat": {
+  "id": "domum_ornamentum:vanilla_stairs_compat",
+  "state": "Block{domum_ornamentum:vanilla_stairs_compat}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_trapdoors_compat": {
+  "id": "domum_ornamentum:vanilla_trapdoors_compat",
+  "state": "Block{domum_ornamentum:vanilla_trapdoors_compat}[facing=north,half=bottom,open=false,powered=false,type=full,waterlogged=false]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vanilla_wall_compat": {
+  "id": "domum_ornamentum:vanilla_wall_compat",
+  "state": "Block{domum_ornamentum:vanilla_wall_compat}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "domum_ornamentum:vertical_light": {
+  "id": "domum_ornamentum:vertical_light",
+  "state": "Block{domum_ornamentum:vertical_light}",
+  "block_entity": "domum_ornamentum:materially_retexturable",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

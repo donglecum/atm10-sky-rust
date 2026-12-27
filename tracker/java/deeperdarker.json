@@ -1,0 +1,68 @@
+{
+ "deeperdarker:bloom_hanging_sign": {
+  "id": "deeperdarker:bloom_hanging_sign",
+  "state": "Block{deeperdarker:bloom_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_hanging_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:bloom_sign": {
+  "id": "deeperdarker:bloom_sign",
+  "state": "Block{deeperdarker:bloom_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:bloom_wall_hanging_sign": {
+  "id": "deeperdarker:bloom_wall_hanging_sign",
+  "state": "Block{deeperdarker:bloom_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_hanging_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:bloom_wall_sign": {
+  "id": "deeperdarker:bloom_wall_sign",
+  "state": "Block{deeperdarker:bloom_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:crystallized_amber": {
+  "id": "deeperdarker:crystallized_amber",
+  "state": "Block{deeperdarker:crystallized_amber}[fossilized=false]",
+  "block_entity": "deeperdarker:crystallized_amber",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:echo_hanging_sign": {
+  "id": "deeperdarker:echo_hanging_sign",
+  "state": "Block{deeperdarker:echo_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_hanging_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:echo_sign": {
+  "id": "deeperdarker:echo_sign",
+  "state": "Block{deeperdarker:echo_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:echo_wall_hanging_sign": {
+  "id": "deeperdarker:echo_wall_hanging_sign",
+  "state": "Block{deeperdarker:echo_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_hanging_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:echo_wall_sign": {
+  "id": "deeperdarker:echo_wall_sign",
+  "state": "Block{deeperdarker:echo_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "deeperdarker:deeper_darker_signs",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:gloomslate_pot": {
+  "id": "deeperdarker:gloomslate_pot",
+  "state": "Block{deeperdarker:gloomslate_pot}[cracked=false,facing=north,waterlogged=false]",
+  "block_entity": "deeperdarker:gloomslate_pot",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "deeperdarker:sculk_jaw": {
+  "id": "deeperdarker:sculk_jaw",
+  "state": "Block{deeperdarker:sculk_jaw}[biting=false,can_bite=true]",
+  "block_entity": "deeperdarker:sculk_jaw",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

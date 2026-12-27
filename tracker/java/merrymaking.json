@@ -1,0 +1,12 @@
+{
+ "merrymaking:christmas_tree_snowy": {
+  "id": "merrymaking:christmas_tree_snowy",
+  "state": "Block{merrymaking:christmas_tree_snowy}[deco=0,garland=false,lights=0,lit=false,section=0]",
+  "block_entity": "merrymaking:christmas_tree_be"
+ },
+ "merrymaking:christmas_tree_spruce": {
+  "id": "merrymaking:christmas_tree_spruce",
+  "state": "Block{merrymaking:christmas_tree_spruce}[deco=0,garland=false,lights=0,lit=false,section=0]",
+  "block_entity": "merrymaking:christmas_tree_be"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "immeng:connector_me": {
+  "id": "immeng:connector_me",
+  "state": "Block{immeng:connector_me}[facing=north,waterlogged=false]",
+  "block_entity": "immeng:connector_me"
+ },
+ "immeng:connector_me_relay": {
+  "id": "immeng:connector_me_relay",
+  "state": "Block{immeng:connector_me_relay}[facing=north,waterlogged=false]",
+  "block_entity": "immeng:connector_me_relay"
+ }
+}

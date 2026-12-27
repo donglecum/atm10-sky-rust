@@ -1,0 +1,668 @@
+{
+ "amendments:ars_additions/wall_archwood_lantern": {
+  "id": "amendments:ars_additions/wall_archwood_lantern",
+  "state": "Block{amendments:ars_additions/wall_archwood_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ars_additions/wall_golden_lantern": {
+  "id": "amendments:ars_additions/wall_golden_lantern",
+  "state": "Block{amendments:ars_additions/wall_golden_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ars_additions/wall_polished_sourcestone_lantern": {
+  "id": "amendments:ars_additions/wall_polished_sourcestone_lantern",
+  "state": "Block{amendments:ars_additions/wall_polished_sourcestone_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ars_additions/wall_sourcestone_lantern": {
+  "id": "amendments:ars_additions/wall_sourcestone_lantern",
+  "state": "Block{amendments:ars_additions/wall_sourcestone_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:bibliocraft/wall_gold_lantern": {
+  "id": "amendments:bibliocraft/wall_gold_lantern",
+  "state": "Block{amendments:bibliocraft/wall_gold_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:bibliocraft/wall_gold_soul_lantern": {
+  "id": "amendments:bibliocraft/wall_gold_soul_lantern",
+  "state": "Block{amendments:bibliocraft/wall_gold_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:biomeswevegone/wall_blue_glow_bottle": {
+  "id": "amendments:biomeswevegone/wall_blue_glow_bottle",
+  "state": "Block{amendments:biomeswevegone/wall_blue_glow_bottle}[attachment=block,facing=north,light_level=14,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:biomeswevegone/wall_green_glow_bottle": {
+  "id": "amendments:biomeswevegone/wall_green_glow_bottle",
+  "state": "Block{amendments:biomeswevegone/wall_green_glow_bottle}[attachment=block,facing=north,light_level=14,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:biomeswevegone/wall_red_glow_bottle": {
+  "id": "amendments:biomeswevegone/wall_red_glow_bottle",
+  "state": "Block{amendments:biomeswevegone/wall_red_glow_bottle}[attachment=block,facing=north,light_level=14,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:biomeswevegone/wall_yellow_glow_bottle": {
+  "id": "amendments:biomeswevegone/wall_yellow_glow_bottle",
+  "state": "Block{amendments:biomeswevegone/wall_yellow_glow_bottle}[attachment=block,facing=north,light_level=14,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:carpet_slab": {
+  "id": "amendments:carpet_slab",
+  "state": "Block{amendments:carpet_slab}[light_level=0,solid=true,type=bottom,waterlogged=false]",
+  "block_entity": "amendments:carpeted_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:carpet_stairs": {
+  "id": "amendments:carpet_stairs",
+  "state": "Block{amendments:carpet_stairs}[facing=north,half=bottom,light_level=0,shape=straight,solid=true,waterlogged=false]",
+  "block_entity": "amendments:carpeted_block",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_black": {
+  "id": "amendments:ceiling_banner_black",
+  "state": "Block{amendments:ceiling_banner_black}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_blue": {
+  "id": "amendments:ceiling_banner_blue",
+  "state": "Block{amendments:ceiling_banner_blue}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_brown": {
+  "id": "amendments:ceiling_banner_brown",
+  "state": "Block{amendments:ceiling_banner_brown}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_cyan": {
+  "id": "amendments:ceiling_banner_cyan",
+  "state": "Block{amendments:ceiling_banner_cyan}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_gray": {
+  "id": "amendments:ceiling_banner_gray",
+  "state": "Block{amendments:ceiling_banner_gray}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_green": {
+  "id": "amendments:ceiling_banner_green",
+  "state": "Block{amendments:ceiling_banner_green}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_light_blue": {
+  "id": "amendments:ceiling_banner_light_blue",
+  "state": "Block{amendments:ceiling_banner_light_blue}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_light_gray": {
+  "id": "amendments:ceiling_banner_light_gray",
+  "state": "Block{amendments:ceiling_banner_light_gray}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_lime": {
+  "id": "amendments:ceiling_banner_lime",
+  "state": "Block{amendments:ceiling_banner_lime}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_magenta": {
+  "id": "amendments:ceiling_banner_magenta",
+  "state": "Block{amendments:ceiling_banner_magenta}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_orange": {
+  "id": "amendments:ceiling_banner_orange",
+  "state": "Block{amendments:ceiling_banner_orange}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_pink": {
+  "id": "amendments:ceiling_banner_pink",
+  "state": "Block{amendments:ceiling_banner_pink}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_purple": {
+  "id": "amendments:ceiling_banner_purple",
+  "state": "Block{amendments:ceiling_banner_purple}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_red": {
+  "id": "amendments:ceiling_banner_red",
+  "state": "Block{amendments:ceiling_banner_red}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_white": {
+  "id": "amendments:ceiling_banner_white",
+  "state": "Block{amendments:ceiling_banner_white}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:ceiling_banner_yellow": {
+  "id": "amendments:ceiling_banner_yellow",
+  "state": "Block{amendments:ceiling_banner_yellow}[attached=false,facing=north]",
+  "block_entity": "amendments:ceiling_banner",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_blue_paper_lantern": {
+  "id": "amendments:chipped/wall_blue_paper_lantern",
+  "state": "Block{amendments:chipped/wall_blue_paper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_blue_paper_soul_lantern": {
+  "id": "amendments:chipped/wall_blue_paper_soul_lantern",
+  "state": "Block{amendments:chipped/wall_blue_paper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_blue_tube_soul_lantern": {
+  "id": "amendments:chipped/wall_blue_tube_soul_lantern",
+  "state": "Block{amendments:chipped/wall_blue_tube_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_burning_coal_lantern": {
+  "id": "amendments:chipped/wall_burning_coal_lantern",
+  "state": "Block{amendments:chipped/wall_burning_coal_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_checkered_iron_lantern": {
+  "id": "amendments:chipped/wall_checkered_iron_lantern",
+  "state": "Block{amendments:chipped/wall_checkered_iron_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_checkered_iron_soul_lantern": {
+  "id": "amendments:chipped/wall_checkered_iron_soul_lantern",
+  "state": "Block{amendments:chipped/wall_checkered_iron_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_dark_blue_paper_lantern": {
+  "id": "amendments:chipped/wall_dark_blue_paper_lantern",
+  "state": "Block{amendments:chipped/wall_dark_blue_paper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_ender_lantern": {
+  "id": "amendments:chipped/wall_ender_lantern",
+  "state": "Block{amendments:chipped/wall_ender_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_golden_paper_soul_lantern": {
+  "id": "amendments:chipped/wall_golden_paper_soul_lantern",
+  "state": "Block{amendments:chipped/wall_golden_paper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_gray_paper_soul_lantern": {
+  "id": "amendments:chipped/wall_gray_paper_soul_lantern",
+  "state": "Block{amendments:chipped/wall_gray_paper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_green_paper_lantern": {
+  "id": "amendments:chipped/wall_green_paper_lantern",
+  "state": "Block{amendments:chipped/wall_green_paper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_iron_bowl_lantern": {
+  "id": "amendments:chipped/wall_iron_bowl_lantern",
+  "state": "Block{amendments:chipped/wall_iron_bowl_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_iron_bowl_soul_lantern": {
+  "id": "amendments:chipped/wall_iron_bowl_soul_lantern",
+  "state": "Block{amendments:chipped/wall_iron_bowl_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_lime_paper_soul_lantern": {
+  "id": "amendments:chipped/wall_lime_paper_soul_lantern",
+  "state": "Block{amendments:chipped/wall_lime_paper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_orange_paper_soul_lantern": {
+  "id": "amendments:chipped/wall_orange_paper_soul_lantern",
+  "state": "Block{amendments:chipped/wall_orange_paper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_purple_paper_lantern": {
+  "id": "amendments:chipped/wall_purple_paper_lantern",
+  "state": "Block{amendments:chipped/wall_purple_paper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_red_paper_lantern": {
+  "id": "amendments:chipped/wall_red_paper_lantern",
+  "state": "Block{amendments:chipped/wall_red_paper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_small_green_lantern": {
+  "id": "amendments:chipped/wall_small_green_lantern",
+  "state": "Block{amendments:chipped/wall_small_green_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_small_red_soul_lantern": {
+  "id": "amendments:chipped/wall_small_red_soul_lantern",
+  "state": "Block{amendments:chipped/wall_small_red_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_white_paper_lantern": {
+  "id": "amendments:chipped/wall_white_paper_lantern",
+  "state": "Block{amendments:chipped/wall_white_paper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_wooden_cage_lantern": {
+  "id": "amendments:chipped/wall_wooden_cage_lantern",
+  "state": "Block{amendments:chipped/wall_wooden_cage_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_wooden_cage_soul_lantern": {
+  "id": "amendments:chipped/wall_wooden_cage_soul_lantern",
+  "state": "Block{amendments:chipped/wall_wooden_cage_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_wrought_iron_lantern": {
+  "id": "amendments:chipped/wall_wrought_iron_lantern",
+  "state": "Block{amendments:chipped/wall_wrought_iron_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_yellow_paper_soul_lantern": {
+  "id": "amendments:chipped/wall_yellow_paper_soul_lantern",
+  "state": "Block{amendments:chipped/wall_yellow_paper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:chipped/wall_yellow_tube_lantern": {
+  "id": "amendments:chipped/wall_yellow_tube_lantern",
+  "state": "Block{amendments:chipped/wall_yellow_tube_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:dye_cauldron": {
+  "id": "amendments:dye_cauldron",
+  "state": "Block{amendments:dye_cauldron}[boiling=false,level=1]",
+  "block_entity": "amendments:liquid_cauldron",
+  "fluid": {
+   "any": [
+    750.0
+   ],
+   "down": [
+    750.0
+   ],
+   "up": [
+    750.0
+   ],
+   "north": [
+    750.0
+   ],
+   "south": [
+    750.0
+   ],
+   "west": [
+    750.0
+   ],
+   "east": [
+    750.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:eternal_starlight/wall_amaramber_lantern": {
+  "id": "amendments:eternal_starlight/wall_amaramber_lantern",
+  "state": "Block{amendments:eternal_starlight/wall_amaramber_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:eternal_starlight/wall_eternal_ice_lantern": {
+  "id": "amendments:eternal_starlight/wall_eternal_ice_lantern",
+  "state": "Block{amendments:eternal_starlight/wall_eternal_ice_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:eternal_starlight/wall_haze_ice_lantern": {
+  "id": "amendments:eternal_starlight/wall_haze_ice_lantern",
+  "state": "Block{amendments:eternal_starlight/wall_haze_ice_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_exposed_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_exposed_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_exposed_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_exposed_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_exposed_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_exposed_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_oxidized_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_oxidized_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_oxidized_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_oxidized_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_oxidized_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_oxidized_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_exposed_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_exposed_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_exposed_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_exposed_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_exposed_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_exposed_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_oxidized_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_oxidized_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_oxidized_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_oxidized_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_oxidized_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_oxidized_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_weathered_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_weathered_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_weathered_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_waxed_weathered_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_waxed_weathered_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_waxed_weathered_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_weathered_copper_lantern": {
+  "id": "amendments:everythingcopper/wall_weathered_copper_lantern",
+  "state": "Block{amendments:everythingcopper/wall_weathered_copper_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:everythingcopper/wall_weathered_copper_soul_lantern": {
+  "id": "amendments:everythingcopper/wall_weathered_copper_soul_lantern",
+  "state": "Block{amendments:everythingcopper/wall_weathered_copper_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:forbidden_arcanus/wall_deorum_lantern": {
+  "id": "amendments:forbidden_arcanus/wall_deorum_lantern",
+  "state": "Block{amendments:forbidden_arcanus/wall_deorum_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:forbidden_arcanus/wall_deorum_soul_lantern": {
+  "id": "amendments:forbidden_arcanus/wall_deorum_soul_lantern",
+  "state": "Block{amendments:forbidden_arcanus/wall_deorum_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:hanging_flower_pot": {
+  "id": "amendments:hanging_flower_pot",
+  "state": "Block{amendments:hanging_flower_pot}[light_level=0]",
+  "block_entity": "amendments:hanging_flower_pot",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:liquid_cauldron": {
+  "id": "amendments:liquid_cauldron",
+  "state": "Block{amendments:liquid_cauldron}[boiling=false,level=1,light_level=0]",
+  "block_entity": "amendments:liquid_cauldron",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_bell_lantern": {
+  "id": "amendments:mcwlights/wall_bell_lantern",
+  "state": "Block{amendments:mcwlights/wall_bell_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_chain_lantern": {
+  "id": "amendments:mcwlights/wall_chain_lantern",
+  "state": "Block{amendments:mcwlights/wall_chain_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_covered_lantern": {
+  "id": "amendments:mcwlights/wall_covered_lantern",
+  "state": "Block{amendments:mcwlights/wall_covered_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_cross_lantern": {
+  "id": "amendments:mcwlights/wall_cross_lantern",
+  "state": "Block{amendments:mcwlights/wall_cross_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_festive_lantern": {
+  "id": "amendments:mcwlights/wall_festive_lantern",
+  "state": "Block{amendments:mcwlights/wall_festive_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_striped_lantern": {
+  "id": "amendments:mcwlights/wall_striped_lantern",
+  "state": "Block{amendments:mcwlights/wall_striped_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:mcwlights/wall_tavern_lantern": {
+  "id": "amendments:mcwlights/wall_tavern_lantern",
+  "state": "Block{amendments:mcwlights/wall_tavern_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:neovitae/wall_blood_lantern": {
+  "id": "amendments:neovitae/wall_blood_lantern",
+  "state": "Block{amendments:neovitae/wall_blood_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:occultism/wall_spirit_lantern": {
+  "id": "amendments:occultism/wall_spirit_lantern",
+  "state": "Block{amendments:occultism/wall_spirit_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:skull_candle": {
+  "id": "amendments:skull_candle",
+  "state": "Block{amendments:skull_candle}[candles=1,lit=false,rotation=0]",
+  "block_entity": "amendments:skull_candle",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:skull_candle_soul": {
+  "id": "amendments:skull_candle_soul",
+  "state": "Block{amendments:skull_candle_soul}[candles=1,lit=false,rotation=0]",
+  "block_entity": "amendments:skull_candle",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:skull_candle_soul_wall": {
+  "id": "amendments:skull_candle_soul_wall",
+  "state": "Block{amendments:skull_candle_soul_wall}[candles=1,facing=north,lit=false]",
+  "block_entity": "amendments:skull_candle",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:skull_candle_wall": {
+  "id": "amendments:skull_candle_wall",
+  "state": "Block{amendments:skull_candle_wall}[candles=1,facing=north,lit=false]",
+  "block_entity": "amendments:skull_candle",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:skull_pile": {
+  "id": "amendments:skull_pile",
+  "state": "Block{amendments:skull_pile}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "amendments:skull_pile",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:supplementaries/wall_redstone_lantern": {
+  "id": "amendments:supplementaries/wall_redstone_lantern",
+  "state": "Block{amendments:supplementaries/wall_redstone_lantern}[attachment=block,facing=north,light_level=8,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:tool_hook": {
+  "id": "amendments:tool_hook",
+  "state": "Block{amendments:tool_hook}[facing=north]",
+  "block_entity": "amendments:tool_hook",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:wall_lantern": {
+  "id": "amendments:wall_lantern",
+  "state": "Block{amendments:wall_lantern}[attachment=block,facing=north,light_level=15,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:wall_soul_lantern": {
+  "id": "amendments:wall_soul_lantern",
+  "state": "Block{amendments:wall_soul_lantern}[attachment=block,facing=north,light_level=10,lit=true,waterlogged=false]",
+  "block_entity": "amendments:wall_lantern",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "amendments:water_lily_pad": {
+  "id": "amendments:water_lily_pad",
+  "state": "Block{amendments:water_lily_pad}[extended=false]",
+  "block_entity": "amendments:water_lily_pad",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

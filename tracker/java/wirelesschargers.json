@@ -1,0 +1,198 @@
+{
+ "wirelesschargers:advanced_wireless_block_charger": {
+  "id": "wirelesschargers:advanced_wireless_block_charger",
+  "state": "Block{wirelesschargers:advanced_wireless_block_charger}[waterlogged=false]",
+  "block_entity": "wirelesschargers:advanced_wireless_block_charger_block_entity",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   }
+  }
+ },
+ "wirelesschargers:advanced_wireless_player_charger": {
+  "id": "wirelesschargers:advanced_wireless_player_charger",
+  "state": "Block{wirelesschargers:advanced_wireless_player_charger}[waterlogged=false]",
+  "block_entity": "wirelesschargers:advanced_wireless_player_charger_block_entity",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 20000
+   }
+  }
+ },
+ "wirelesschargers:basic_wireless_block_charger": {
+  "id": "wirelesschargers:basic_wireless_block_charger",
+  "state": "Block{wirelesschargers:basic_wireless_block_charger}[waterlogged=false]",
+  "block_entity": "wirelesschargers:basic_wireless_block_charger_block_entity",
+  "energy": {
+   "any": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  }
+ },
+ "wirelesschargers:basic_wireless_player_charger": {
+  "id": "wirelesschargers:basic_wireless_player_charger",
+  "state": "Block{wirelesschargers:basic_wireless_player_charger}[waterlogged=false]",
+  "block_entity": "wirelesschargers:basic_wireless_player_charger_block_entity",
+  "energy": {
+   "any": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 25000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  }
+ }
+}

@@ -1,0 +1,11308 @@
+{
+ "mekanism:advanced_bin": {
+  "id": "mekanism:advanced_bin",
+  "state": "Block{mekanism:advanced_bin}[active=false,facing=north]",
+  "block_entity": "mekanism:advanced_bin",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     8192.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:advanced_chemical_tank": {
+  "id": "mekanism:advanced_chemical_tank",
+  "state": "Block{mekanism:advanced_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_tank",
+  "slots": [
+   [
+    16.0,
+    16.0
+   ],
+   [
+    16.0,
+    48.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:advanced_combining_factory": {
+  "id": "mekanism:advanced_combining_factory",
+  "state": "Block{mekanism:advanced_combining_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_combining_factory",
+  "energy": {
+   "any": {
+    "max": 40000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_compressing_factory": {
+  "id": "mekanism:advanced_compressing_factory",
+  "state": "Block{mekanism:advanced_compressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_compressing_factory",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_crushing_factory": {
+  "id": "mekanism:advanced_crushing_factory",
+  "state": "Block{mekanism:advanced_crushing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_crushing_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_energy_cube": {
+  "id": "mekanism:advanced_energy_cube",
+  "state": "Block{mekanism:advanced_energy_cube}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_energy_cube",
+  "energy": {
+   "any": {
+    "max": 6400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:energy_cube",
+  "slots": [
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    180.0,
+    113.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:advanced_enriching_factory": {
+  "id": "mekanism:advanced_enriching_factory",
+  "state": "Block{mekanism:advanced_enriching_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_enriching_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_fluid_tank": {
+  "id": "mekanism:advanced_fluid_tank",
+  "state": "Block{mekanism:advanced_fluid_tank}[active=false,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_fluid_tank",
+  "fluid": {
+   "any": [
+    64000.0
+   ],
+   "down": [
+    64000.0
+   ],
+   "up": [
+    64000.0
+   ],
+   "north": [
+    64000.0
+   ],
+   "south": [
+    64000.0
+   ],
+   "west": [
+    64000.0
+   ],
+   "east": [
+    64000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fluid_tank",
+  "slots": [
+   [
+    146.0,
+    19.0
+   ],
+   [
+    146.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:advanced_induction_cell": {
+  "id": "mekanism:advanced_induction_cell",
+  "state": "Block{mekanism:advanced_induction_cell}",
+  "block_entity": "mekanism:advanced_induction_cell",
+  "menu": null
+ },
+ "mekanism:advanced_induction_provider": {
+  "id": "mekanism:advanced_induction_provider",
+  "state": "Block{mekanism:advanced_induction_provider}",
+  "block_entity": "mekanism:advanced_induction_provider",
+  "menu": null
+ },
+ "mekanism:advanced_infusing_factory": {
+  "id": "mekanism:advanced_infusing_factory",
+  "state": "Block{mekanism:advanced_infusing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_infusing_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_injecting_factory": {
+  "id": "mekanism:advanced_injecting_factory",
+  "state": "Block{mekanism:advanced_injecting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_injecting_factory",
+  "energy": {
+   "any": {
+    "max": 160000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_logistical_transporter": {
+  "id": "mekanism:advanced_logistical_transporter",
+  "state": "Block{mekanism:advanced_logistical_transporter}[fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_logistical_transporter",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0,
+     16.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:advanced_mechanical_pipe": {
+  "id": "mekanism:advanced_mechanical_pipe",
+  "state": "Block{mekanism:advanced_mechanical_pipe}[fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_mechanical_pipe",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "menu": null
+ },
+ "mekanism:advanced_pressurized_tube": {
+  "id": "mekanism:advanced_pressurized_tube",
+  "state": "Block{mekanism:advanced_pressurized_tube}[fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_pressurized_tube",
+  "menu": null
+ },
+ "mekanism:advanced_purifying_factory": {
+  "id": "mekanism:advanced_purifying_factory",
+  "state": "Block{mekanism:advanced_purifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_purifying_factory",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_sawing_factory": {
+  "id": "mekanism:advanced_sawing_factory",
+  "state": "Block{mekanism:advanced_sawing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_sawing_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    35.0,
+    77.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    61.0,
+    77.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    87.0,
+    77.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    113.0,
+    77.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    139.0,
+    77.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    105.0
+   ],
+   [
+    152.0,
+    163.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_smelting_factory": {
+  "id": "mekanism:advanced_smelting_factory",
+  "state": "Block{mekanism:advanced_smelting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_smelting_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    35.0,
+    13.0
+   ],
+   [
+    35.0,
+    57.0
+   ],
+   [
+    61.0,
+    13.0
+   ],
+   [
+    61.0,
+    57.0
+   ],
+   [
+    87.0,
+    13.0
+   ],
+   [
+    87.0,
+    57.0
+   ],
+   [
+    113.0,
+    13.0
+   ],
+   [
+    113.0,
+    57.0
+   ],
+   [
+    139.0,
+    13.0
+   ],
+   [
+    139.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:advanced_thermodynamic_conductor": {
+  "id": "mekanism:advanced_thermodynamic_conductor",
+  "state": "Block{mekanism:advanced_thermodynamic_conductor}[fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_thermodynamic_conductor",
+  "menu": null
+ },
+ "mekanism:advanced_universal_cable": {
+  "id": "mekanism:advanced_universal_cable",
+  "state": "Block{mekanism:advanced_universal_cable}[fluid_logged=empty]",
+  "block_entity": "mekanism:advanced_universal_cable",
+  "energy": {
+   "any": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 51200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "mekanism:antiprotonic_nucleosynthesizer": {
+  "id": "mekanism:antiprotonic_nucleosynthesizer",
+  "state": "Block{mekanism:antiprotonic_nucleosynthesizer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:antiprotonic_nucleosynthesizer",
+  "energy": {
+   "any": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:antiprotonic_nucleosynthesizer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    6.0,
+    69.0
+   ],
+   [
+    26.0,
+    40.0
+   ],
+   [
+    152.0,
+    40.0
+   ],
+   [
+    173.0,
+    69.0
+   ]
+  ],
+  "player_slots": [
+   [
+    18.0,
+    111.0
+   ],
+   [
+    162.0,
+    169.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_bin": {
+  "id": "mekanism:basic_bin",
+  "state": "Block{mekanism:basic_bin}[active=false,facing=north]",
+  "block_entity": "mekanism:basic_bin",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     4096.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:basic_chemical_tank": {
+  "id": "mekanism:basic_chemical_tank",
+  "state": "Block{mekanism:basic_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_tank",
+  "slots": [
+   [
+    16.0,
+    16.0
+   ],
+   [
+    16.0,
+    48.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:basic_combining_factory": {
+  "id": "mekanism:basic_combining_factory",
+  "state": "Block{mekanism:basic_combining_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_combining_factory",
+  "energy": {
+   "any": {
+    "max": 24000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_compressing_factory": {
+  "id": "mekanism:basic_compressing_factory",
+  "state": "Block{mekanism:basic_compressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_compressing_factory",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_crushing_factory": {
+  "id": "mekanism:basic_crushing_factory",
+  "state": "Block{mekanism:basic_crushing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_crushing_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_energy_cube": {
+  "id": "mekanism:basic_energy_cube",
+  "state": "Block{mekanism:basic_energy_cube}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_energy_cube",
+  "energy": {
+   "any": {
+    "max": 1600000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:energy_cube",
+  "slots": [
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    180.0,
+    113.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:basic_enriching_factory": {
+  "id": "mekanism:basic_enriching_factory",
+  "state": "Block{mekanism:basic_enriching_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_enriching_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_fluid_tank": {
+  "id": "mekanism:basic_fluid_tank",
+  "state": "Block{mekanism:basic_fluid_tank}[active=false,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_fluid_tank",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fluid_tank",
+  "slots": [
+   [
+    146.0,
+    19.0
+   ],
+   [
+    146.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:basic_induction_cell": {
+  "id": "mekanism:basic_induction_cell",
+  "state": "Block{mekanism:basic_induction_cell}",
+  "block_entity": "mekanism:basic_induction_cell",
+  "menu": null
+ },
+ "mekanism:basic_induction_provider": {
+  "id": "mekanism:basic_induction_provider",
+  "state": "Block{mekanism:basic_induction_provider}",
+  "block_entity": "mekanism:basic_induction_provider",
+  "menu": null
+ },
+ "mekanism:basic_infusing_factory": {
+  "id": "mekanism:basic_infusing_factory",
+  "state": "Block{mekanism:basic_infusing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_infusing_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_injecting_factory": {
+  "id": "mekanism:basic_injecting_factory",
+  "state": "Block{mekanism:basic_injecting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_injecting_factory",
+  "energy": {
+   "any": {
+    "max": 96000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_logistical_transporter": {
+  "id": "mekanism:basic_logistical_transporter",
+  "state": "Block{mekanism:basic_logistical_transporter}[fluid_logged=empty]",
+  "block_entity": "mekanism:basic_logistical_transporter",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:basic_mechanical_pipe": {
+  "id": "mekanism:basic_mechanical_pipe",
+  "state": "Block{mekanism:basic_mechanical_pipe}[fluid_logged=empty]",
+  "block_entity": "mekanism:basic_mechanical_pipe",
+  "fluid": {
+   "any": [
+    2000.0
+   ],
+   "down": [
+    2000.0
+   ],
+   "up": [
+    2000.0
+   ],
+   "north": [
+    2000.0
+   ],
+   "south": [
+    2000.0
+   ],
+   "west": [
+    2000.0
+   ],
+   "east": [
+    2000.0
+   ]
+  },
+  "menu": null
+ },
+ "mekanism:basic_pressurized_tube": {
+  "id": "mekanism:basic_pressurized_tube",
+  "state": "Block{mekanism:basic_pressurized_tube}[fluid_logged=empty]",
+  "block_entity": "mekanism:basic_pressurized_tube",
+  "menu": null
+ },
+ "mekanism:basic_purifying_factory": {
+  "id": "mekanism:basic_purifying_factory",
+  "state": "Block{mekanism:basic_purifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_purifying_factory",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_sawing_factory": {
+  "id": "mekanism:basic_sawing_factory",
+  "state": "Block{mekanism:basic_sawing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_sawing_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    55.0,
+    77.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    93.0,
+    77.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    131.0,
+    77.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    105.0
+   ],
+   [
+    152.0,
+    163.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_smelting_factory": {
+  "id": "mekanism:basic_smelting_factory",
+  "state": "Block{mekanism:basic_smelting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:basic_smelting_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    55.0,
+    13.0
+   ],
+   [
+    55.0,
+    57.0
+   ],
+   [
+    93.0,
+    13.0
+   ],
+   [
+    93.0,
+    57.0
+   ],
+   [
+    131.0,
+    13.0
+   ],
+   [
+    131.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:basic_thermodynamic_conductor": {
+  "id": "mekanism:basic_thermodynamic_conductor",
+  "state": "Block{mekanism:basic_thermodynamic_conductor}[fluid_logged=empty]",
+  "block_entity": "mekanism:basic_thermodynamic_conductor",
+  "menu": null
+ },
+ "mekanism:basic_universal_cable": {
+  "id": "mekanism:basic_universal_cable",
+  "state": "Block{mekanism:basic_universal_cable}[fluid_logged=empty]",
+  "block_entity": "mekanism:basic_universal_cable",
+  "energy": {
+   "any": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 3200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "mekanism:boiler_casing": {
+  "id": "mekanism:boiler_casing",
+  "state": "Block{mekanism:boiler_casing}",
+  "block_entity": "mekanism:boiler_casing",
+  "menu": null
+ },
+ "mekanism:boiler_valve": {
+  "id": "mekanism:boiler_valve",
+  "state": "Block{mekanism:boiler_valve}[mode=input]",
+  "block_entity": "mekanism:boiler_valve",
+  "menu": null
+ },
+ "mekanism:bounding_block": {
+  "id": "mekanism:bounding_block",
+  "state": "Block{mekanism:bounding_block}[fluid_logged=empty]",
+  "block_entity": "mekanism:bounding_block",
+  "menu": null
+ },
+ "mekanism:cardboard_box": {
+  "id": "mekanism:cardboard_box",
+  "state": "Block{mekanism:cardboard_box}[storage=false]",
+  "block_entity": "mekanism:cardboard_box",
+  "menu": null
+ },
+ "mekanism:chargepad": {
+  "id": "mekanism:chargepad",
+  "state": "Block{mekanism:chargepad}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:chargepad",
+  "energy": {
+   "any": {
+    "max": 819200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 819200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 819200
+   },
+   "south": {
+    "max": 819200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 819200
+   }
+  },
+  "menu": null
+ },
+ "mekanism:chemical_crystallizer": {
+  "id": "mekanism:chemical_crystallizer",
+  "state": "Block{mekanism:chemical_crystallizer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:chemical_crystallizer",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_crystallizer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    8.0,
+    65.0
+   ],
+   [
+    129.0,
+    57.0
+   ],
+   [
+    152.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:chemical_dissolution_chamber": {
+  "id": "mekanism:chemical_dissolution_chamber",
+  "state": "Block{mekanism:chemical_dissolution_chamber}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:chemical_dissolution_chamber",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_dissolution_chamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    8.0,
+    65.0
+   ],
+   [
+    28.0,
+    36.0
+   ],
+   [
+    152.0,
+    55.0
+   ],
+   [
+    152.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:chemical_infuser": {
+  "id": "mekanism:chemical_infuser",
+  "state": "Block{mekanism:chemical_infuser}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:chemical_infuser",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_infuser",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    6.0,
+    56.0
+   ],
+   [
+    154.0,
+    56.0
+   ],
+   [
+    80.0,
+    65.0
+   ],
+   [
+    154.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:chemical_injection_chamber": {
+  "id": "mekanism:chemical_injection_chamber",
+  "state": "Block{mekanism:chemical_injection_chamber}[active=false,facing=north]",
+  "block_entity": "mekanism:chemical_injection_chamber",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_injection_chamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    64.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    39.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:chemical_oxidizer": {
+  "id": "mekanism:chemical_oxidizer",
+  "state": "Block{mekanism:chemical_oxidizer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:chemical_oxidizer",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_oxidizer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    152.0,
+    55.0
+   ],
+   [
+    152.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:chemical_washer": {
+  "id": "mekanism:chemical_washer",
+  "state": "Block{mekanism:chemical_washer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:chemical_washer",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_washer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    180.0,
+    71.0
+   ],
+   [
+    180.0,
+    102.0
+   ],
+   [
+    152.0,
+    56.0
+   ],
+   [
+    152.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:combiner": {
+  "id": "mekanism:combiner",
+  "state": "Block{mekanism:combiner}[active=false,facing=north]",
+  "block_entity": "mekanism:combiner",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:combiner",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    64.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    39.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:creative_bin": {
+  "id": "mekanism:creative_bin",
+  "state": "Block{mekanism:creative_bin}[active=false,facing=north]",
+  "block_entity": "mekanism:creative_bin",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:creative_chemical_tank": {
+  "id": "mekanism:creative_chemical_tank",
+  "state": "Block{mekanism:creative_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:creative_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_tank",
+  "slots": [
+   [
+    16.0,
+    16.0
+   ],
+   [
+    16.0,
+    48.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:creative_energy_cube": {
+  "id": "mekanism:creative_energy_cube",
+  "state": "Block{mekanism:creative_energy_cube}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:creative_energy_cube",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:energy_cube",
+  "slots": [
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    180.0,
+    113.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:creative_fluid_tank": {
+  "id": "mekanism:creative_fluid_tank",
+  "state": "Block{mekanism:creative_fluid_tank}[active=false,fluid_logged=empty]",
+  "block_entity": "mekanism:creative_fluid_tank",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fluid_tank",
+  "slots": [
+   [
+    146.0,
+    19.0
+   ],
+   [
+    146.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:crusher": {
+  "id": "mekanism:crusher",
+  "state": "Block{mekanism:crusher}[active=false,facing=north]",
+  "block_entity": "mekanism:crusher",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:crusher",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    64.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:digital_miner": {
+  "id": "mekanism:digital_miner",
+  "state": "Block{mekanism:digital_miner}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:digital_miner",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "west": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   },
+   "east": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 20000
+   }
+  },
+  "menu": "mekanism:digital_miner",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    8.0,
+    92.0
+   ],
+   [
+    26.0,
+    92.0
+   ],
+   [
+    44.0,
+    92.0
+   ],
+   [
+    62.0,
+    92.0
+   ],
+   [
+    80.0,
+    92.0
+   ],
+   [
+    98.0,
+    92.0
+   ],
+   [
+    116.0,
+    92.0
+   ],
+   [
+    134.0,
+    92.0
+   ],
+   [
+    152.0,
+    92.0
+   ],
+   [
+    8.0,
+    110.0
+   ],
+   [
+    26.0,
+    110.0
+   ],
+   [
+    44.0,
+    110.0
+   ],
+   [
+    62.0,
+    110.0
+   ],
+   [
+    80.0,
+    110.0
+   ],
+   [
+    98.0,
+    110.0
+   ],
+   [
+    116.0,
+    110.0
+   ],
+   [
+    134.0,
+    110.0
+   ],
+   [
+    152.0,
+    110.0
+   ],
+   [
+    8.0,
+    128.0
+   ],
+   [
+    26.0,
+    128.0
+   ],
+   [
+    44.0,
+    128.0
+   ],
+   [
+    62.0,
+    128.0
+   ],
+   [
+    80.0,
+    128.0
+   ],
+   [
+    98.0,
+    128.0
+   ],
+   [
+    116.0,
+    128.0
+   ],
+   [
+    134.0,
+    128.0
+   ],
+   [
+    152.0,
+    128.0
+   ],
+   [
+    152.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    160.0
+   ],
+   [
+    152.0,
+    218.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:dimensional_stabilizer": {
+  "id": "mekanism:dimensional_stabilizer",
+  "state": "Block{mekanism:dimensional_stabilizer}[active=false]",
+  "block_entity": "mekanism:dimensional_stabilizer",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "up": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "north": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:dimensional_stabilizer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:diversion_transporter": {
+  "id": "mekanism:diversion_transporter",
+  "state": "Block{mekanism:diversion_transporter}[fluid_logged=empty]",
+  "block_entity": "mekanism:diversion_transporter",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:dynamic_tank": {
+  "id": "mekanism:dynamic_tank",
+  "state": "Block{mekanism:dynamic_tank}",
+  "block_entity": "mekanism:dynamic_tank",
+  "menu": null
+ },
+ "mekanism:dynamic_valve": {
+  "id": "mekanism:dynamic_valve",
+  "state": "Block{mekanism:dynamic_valve}",
+  "block_entity": "mekanism:dynamic_valve",
+  "menu": null
+ },
+ "mekanism:electric_pump": {
+  "id": "mekanism:electric_pump",
+  "state": "Block{mekanism:electric_pump}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:electric_pump",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:electric_pump",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    28.0,
+    20.0
+   ],
+   [
+    28.0,
+    51.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:electrolytic_separator": {
+  "id": "mekanism:electrolytic_separator",
+  "state": "Block{mekanism:electrolytic_separator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:electrolytic_separator",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    24000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:electrolytic_separator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    35.0
+   ],
+   [
+    59.0,
+    52.0
+   ],
+   [
+    101.0,
+    52.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_bin": {
+  "id": "mekanism:elite_bin",
+  "state": "Block{mekanism:elite_bin}[active=false,facing=north]",
+  "block_entity": "mekanism:elite_bin",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     32768.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:elite_chemical_tank": {
+  "id": "mekanism:elite_chemical_tank",
+  "state": "Block{mekanism:elite_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_tank",
+  "slots": [
+   [
+    16.0,
+    16.0
+   ],
+   [
+    16.0,
+    48.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:elite_combining_factory": {
+  "id": "mekanism:elite_combining_factory",
+  "state": "Block{mekanism:elite_combining_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_combining_factory",
+  "energy": {
+   "any": {
+    "max": 56000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_compressing_factory": {
+  "id": "mekanism:elite_compressing_factory",
+  "state": "Block{mekanism:elite_compressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_compressing_factory",
+  "energy": {
+   "any": {
+    "max": 112000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_crushing_factory": {
+  "id": "mekanism:elite_crushing_factory",
+  "state": "Block{mekanism:elite_crushing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_crushing_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_energy_cube": {
+  "id": "mekanism:elite_energy_cube",
+  "state": "Block{mekanism:elite_energy_cube}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_energy_cube",
+  "energy": {
+   "any": {
+    "max": 25600000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:energy_cube",
+  "slots": [
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    180.0,
+    113.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:elite_enriching_factory": {
+  "id": "mekanism:elite_enriching_factory",
+  "state": "Block{mekanism:elite_enriching_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_enriching_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_fluid_tank": {
+  "id": "mekanism:elite_fluid_tank",
+  "state": "Block{mekanism:elite_fluid_tank}[active=false,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_fluid_tank",
+  "fluid": {
+   "any": [
+    128000.0
+   ],
+   "down": [
+    128000.0
+   ],
+   "up": [
+    128000.0
+   ],
+   "north": [
+    128000.0
+   ],
+   "south": [
+    128000.0
+   ],
+   "west": [
+    128000.0
+   ],
+   "east": [
+    128000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fluid_tank",
+  "slots": [
+   [
+    146.0,
+    19.0
+   ],
+   [
+    146.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:elite_induction_cell": {
+  "id": "mekanism:elite_induction_cell",
+  "state": "Block{mekanism:elite_induction_cell}",
+  "block_entity": "mekanism:elite_induction_cell",
+  "menu": null
+ },
+ "mekanism:elite_induction_provider": {
+  "id": "mekanism:elite_induction_provider",
+  "state": "Block{mekanism:elite_induction_provider}",
+  "block_entity": "mekanism:elite_induction_provider",
+  "menu": null
+ },
+ "mekanism:elite_infusing_factory": {
+  "id": "mekanism:elite_infusing_factory",
+  "state": "Block{mekanism:elite_infusing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_infusing_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_injecting_factory": {
+  "id": "mekanism:elite_injecting_factory",
+  "state": "Block{mekanism:elite_injecting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_injecting_factory",
+  "energy": {
+   "any": {
+    "max": 224000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_logistical_transporter": {
+  "id": "mekanism:elite_logistical_transporter",
+  "state": "Block{mekanism:elite_logistical_transporter}[fluid_logged=empty]",
+  "block_entity": "mekanism:elite_logistical_transporter",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0,
+     32.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:elite_mechanical_pipe": {
+  "id": "mekanism:elite_mechanical_pipe",
+  "state": "Block{mekanism:elite_mechanical_pipe}[fluid_logged=empty]",
+  "block_entity": "mekanism:elite_mechanical_pipe",
+  "fluid": {
+   "any": [
+    32000.0
+   ],
+   "down": [
+    32000.0
+   ],
+   "up": [
+    32000.0
+   ],
+   "north": [
+    32000.0
+   ],
+   "south": [
+    32000.0
+   ],
+   "west": [
+    32000.0
+   ],
+   "east": [
+    32000.0
+   ]
+  },
+  "menu": null
+ },
+ "mekanism:elite_pressurized_tube": {
+  "id": "mekanism:elite_pressurized_tube",
+  "state": "Block{mekanism:elite_pressurized_tube}[fluid_logged=empty]",
+  "block_entity": "mekanism:elite_pressurized_tube",
+  "menu": null
+ },
+ "mekanism:elite_purifying_factory": {
+  "id": "mekanism:elite_purifying_factory",
+  "state": "Block{mekanism:elite_purifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_purifying_factory",
+  "energy": {
+   "any": {
+    "max": 112000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    95.0
+   ],
+   [
+    152.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_sawing_factory": {
+  "id": "mekanism:elite_sawing_factory",
+  "state": "Block{mekanism:elite_sawing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_sawing_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 22,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    29.0,
+    77.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    48.0,
+    77.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    67.0,
+    77.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    86.0,
+    77.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    105.0,
+    77.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    124.0,
+    77.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    143.0,
+    77.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    105.0
+   ],
+   [
+    152.0,
+    163.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_smelting_factory": {
+  "id": "mekanism:elite_smelting_factory",
+  "state": "Block{mekanism:elite_smelting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:elite_smelting_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    29.0,
+    13.0
+   ],
+   [
+    29.0,
+    57.0
+   ],
+   [
+    48.0,
+    13.0
+   ],
+   [
+    48.0,
+    57.0
+   ],
+   [
+    67.0,
+    13.0
+   ],
+   [
+    67.0,
+    57.0
+   ],
+   [
+    86.0,
+    13.0
+   ],
+   [
+    86.0,
+    57.0
+   ],
+   [
+    105.0,
+    13.0
+   ],
+   [
+    105.0,
+    57.0
+   ],
+   [
+    124.0,
+    13.0
+   ],
+   [
+    124.0,
+    57.0
+   ],
+   [
+    143.0,
+    13.0
+   ],
+   [
+    143.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    85.0
+   ],
+   [
+    152.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:elite_thermodynamic_conductor": {
+  "id": "mekanism:elite_thermodynamic_conductor",
+  "state": "Block{mekanism:elite_thermodynamic_conductor}[fluid_logged=empty]",
+  "block_entity": "mekanism:elite_thermodynamic_conductor",
+  "menu": null
+ },
+ "mekanism:elite_universal_cable": {
+  "id": "mekanism:elite_universal_cable",
+  "state": "Block{mekanism:elite_universal_cable}[fluid_logged=empty]",
+  "block_entity": "mekanism:elite_universal_cable",
+  "energy": {
+   "any": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 409600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ },
+ "mekanism:energized_smelter": {
+  "id": "mekanism:energized_smelter",
+  "state": "Block{mekanism:energized_smelter}[active=false,facing=north]",
+  "block_entity": "mekanism:energized_smelter",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:energized_smelter",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    64.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:enrichment_chamber": {
+  "id": "mekanism:enrichment_chamber",
+  "state": "Block{mekanism:enrichment_chamber}[active=false,facing=north]",
+  "block_entity": "mekanism:enrichment_chamber",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:enrichment_chamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    64.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:fluidic_plenisher": {
+  "id": "mekanism:fluidic_plenisher",
+  "state": "Block{mekanism:fluidic_plenisher}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:fluidic_plenisher",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fluidic_plenisher",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    28.0,
+    20.0
+   ],
+   [
+    28.0,
+    51.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:formulaic_assemblicator": {
+  "id": "mekanism:formulaic_assemblicator",
+  "state": "Block{mekanism:formulaic_assemblicator}[active=false,facing=north]",
+  "block_entity": "mekanism:formulaic_assemblicator",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 35,
+    "limits": [
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:formulaic_assemblicator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    6.0,
+    26.0
+   ],
+   [
+    8.0,
+    98.0
+   ],
+   [
+    26.0,
+    98.0
+   ],
+   [
+    44.0,
+    98.0
+   ],
+   [
+    62.0,
+    98.0
+   ],
+   [
+    80.0,
+    98.0
+   ],
+   [
+    98.0,
+    98.0
+   ],
+   [
+    116.0,
+    98.0
+   ],
+   [
+    134.0,
+    98.0
+   ],
+   [
+    152.0,
+    98.0
+   ],
+   [
+    8.0,
+    116.0
+   ],
+   [
+    26.0,
+    116.0
+   ],
+   [
+    44.0,
+    116.0
+   ],
+   [
+    62.0,
+    116.0
+   ],
+   [
+    80.0,
+    116.0
+   ],
+   [
+    98.0,
+    116.0
+   ],
+   [
+    116.0,
+    116.0
+   ],
+   [
+    134.0,
+    116.0
+   ],
+   [
+    152.0,
+    116.0
+   ],
+   [
+    26.0,
+    17.0
+   ],
+   [
+    44.0,
+    17.0
+   ],
+   [
+    62.0,
+    17.0
+   ],
+   [
+    26.0,
+    35.0
+   ],
+   [
+    44.0,
+    35.0
+   ],
+   [
+    62.0,
+    35.0
+   ],
+   [
+    26.0,
+    53.0
+   ],
+   [
+    44.0,
+    53.0
+   ],
+   [
+    62.0,
+    53.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ],
+   [
+    152.0,
+    76.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:fuelwood_heater": {
+  "id": "mekanism:fuelwood_heater",
+  "state": "Block{mekanism:fuelwood_heater}[active=false,facing=north]",
+  "block_entity": "mekanism:fuelwood_heater",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fuelwood_heater",
+  "slots": [
+   [
+    15.0,
+    29.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:induction_casing": {
+  "id": "mekanism:induction_casing",
+  "state": "Block{mekanism:induction_casing}",
+  "block_entity": "mekanism:induction_casing",
+  "menu": null
+ },
+ "mekanism:induction_port": {
+  "id": "mekanism:induction_port",
+  "state": "Block{mekanism:induction_port}[active=false]",
+  "block_entity": "mekanism:induction_port",
+  "menu": null
+ },
+ "mekanism:industrial_alarm": {
+  "id": "mekanism:industrial_alarm",
+  "state": "Block{mekanism:industrial_alarm}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:industrial_alarm",
+  "menu": null
+ },
+ "mekanism:isotopic_centrifuge": {
+  "id": "mekanism:isotopic_centrifuge",
+  "state": "Block{mekanism:isotopic_centrifuge}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:isotopic_centrifuge",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:isotopic_centrifuge",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    5.0,
+    56.0
+   ],
+   [
+    155.0,
+    56.0
+   ],
+   [
+    155.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:laser": {
+  "id": "mekanism:laser",
+  "state": "Block{mekanism:laser}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:laser",
+  "energy": {
+   "any": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 4000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 4000000
+   }
+  },
+  "menu": null
+ },
+ "mekanism:laser_amplifier": {
+  "id": "mekanism:laser_amplifier",
+  "state": "Block{mekanism:laser_amplifier}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:laser_amplifier",
+  "energy": {
+   "any": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "mekanism:laser_amplifier",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:laser_tractor_beam": {
+  "id": "mekanism:laser_tractor_beam",
+  "state": "Block{mekanism:laser_tractor_beam}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:laser_tractor_beam",
+  "energy": {
+   "any": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 2000000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:laser_tractor_beam",
+  "slots": [
+   [
+    8.0,
+    16.0
+   ],
+   [
+    8.0,
+    34.0
+   ],
+   [
+    8.0,
+    52.0
+   ],
+   [
+    26.0,
+    16.0
+   ],
+   [
+    26.0,
+    34.0
+   ],
+   [
+    26.0,
+    52.0
+   ],
+   [
+    44.0,
+    16.0
+   ],
+   [
+    44.0,
+    34.0
+   ],
+   [
+    44.0,
+    52.0
+   ],
+   [
+    62.0,
+    16.0
+   ],
+   [
+    62.0,
+    34.0
+   ],
+   [
+    62.0,
+    52.0
+   ],
+   [
+    80.0,
+    16.0
+   ],
+   [
+    80.0,
+    34.0
+   ],
+   [
+    80.0,
+    52.0
+   ],
+   [
+    98.0,
+    16.0
+   ],
+   [
+    98.0,
+    34.0
+   ],
+   [
+    98.0,
+    52.0
+   ],
+   [
+    116.0,
+    16.0
+   ],
+   [
+    116.0,
+    34.0
+   ],
+   [
+    116.0,
+    52.0
+   ],
+   [
+    134.0,
+    16.0
+   ],
+   [
+    134.0,
+    34.0
+   ],
+   [
+    134.0,
+    52.0
+   ],
+   [
+    152.0,
+    16.0
+   ],
+   [
+    152.0,
+    34.0
+   ],
+   [
+    152.0,
+    52.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:logistical_sorter": {
+  "id": "mekanism:logistical_sorter",
+  "state": "Block{mekanism:logistical_sorter}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:logistical_sorter",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:logistical_sorter",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    58.0,
+    172.0
+   ],
+   [
+    202.0,
+    230.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:metallurgic_infuser": {
+  "id": "mekanism:metallurgic_infuser",
+  "state": "Block{mekanism:metallurgic_infuser}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:metallurgic_infuser",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:metallurgic_infuser",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    17.0,
+    35.0
+   ],
+   [
+    51.0,
+    43.0
+   ],
+   [
+    109.0,
+    43.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:modification_station": {
+  "id": "mekanism:modification_station",
+  "state": "Block{mekanism:modification_station}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:modification_station",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:modification_station",
+  "slots": [
+   [
+    35.0,
+    118.0
+   ],
+   [
+    125.0,
+    118.0
+   ],
+   [
+    151.0,
+    21.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    8.0,
+    88.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:nutritional_liquifier": {
+  "id": "mekanism:nutritional_liquifier",
+  "state": "Block{mekanism:nutritional_liquifier}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:nutritional_liquifier",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:nutritional_liquifier",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    110.0,
+    36.0
+   ],
+   [
+    155.0,
+    25.0
+   ],
+   [
+    155.0,
+    56.0
+   ],
+   [
+    155.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:oredictionificator": {
+  "id": "mekanism:oredictionificator",
+  "state": "Block{mekanism:oredictionificator}[active=false,facing=north]",
+  "block_entity": "mekanism:oredictionificator",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:oredictionificator",
+  "slots": [
+   [
+    56.0,
+    115.0
+   ],
+   [
+    164.0,
+    115.0
+   ]
+  ],
+  "player_slots": [
+   [
+    38.0,
+    148.0
+   ],
+   [
+    182.0,
+    206.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:osmium_compressor": {
+  "id": "mekanism:osmium_compressor",
+  "state": "Block{mekanism:osmium_compressor}[active=false,facing=north]",
+  "block_entity": "mekanism:osmium_compressor",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:osmium_compressor",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    64.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    39.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:painting_machine": {
+  "id": "mekanism:painting_machine",
+  "state": "Block{mekanism:painting_machine}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:painting_machine",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:painting_machine",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    6.0,
+    56.0
+   ],
+   [
+    45.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    144.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:personal_barrel": {
+  "id": "mekanism:personal_barrel",
+  "state": "Block{mekanism:personal_barrel}[facing=north,open=false]",
+  "block_entity": "mekanism:personal_barrel",
+  "items": {
+   "any": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:personal_storage_block",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ],
+   [
+    8.0,
+    72.0
+   ],
+   [
+    26.0,
+    72.0
+   ],
+   [
+    44.0,
+    72.0
+   ],
+   [
+    62.0,
+    72.0
+   ],
+   [
+    80.0,
+    72.0
+   ],
+   [
+    98.0,
+    72.0
+   ],
+   [
+    116.0,
+    72.0
+   ],
+   [
+    134.0,
+    72.0
+   ],
+   [
+    152.0,
+    72.0
+   ],
+   [
+    8.0,
+    90.0
+   ],
+   [
+    26.0,
+    90.0
+   ],
+   [
+    44.0,
+    90.0
+   ],
+   [
+    62.0,
+    90.0
+   ],
+   [
+    80.0,
+    90.0
+   ],
+   [
+    98.0,
+    90.0
+   ],
+   [
+    116.0,
+    90.0
+   ],
+   [
+    134.0,
+    90.0
+   ],
+   [
+    152.0,
+    90.0
+   ],
+   [
+    8.0,
+    108.0
+   ],
+   [
+    26.0,
+    108.0
+   ],
+   [
+    44.0,
+    108.0
+   ],
+   [
+    62.0,
+    108.0
+   ],
+   [
+    80.0,
+    108.0
+   ],
+   [
+    98.0,
+    108.0
+   ],
+   [
+    116.0,
+    108.0
+   ],
+   [
+    134.0,
+    108.0
+   ],
+   [
+    152.0,
+    108.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    140.0
+   ],
+   [
+    152.0,
+    198.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:personal_chest": {
+  "id": "mekanism:personal_chest",
+  "state": "Block{mekanism:personal_chest}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:personal_chest",
+  "items": {
+   "any": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 54,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:personal_storage_block",
+  "slots": [
+   [
+    8.0,
+    18.0
+   ],
+   [
+    26.0,
+    18.0
+   ],
+   [
+    44.0,
+    18.0
+   ],
+   [
+    62.0,
+    18.0
+   ],
+   [
+    80.0,
+    18.0
+   ],
+   [
+    98.0,
+    18.0
+   ],
+   [
+    116.0,
+    18.0
+   ],
+   [
+    134.0,
+    18.0
+   ],
+   [
+    152.0,
+    18.0
+   ],
+   [
+    8.0,
+    36.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    44.0,
+    36.0
+   ],
+   [
+    62.0,
+    36.0
+   ],
+   [
+    80.0,
+    36.0
+   ],
+   [
+    98.0,
+    36.0
+   ],
+   [
+    116.0,
+    36.0
+   ],
+   [
+    134.0,
+    36.0
+   ],
+   [
+    152.0,
+    36.0
+   ],
+   [
+    8.0,
+    54.0
+   ],
+   [
+    26.0,
+    54.0
+   ],
+   [
+    44.0,
+    54.0
+   ],
+   [
+    62.0,
+    54.0
+   ],
+   [
+    80.0,
+    54.0
+   ],
+   [
+    98.0,
+    54.0
+   ],
+   [
+    116.0,
+    54.0
+   ],
+   [
+    134.0,
+    54.0
+   ],
+   [
+    152.0,
+    54.0
+   ],
+   [
+    8.0,
+    72.0
+   ],
+   [
+    26.0,
+    72.0
+   ],
+   [
+    44.0,
+    72.0
+   ],
+   [
+    62.0,
+    72.0
+   ],
+   [
+    80.0,
+    72.0
+   ],
+   [
+    98.0,
+    72.0
+   ],
+   [
+    116.0,
+    72.0
+   ],
+   [
+    134.0,
+    72.0
+   ],
+   [
+    152.0,
+    72.0
+   ],
+   [
+    8.0,
+    90.0
+   ],
+   [
+    26.0,
+    90.0
+   ],
+   [
+    44.0,
+    90.0
+   ],
+   [
+    62.0,
+    90.0
+   ],
+   [
+    80.0,
+    90.0
+   ],
+   [
+    98.0,
+    90.0
+   ],
+   [
+    116.0,
+    90.0
+   ],
+   [
+    134.0,
+    90.0
+   ],
+   [
+    152.0,
+    90.0
+   ],
+   [
+    8.0,
+    108.0
+   ],
+   [
+    26.0,
+    108.0
+   ],
+   [
+    44.0,
+    108.0
+   ],
+   [
+    62.0,
+    108.0
+   ],
+   [
+    80.0,
+    108.0
+   ],
+   [
+    98.0,
+    108.0
+   ],
+   [
+    116.0,
+    108.0
+   ],
+   [
+    134.0,
+    108.0
+   ],
+   [
+    152.0,
+    108.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    140.0
+   ],
+   [
+    152.0,
+    198.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:pigment_extractor": {
+  "id": "mekanism:pigment_extractor",
+  "state": "Block{mekanism:pigment_extractor}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:pigment_extractor",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:pigment_extractor",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    26.0,
+    36.0
+   ],
+   [
+    152.0,
+    55.0
+   ],
+   [
+    152.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:pigment_mixer": {
+  "id": "mekanism:pigment_mixer",
+  "state": "Block{mekanism:pigment_mixer}[active=false,facing=north]",
+  "block_entity": "mekanism:pigment_mixer",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:pigment_mixer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    6.0,
+    56.0
+   ],
+   [
+    154.0,
+    56.0
+   ],
+   [
+    80.0,
+    65.0
+   ],
+   [
+    154.0,
+    14.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:precision_sawmill": {
+  "id": "mekanism:precision_sawmill",
+  "state": "Block{mekanism:precision_sawmill}[active=false,facing=north]",
+  "block_entity": "mekanism:precision_sawmill",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:precision_sawmill",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    56.0,
+    17.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    132.0,
+    35.0
+   ],
+   [
+    56.0,
+    53.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:pressure_disperser": {
+  "id": "mekanism:pressure_disperser",
+  "state": "Block{mekanism:pressure_disperser}",
+  "block_entity": "mekanism:pressure_disperser",
+  "menu": null
+ },
+ "mekanism:pressurized_reaction_chamber": {
+  "id": "mekanism:pressurized_reaction_chamber",
+  "state": "Block{mekanism:pressurized_reaction_chamber}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:pressurized_reaction_chamber",
+  "energy": {
+   "any": {
+    "max": 800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:pressurized_reaction_chamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    54.0,
+    40.0
+   ],
+   [
+    116.0,
+    40.0
+   ],
+   [
+    141.0,
+    22.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    89.0
+   ],
+   [
+    152.0,
+    147.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:purification_chamber": {
+  "id": "mekanism:purification_chamber",
+  "state": "Block{mekanism:purification_chamber}[active=false,facing=north]",
+  "block_entity": "mekanism:purification_chamber",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:purification_chamber",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    64.0,
+    17.0
+   ],
+   [
+    64.0,
+    53.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    39.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:qio_dashboard": {
+  "id": "mekanism:qio_dashboard",
+  "state": "Block{mekanism:qio_dashboard}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:qio_dashboard",
+  "items": {
+   "any": {
+    "slots": 30,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:qio_dashboard",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    130.0
+   ],
+   [
+    152.0,
+    188.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:qio_drive_array": {
+  "id": "mekanism:qio_drive_array",
+  "state": "Block{mekanism:qio_drive_array}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:qio_drive_array",
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:qio_drive_array",
+  "slots": [
+   [
+    34.0,
+    70.0
+   ],
+   [
+    52.0,
+    70.0
+   ],
+   [
+    70.0,
+    70.0
+   ],
+   [
+    88.0,
+    70.0
+   ],
+   [
+    106.0,
+    70.0
+   ],
+   [
+    124.0,
+    70.0
+   ],
+   [
+    34.0,
+    88.0
+   ],
+   [
+    52.0,
+    88.0
+   ],
+   [
+    70.0,
+    88.0
+   ],
+   [
+    88.0,
+    88.0
+   ],
+   [
+    106.0,
+    88.0
+   ],
+   [
+    124.0,
+    88.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    124.0
+   ],
+   [
+    152.0,
+    182.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:qio_exporter": {
+  "id": "mekanism:qio_exporter",
+  "state": "Block{mekanism:qio_exporter}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:qio_exporter",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:qio_exporter",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    38.0,
+    158.0
+   ],
+   [
+    182.0,
+    216.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:qio_importer": {
+  "id": "mekanism:qio_importer",
+  "state": "Block{mekanism:qio_importer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:qio_importer",
+  "menu": "mekanism:qio_importer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    38.0,
+    158.0
+   ],
+   [
+    182.0,
+    216.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:qio_redstone_adapter": {
+  "id": "mekanism:qio_redstone_adapter",
+  "state": "Block{mekanism:qio_redstone_adapter}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:qio_redstone_adapter",
+  "menu": "mekanism:qio_redstone_adapter",
+  "slots": [],
+  "player_slots": [
+   [
+    8.0,
+    110.0
+   ],
+   [
+    152.0,
+    168.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:quantum_entangloporter": {
+  "id": "mekanism:quantum_entangloporter",
+  "state": "Block{mekanism:quantum_entangloporter}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:quantum_entangloporter",
+  "menu": "mekanism:quantum_entangloporter",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    158.0
+   ],
+   [
+    152.0,
+    216.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:radioactive_waste_barrel": {
+  "id": "mekanism:radioactive_waste_barrel",
+  "state": "Block{mekanism:radioactive_waste_barrel}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:radioactive_waste_barrel",
+  "menu": null
+ },
+ "mekanism:resistive_heater": {
+  "id": "mekanism:resistive_heater",
+  "state": "Block{mekanism:resistive_heater}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:resistive_heater",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:resistive_heater",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    15.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:restrictive_transporter": {
+  "id": "mekanism:restrictive_transporter",
+  "state": "Block{mekanism:restrictive_transporter}[fluid_logged=empty]",
+  "block_entity": "mekanism:restrictive_transporter",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:rotary_condensentrator": {
+  "id": "mekanism:rotary_condensentrator",
+  "state": "Block{mekanism:rotary_condensentrator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:rotary_condensentrator",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:rotary_condensentrator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    5.0,
+    25.0
+   ],
+   [
+    5.0,
+    56.0
+   ],
+   [
+    155.0,
+    25.0
+   ],
+   [
+    155.0,
+    56.0
+   ],
+   [
+    155.0,
+    5.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:security_desk": {
+  "id": "mekanism:security_desk",
+  "state": "Block{mekanism:security_desk}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:security_desk",
+  "menu": "mekanism:security_desk",
+  "slots": [
+   [
+    146.0,
+    18.0
+   ],
+   [
+    146.0,
+    97.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    148.0
+   ],
+   [
+    152.0,
+    206.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:seismic_vibrator": {
+  "id": "mekanism:seismic_vibrator",
+  "state": "Block{mekanism:seismic_vibrator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:seismic_vibrator",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 8000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:seismic_vibrator",
+  "slots": [
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:solar_neutron_activator": {
+  "id": "mekanism:solar_neutron_activator",
+  "state": "Block{mekanism:solar_neutron_activator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:solar_neutron_activator",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:solar_neutron_activator",
+  "slots": [
+   [
+    5.0,
+    56.0
+   ],
+   [
+    155.0,
+    56.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:sps_casing": {
+  "id": "mekanism:sps_casing",
+  "state": "Block{mekanism:sps_casing}",
+  "block_entity": "mekanism:sps_casing",
+  "menu": null
+ },
+ "mekanism:sps_port": {
+  "id": "mekanism:sps_port",
+  "state": "Block{mekanism:sps_port}[active=false]",
+  "block_entity": "mekanism:sps_port",
+  "energy": {
+   "any": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 400000000
+   },
+   "up": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 400000000
+   },
+   "north": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 400000000
+   },
+   "south": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 400000000
+   },
+   "west": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 400000000
+   },
+   "east": {
+    "max": 400000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 400000000
+   }
+  },
+  "menu": null
+ },
+ "mekanism:structural_glass": {
+  "id": "mekanism:structural_glass",
+  "state": "Block{mekanism:structural_glass}",
+  "block_entity": "mekanism:structural_glass",
+  "menu": null
+ },
+ "mekanism:supercharged_coil": {
+  "id": "mekanism:supercharged_coil",
+  "state": "Block{mekanism:supercharged_coil}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:supercharged_coil",
+  "menu": null
+ },
+ "mekanism:superheating_element": {
+  "id": "mekanism:superheating_element",
+  "state": "Block{mekanism:superheating_element}[active=false]",
+  "block_entity": "mekanism:superheating_element",
+  "menu": null
+ },
+ "mekanism:teleporter": {
+  "id": "mekanism:teleporter",
+  "state": "Block{mekanism:teleporter}",
+  "block_entity": "mekanism:teleporter",
+  "energy": {
+   "any": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "up": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "north": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "south": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "west": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   },
+   "east": {
+    "max": 2000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 2000000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:teleporter",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    153.0,
+    7.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    158.0
+   ],
+   [
+    152.0,
+    216.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:thermal_evaporation_block": {
+  "id": "mekanism:thermal_evaporation_block",
+  "state": "Block{mekanism:thermal_evaporation_block}",
+  "block_entity": "mekanism:thermal_evaporation_block",
+  "menu": null
+ },
+ "mekanism:thermal_evaporation_controller": {
+  "id": "mekanism:thermal_evaporation_controller",
+  "state": "Block{mekanism:thermal_evaporation_controller}[active=false,facing=north]",
+  "block_entity": "mekanism:thermal_evaporation_controller",
+  "menu": null
+ },
+ "mekanism:thermal_evaporation_valve": {
+  "id": "mekanism:thermal_evaporation_valve",
+  "state": "Block{mekanism:thermal_evaporation_valve}",
+  "block_entity": "mekanism:thermal_evaporation_valve",
+  "menu": null
+ },
+ "mekanism:ultimate_bin": {
+  "id": "mekanism:ultimate_bin",
+  "state": "Block{mekanism:ultimate_bin}[active=false,facing=north]",
+  "block_entity": "mekanism:ultimate_bin",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     262144.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:ultimate_chemical_tank": {
+  "id": "mekanism:ultimate_chemical_tank",
+  "state": "Block{mekanism:ultimate_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:chemical_tank",
+  "slots": [
+   [
+    16.0,
+    16.0
+   ],
+   [
+    16.0,
+    48.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:ultimate_combining_factory": {
+  "id": "mekanism:ultimate_combining_factory",
+  "state": "Block{mekanism:ultimate_combining_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_combining_factory",
+  "energy": {
+   "any": {
+    "max": 72000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    85.0
+   ],
+   [
+    170.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_compressing_factory": {
+  "id": "mekanism:ultimate_compressing_factory",
+  "state": "Block{mekanism:ultimate_compressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_compressing_factory",
+  "energy": {
+   "any": {
+    "max": 144000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    95.0
+   ],
+   [
+    170.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_crushing_factory": {
+  "id": "mekanism:ultimate_crushing_factory",
+  "state": "Block{mekanism:ultimate_crushing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_crushing_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    85.0
+   ],
+   [
+    170.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_energy_cube": {
+  "id": "mekanism:ultimate_energy_cube",
+  "state": "Block{mekanism:ultimate_energy_cube}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_energy_cube",
+  "energy": {
+   "any": {
+    "max": 102400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:energy_cube",
+  "slots": [
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    180.0,
+    113.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:ultimate_enriching_factory": {
+  "id": "mekanism:ultimate_enriching_factory",
+  "state": "Block{mekanism:ultimate_enriching_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_enriching_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    85.0
+   ],
+   [
+    170.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_fluid_tank": {
+  "id": "mekanism:ultimate_fluid_tank",
+  "state": "Block{mekanism:ultimate_fluid_tank}[active=false,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_fluid_tank",
+  "fluid": {
+   "any": [
+    256000.0
+   ],
+   "down": [
+    256000.0
+   ],
+   "up": [
+    256000.0
+   ],
+   "north": [
+    256000.0
+   ],
+   "south": [
+    256000.0
+   ],
+   "west": [
+    256000.0
+   ],
+   "east": [
+    256000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:fluid_tank",
+  "slots": [
+   [
+    146.0,
+    19.0
+   ],
+   [
+    146.0,
+    51.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    139.0
+   ],
+   41.0
+  ]
+ },
+ "mekanism:ultimate_induction_cell": {
+  "id": "mekanism:ultimate_induction_cell",
+  "state": "Block{mekanism:ultimate_induction_cell}",
+  "block_entity": "mekanism:ultimate_induction_cell",
+  "menu": null
+ },
+ "mekanism:ultimate_induction_provider": {
+  "id": "mekanism:ultimate_induction_provider",
+  "state": "Block{mekanism:ultimate_induction_provider}",
+  "block_entity": "mekanism:ultimate_induction_provider",
+  "menu": null
+ },
+ "mekanism:ultimate_infusing_factory": {
+  "id": "mekanism:ultimate_infusing_factory",
+  "state": "Block{mekanism:ultimate_infusing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_infusing_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    95.0
+   ],
+   [
+    170.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_injecting_factory": {
+  "id": "mekanism:ultimate_injecting_factory",
+  "state": "Block{mekanism:ultimate_injecting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_injecting_factory",
+  "energy": {
+   "any": {
+    "max": 288000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    95.0
+   ],
+   [
+    170.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_logistical_transporter": {
+  "id": "mekanism:ultimate_logistical_transporter",
+  "state": "Block{mekanism:ultimate_logistical_transporter}[fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_logistical_transporter",
+  "items": {
+   "down": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "mekanism:ultimate_mechanical_pipe": {
+  "id": "mekanism:ultimate_mechanical_pipe",
+  "state": "Block{mekanism:ultimate_mechanical_pipe}[fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_mechanical_pipe",
+  "fluid": {
+   "any": [
+    128000.0
+   ],
+   "down": [
+    128000.0
+   ],
+   "up": [
+    128000.0
+   ],
+   "north": [
+    128000.0
+   ],
+   "south": [
+    128000.0
+   ],
+   "west": [
+    128000.0
+   ],
+   "east": [
+    128000.0
+   ]
+  },
+  "menu": null
+ },
+ "mekanism:ultimate_pressurized_tube": {
+  "id": "mekanism:ultimate_pressurized_tube",
+  "state": "Block{mekanism:ultimate_pressurized_tube}[fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_pressurized_tube",
+  "menu": null
+ },
+ "mekanism:ultimate_purifying_factory": {
+  "id": "mekanism:ultimate_purifying_factory",
+  "state": "Block{mekanism:ultimate_purifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_purifying_factory",
+  "energy": {
+   "any": {
+    "max": 144000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    95.0
+   ],
+   [
+    170.0,
+    153.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_sawing_factory": {
+  "id": "mekanism:ultimate_sawing_factory",
+  "state": "Block{mekanism:ultimate_sawing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_sawing_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 28,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    27.0,
+    77.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    46.0,
+    77.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    65.0,
+    77.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    84.0,
+    77.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    103.0,
+    77.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    122.0,
+    77.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    141.0,
+    77.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    160.0,
+    77.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    179.0,
+    77.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    105.0
+   ],
+   [
+    170.0,
+    163.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_smelting_factory": {
+  "id": "mekanism:ultimate_smelting_factory",
+  "state": "Block{mekanism:ultimate_smelting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_smelting_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanism:factory",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    27.0,
+    13.0
+   ],
+   [
+    27.0,
+    57.0
+   ],
+   [
+    46.0,
+    13.0
+   ],
+   [
+    46.0,
+    57.0
+   ],
+   [
+    65.0,
+    13.0
+   ],
+   [
+    65.0,
+    57.0
+   ],
+   [
+    84.0,
+    13.0
+   ],
+   [
+    84.0,
+    57.0
+   ],
+   [
+    103.0,
+    13.0
+   ],
+   [
+    103.0,
+    57.0
+   ],
+   [
+    122.0,
+    13.0
+   ],
+   [
+    122.0,
+    57.0
+   ],
+   [
+    141.0,
+    13.0
+   ],
+   [
+    141.0,
+    57.0
+   ],
+   [
+    160.0,
+    13.0
+   ],
+   [
+    160.0,
+    57.0
+   ],
+   [
+    179.0,
+    13.0
+   ],
+   [
+    179.0,
+    57.0
+   ],
+   [
+    7.0,
+    13.0
+   ]
+  ],
+  "player_slots": [
+   [
+    26.0,
+    85.0
+   ],
+   [
+    170.0,
+    143.0
+   ],
+   36.0
+  ]
+ },
+ "mekanism:ultimate_thermodynamic_conductor": {
+  "id": "mekanism:ultimate_thermodynamic_conductor",
+  "state": "Block{mekanism:ultimate_thermodynamic_conductor}[fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_thermodynamic_conductor",
+  "menu": null
+ },
+ "mekanism:ultimate_universal_cable": {
+  "id": "mekanism:ultimate_universal_cable",
+  "state": "Block{mekanism:ultimate_universal_cable}[fluid_logged=empty]",
+  "block_entity": "mekanism:ultimate_universal_cable",
+  "energy": {
+   "any": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 3276800,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "menu": null
+ }
+}

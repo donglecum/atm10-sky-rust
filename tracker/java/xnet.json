@@ -1,0 +1,453 @@
+{
+ "xnet:advanced_connector": {
+  "id": "xnet:advanced_connector",
+  "state": "Block{xnet:advanced_connector}[color=blue,down=none,east=none,north=none,south=none,up=none,waterlogged=false,west=none]",
+  "block_entity": "xnet:advanced_connector",
+  "energy": {
+   "down": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 500000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "xnet:connector",
+  "slots": [],
+  "player_slots": []
+ },
+ "xnet:antenna": {
+  "id": "xnet:antenna",
+  "state": "Block{xnet:antenna}[facing=north]",
+  "menu": null
+ },
+ "xnet:antenna_base": {
+  "id": "xnet:antenna_base",
+  "state": "Block{xnet:antenna_base}",
+  "menu": null
+ },
+ "xnet:antenna_dish": {
+  "id": "xnet:antenna_dish",
+  "state": "Block{xnet:antenna_dish}[facing=north]",
+  "menu": null
+ },
+ "xnet:connector": {
+  "id": "xnet:connector",
+  "state": "Block{xnet:connector}[color=blue,down=none,east=none,north=none,south=none,up=none,waterlogged=false,west=none]",
+  "block_entity": "xnet:connector",
+  "energy": {
+   "down": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 50000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu": "xnet:connector",
+  "slots": [],
+  "player_slots": []
+ },
+ "xnet:controller": {
+  "id": "xnet:controller",
+  "state": "Block{xnet:controller}[error=true,facing=north]",
+  "block_entity": "xnet:controller",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "xnet:controller",
+  "slots": [
+   [
+    17.0,
+    5.0
+   ],
+   [
+    35.0,
+    5.0
+   ],
+   [
+    53.0,
+    5.0
+   ],
+   [
+    71.0,
+    5.0
+   ],
+   [
+    91.0,
+    157.0
+   ],
+   [
+    109.0,
+    157.0
+   ],
+   [
+    127.0,
+    157.0
+   ],
+   [
+    145.0,
+    157.0
+   ],
+   [
+    163.0,
+    157.0
+   ],
+   [
+    181.0,
+    157.0
+   ],
+   [
+    199.0,
+    157.0
+   ],
+   [
+    217.0,
+    157.0
+   ],
+   [
+    235.0,
+    157.0
+   ],
+   [
+    91.0,
+    175.0
+   ],
+   [
+    109.0,
+    175.0
+   ],
+   [
+    127.0,
+    175.0
+   ],
+   [
+    145.0,
+    175.0
+   ],
+   [
+    163.0,
+    175.0
+   ],
+   [
+    181.0,
+    175.0
+   ],
+   [
+    199.0,
+    175.0
+   ],
+   [
+    217.0,
+    175.0
+   ],
+   [
+    235.0,
+    175.0
+   ],
+   [
+    91.0,
+    193.0
+   ],
+   [
+    109.0,
+    193.0
+   ],
+   [
+    127.0,
+    193.0
+   ],
+   [
+    145.0,
+    193.0
+   ],
+   [
+    163.0,
+    193.0
+   ],
+   [
+    181.0,
+    193.0
+   ],
+   [
+    199.0,
+    193.0
+   ],
+   [
+    217.0,
+    193.0
+   ],
+   [
+    235.0,
+    193.0
+   ],
+   [
+    91.0,
+    215.0
+   ],
+   [
+    109.0,
+    215.0
+   ],
+   [
+    127.0,
+    215.0
+   ],
+   [
+    145.0,
+    215.0
+   ],
+   [
+    163.0,
+    215.0
+   ],
+   [
+    181.0,
+    215.0
+   ],
+   [
+    199.0,
+    215.0
+   ],
+   [
+    217.0,
+    215.0
+   ],
+   [
+    235.0,
+    215.0
+   ]
+  ],
+  "player_slots": []
+ },
+ "xnet:facade": {
+  "id": "xnet:facade",
+  "state": "Block{xnet:facade}[color=blue,down=none,east=none,north=none,south=none,up=none,waterlogged=false,west=none]",
+  "block_entity": "xnet:facade",
+  "menu": null
+ },
+ "xnet:router": {
+  "id": "xnet:router",
+  "state": "Block{xnet:router}[error=true,facing=north]",
+  "block_entity": "xnet:router",
+  "menu": "xnet:router",
+  "slots": [],
+  "player_slots": []
+ },
+ "xnet:wireless_router": {
+  "id": "xnet:wireless_router",
+  "state": "Block{xnet:wireless_router}[error=true,facing=north]",
+  "block_entity": "xnet:wireless_router",
+  "energy": {
+   "any": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "down": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "up": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "north": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "south": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "west": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   },
+   "east": {
+    "max": 100000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 5000
+   }
+  },
+  "menu": "xnet:wireless_router",
+  "slots": [],
+  "player_slots": []
+ }
+}

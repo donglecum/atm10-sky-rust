@@ -1,0 +1,1888 @@
+{
+ "framedblocks:framed_activator_rail_slope": {
+  "id": "framedblocks:framed_activator_rail_slope",
+  "state": "Block{framedblocks:framed_activator_rail_slope}[glowing=false,powered=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_adj_double_panel": {
+  "id": "framedblocks:framed_adj_double_panel",
+  "state": "Block{framedblocks:framed_adj_double_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_adj_double_slab"
+ },
+ "framedblocks:framed_adj_double_slab": {
+  "id": "framedblocks:framed_adj_double_slab",
+  "state": "Block{framedblocks:framed_adj_double_slab}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_adj_double_slab"
+ },
+ "framedblocks:framed_bars": {
+  "id": "framedblocks:framed_bars",
+  "state": "Block{framedblocks:framed_bars}[east=false,glowing=false,locked=false,north=false,propagates_skylight=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_bookshelf": {
+  "id": "framedblocks:framed_bookshelf",
+  "state": "Block{framedblocks:framed_bookshelf}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_bouncy_cube": {
+  "id": "framedblocks:framed_bouncy_cube",
+  "state": "Block{framedblocks:framed_bouncy_cube}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_button": {
+  "id": "framedblocks:framed_button",
+  "state": "Block{framedblocks:framed_button}[face=wall,facing=north,glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_centered_panel": {
+  "id": "framedblocks:framed_centered_panel",
+  "state": "Block{framedblocks:framed_centered_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_centered_slab": {
+  "id": "framedblocks:framed_centered_slab",
+  "state": "Block{framedblocks:framed_centered_slab}[glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_chain": {
+  "id": "framedblocks:framed_chain",
+  "state": "Block{framedblocks:framed_chain}[axis=y,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_checkered_cube": {
+  "id": "framedblocks:framed_checkered_cube",
+  "state": "Block{framedblocks:framed_checkered_cube}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_checkered_cube_segment": {
+  "id": "framedblocks:framed_checkered_cube_segment",
+  "state": "Block{framedblocks:framed_checkered_cube_segment}[glowing=false,propagates_skylight=false,second=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_checkered_panel": {
+  "id": "framedblocks:framed_checkered_panel",
+  "state": "Block{framedblocks:framed_checkered_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_checkered_panel_segment": {
+  "id": "framedblocks:framed_checkered_panel_segment",
+  "state": "Block{framedblocks:framed_checkered_panel_segment}[facing=north,glowing=false,propagates_skylight=false,second=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_checkered_slab": {
+  "id": "framedblocks:framed_checkered_slab",
+  "state": "Block{framedblocks:framed_checkered_slab}[glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_checkered_slab_segment": {
+  "id": "framedblocks:framed_checkered_slab_segment",
+  "state": "Block{framedblocks:framed_checkered_slab_segment}[glowing=false,propagates_skylight=false,second=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_chest": {
+  "id": "framedblocks:framed_chest",
+  "state": "Block{framedblocks:framed_chest}[facing=north,glowing=false,latch=default,propagates_skylight=false,state=closed,type=single,waterlogged=false]",
+  "block_entity": "framedblocks:framed_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "framedblocks:framed_chiseled_bookshelf": {
+  "id": "framedblocks:framed_chiseled_bookshelf",
+  "state": "Block{framedblocks:framed_chiseled_bookshelf}[facing=north,glowing=false,propagates_skylight=false,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false,solid=false]",
+  "block_entity": "framedblocks:framed_chiseled_bookshelf",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "framedblocks:framed_collapsible_block": {
+  "id": "framedblocks:framed_collapsible_block",
+  "state": "Block{framedblocks:framed_collapsible_block}[face=none,glowing=false,propagates_skylight=false,rot_split_line=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_collapsible_block"
+ },
+ "framedblocks:framed_compound_slope_panel": {
+  "id": "framedblocks:framed_compound_slope_panel",
+  "state": "Block{framedblocks:framed_compound_slope_panel}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_compound_slope_slab": {
+  "id": "framedblocks:framed_compound_slope_slab",
+  "state": "Block{framedblocks:framed_compound_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_corner_pillar": {
+  "id": "framedblocks:framed_corner_pillar",
+  "state": "Block{framedblocks:framed_corner_pillar}[facing=north,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_corner_slope": {
+  "id": "framedblocks:framed_corner_slope",
+  "state": "Block{framedblocks:framed_corner_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_corner_slope_edge": {
+  "id": "framedblocks:framed_corner_slope_edge",
+  "state": "Block{framedblocks:framed_corner_slope_edge}[alt_type=false,facing=north,glowing=false,propagates_skylight=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_corner_strip": {
+  "id": "framedblocks:framed_corner_strip",
+  "state": "Block{framedblocks:framed_corner_strip}[facing=north,glowing=false,propagates_skylight=false,type=bottom,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_corner_tube": {
+  "id": "framedblocks:framed_corner_tube",
+  "state": "Block{framedblocks:framed_corner_tube}[glowing=false,orientation=up_north,propagates_skylight=false,solid=false,thick=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_cube": {
+  "id": "framedblocks:framed_cube",
+  "state": "Block{framedblocks:framed_cube}[alt=false,glowing=false,propagates_skylight=false,reinforced=false,solid=false,solid_bg=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_detector_rail_slope": {
+  "id": "framedblocks:framed_detector_rail_slope",
+  "state": "Block{framedblocks:framed_detector_rail_slope}[glowing=false,powered=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_divided_panel_horizontal": {
+  "id": "framedblocks:framed_divided_panel_horizontal",
+  "state": "Block{framedblocks:framed_divided_panel_horizontal}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_divided_panel_vertical": {
+  "id": "framedblocks:framed_divided_panel_vertical",
+  "state": "Block{framedblocks:framed_divided_panel_vertical}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_divided_slab": {
+  "id": "framedblocks:framed_divided_slab",
+  "state": "Block{framedblocks:framed_divided_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_divided_slope": {
+  "id": "framedblocks:framed_divided_slope",
+  "state": "Block{framedblocks:framed_divided_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_divided_stairs": {
+  "id": "framedblocks:framed_divided_stairs",
+  "state": "Block{framedblocks:framed_divided_stairs}[facing=north,glowing=false,half=bottom,locked=false,propagates_skylight=false,shape=straight,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_door": {
+  "id": "framedblocks:framed_door",
+  "state": "Block{framedblocks:framed_door}[facing=north,glowing=false,half=lower,hinge=left,open=false,powered=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_door"
+ },
+ "framedblocks:framed_double_corner": {
+  "id": "framedblocks:framed_double_corner",
+  "state": "Block{framedblocks:framed_double_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,yslope=false]",
+  "block_entity": "framedblocks:framed_double_corner"
+ },
+ "framedblocks:framed_double_half_slope": {
+  "id": "framedblocks:framed_double_half_slope",
+  "state": "Block{framedblocks:framed_double_half_slope}[facing=north,glowing=false,propagates_skylight=false,right=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_half_slope"
+ },
+ "framedblocks:framed_double_half_stairs": {
+  "id": "framedblocks:framed_double_half_stairs",
+  "state": "Block{framedblocks:framed_double_half_stairs}[facing=north,glowing=false,propagates_skylight=false,right=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_double_panel": {
+  "id": "framedblocks:framed_double_panel",
+  "state": "Block{framedblocks:framed_double_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_double_prism_corner": {
+  "id": "framedblocks:framed_double_prism_corner",
+  "state": "Block{framedblocks:framed_double_prism_corner}[facing=north,glowing=false,offset=false,propagates_skylight=false,solid=false,top=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_threeway_corner"
+ },
+ "framedblocks:framed_double_slab": {
+  "id": "framedblocks:framed_double_slab",
+  "state": "Block{framedblocks:framed_double_slab}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_double_slope": {
+  "id": "framedblocks:framed_double_slope",
+  "state": "Block{framedblocks:framed_double_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,yslope=false]",
+  "block_entity": "framedblocks:framed_double_slope"
+ },
+ "framedblocks:framed_double_slope_panel": {
+  "id": "framedblocks:framed_double_slope_panel",
+  "state": "Block{framedblocks:framed_double_slope_panel}[facing=north,front=false,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_slope_panel"
+ },
+ "framedblocks:framed_double_slope_slab": {
+  "id": "framedblocks:framed_double_slope_slab",
+  "state": "Block{framedblocks:framed_double_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top_half=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_slope_slab"
+ },
+ "framedblocks:framed_double_stairs": {
+  "id": "framedblocks:framed_double_stairs",
+  "state": "Block{framedblocks:framed_double_stairs}[facing=north,glowing=false,half=bottom,locked=false,propagates_skylight=false,shape=straight,solid=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_double_threeway_corner": {
+  "id": "framedblocks:framed_double_threeway_corner",
+  "state": "Block{framedblocks:framed_double_threeway_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_threeway_corner"
+ },
+ "framedblocks:framed_double_threeway_corner_pillar": {
+  "id": "framedblocks:framed_double_threeway_corner_pillar",
+  "state": "Block{framedblocks:framed_double_threeway_corner_pillar}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_elev_double_corner_slope_edge": {
+  "id": "framedblocks:framed_elev_double_corner_slope_edge",
+  "state": "Block{framedblocks:framed_elev_double_corner_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,yslope=false]",
+  "block_entity": "framedblocks:framed_elev_double_corner_slope_edge"
+ },
+ "framedblocks:framed_elev_double_inner_corner_slope_edge": {
+  "id": "framedblocks:framed_elev_double_inner_corner_slope_edge",
+  "state": "Block{framedblocks:framed_elev_double_inner_corner_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,yslope=false]",
+  "block_entity": "framedblocks:framed_elev_double_inner_corner_slope_edge"
+ },
+ "framedblocks:framed_elevated_corner_slope_edge": {
+  "id": "framedblocks:framed_elevated_corner_slope_edge",
+  "state": "Block{framedblocks:framed_elevated_corner_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_elevated_double_slope_edge": {
+  "id": "framedblocks:framed_elevated_double_slope_edge",
+  "state": "Block{framedblocks:framed_elevated_double_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,yslope=false]",
+  "block_entity": "framedblocks:framed_elevated_double_slope_edge"
+ },
+ "framedblocks:framed_elevated_double_slope_slab": {
+  "id": "framedblocks:framed_elevated_double_slope_slab",
+  "state": "Block{framedblocks:framed_elevated_double_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,yslope=true]",
+  "block_entity": "framedblocks:framed_elevated_double_slope_slab"
+ },
+ "framedblocks:framed_elevated_inner_corner_slope_edge": {
+  "id": "framedblocks:framed_elevated_inner_corner_slope_edge",
+  "state": "Block{framedblocks:framed_elevated_inner_corner_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_elevated_inner_double_prism": {
+  "id": "framedblocks:framed_elevated_inner_double_prism",
+  "state": "Block{framedblocks:framed_elevated_inner_double_prism}[facing_axis=down_x,glowing=false,propagates_skylight=false,solid=false,yslope=false]",
+  "block_entity": "framedblocks:framed_elevated_inner_double_prism"
+ },
+ "framedblocks:framed_elevated_inner_double_sloped_prism": {
+  "id": "framedblocks:framed_elevated_inner_double_sloped_prism",
+  "state": "Block{framedblocks:framed_elevated_inner_double_sloped_prism}[facing_dir=down_north,glowing=false,propagates_skylight=false,solid=false,yslope=false]",
+  "block_entity": "framedblocks:framed_elevated_inner_double_sloped_prism"
+ },
+ "framedblocks:framed_elevated_inner_prism": {
+  "id": "framedblocks:framed_elevated_inner_prism",
+  "state": "Block{framedblocks:framed_elevated_inner_prism}[facing_axis=down_x,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_elevated_inner_sloped_prism": {
+  "id": "framedblocks:framed_elevated_inner_sloped_prism",
+  "state": "Block{framedblocks:framed_elevated_inner_sloped_prism}[facing_dir=north_up,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_elevated_pyramid_slab": {
+  "id": "framedblocks:framed_elevated_pyramid_slab",
+  "state": "Block{framedblocks:framed_elevated_pyramid_slab}[facing=up,glowing=false,pillar=none,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_elevated_slope_edge": {
+  "id": "framedblocks:framed_elevated_slope_edge",
+  "state": "Block{framedblocks:framed_elevated_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_elevated_slope_slab": {
+  "id": "framedblocks:framed_elevated_slope_slab",
+  "state": "Block{framedblocks:framed_elevated_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_ext_corner_slope_panel": {
+  "id": "framedblocks:framed_ext_corner_slope_panel",
+  "state": "Block{framedblocks:framed_ext_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_ext_corner_slope_panel_w": {
+  "id": "framedblocks:framed_ext_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_ext_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_ext_double_corner_slope_panel": {
+  "id": "framedblocks:framed_ext_double_corner_slope_panel",
+  "state": "Block{framedblocks:framed_ext_double_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,yslope=false]",
+  "block_entity": "framedblocks:framed_ext_double_corner_slope_panel"
+ },
+ "framedblocks:framed_ext_double_corner_slope_panel_w": {
+  "id": "framedblocks:framed_ext_double_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_ext_double_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,yslope=true]",
+  "block_entity": "framedblocks:framed_ext_double_corner_slope_panel_w"
+ },
+ "framedblocks:framed_ext_inner_corner_slope_panel": {
+  "id": "framedblocks:framed_ext_inner_corner_slope_panel",
+  "state": "Block{framedblocks:framed_ext_inner_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_ext_inner_corner_slope_panel_w": {
+  "id": "framedblocks:framed_ext_inner_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_ext_inner_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_ext_inner_double_corner_slope_panel": {
+  "id": "framedblocks:framed_ext_inner_double_corner_slope_panel",
+  "state": "Block{framedblocks:framed_ext_inner_double_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,yslope=false]",
+  "block_entity": "framedblocks:framed_ext_inner_double_corner_slope_panel"
+ },
+ "framedblocks:framed_ext_inner_double_corner_slope_panel_w": {
+  "id": "framedblocks:framed_ext_inner_double_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_ext_inner_double_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,yslope=true]",
+  "block_entity": "framedblocks:framed_ext_inner_double_corner_slope_panel_w"
+ },
+ "framedblocks:framed_extended_double_slope_panel": {
+  "id": "framedblocks:framed_extended_double_slope_panel",
+  "state": "Block{framedblocks:framed_extended_double_slope_panel}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,yslope=false]",
+  "block_entity": "framedblocks:framed_extended_double_slope_panel"
+ },
+ "framedblocks:framed_extended_slope_panel": {
+  "id": "framedblocks:framed_extended_slope_panel",
+  "state": "Block{framedblocks:framed_extended_slope_panel}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_fancy_activator_rail": {
+  "id": "framedblocks:framed_fancy_activator_rail",
+  "state": "Block{framedblocks:framed_fancy_activator_rail}[glowing=false,powered=false,propagates_skylight=false,shape=north_south,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_fancy_activator_rail_slope": {
+  "id": "framedblocks:framed_fancy_activator_rail_slope",
+  "state": "Block{framedblocks:framed_fancy_activator_rail_slope}[glowing=false,powered=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_fancy_rail_slope"
+ },
+ "framedblocks:framed_fancy_detector_rail": {
+  "id": "framedblocks:framed_fancy_detector_rail",
+  "state": "Block{framedblocks:framed_fancy_detector_rail}[glowing=false,powered=false,propagates_skylight=false,shape=north_south,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_fancy_detector_rail_slope": {
+  "id": "framedblocks:framed_fancy_detector_rail_slope",
+  "state": "Block{framedblocks:framed_fancy_detector_rail_slope}[glowing=false,powered=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_fancy_rail_slope"
+ },
+ "framedblocks:framed_fancy_powered_rail": {
+  "id": "framedblocks:framed_fancy_powered_rail",
+  "state": "Block{framedblocks:framed_fancy_powered_rail}[glowing=false,powered=false,propagates_skylight=false,shape=north_south,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_fancy_powered_rail_slope": {
+  "id": "framedblocks:framed_fancy_powered_rail_slope",
+  "state": "Block{framedblocks:framed_fancy_powered_rail_slope}[glowing=false,powered=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_fancy_rail_slope"
+ },
+ "framedblocks:framed_fancy_rail": {
+  "id": "framedblocks:framed_fancy_rail",
+  "state": "Block{framedblocks:framed_fancy_rail}[glowing=false,propagates_skylight=false,shape=north_south,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_fancy_rail_slope": {
+  "id": "framedblocks:framed_fancy_rail_slope",
+  "state": "Block{framedblocks:framed_fancy_rail_slope}[glowing=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_fancy_rail_slope"
+ },
+ "framedblocks:framed_fence": {
+  "id": "framedblocks:framed_fence",
+  "state": "Block{framedblocks:framed_fence}[east=false,glowing=false,locked=false,north=false,propagates_skylight=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_fence_gate": {
+  "id": "framedblocks:framed_fence_gate",
+  "state": "Block{framedblocks:framed_fence_gate}[facing=north,glowing=false,in_wall=false,open=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_double_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_double_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_double_slope_panel_corner}[facing=north,front=false,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_flat_double_slope_panel_corner"
+ },
+ "framedblocks:framed_flat_double_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_double_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_double_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,top_half=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_flat_double_slope_slab_corner"
+ },
+ "framedblocks:framed_flat_elev_double_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_elev_double_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_elev_double_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,yslope=true]",
+  "block_entity": "framedblocks:framed_flat_elev_double_slope_slab_corner"
+ },
+ "framedblocks:framed_flat_elev_inner_double_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_elev_inner_double_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_elev_inner_double_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,yslope=true]",
+  "block_entity": "framedblocks:framed_flat_elev_double_slope_slab_corner"
+ },
+ "framedblocks:framed_flat_elev_inner_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_elev_inner_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_elev_inner_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_elev_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_elev_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_elev_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_ext_double_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_ext_double_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_ext_double_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,yslope=false]",
+  "block_entity": "framedblocks:framed_flat_ext_double_slope_panel_corner"
+ },
+ "framedblocks:framed_flat_ext_inner_double_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_ext_inner_double_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_ext_inner_double_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,yslope=false]",
+  "block_entity": "framedblocks:framed_flat_ext_double_slope_panel_corner"
+ },
+ "framedblocks:framed_flat_ext_inner_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_ext_inner_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_ext_inner_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_ext_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_ext_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_ext_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_inner_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_inner_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_inner_slope_panel_corner}[facing=north,front=false,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_inner_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_inner_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_inner_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,top_half=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_inv_double_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_inv_double_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_inv_double_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_flat_inv_double_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_inv_double_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_inv_double_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_flat_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_slope_panel_corner}[facing=north,front=false,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,top_half=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flat_stacked_inner_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_stacked_inner_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_stacked_inner_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_flat_stacked_inner_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_stacked_inner_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_stacked_inner_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_flat_stacked_slope_panel_corner": {
+  "id": "framedblocks:framed_flat_stacked_slope_panel_corner",
+  "state": "Block{framedblocks:framed_flat_stacked_slope_panel_corner}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_flat_stacked_slope_slab_corner": {
+  "id": "framedblocks:framed_flat_stacked_slope_slab_corner",
+  "state": "Block{framedblocks:framed_flat_stacked_slope_slab_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_floor_board": {
+  "id": "framedblocks:framed_floor_board",
+  "state": "Block{framedblocks:framed_floor_board}[glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_flower_pot": {
+  "id": "framedblocks:framed_flower_pot",
+  "state": "Block{framedblocks:framed_flower_pot}[glowing=false,hanging=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_flower_pot"
+ },
+ "framedblocks:framed_gate": {
+  "id": "framedblocks:framed_gate",
+  "state": "Block{framedblocks:framed_gate}[facing=north,glowing=false,hinge=left,open=false,powered=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_glowing_cube": {
+  "id": "framedblocks:framed_glowing_cube",
+  "state": "Block{framedblocks:framed_glowing_cube}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_glowing_item_frame": {
+  "id": "framedblocks:framed_glowing_item_frame",
+  "state": "Block{framedblocks:framed_glowing_item_frame}[facing=north,glowing=false,leather=false,map_frame=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_item_frame"
+ },
+ "framedblocks:framed_gold_pressure_plate": {
+  "id": "framedblocks:framed_gold_pressure_plate",
+  "state": "Block{framedblocks:framed_gold_pressure_plate}[glowing=false,power=0,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_half_pillar": {
+  "id": "framedblocks:framed_half_pillar",
+  "state": "Block{framedblocks:framed_half_pillar}[facing=north,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_half_slope": {
+  "id": "framedblocks:framed_half_slope",
+  "state": "Block{framedblocks:framed_half_slope}[facing=north,glowing=false,propagates_skylight=false,right=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_half_stairs": {
+  "id": "framedblocks:framed_half_stairs",
+  "state": "Block{framedblocks:framed_half_stairs}[facing=north,glowing=false,propagates_skylight=false,right=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_hanging_sign": {
+  "id": "framedblocks:framed_hanging_sign",
+  "state": "Block{framedblocks:framed_hanging_sign}[attached=false,glowing=false,propagates_skylight=false,rotation=0,waterlogged=false]",
+  "block_entity": "framedblocks:framed_hanging_sign"
+ },
+ "framedblocks:framed_hopper": {
+  "id": "framedblocks:framed_hopper",
+  "state": "Block{framedblocks:framed_hopper}[enabled=true,facing=down,glowing=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_hopper",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "framedblocks:framed_horizontal_pane": {
+  "id": "framedblocks:framed_horizontal_pane",
+  "state": "Block{framedblocks:framed_horizontal_pane}[glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_inner_corner_slope": {
+  "id": "framedblocks:framed_inner_corner_slope",
+  "state": "Block{framedblocks:framed_inner_corner_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_inner_corner_slope_edge": {
+  "id": "framedblocks:framed_inner_corner_slope_edge",
+  "state": "Block{framedblocks:framed_inner_corner_slope_edge}[alt_type=false,facing=north,glowing=false,propagates_skylight=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_inner_prism_corner": {
+  "id": "framedblocks:framed_inner_prism_corner",
+  "state": "Block{framedblocks:framed_inner_prism_corner}[facing=north,glowing=false,offset=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_inner_threeway_corner": {
+  "id": "framedblocks:framed_inner_threeway_corner",
+  "state": "Block{framedblocks:framed_inner_threeway_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_inner_threeway_corner_slope_edge": {
+  "id": "framedblocks:framed_inner_threeway_corner_slope_edge",
+  "state": "Block{framedblocks:framed_inner_threeway_corner_slope_edge}[alt_type=false,facing=north,glowing=false,propagates_skylight=false,right=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_inv_double_corner_slope_panel": {
+  "id": "framedblocks:framed_inv_double_corner_slope_panel",
+  "state": "Block{framedblocks:framed_inv_double_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_inv_double_corner_slope_panel_w": {
+  "id": "framedblocks:framed_inv_double_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_inv_double_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_inv_double_slope_panel": {
+  "id": "framedblocks:framed_inv_double_slope_panel",
+  "state": "Block{framedblocks:framed_inv_double_slope_panel}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_inv_double_slope_slab": {
+  "id": "framedblocks:framed_inv_double_slope_slab",
+  "state": "Block{framedblocks:framed_inv_double_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_iron_door": {
+  "id": "framedblocks:framed_iron_door",
+  "state": "Block{framedblocks:framed_iron_door}[facing=north,glowing=false,half=lower,hinge=left,open=false,powered=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_door"
+ },
+ "framedblocks:framed_iron_gate": {
+  "id": "framedblocks:framed_iron_gate",
+  "state": "Block{framedblocks:framed_iron_gate}[facing=north,glowing=false,hinge=left,open=false,powered=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_iron_pressure_plate": {
+  "id": "framedblocks:framed_iron_pressure_plate",
+  "state": "Block{framedblocks:framed_iron_pressure_plate}[glowing=false,power=0,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_iron_trapdoor": {
+  "id": "framedblocks:framed_iron_trapdoor",
+  "state": "Block{framedblocks:framed_iron_trapdoor}[facing=north,glowing=false,half=bottom,open=false,powered=false,propagates_skylight=false,rotate_texture=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_item_frame": {
+  "id": "framedblocks:framed_item_frame",
+  "state": "Block{framedblocks:framed_item_frame}[facing=north,glowing=false,leather=false,map_frame=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_item_frame"
+ },
+ "framedblocks:framed_ladder": {
+  "id": "framedblocks:framed_ladder",
+  "state": "Block{framedblocks:framed_ladder}[facing=north,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_lantern": {
+  "id": "framedblocks:framed_lantern",
+  "state": "Block{framedblocks:framed_lantern}[chain=camo,glowing=false,hanging=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_large_button": {
+  "id": "framedblocks:framed_large_button",
+  "state": "Block{framedblocks:framed_large_button}[face=wall,facing=north,glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_large_corner_slope_panel": {
+  "id": "framedblocks:framed_large_corner_slope_panel",
+  "state": "Block{framedblocks:framed_large_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_large_corner_slope_panel_w": {
+  "id": "framedblocks:framed_large_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_large_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_large_double_corner_slope_panel": {
+  "id": "framedblocks:framed_large_double_corner_slope_panel",
+  "state": "Block{framedblocks:framed_large_double_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_large_double_corner_slope_panel"
+ },
+ "framedblocks:framed_large_double_corner_slope_panel_w": {
+  "id": "framedblocks:framed_large_double_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_large_double_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_large_double_corner_slope_panel_w"
+ },
+ "framedblocks:framed_large_inner_corner_slope_panel": {
+  "id": "framedblocks:framed_large_inner_corner_slope_panel",
+  "state": "Block{framedblocks:framed_large_inner_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_large_inner_corner_slope_panel_w": {
+  "id": "framedblocks:framed_large_inner_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_large_inner_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_large_stone_button": {
+  "id": "framedblocks:framed_large_stone_button",
+  "state": "Block{framedblocks:framed_large_stone_button}[face=wall,facing=north,glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_lattice_block": {
+  "id": "framedblocks:framed_lattice_block",
+  "state": "Block{framedblocks:framed_lattice_block}[glowing=false,locked=false,propagates_skylight=false,waterlogged=false,x_axis=false,y_asix=false,z_axis=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_layered_cube": {
+  "id": "framedblocks:framed_layered_cube",
+  "state": "Block{framedblocks:framed_layered_cube}[facing=up,glowing=false,layers=1,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_lever": {
+  "id": "framedblocks:framed_lever",
+  "state": "Block{framedblocks:framed_lever}[face=wall,facing=north,glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_lightning_rod": {
+  "id": "framedblocks:framed_lightning_rod",
+  "state": "Block{framedblocks:framed_lightning_rod}[copycat_style=false,facing=up,glowing=false,powered=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_masonry_corner": {
+  "id": "framedblocks:framed_masonry_corner",
+  "state": "Block{framedblocks:framed_masonry_corner}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_masonry_corner_segment": {
+  "id": "framedblocks:framed_masonry_corner_segment",
+  "state": "Block{framedblocks:framed_masonry_corner_segment}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_mini_cube": {
+  "id": "framedblocks:framed_mini_cube",
+  "state": "Block{framedblocks:framed_mini_cube}[glowing=false,propagates_skylight=false,rotation=0,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_obsidian_pressure_plate": {
+  "id": "framedblocks:framed_obsidian_pressure_plate",
+  "state": "Block{framedblocks:framed_obsidian_pressure_plate}[glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_one_way_window": {
+  "id": "framedblocks:framed_one_way_window",
+  "state": "Block{framedblocks:framed_one_way_window}[face=none,glowing=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_one_way_window"
+ },
+ "framedblocks:framed_pane": {
+  "id": "framedblocks:framed_pane",
+  "state": "Block{framedblocks:framed_pane}[east=false,glowing=false,locked=false,north=false,propagates_skylight=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_panel": {
+  "id": "framedblocks:framed_panel",
+  "state": "Block{framedblocks:framed_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_path": {
+  "id": "framedblocks:framed_path",
+  "state": "Block{framedblocks:framed_path}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_pillar": {
+  "id": "framedblocks:framed_pillar",
+  "state": "Block{framedblocks:framed_pillar}[axis=x,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_pillar_socket": {
+  "id": "framedblocks:framed_pillar_socket",
+  "state": "Block{framedblocks:framed_pillar_socket}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_post": {
+  "id": "framedblocks:framed_post",
+  "state": "Block{framedblocks:framed_post}[axis=x,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_powered_rail_slope": {
+  "id": "framedblocks:framed_powered_rail_slope",
+  "state": "Block{framedblocks:framed_powered_rail_slope}[glowing=false,powered=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_pressure_plate": {
+  "id": "framedblocks:framed_pressure_plate",
+  "state": "Block{framedblocks:framed_pressure_plate}[glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_prism": {
+  "id": "framedblocks:framed_prism",
+  "state": "Block{framedblocks:framed_prism}[facing_axis=down_x,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_prism_corner": {
+  "id": "framedblocks:framed_prism_corner",
+  "state": "Block{framedblocks:framed_prism_corner}[facing=north,glowing=false,offset=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_pyramid": {
+  "id": "framedblocks:framed_pyramid",
+  "state": "Block{framedblocks:framed_pyramid}[facing=up,glowing=false,pillar=none,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_pyramid_slab": {
+  "id": "framedblocks:framed_pyramid_slab",
+  "state": "Block{framedblocks:framed_pyramid_slab}[facing=up,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_rail_slope": {
+  "id": "framedblocks:framed_rail_slope",
+  "state": "Block{framedblocks:framed_rail_slope}[glowing=false,propagates_skylight=false,shape=ascending_east,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_redstone_block": {
+  "id": "framedblocks:framed_redstone_block",
+  "state": "Block{framedblocks:framed_redstone_block}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_redstone_torch": {
+  "id": "framedblocks:framed_redstone_torch",
+  "state": "Block{framedblocks:framed_redstone_torch}[glowing=false,lit=true,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_redstone_wall_torch": {
+  "id": "framedblocks:framed_redstone_wall_torch",
+  "state": "Block{framedblocks:framed_redstone_wall_torch}[facing=north,glowing=false,lit=true,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_secret_storage": {
+  "id": "framedblocks:framed_secret_storage",
+  "state": "Block{framedblocks:framed_secret_storage}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_secret_storage",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "framedblocks:framed_sign": {
+  "id": "framedblocks:framed_sign",
+  "state": "Block{framedblocks:framed_sign}[glowing=false,propagates_skylight=false,rotation=0,waterlogged=false]",
+  "block_entity": "framedblocks:framed_sign"
+ },
+ "framedblocks:framed_slab": {
+  "id": "framedblocks:framed_slab",
+  "state": "Block{framedblocks:framed_slab}[glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_slab_corner": {
+  "id": "framedblocks:framed_slab_corner",
+  "state": "Block{framedblocks:framed_slab_corner}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_slab_edge": {
+  "id": "framedblocks:framed_slab_edge",
+  "state": "Block{framedblocks:framed_slab_edge}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_sliced_sloped_stairs_slab": {
+  "id": "framedblocks:framed_sliced_sloped_stairs_slab",
+  "state": "Block{framedblocks:framed_sliced_sloped_stairs_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_sliced_sloped_stairs_slab"
+ },
+ "framedblocks:framed_sliced_sloped_stairs_slope": {
+  "id": "framedblocks:framed_sliced_sloped_stairs_slope",
+  "state": "Block{framedblocks:framed_sliced_sloped_stairs_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_sliced_sloped_stairs_slope"
+ },
+ "framedblocks:framed_sliced_stairs_panel": {
+  "id": "framedblocks:framed_sliced_stairs_panel",
+  "state": "Block{framedblocks:framed_sliced_stairs_panel}[facing=north,glowing=false,half=bottom,locked=false,propagates_skylight=false,shape=straight,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_sliced_stairs_slab": {
+  "id": "framedblocks:framed_sliced_stairs_slab",
+  "state": "Block{framedblocks:framed_sliced_stairs_slab}[facing=north,glowing=false,half=bottom,locked=false,propagates_skylight=false,shape=straight,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_slope": {
+  "id": "framedblocks:framed_slope",
+  "state": "Block{framedblocks:framed_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_slope_edge": {
+  "id": "framedblocks:framed_slope_edge",
+  "state": "Block{framedblocks:framed_slope_edge}[alt_type=false,facing=north,glowing=false,propagates_skylight=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_slope_panel": {
+  "id": "framedblocks:framed_slope_panel",
+  "state": "Block{framedblocks:framed_slope_panel}[facing=north,front=false,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_slope_slab": {
+  "id": "framedblocks:framed_slope_slab",
+  "state": "Block{framedblocks:framed_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,top_half=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_sloped_double_stairs": {
+  "id": "framedblocks:framed_sloped_double_stairs",
+  "state": "Block{framedblocks:framed_sloped_double_stairs}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false]",
+  "block_entity": "framedblocks:framed_sloped_double_stairs"
+ },
+ "framedblocks:framed_sloped_prism": {
+  "id": "framedblocks:framed_sloped_prism",
+  "state": "Block{framedblocks:framed_sloped_prism}[facing_dir=north_up,glowing=false,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_sloped_stairs": {
+  "id": "framedblocks:framed_sloped_stairs",
+  "state": "Block{framedblocks:framed_sloped_stairs}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_small_corner_slope_panel": {
+  "id": "framedblocks:framed_small_corner_slope_panel",
+  "state": "Block{framedblocks:framed_small_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_small_corner_slope_panel_w": {
+  "id": "framedblocks:framed_small_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_small_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_small_double_corner_slope_panel": {
+  "id": "framedblocks:framed_small_double_corner_slope_panel",
+  "state": "Block{framedblocks:framed_small_double_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_small_double_corner_slope_panel"
+ },
+ "framedblocks:framed_small_double_corner_slope_panel_w": {
+  "id": "framedblocks:framed_small_double_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_small_double_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_small_double_corner_slope_panel_w"
+ },
+ "framedblocks:framed_small_inner_corner_slope_panel": {
+  "id": "framedblocks:framed_small_inner_corner_slope_panel",
+  "state": "Block{framedblocks:framed_small_inner_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_small_inner_corner_slope_panel_w": {
+  "id": "framedblocks:framed_small_inner_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_small_inner_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_soul_lantern": {
+  "id": "framedblocks:framed_soul_lantern",
+  "state": "Block{framedblocks:framed_soul_lantern}[chain=camo,glowing=false,hanging=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_soul_torch": {
+  "id": "framedblocks:framed_soul_torch",
+  "state": "Block{framedblocks:framed_soul_torch}[glowing=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_soul_wall_torch": {
+  "id": "framedblocks:framed_soul_wall_torch",
+  "state": "Block{framedblocks:framed_soul_wall_torch}[facing=north,glowing=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_split_pillar_socket": {
+  "id": "framedblocks:framed_split_pillar_socket",
+  "state": "Block{framedblocks:framed_split_pillar_socket}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_corner_slope_edge": {
+  "id": "framedblocks:framed_stacked_corner_slope_edge",
+  "state": "Block{framedblocks:framed_stacked_corner_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_corner_slope_panel": {
+  "id": "framedblocks:framed_stacked_corner_slope_panel",
+  "state": "Block{framedblocks:framed_stacked_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_corner_slope_panel_w": {
+  "id": "framedblocks:framed_stacked_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_stacked_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_inner_corner_slope_edge": {
+  "id": "framedblocks:framed_stacked_inner_corner_slope_edge",
+  "state": "Block{framedblocks:framed_stacked_inner_corner_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_inner_corner_slope_panel": {
+  "id": "framedblocks:framed_stacked_inner_corner_slope_panel",
+  "state": "Block{framedblocks:framed_stacked_inner_corner_slope_panel}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_inner_corner_slope_panel_w": {
+  "id": "framedblocks:framed_stacked_inner_corner_slope_panel_w",
+  "state": "Block{framedblocks:framed_stacked_inner_corner_slope_panel_w}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_pyramid_slab": {
+  "id": "framedblocks:framed_stacked_pyramid_slab",
+  "state": "Block{framedblocks:framed_stacked_pyramid_slab}[facing=up,glowing=false,pillar=none,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_slope_edge": {
+  "id": "framedblocks:framed_stacked_slope_edge",
+  "state": "Block{framedblocks:framed_stacked_slope_edge}[facing=north,glowing=false,propagates_skylight=false,solid=false,type=bottom,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_slope_panel": {
+  "id": "framedblocks:framed_stacked_slope_panel",
+  "state": "Block{framedblocks:framed_stacked_slope_panel}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stacked_slope_slab": {
+  "id": "framedblocks:framed_stacked_slope_slab",
+  "state": "Block{framedblocks:framed_stacked_slope_slab}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=true]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_stairs": {
+  "id": "framedblocks:framed_stairs",
+  "state": "Block{framedblocks:framed_stairs}[facing=north,glowing=false,half=bottom,locked=false,propagates_skylight=false,shape=straight,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_stone_button": {
+  "id": "framedblocks:framed_stone_button",
+  "state": "Block{framedblocks:framed_stone_button}[face=wall,facing=north,glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_stone_pressure_plate": {
+  "id": "framedblocks:framed_stone_pressure_plate",
+  "state": "Block{framedblocks:framed_stone_pressure_plate}[glowing=false,powered=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_tank": {
+  "id": "framedblocks:framed_tank",
+  "state": "Block{framedblocks:framed_tank}[glowing=false,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_tank",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  }
+ },
+ "framedblocks:framed_target": {
+  "id": "framedblocks:framed_target",
+  "state": "Block{framedblocks:framed_target}[glowing=false,power=0,propagates_skylight=false,solid=false]",
+  "block_entity": "framedblocks:framed_target"
+ },
+ "framedblocks:framed_thick_lattice": {
+  "id": "framedblocks:framed_thick_lattice",
+  "state": "Block{framedblocks:framed_thick_lattice}[glowing=false,locked=false,propagates_skylight=false,waterlogged=false,x_axis=false,y_asix=false,z_axis=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_threeway_corner": {
+  "id": "framedblocks:framed_threeway_corner",
+  "state": "Block{framedblocks:framed_threeway_corner}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_threeway_corner_pillar": {
+  "id": "framedblocks:framed_threeway_corner_pillar",
+  "state": "Block{framedblocks:framed_threeway_corner_pillar}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_threeway_corner_slope_edge": {
+  "id": "framedblocks:framed_threeway_corner_slope_edge",
+  "state": "Block{framedblocks:framed_threeway_corner_slope_edge}[alt_type=false,facing=north,glowing=false,propagates_skylight=false,right=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_torch": {
+  "id": "framedblocks:framed_torch",
+  "state": "Block{framedblocks:framed_torch}[glowing=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_trapdoor": {
+  "id": "framedblocks:framed_trapdoor",
+  "state": "Block{framedblocks:framed_trapdoor}[facing=north,glowing=false,half=bottom,open=false,powered=false,propagates_skylight=false,rotate_texture=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_tube": {
+  "id": "framedblocks:framed_tube",
+  "state": "Block{framedblocks:framed_tube}[axis=x,glowing=false,propagates_skylight=false,solid=false,thick=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_upper_pyramid_slab": {
+  "id": "framedblocks:framed_upper_pyramid_slab",
+  "state": "Block{framedblocks:framed_upper_pyramid_slab}[facing=up,glowing=false,pillar=none,propagates_skylight=false,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_vertical_divided_stairs": {
+  "id": "framedblocks:framed_vertical_divided_stairs",
+  "state": "Block{framedblocks:framed_vertical_divided_stairs}[facing=north,glowing=false,locked=false,propagates_skylight=false,solid=false,type=vertical,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_vertical_double_half_slope": {
+  "id": "framedblocks:framed_vertical_double_half_slope",
+  "state": "Block{framedblocks:framed_vertical_double_half_slope}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_vertical_double_half_slope"
+ },
+ "framedblocks:framed_vertical_double_half_stairs": {
+  "id": "framedblocks:framed_vertical_double_half_stairs",
+  "state": "Block{framedblocks:framed_vertical_double_half_stairs}[facing=north,glowing=false,propagates_skylight=false,solid=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_vertical_double_stairs": {
+  "id": "framedblocks:framed_vertical_double_stairs",
+  "state": "Block{framedblocks:framed_vertical_double_stairs}[facing=north,glowing=false,locked=false,propagates_skylight=false,solid=false,type=vertical]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_vertical_half_slope": {
+  "id": "framedblocks:framed_vertical_half_slope",
+  "state": "Block{framedblocks:framed_vertical_half_slope}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_vertical_half_stairs": {
+  "id": "framedblocks:framed_vertical_half_stairs",
+  "state": "Block{framedblocks:framed_vertical_half_stairs}[facing=north,glowing=false,propagates_skylight=false,top=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_vertical_sliced_sloped_stairs_panel": {
+  "id": "framedblocks:framed_vertical_sliced_sloped_stairs_panel",
+  "state": "Block{framedblocks:framed_vertical_sliced_sloped_stairs_panel}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_vertical_sliced_sloped_stairs_panel"
+ },
+ "framedblocks:framed_vertical_sliced_sloped_stairs_slope": {
+  "id": "framedblocks:framed_vertical_sliced_sloped_stairs_slope",
+  "state": "Block{framedblocks:framed_vertical_sliced_sloped_stairs_slope}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_vertical_sliced_sloped_stairs_slope"
+ },
+ "framedblocks:framed_vertical_sliced_stairs": {
+  "id": "framedblocks:framed_vertical_sliced_stairs",
+  "state": "Block{framedblocks:framed_vertical_sliced_stairs}[facing=north,glowing=false,locked=false,propagates_skylight=false,right=false,solid=false,type=vertical,waterlogged=false]",
+  "block_entity": "framedblocks:framed_double_tile"
+ },
+ "framedblocks:framed_vertical_sloped_double_stairs": {
+  "id": "framedblocks:framed_vertical_sloped_double_stairs",
+  "state": "Block{framedblocks:framed_vertical_sloped_double_stairs}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,yslope=false]",
+  "block_entity": "framedblocks:framed_vertical_sloped_double_stairs"
+ },
+ "framedblocks:framed_vertical_sloped_stairs": {
+  "id": "framedblocks:framed_vertical_sloped_stairs",
+  "state": "Block{framedblocks:framed_vertical_sloped_stairs}[facing=north,glowing=false,propagates_skylight=false,rotation=up,solid=false,waterlogged=false,yslope=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_vertical_stairs": {
+  "id": "framedblocks:framed_vertical_stairs",
+  "state": "Block{framedblocks:framed_vertical_stairs}[facing=north,glowing=false,locked=false,propagates_skylight=false,solid=false,type=vertical,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_wall": {
+  "id": "framedblocks:framed_wall",
+  "state": "Block{framedblocks:framed_wall}[east=none,glowing=false,locked=false,north=none,propagates_skylight=false,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_wall_board": {
+  "id": "framedblocks:framed_wall_board",
+  "state": "Block{framedblocks:framed_wall_board}[facing=north,glowing=false,propagates_skylight=false,solid=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_wall_hanging_sign": {
+  "id": "framedblocks:framed_wall_hanging_sign",
+  "state": "Block{framedblocks:framed_wall_hanging_sign}[facing=north,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_hanging_sign"
+ },
+ "framedblocks:framed_wall_sign": {
+  "id": "framedblocks:framed_wall_sign",
+  "state": "Block{framedblocks:framed_wall_sign}[facing=north,glowing=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_sign"
+ },
+ "framedblocks:framed_wall_torch": {
+  "id": "framedblocks:framed_wall_torch",
+  "state": "Block{framedblocks:framed_wall_torch}[facing=north,glowing=false,propagates_skylight=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_waterloggable_gold_pressure_plate": {
+  "id": "framedblocks:framed_waterloggable_gold_pressure_plate",
+  "state": "Block{framedblocks:framed_waterloggable_gold_pressure_plate}[glowing=false,power=0,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_waterloggable_iron_pressure_plate": {
+  "id": "framedblocks:framed_waterloggable_iron_pressure_plate",
+  "state": "Block{framedblocks:framed_waterloggable_iron_pressure_plate}[glowing=false,power=0,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_waterloggable_obsidian_pressure_plate": {
+  "id": "framedblocks:framed_waterloggable_obsidian_pressure_plate",
+  "state": "Block{framedblocks:framed_waterloggable_obsidian_pressure_plate}[glowing=false,powered=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_waterloggable_pressure_plate": {
+  "id": "framedblocks:framed_waterloggable_pressure_plate",
+  "state": "Block{framedblocks:framed_waterloggable_pressure_plate}[glowing=false,powered=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:framed_waterloggable_stone_pressure_plate": {
+  "id": "framedblocks:framed_waterloggable_stone_pressure_plate",
+  "state": "Block{framedblocks:framed_waterloggable_stone_pressure_plate}[glowing=false,powered=false,propagates_skylight=false,waterlogged=false]",
+  "block_entity": "framedblocks:framed_tile"
+ },
+ "framedblocks:powered_framing_saw": {
+  "id": "framedblocks:powered_framing_saw",
+  "state": "Block{framedblocks:powered_framing_saw}[active=false,facing=north]",
+  "block_entity": "framedblocks:powered_framing_saw",
+  "energy": {
+   "any": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 250
+   },
+   "down": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 250
+   },
+   "north": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 250
+   },
+   "south": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 250
+   },
+   "west": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 250
+   },
+   "east": {
+    "max": 5000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 250
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "moonlight:spawn_box": {
+  "id": "moonlight:spawn_box",
+  "state": "Block{moonlight:spawn_box}",
+  "block_entity": "moonlight:spawn_box"
+ }
+}

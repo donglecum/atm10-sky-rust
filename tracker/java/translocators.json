@@ -1,0 +1,8 @@
+{
+ "translocators:crafting_grid": {
+  "id": "translocators:crafting_grid",
+  "state": "Block{translocators:crafting_grid}",
+  "block_entity": "translocators:crafting_grid",
+  "menu": null
+ }
+}

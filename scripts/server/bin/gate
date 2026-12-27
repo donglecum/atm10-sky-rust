@@ -1,0 +1,4 @@
+#!/bin/bash
+# gate <n>: (re)start build-gate with n compilers for the helpers; gate 0 stops it
+F=~/horizon/work/gate.pid; [ -f $F ] && kill $(cat $F) 2>/dev/null; sleep 1; for p in $(pgrep -x rustc); do kill -CONT $p 2>/dev/null; done; rm -f $F
+[ "${1:-3}" = 0 ] || { setsid nohup python3 ~/horizon/bin/build-gate ${1:-3} > ~/horizon/work/gate.log 2>&1 < /dev/null & echo $! > $F; }

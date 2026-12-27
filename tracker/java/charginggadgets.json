@@ -1,0 +1,125 @@
+{
+ "charginggadgets:charging_station": {
+  "id": "charginggadgets:charging_station",
+  "state": "Block{charginggadgets:charging_station}[facing=north]",
+  "block_entity": "charginggadgets:charging_station_tile",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "up": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "south": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "west": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   },
+   "east": {
+    "max": 1000000,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 1000000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "charginggadgets:charging_station_container",
+  "slots": [
+   [
+    65.0,
+    43.0
+   ],
+   [
+    119.0,
+    43.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    142.0
+   ],
+   [
+    152.0,
+    120.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

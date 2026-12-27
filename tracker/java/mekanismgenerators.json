@@ -1,0 +1,711 @@
+{
+ "mekanismgenerators:advanced_solar_generator": {
+  "id": "mekanismgenerators:advanced_solar_generator",
+  "state": "Block{mekanismgenerators:advanced_solar_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:advanced_solar_generator",
+  "energy": {
+   "any": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 1000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanismgenerators:advanced_solar_generator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    83.0
+   ],
+   41.0
+  ]
+ },
+ "mekanismgenerators:bio_generator": {
+  "id": "mekanismgenerators:bio_generator",
+  "state": "Block{mekanismgenerators:bio_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:bio_generator",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    24000.0
+   ],
+   "down": [
+    24000.0
+   ],
+   "up": [
+    24000.0
+   ],
+   "south": [
+    24000.0
+   ],
+   "west": [
+    24000.0
+   ],
+   "east": [
+    24000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanismgenerators:bio_generator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    83.0
+   ],
+   41.0
+  ]
+ },
+ "mekanismgenerators:control_rod_assembly": {
+  "id": "mekanismgenerators:control_rod_assembly",
+  "state": "Block{mekanismgenerators:control_rod_assembly}[fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:control_rod_assembly",
+  "menu": null
+ },
+ "mekanismgenerators:electromagnetic_coil": {
+  "id": "mekanismgenerators:electromagnetic_coil",
+  "state": "Block{mekanismgenerators:electromagnetic_coil}",
+  "block_entity": "mekanismgenerators:electromagnetic_coil",
+  "menu": null
+ },
+ "mekanismgenerators:fission_fuel_assembly": {
+  "id": "mekanismgenerators:fission_fuel_assembly",
+  "state": "Block{mekanismgenerators:fission_fuel_assembly}[fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:fission_fuel_assembly",
+  "menu": null
+ },
+ "mekanismgenerators:fission_reactor_casing": {
+  "id": "mekanismgenerators:fission_reactor_casing",
+  "state": "Block{mekanismgenerators:fission_reactor_casing}",
+  "block_entity": "mekanismgenerators:fission_reactor_casing",
+  "menu": null
+ },
+ "mekanismgenerators:fission_reactor_logic_adapter": {
+  "id": "mekanismgenerators:fission_reactor_logic_adapter",
+  "state": "Block{mekanismgenerators:fission_reactor_logic_adapter}",
+  "block_entity": "mekanismgenerators:fission_reactor_logic_adapter",
+  "menu": null
+ },
+ "mekanismgenerators:fission_reactor_port": {
+  "id": "mekanismgenerators:fission_reactor_port",
+  "state": "Block{mekanismgenerators:fission_reactor_port}[mode=input]",
+  "block_entity": "mekanismgenerators:fission_reactor_port",
+  "menu": null
+ },
+ "mekanismgenerators:fusion_reactor_controller": {
+  "id": "mekanismgenerators:fusion_reactor_controller",
+  "state": "Block{mekanismgenerators:fusion_reactor_controller}[active=false]",
+  "block_entity": "mekanismgenerators:fusion_reactor_controller",
+  "menu": null
+ },
+ "mekanismgenerators:fusion_reactor_frame": {
+  "id": "mekanismgenerators:fusion_reactor_frame",
+  "state": "Block{mekanismgenerators:fusion_reactor_frame}",
+  "block_entity": "mekanismgenerators:fusion_reactor_frame",
+  "menu": null
+ },
+ "mekanismgenerators:fusion_reactor_logic_adapter": {
+  "id": "mekanismgenerators:fusion_reactor_logic_adapter",
+  "state": "Block{mekanismgenerators:fusion_reactor_logic_adapter}",
+  "block_entity": "mekanismgenerators:fusion_reactor_logic_adapter",
+  "menu": null
+ },
+ "mekanismgenerators:fusion_reactor_port": {
+  "id": "mekanismgenerators:fusion_reactor_port",
+  "state": "Block{mekanismgenerators:fusion_reactor_port}[active=false]",
+  "block_entity": "mekanismgenerators:fusion_reactor_port",
+  "menu": null
+ },
+ "mekanismgenerators:gas_burning_generator": {
+  "id": "mekanismgenerators:gas_burning_generator",
+  "state": "Block{mekanismgenerators:gas_burning_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:gas_burning_generator",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanismgenerators:gas_burning_generator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    83.0
+   ],
+   41.0
+  ]
+ },
+ "mekanismgenerators:heat_generator": {
+  "id": "mekanismgenerators:heat_generator",
+  "state": "Block{mekanismgenerators:heat_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:heat_generator",
+  "energy": {
+   "any": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 64000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    24000.0
+   ],
+   "down": [
+    24000.0
+   ],
+   "up": [
+    24000.0
+   ],
+   "south": [
+    24000.0
+   ],
+   "west": [
+    24000.0
+   ],
+   "east": [
+    24000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanismgenerators:heat_generator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    17.0,
+    35.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    83.0
+   ],
+   41.0
+  ]
+ },
+ "mekanismgenerators:laser_focus_matrix": {
+  "id": "mekanismgenerators:laser_focus_matrix",
+  "state": "Block{mekanismgenerators:laser_focus_matrix}",
+  "block_entity": "mekanismgenerators:laser_focus_matrix",
+  "menu": null
+ },
+ "mekanismgenerators:reactor_glass": {
+  "id": "mekanismgenerators:reactor_glass",
+  "state": "Block{mekanismgenerators:reactor_glass}",
+  "block_entity": "mekanismgenerators:reactor_glass",
+  "menu": null
+ },
+ "mekanismgenerators:rotational_complex": {
+  "id": "mekanismgenerators:rotational_complex",
+  "state": "Block{mekanismgenerators:rotational_complex}",
+  "block_entity": "mekanismgenerators:rotational_complex",
+  "menu": null
+ },
+ "mekanismgenerators:saturating_condenser": {
+  "id": "mekanismgenerators:saturating_condenser",
+  "state": "Block{mekanismgenerators:saturating_condenser}",
+  "block_entity": "mekanismgenerators:saturating_condenser",
+  "menu": null
+ },
+ "mekanismgenerators:solar_generator": {
+  "id": "mekanismgenerators:solar_generator",
+  "state": "Block{mekanismgenerators:solar_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:solar_generator",
+  "energy": {
+   "any": {
+    "max": 38400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 38400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanismgenerators:solar_generator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    83.0
+   ],
+   41.0
+  ]
+ },
+ "mekanismgenerators:turbine_casing": {
+  "id": "mekanismgenerators:turbine_casing",
+  "state": "Block{mekanismgenerators:turbine_casing}",
+  "block_entity": "mekanismgenerators:turbine_casing",
+  "menu": null
+ },
+ "mekanismgenerators:turbine_rotor": {
+  "id": "mekanismgenerators:turbine_rotor",
+  "state": "Block{mekanismgenerators:turbine_rotor}[fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:turbine_rotor",
+  "menu": null
+ },
+ "mekanismgenerators:turbine_valve": {
+  "id": "mekanismgenerators:turbine_valve",
+  "state": "Block{mekanismgenerators:turbine_valve}",
+  "block_entity": "mekanismgenerators:turbine_valve",
+  "menu": null
+ },
+ "mekanismgenerators:turbine_vent": {
+  "id": "mekanismgenerators:turbine_vent",
+  "state": "Block{mekanismgenerators:turbine_vent}",
+  "block_entity": "mekanismgenerators:turbine_vent",
+  "menu": null
+ },
+ "mekanismgenerators:wind_generator": {
+  "id": "mekanismgenerators:wind_generator",
+  "state": "Block{mekanismgenerators:wind_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekanismgenerators:wind_generator",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekanismgenerators:wind_generator",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    143.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    -20.0,
+    83.0
+   ],
+   41.0
+  ]
+ }
+}

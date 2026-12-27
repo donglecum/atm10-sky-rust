@@ -1,0 +1,499 @@
+{
+ "naturesaura:ancient_leaves": {
+  "id": "naturesaura:ancient_leaves",
+  "state": "Block{naturesaura:ancient_leaves}[distance=7,persistent=false,waterlogged=false]",
+  "block_entity": "naturesaura:ancient_leaves"
+ },
+ "naturesaura:animal_container": {
+  "id": "naturesaura:animal_container",
+  "state": "Block{naturesaura:animal_container}[waterlogged=false]",
+  "block_entity": "naturesaura:animal_container"
+ },
+ "naturesaura:animal_generator": {
+  "id": "naturesaura:animal_generator",
+  "state": "Block{naturesaura:animal_generator}",
+  "block_entity": "naturesaura:animal_generator"
+ },
+ "naturesaura:aura_bloom": {
+  "id": "naturesaura:aura_bloom",
+  "state": "Block{naturesaura:aura_bloom}",
+  "block_entity": "naturesaura:aura_bloom"
+ },
+ "naturesaura:aura_cactus": {
+  "id": "naturesaura:aura_cactus",
+  "state": "Block{naturesaura:aura_cactus}",
+  "block_entity": "naturesaura:aura_bloom"
+ },
+ "naturesaura:aura_detector": {
+  "id": "naturesaura:aura_detector",
+  "state": "Block{naturesaura:aura_detector}",
+  "block_entity": "naturesaura:aura_detector"
+ },
+ "naturesaura:aura_mushroom": {
+  "id": "naturesaura:aura_mushroom",
+  "state": "Block{naturesaura:aura_mushroom}",
+  "block_entity": "naturesaura:aura_bloom"
+ },
+ "naturesaura:aura_timer": {
+  "id": "naturesaura:aura_timer",
+  "state": "Block{naturesaura:aura_timer}[powered=false]",
+  "block_entity": "naturesaura:aura_timer",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "naturesaura:auto_crafter": {
+  "id": "naturesaura:auto_crafter",
+  "state": "Block{naturesaura:auto_crafter}[facing=north]",
+  "block_entity": "naturesaura:auto_crafter"
+ },
+ "naturesaura:blast_furnace_booster": {
+  "id": "naturesaura:blast_furnace_booster",
+  "state": "Block{naturesaura:blast_furnace_booster}[facing=north,waterlogged=false]",
+  "block_entity": "naturesaura:blast_furnace_booster"
+ },
+ "naturesaura:chorus_generator": {
+  "id": "naturesaura:chorus_generator",
+  "state": "Block{naturesaura:chorus_generator}",
+  "block_entity": "naturesaura:chorus_generator"
+ },
+ "naturesaura:chunk_loader": {
+  "id": "naturesaura:chunk_loader",
+  "state": "Block{naturesaura:chunk_loader}[waterlogged=false]",
+  "block_entity": "naturesaura:chunk_loader"
+ },
+ "naturesaura:crimson_aura_mushroom": {
+  "id": "naturesaura:crimson_aura_mushroom",
+  "state": "Block{naturesaura:crimson_aura_mushroom}",
+  "block_entity": "naturesaura:aura_bloom"
+ },
+ "naturesaura:end_flower": {
+  "id": "naturesaura:end_flower",
+  "state": "Block{naturesaura:end_flower}",
+  "block_entity": "naturesaura:end_flower"
+ },
+ "naturesaura:ender_crate": {
+  "id": "naturesaura:ender_crate",
+  "state": "Block{naturesaura:ender_crate}",
+  "block_entity": "naturesaura:ender_crate"
+ },
+ "naturesaura:field_creator": {
+  "id": "naturesaura:field_creator",
+  "state": "Block{naturesaura:field_creator}",
+  "block_entity": "naturesaura:field_creator"
+ },
+ "naturesaura:firework_generator": {
+  "id": "naturesaura:firework_generator",
+  "state": "Block{naturesaura:firework_generator}",
+  "block_entity": "naturesaura:firework_generator"
+ },
+ "naturesaura:flower_generator": {
+  "id": "naturesaura:flower_generator",
+  "state": "Block{naturesaura:flower_generator}",
+  "block_entity": "naturesaura:flower_generator"
+ },
+ "naturesaura:furnace_heater": {
+  "id": "naturesaura:furnace_heater",
+  "state": "Block{naturesaura:furnace_heater}[facing=north,waterlogged=false]",
+  "block_entity": "naturesaura:furnace_heater"
+ },
+ "naturesaura:generator_limit_remover": {
+  "id": "naturesaura:generator_limit_remover",
+  "state": "Block{naturesaura:generator_limit_remover}",
+  "block_entity": "naturesaura:generator_limit_remover"
+ },
+ "naturesaura:grated_chute": {
+  "id": "naturesaura:grated_chute",
+  "state": "Block{naturesaura:grated_chute}[facing=down,waterlogged=false]",
+  "block_entity": "naturesaura:grated_chute",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "naturesaura:hopper_upgrade": {
+  "id": "naturesaura:hopper_upgrade",
+  "state": "Block{naturesaura:hopper_upgrade}",
+  "block_entity": "naturesaura:hopper_upgrade"
+ },
+ "naturesaura:item_distributor": {
+  "id": "naturesaura:item_distributor",
+  "state": "Block{naturesaura:item_distributor}",
+  "block_entity": "naturesaura:item_distributor"
+ },
+ "naturesaura:lower_limiter": {
+  "id": "naturesaura:lower_limiter",
+  "state": "Block{naturesaura:lower_limiter}",
+  "block_entity": "naturesaura:lower_limiter"
+ },
+ "naturesaura:moss_generator": {
+  "id": "naturesaura:moss_generator",
+  "state": "Block{naturesaura:moss_generator}",
+  "block_entity": "naturesaura:moss_generator"
+ },
+ "naturesaura:nature_altar": {
+  "id": "naturesaura:nature_altar",
+  "state": "Block{naturesaura:nature_altar}[waterlogged=false]",
+  "block_entity": "naturesaura:nature_altar",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "naturesaura:oak_generator": {
+  "id": "naturesaura:oak_generator",
+  "state": "Block{naturesaura:oak_generator}",
+  "block_entity": "naturesaura:oak_generator"
+ },
+ "naturesaura:offering_table": {
+  "id": "naturesaura:offering_table",
+  "state": "Block{naturesaura:offering_table}[waterlogged=false]",
+  "block_entity": "naturesaura:offering_table",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     16.0
+    ]
+   }
+  }
+ },
+ "naturesaura:pickup_stopper": {
+  "id": "naturesaura:pickup_stopper",
+  "state": "Block{naturesaura:pickup_stopper}",
+  "block_entity": "naturesaura:pickup_stopper"
+ },
+ "naturesaura:placer": {
+  "id": "naturesaura:placer",
+  "state": "Block{naturesaura:placer}",
+  "block_entity": "naturesaura:placer"
+ },
+ "naturesaura:potion_generator": {
+  "id": "naturesaura:potion_generator",
+  "state": "Block{naturesaura:potion_generator}",
+  "block_entity": "naturesaura:potion_generator"
+ },
+ "naturesaura:powder_placer": {
+  "id": "naturesaura:powder_placer",
+  "state": "Block{naturesaura:powder_placer}[waterlogged=false]",
+  "block_entity": "naturesaura:powder_placer"
+ },
+ "naturesaura:projectile_generator": {
+  "id": "naturesaura:projectile_generator",
+  "state": "Block{naturesaura:projectile_generator}",
+  "block_entity": "naturesaura:projectile_generator"
+ },
+ "naturesaura:rf_converter": {
+  "id": "naturesaura:rf_converter",
+  "state": "Block{naturesaura:rf_converter}",
+  "block_entity": "naturesaura:rf_converter",
+  "energy": {
+   "any": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 50000,
+    "takes": false,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  }
+ },
+ "naturesaura:slime_split_generator": {
+  "id": "naturesaura:slime_split_generator",
+  "state": "Block{naturesaura:slime_split_generator}",
+  "block_entity": "naturesaura:slime_split_generator"
+ },
+ "naturesaura:snow_creator": {
+  "id": "naturesaura:snow_creator",
+  "state": "Block{naturesaura:snow_creator}",
+  "block_entity": "naturesaura:snow_creator"
+ },
+ "naturesaura:spawn_lamp": {
+  "id": "naturesaura:spawn_lamp",
+  "state": "Block{naturesaura:spawn_lamp}[waterlogged=false]",
+  "block_entity": "naturesaura:spawn_lamp"
+ },
+ "naturesaura:spring": {
+  "id": "naturesaura:spring",
+  "state": "Block{naturesaura:spring}",
+  "block_entity": "naturesaura:spring",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "naturesaura:time_changer": {
+  "id": "naturesaura:time_changer",
+  "state": "Block{naturesaura:time_changer}",
+  "block_entity": "naturesaura:time_changer"
+ },
+ "naturesaura:warped_aura_mushroom": {
+  "id": "naturesaura:warped_aura_mushroom",
+  "state": "Block{naturesaura:warped_aura_mushroom}",
+  "block_entity": "naturesaura:aura_bloom"
+ },
+ "naturesaura:weather_changer": {
+  "id": "naturesaura:weather_changer",
+  "state": "Block{naturesaura:weather_changer}",
+  "block_entity": "naturesaura:weather_changer"
+ },
+ "naturesaura:wood_stand": {
+  "id": "naturesaura:wood_stand",
+  "state": "Block{naturesaura:wood_stand}[waterlogged=false]",
+  "block_entity": "naturesaura:wood_stand",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ }
+}

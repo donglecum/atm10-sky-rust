@@ -1,0 +1,1469 @@
+{
+ "advancedperipherals:block_reader": {
+  "id": "advancedperipherals:block_reader",
+  "state": "Block{advancedperipherals:block_reader}[orientation=north_up]",
+  "block_entity": "advancedperipherals:block_reader",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:chat_box": {
+  "id": "advancedperipherals:chat_box",
+  "state": "Block{advancedperipherals:chat_box}[orientation=north_up]",
+  "block_entity": "advancedperipherals:chat_box",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:colony_integrator": {
+  "id": "advancedperipherals:colony_integrator",
+  "state": "Block{advancedperipherals:colony_integrator}[orientation=north_up]",
+  "block_entity": "advancedperipherals:colony_integrator",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:distance_detector": {
+  "id": "advancedperipherals:distance_detector",
+  "state": "Block{advancedperipherals:distance_detector}[orientation=north_up]",
+  "block_entity": "advancedperipherals:distance_detector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:energy_detector": {
+  "id": "advancedperipherals:energy_detector",
+  "state": "Block{advancedperipherals:energy_detector}[orientation=north_up]",
+  "block_entity": "advancedperipherals:energy_detector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "energy": {
+   "north": {
+    "max": 0,
+    "takes": true,
+    "gives": false,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 0,
+    "takes": false,
+    "gives": false,
+    "take_1_tick": 0
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:environment_detector": {
+  "id": "advancedperipherals:environment_detector",
+  "state": "Block{advancedperipherals:environment_detector}[orientation=north_up]",
+  "block_entity": "advancedperipherals:environment_detector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:fluid_detector": {
+  "id": "advancedperipherals:fluid_detector",
+  "state": "Block{advancedperipherals:fluid_detector}[orientation=north_up]",
+  "block_entity": "advancedperipherals:fluid_detector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "fluid": {
+   "north": [
+    0.0
+   ],
+   "south": [
+    0.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:gas_detector": {
+  "id": "advancedperipherals:gas_detector",
+  "state": "Block{advancedperipherals:gas_detector}[orientation=north_up]",
+  "block_entity": "advancedperipherals:gas_detector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:geo_scanner": {
+  "id": "advancedperipherals:geo_scanner",
+  "state": "Block{advancedperipherals:geo_scanner}[orientation=north_up]",
+  "block_entity": "advancedperipherals:geo_scanner",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "advancedperipherals:inventory_manager": {
+  "id": "advancedperipherals:inventory_manager",
+  "state": "Block{advancedperipherals:inventory_manager}[orientation=north_up]",
+  "block_entity": "advancedperipherals:inventory_manager",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "advancedperipherals:memory_card_container",
+  "slots": [
+   [
+    7.0,
+    84.0
+   ],
+   [
+    25.0,
+    84.0
+   ],
+   [
+    43.0,
+    84.0
+   ],
+   [
+    61.0,
+    84.0
+   ],
+   [
+    79.0,
+    84.0
+   ],
+   [
+    97.0,
+    84.0
+   ],
+   [
+    115.0,
+    84.0
+   ],
+   [
+    133.0,
+    84.0
+   ],
+   [
+    151.0,
+    84.0
+   ],
+   [
+    7.0,
+    102.0
+   ],
+   [
+    25.0,
+    102.0
+   ],
+   [
+    43.0,
+    102.0
+   ],
+   [
+    61.0,
+    102.0
+   ],
+   [
+    79.0,
+    102.0
+   ],
+   [
+    97.0,
+    102.0
+   ],
+   [
+    115.0,
+    102.0
+   ],
+   [
+    133.0,
+    102.0
+   ],
+   [
+    151.0,
+    102.0
+   ],
+   [
+    7.0,
+    120.0
+   ],
+   [
+    25.0,
+    120.0
+   ],
+   [
+    43.0,
+    120.0
+   ],
+   [
+    61.0,
+    120.0
+   ],
+   [
+    79.0,
+    120.0
+   ],
+   [
+    97.0,
+    120.0
+   ],
+   [
+    115.0,
+    120.0
+   ],
+   [
+    133.0,
+    120.0
+   ],
+   [
+    151.0,
+    120.0
+   ],
+   [
+    7.0,
+    142.0
+   ],
+   [
+    25.0,
+    142.0
+   ],
+   [
+    43.0,
+    142.0
+   ],
+   [
+    61.0,
+    142.0
+   ],
+   [
+    79.0,
+    142.0
+   ],
+   [
+    97.0,
+    142.0
+   ],
+   [
+    115.0,
+    142.0
+   ],
+   [
+    133.0,
+    142.0
+   ],
+   [
+    151.0,
+    142.0
+   ],
+   [
+    79.0,
+    29.0
+   ]
+  ],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "advancedperipherals:me_bridge": {
+  "id": "advancedperipherals:me_bridge",
+  "state": "Block{advancedperipherals:me_bridge}[orientation=north_up]",
+  "block_entity": "advancedperipherals:me_bridge",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "advancedperipherals:memory_card_container",
+  "slots": [
+   [
+    7.0,
+    84.0
+   ],
+   [
+    25.0,
+    84.0
+   ],
+   [
+    43.0,
+    84.0
+   ],
+   [
+    61.0,
+    84.0
+   ],
+   [
+    79.0,
+    84.0
+   ],
+   [
+    97.0,
+    84.0
+   ],
+   [
+    115.0,
+    84.0
+   ],
+   [
+    133.0,
+    84.0
+   ],
+   [
+    151.0,
+    84.0
+   ],
+   [
+    7.0,
+    102.0
+   ],
+   [
+    25.0,
+    102.0
+   ],
+   [
+    43.0,
+    102.0
+   ],
+   [
+    61.0,
+    102.0
+   ],
+   [
+    79.0,
+    102.0
+   ],
+   [
+    97.0,
+    102.0
+   ],
+   [
+    115.0,
+    102.0
+   ],
+   [
+    133.0,
+    102.0
+   ],
+   [
+    151.0,
+    102.0
+   ],
+   [
+    7.0,
+    120.0
+   ],
+   [
+    25.0,
+    120.0
+   ],
+   [
+    43.0,
+    120.0
+   ],
+   [
+    61.0,
+    120.0
+   ],
+   [
+    79.0,
+    120.0
+   ],
+   [
+    97.0,
+    120.0
+   ],
+   [
+    115.0,
+    120.0
+   ],
+   [
+    133.0,
+    120.0
+   ],
+   [
+    151.0,
+    120.0
+   ],
+   [
+    7.0,
+    142.0
+   ],
+   [
+    25.0,
+    142.0
+   ],
+   [
+    43.0,
+    142.0
+   ],
+   [
+    61.0,
+    142.0
+   ],
+   [
+    79.0,
+    142.0
+   ],
+   [
+    97.0,
+    142.0
+   ],
+   [
+    115.0,
+    142.0
+   ],
+   [
+    133.0,
+    142.0
+   ],
+   [
+    151.0,
+    142.0
+   ],
+   [
+    79.0,
+    29.0
+   ]
+  ],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "advancedperipherals:nbt_storage": {
+  "id": "advancedperipherals:nbt_storage",
+  "state": "Block{advancedperipherals:nbt_storage}[orientation=north_up]",
+  "block_entity": "advancedperipherals:nbt_storage",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "advancedperipherals:memory_card_container",
+  "slots": [
+   [
+    7.0,
+    84.0
+   ],
+   [
+    25.0,
+    84.0
+   ],
+   [
+    43.0,
+    84.0
+   ],
+   [
+    61.0,
+    84.0
+   ],
+   [
+    79.0,
+    84.0
+   ],
+   [
+    97.0,
+    84.0
+   ],
+   [
+    115.0,
+    84.0
+   ],
+   [
+    133.0,
+    84.0
+   ],
+   [
+    151.0,
+    84.0
+   ],
+   [
+    7.0,
+    102.0
+   ],
+   [
+    25.0,
+    102.0
+   ],
+   [
+    43.0,
+    102.0
+   ],
+   [
+    61.0,
+    102.0
+   ],
+   [
+    79.0,
+    102.0
+   ],
+   [
+    97.0,
+    102.0
+   ],
+   [
+    115.0,
+    102.0
+   ],
+   [
+    133.0,
+    102.0
+   ],
+   [
+    151.0,
+    102.0
+   ],
+   [
+    7.0,
+    120.0
+   ],
+   [
+    25.0,
+    120.0
+   ],
+   [
+    43.0,
+    120.0
+   ],
+   [
+    61.0,
+    120.0
+   ],
+   [
+    79.0,
+    120.0
+   ],
+   [
+    97.0,
+    120.0
+   ],
+   [
+    115.0,
+    120.0
+   ],
+   [
+    133.0,
+    120.0
+   ],
+   [
+    151.0,
+    120.0
+   ],
+   [
+    7.0,
+    142.0
+   ],
+   [
+    25.0,
+    142.0
+   ],
+   [
+    43.0,
+    142.0
+   ],
+   [
+    61.0,
+    142.0
+   ],
+   [
+    79.0,
+    142.0
+   ],
+   [
+    97.0,
+    142.0
+   ],
+   [
+    115.0,
+    142.0
+   ],
+   [
+    133.0,
+    142.0
+   ],
+   [
+    151.0,
+    142.0
+   ],
+   [
+    79.0,
+    29.0
+   ]
+  ],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "advancedperipherals:player_detector": {
+  "id": "advancedperipherals:player_detector",
+  "state": "Block{advancedperipherals:player_detector}[orientation=north_up]",
+  "block_entity": "advancedperipherals:player_detector",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "advancedperipherals:memory_card_container",
+  "slots": [
+   [
+    7.0,
+    84.0
+   ],
+   [
+    25.0,
+    84.0
+   ],
+   [
+    43.0,
+    84.0
+   ],
+   [
+    61.0,
+    84.0
+   ],
+   [
+    79.0,
+    84.0
+   ],
+   [
+    97.0,
+    84.0
+   ],
+   [
+    115.0,
+    84.0
+   ],
+   [
+    133.0,
+    84.0
+   ],
+   [
+    151.0,
+    84.0
+   ],
+   [
+    7.0,
+    102.0
+   ],
+   [
+    25.0,
+    102.0
+   ],
+   [
+    43.0,
+    102.0
+   ],
+   [
+    61.0,
+    102.0
+   ],
+   [
+    79.0,
+    102.0
+   ],
+   [
+    97.0,
+    102.0
+   ],
+   [
+    115.0,
+    102.0
+   ],
+   [
+    133.0,
+    102.0
+   ],
+   [
+    151.0,
+    102.0
+   ],
+   [
+    7.0,
+    120.0
+   ],
+   [
+    25.0,
+    120.0
+   ],
+   [
+    43.0,
+    120.0
+   ],
+   [
+    61.0,
+    120.0
+   ],
+   [
+    79.0,
+    120.0
+   ],
+   [
+    97.0,
+    120.0
+   ],
+   [
+    115.0,
+    120.0
+   ],
+   [
+    133.0,
+    120.0
+   ],
+   [
+    151.0,
+    120.0
+   ],
+   [
+    7.0,
+    142.0
+   ],
+   [
+    25.0,
+    142.0
+   ],
+   [
+    43.0,
+    142.0
+   ],
+   [
+    61.0,
+    142.0
+   ],
+   [
+    79.0,
+    142.0
+   ],
+   [
+    97.0,
+    142.0
+   ],
+   [
+    115.0,
+    142.0
+   ],
+   [
+    133.0,
+    142.0
+   ],
+   [
+    151.0,
+    142.0
+   ],
+   [
+    79.0,
+    29.0
+   ]
+  ],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "advancedperipherals:rs_bridge": {
+  "id": "advancedperipherals:rs_bridge",
+  "state": "Block{advancedperipherals:rs_bridge}[orientation=north_up]",
+  "block_entity": "advancedperipherals:rs_bridge",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": "advancedperipherals:memory_card_container",
+  "slots": [
+   [
+    7.0,
+    84.0
+   ],
+   [
+    25.0,
+    84.0
+   ],
+   [
+    43.0,
+    84.0
+   ],
+   [
+    61.0,
+    84.0
+   ],
+   [
+    79.0,
+    84.0
+   ],
+   [
+    97.0,
+    84.0
+   ],
+   [
+    115.0,
+    84.0
+   ],
+   [
+    133.0,
+    84.0
+   ],
+   [
+    151.0,
+    84.0
+   ],
+   [
+    7.0,
+    102.0
+   ],
+   [
+    25.0,
+    102.0
+   ],
+   [
+    43.0,
+    102.0
+   ],
+   [
+    61.0,
+    102.0
+   ],
+   [
+    79.0,
+    102.0
+   ],
+   [
+    97.0,
+    102.0
+   ],
+   [
+    115.0,
+    102.0
+   ],
+   [
+    133.0,
+    102.0
+   ],
+   [
+    151.0,
+    102.0
+   ],
+   [
+    7.0,
+    120.0
+   ],
+   [
+    25.0,
+    120.0
+   ],
+   [
+    43.0,
+    120.0
+   ],
+   [
+    61.0,
+    120.0
+   ],
+   [
+    79.0,
+    120.0
+   ],
+   [
+    97.0,
+    120.0
+   ],
+   [
+    115.0,
+    120.0
+   ],
+   [
+    133.0,
+    120.0
+   ],
+   [
+    151.0,
+    120.0
+   ],
+   [
+    7.0,
+    142.0
+   ],
+   [
+    25.0,
+    142.0
+   ],
+   [
+    43.0,
+    142.0
+   ],
+   [
+    61.0,
+    142.0
+   ],
+   [
+    79.0,
+    142.0
+   ],
+   [
+    97.0,
+    142.0
+   ],
+   [
+    115.0,
+    142.0
+   ],
+   [
+    133.0,
+    142.0
+   ],
+   [
+    151.0,
+    142.0
+   ],
+   [
+    79.0,
+    29.0
+   ]
+  ],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "advancedperipherals:smart_rail": {
+  "id": "advancedperipherals:smart_rail",
+  "state": "Block{advancedperipherals:smart_rail}[powered=false,shape=north_south,waterlogged=false]",
+  "block_entity": "advancedperipherals:smart_rail",
+  "menu": "advancedperipherals:memory_card_container",
+  "slots": [
+   [
+    7.0,
+    84.0
+   ],
+   [
+    25.0,
+    84.0
+   ],
+   [
+    43.0,
+    84.0
+   ],
+   [
+    61.0,
+    84.0
+   ],
+   [
+    79.0,
+    84.0
+   ],
+   [
+    97.0,
+    84.0
+   ],
+   [
+    115.0,
+    84.0
+   ],
+   [
+    133.0,
+    84.0
+   ],
+   [
+    151.0,
+    84.0
+   ],
+   [
+    7.0,
+    102.0
+   ],
+   [
+    25.0,
+    102.0
+   ],
+   [
+    43.0,
+    102.0
+   ],
+   [
+    61.0,
+    102.0
+   ],
+   [
+    79.0,
+    102.0
+   ],
+   [
+    97.0,
+    102.0
+   ],
+   [
+    115.0,
+    102.0
+   ],
+   [
+    133.0,
+    102.0
+   ],
+   [
+    151.0,
+    102.0
+   ],
+   [
+    7.0,
+    120.0
+   ],
+   [
+    25.0,
+    120.0
+   ],
+   [
+    43.0,
+    120.0
+   ],
+   [
+    61.0,
+    120.0
+   ],
+   [
+    79.0,
+    120.0
+   ],
+   [
+    97.0,
+    120.0
+   ],
+   [
+    115.0,
+    120.0
+   ],
+   [
+    133.0,
+    120.0
+   ],
+   [
+    151.0,
+    120.0
+   ],
+   [
+    7.0,
+    142.0
+   ],
+   [
+    25.0,
+    142.0
+   ],
+   [
+    43.0,
+    142.0
+   ],
+   [
+    61.0,
+    142.0
+   ],
+   [
+    79.0,
+    142.0
+   ],
+   [
+    97.0,
+    142.0
+   ],
+   [
+    115.0,
+    142.0
+   ],
+   [
+    133.0,
+    142.0
+   ],
+   [
+    151.0,
+    142.0
+   ],
+   [
+    79.0,
+    29.0
+   ]
+  ],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

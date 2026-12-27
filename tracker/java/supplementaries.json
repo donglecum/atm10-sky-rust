@@ -1,0 +1,3170 @@
+{
+ "supplementaries:bamboo_spikes": {
+  "id": "supplementaries:bamboo_spikes",
+  "state": "Block{supplementaries:bamboo_spikes}[facing=north,tipped=false,waterlogged=false]"
+ },
+ "supplementaries:bellows": {
+  "id": "supplementaries:bellows",
+  "state": "Block{supplementaries:bellows}[facing=north,power=0]",
+  "block_entity": "supplementaries:bellows"
+ },
+ "supplementaries:blackboard": {
+  "id": "supplementaries:blackboard",
+  "state": "Block{supplementaries:blackboard}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:blackboard"
+ },
+ "supplementaries:block_generator": {
+  "id": "supplementaries:block_generator",
+  "state": "Block{supplementaries:block_generator}",
+  "block_entity": "supplementaries:block_generator"
+ },
+ "supplementaries:book_pile": {
+  "id": "supplementaries:book_pile",
+  "state": "Block{supplementaries:book_pile}[books=1,waterlogged=false]",
+  "block_entity": "supplementaries:book_pile",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:book_pile_horizontal": {
+  "id": "supplementaries:book_pile_horizontal",
+  "state": "Block{supplementaries:book_pile_horizontal}[books=1,facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:book_pile",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:bubble_block": {
+  "id": "supplementaries:bubble_block",
+  "state": "Block{supplementaries:bubble_block}",
+  "block_entity": "supplementaries:bubble_block"
+ },
+ "supplementaries:cage": {
+  "id": "supplementaries:cage",
+  "state": "Block{supplementaries:cage}[facing=north,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:cage"
+ },
+ "supplementaries:cannon": {
+  "id": "supplementaries:cannon",
+  "state": "Block{supplementaries:cannon}[facing=up,powered=false,rotate_tile=none]",
+  "block_entity": "supplementaries:cannon",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:clock_block": {
+  "id": "supplementaries:clock_block",
+  "state": "Block{supplementaries:clock_block}[facing=north,hour=0,two_faced=false,waterlogged=false]",
+  "block_entity": "supplementaries:clock_block"
+ },
+ "supplementaries:doormat": {
+  "id": "supplementaries:doormat",
+  "state": "Block{supplementaries:doormat}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:doormat",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:enderman_head": {
+  "id": "supplementaries:enderman_head",
+  "state": "Block{supplementaries:enderman_head}[power=0,powered=false,rotation=0,watched=false,waterlogged=false]",
+  "block_entity": "supplementaries:enderman_head"
+ },
+ "supplementaries:enderman_wall_head": {
+  "id": "supplementaries:enderman_wall_head",
+  "state": "Block{supplementaries:enderman_wall_head}[facing=north,power=0,powered=false,watched=false,waterlogged=false]",
+  "block_entity": "supplementaries:enderman_head"
+ },
+ "supplementaries:faucet": {
+  "id": "supplementaries:faucet",
+  "state": "Block{supplementaries:faucet}[connected=false,enabled=false,facing=north,has_water=false,light_level=0,powered=false,waterlogged=false]",
+  "block_entity": "supplementaries:faucet"
+ },
+ "supplementaries:flag_black": {
+  "id": "supplementaries:flag_black",
+  "state": "Block{supplementaries:flag_black}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_blue": {
+  "id": "supplementaries:flag_blue",
+  "state": "Block{supplementaries:flag_blue}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_brown": {
+  "id": "supplementaries:flag_brown",
+  "state": "Block{supplementaries:flag_brown}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_cyan": {
+  "id": "supplementaries:flag_cyan",
+  "state": "Block{supplementaries:flag_cyan}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_gray": {
+  "id": "supplementaries:flag_gray",
+  "state": "Block{supplementaries:flag_gray}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_green": {
+  "id": "supplementaries:flag_green",
+  "state": "Block{supplementaries:flag_green}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_light_blue": {
+  "id": "supplementaries:flag_light_blue",
+  "state": "Block{supplementaries:flag_light_blue}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_light_gray": {
+  "id": "supplementaries:flag_light_gray",
+  "state": "Block{supplementaries:flag_light_gray}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_lime": {
+  "id": "supplementaries:flag_lime",
+  "state": "Block{supplementaries:flag_lime}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_magenta": {
+  "id": "supplementaries:flag_magenta",
+  "state": "Block{supplementaries:flag_magenta}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_orange": {
+  "id": "supplementaries:flag_orange",
+  "state": "Block{supplementaries:flag_orange}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_pink": {
+  "id": "supplementaries:flag_pink",
+  "state": "Block{supplementaries:flag_pink}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_purple": {
+  "id": "supplementaries:flag_purple",
+  "state": "Block{supplementaries:flag_purple}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_red": {
+  "id": "supplementaries:flag_red",
+  "state": "Block{supplementaries:flag_red}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_white": {
+  "id": "supplementaries:flag_white",
+  "state": "Block{supplementaries:flag_white}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flag_yellow": {
+  "id": "supplementaries:flag_yellow",
+  "state": "Block{supplementaries:flag_yellow}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:flag"
+ },
+ "supplementaries:flower_box": {
+  "id": "supplementaries:flower_box",
+  "state": "Block{supplementaries:flower_box}[face=wall,facing=north,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:flower_box",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:globe": {
+  "id": "supplementaries:globe",
+  "state": "Block{supplementaries:globe}[facing=north,powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "supplementaries:globe"
+ },
+ "supplementaries:globe_sepia": {
+  "id": "supplementaries:globe_sepia",
+  "state": "Block{supplementaries:globe_sepia}[facing=north,powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "supplementaries:globe"
+ },
+ "supplementaries:goblet": {
+  "id": "supplementaries:goblet",
+  "state": "Block{supplementaries:goblet}[light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:goblet"
+ },
+ "supplementaries:hourglass": {
+  "id": "supplementaries:hourglass",
+  "state": "Block{supplementaries:hourglass}[facing=up,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:hourglass",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:item_shelf": {
+  "id": "supplementaries:item_shelf",
+  "state": "Block{supplementaries:item_shelf}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:item_shelf",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:jar": {
+  "id": "supplementaries:jar",
+  "state": "Block{supplementaries:jar}[facing=north,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:jar",
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 12,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:jar_boat": {
+  "id": "supplementaries:jar_boat",
+  "state": "Block{supplementaries:jar_boat}[facing=north]",
+  "block_entity": "supplementaries:jar_boat"
+ },
+ "supplementaries:lock_block": {
+  "id": "supplementaries:lock_block",
+  "state": "Block{supplementaries:lock_block}[powered=false]",
+  "block_entity": "supplementaries:key_lockable_tile"
+ },
+ "supplementaries:lunch_basket": {
+  "id": "supplementaries:lunch_basket",
+  "state": "Block{supplementaries:lunch_basket}[dyed=false,facing=north,hanging=false,open=false,waterlogged=false]",
+  "block_entity": "supplementaries:lunch_basket",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:moving_pulley_block": {
+  "id": "supplementaries:moving_pulley_block",
+  "state": "Block{supplementaries:moving_pulley_block}[facing=north,type=normal,waterlogged=false]"
+ },
+ "supplementaries:moving_slidy_block": {
+  "id": "supplementaries:moving_slidy_block",
+  "state": "Block{supplementaries:moving_slidy_block}[facing=north,type=normal]"
+ },
+ "supplementaries:netherite_door": {
+  "id": "supplementaries:netherite_door",
+  "state": "Block{supplementaries:netherite_door}[facing=north,half=lower,hinge=left,open=false,powered=false]",
+  "block_entity": "supplementaries:key_lockable_tile"
+ },
+ "supplementaries:netherite_trapdoor": {
+  "id": "supplementaries:netherite_trapdoor",
+  "state": "Block{supplementaries:netherite_trapdoor}[facing=north,half=bottom,lavalogged=false,open=false,powered=false,waterlogged=false]",
+  "block_entity": "supplementaries:key_lockable_tile"
+ },
+ "supplementaries:notice_board": {
+  "id": "supplementaries:notice_board",
+  "state": "Block{supplementaries:notice_board}[culled=false,facing=north,has_book=false,powered=false]",
+  "block_entity": "supplementaries:notice_board",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:pedestal": {
+  "id": "supplementaries:pedestal",
+  "state": "Block{supplementaries:pedestal}[axis=x,down=false,item_status=empty,up=false,waterlogged=false]",
+  "block_entity": "supplementaries:pedestal",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present": {
+  "id": "supplementaries:present",
+  "state": "Block{supplementaries:present}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_black": {
+  "id": "supplementaries:present_black",
+  "state": "Block{supplementaries:present_black}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_blue": {
+  "id": "supplementaries:present_blue",
+  "state": "Block{supplementaries:present_blue}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_brown": {
+  "id": "supplementaries:present_brown",
+  "state": "Block{supplementaries:present_brown}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_cyan": {
+  "id": "supplementaries:present_cyan",
+  "state": "Block{supplementaries:present_cyan}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_gray": {
+  "id": "supplementaries:present_gray",
+  "state": "Block{supplementaries:present_gray}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_green": {
+  "id": "supplementaries:present_green",
+  "state": "Block{supplementaries:present_green}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_light_blue": {
+  "id": "supplementaries:present_light_blue",
+  "state": "Block{supplementaries:present_light_blue}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_light_gray": {
+  "id": "supplementaries:present_light_gray",
+  "state": "Block{supplementaries:present_light_gray}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_lime": {
+  "id": "supplementaries:present_lime",
+  "state": "Block{supplementaries:present_lime}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_magenta": {
+  "id": "supplementaries:present_magenta",
+  "state": "Block{supplementaries:present_magenta}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_orange": {
+  "id": "supplementaries:present_orange",
+  "state": "Block{supplementaries:present_orange}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_pink": {
+  "id": "supplementaries:present_pink",
+  "state": "Block{supplementaries:present_pink}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_purple": {
+  "id": "supplementaries:present_purple",
+  "state": "Block{supplementaries:present_purple}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_red": {
+  "id": "supplementaries:present_red",
+  "state": "Block{supplementaries:present_red}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_white": {
+  "id": "supplementaries:present_white",
+  "state": "Block{supplementaries:present_white}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:present_yellow": {
+  "id": "supplementaries:present_yellow",
+  "state": "Block{supplementaries:present_yellow}[packed=false,waterlogged=false]",
+  "block_entity": "supplementaries:present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:pulley_block": {
+  "id": "supplementaries:pulley_block",
+  "state": "Block{supplementaries:pulley_block}[axis=y,flipped=false,winding=none]",
+  "block_entity": "supplementaries:pulley_block",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  }
+ },
+ "supplementaries:rope_buntings": {
+  "id": "supplementaries:rope_buntings",
+  "state": "Block{supplementaries:rope_buntings}[down=false,east=none,flip_tile=false,knot=true,north=none,south=none,up=false,waterlogged=false,west=none]",
+  "block_entity": "supplementaries:rope_buntings",
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 4,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:rope_knot": {
+  "id": "supplementaries:rope_knot",
+  "state": "Block{supplementaries:rope_knot}[axis=y,down=false,east=false,north=false,south=false,type=post,up=false,waterlogged=false,west=false]",
+  "block_entity": "supplementaries:rope_knot"
+ },
+ "supplementaries:sack": {
+  "id": "supplementaries:sack",
+  "state": "Block{supplementaries:sack}[open=false,waterlogged=false]",
+  "block_entity": "supplementaries:sack",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:safe": {
+  "id": "supplementaries:safe",
+  "state": "Block{supplementaries:safe}[facing=north,lavalogged=false,open=false,waterlogged=false]",
+  "block_entity": "supplementaries:safe",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "supplementaries:speaker_block": {
+  "id": "supplementaries:speaker_block",
+  "state": "Block{supplementaries:speaker_block}[facing=north,powered=false,ye_olde=false]",
+  "block_entity": "supplementaries:speaker_block"
+ },
+ "supplementaries:spider_head": {
+  "id": "supplementaries:spider_head",
+  "state": "Block{supplementaries:spider_head}[powered=false,rotation=0,waterlogged=false]",
+  "block_entity": "supplementaries:spider_head"
+ },
+ "supplementaries:spider_wall_head": {
+  "id": "supplementaries:spider_wall_head",
+  "state": "Block{supplementaries:spider_wall_head}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "supplementaries:spider_head"
+ },
+ "supplementaries:spring_launcher_arm": {
+  "id": "supplementaries:spring_launcher_arm",
+  "state": "Block{supplementaries:spring_launcher_arm}[extending=true,facing=north]",
+  "block_entity": "supplementaries:spring_launcher_arm"
+ },
+ "supplementaries:statue": {
+  "id": "supplementaries:statue",
+  "state": "Block{supplementaries:statue}[facing=north,lit=false,powered=false,waterlogged=false]",
+  "block_entity": "supplementaries:statue",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:structure_temp": {
+  "id": "supplementaries:structure_temp",
+  "state": "Block{supplementaries:structure_temp}",
+  "block_entity": "supplementaries:structure_temp"
+ },
+ "supplementaries:suspicious_gravel_bricks": {
+  "id": "supplementaries:suspicious_gravel_bricks",
+  "state": "Block{supplementaries:suspicious_gravel_bricks}",
+  "block_entity": "supplementaries:suspicious_gravel_bricks"
+ },
+ "supplementaries:timber_brace": {
+  "id": "supplementaries:timber_brace",
+  "state": "Block{supplementaries:timber_brace}[flipped=false,has_block=false,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:timber_frame"
+ },
+ "supplementaries:timber_cross_brace": {
+  "id": "supplementaries:timber_cross_brace",
+  "state": "Block{supplementaries:timber_cross_brace}[has_block=false,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:timber_frame"
+ },
+ "supplementaries:timber_frame": {
+  "id": "supplementaries:timber_frame",
+  "state": "Block{supplementaries:timber_frame}[has_block=false,light_level=0,waterlogged=false]",
+  "block_entity": "supplementaries:timber_frame"
+ },
+ "supplementaries:trapped_present": {
+  "id": "supplementaries:trapped_present",
+  "state": "Block{supplementaries:trapped_present}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_black": {
+  "id": "supplementaries:trapped_present_black",
+  "state": "Block{supplementaries:trapped_present_black}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_blue": {
+  "id": "supplementaries:trapped_present_blue",
+  "state": "Block{supplementaries:trapped_present_blue}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_brown": {
+  "id": "supplementaries:trapped_present_brown",
+  "state": "Block{supplementaries:trapped_present_brown}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_cyan": {
+  "id": "supplementaries:trapped_present_cyan",
+  "state": "Block{supplementaries:trapped_present_cyan}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_gray": {
+  "id": "supplementaries:trapped_present_gray",
+  "state": "Block{supplementaries:trapped_present_gray}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_green": {
+  "id": "supplementaries:trapped_present_green",
+  "state": "Block{supplementaries:trapped_present_green}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_light_blue": {
+  "id": "supplementaries:trapped_present_light_blue",
+  "state": "Block{supplementaries:trapped_present_light_blue}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_light_gray": {
+  "id": "supplementaries:trapped_present_light_gray",
+  "state": "Block{supplementaries:trapped_present_light_gray}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_lime": {
+  "id": "supplementaries:trapped_present_lime",
+  "state": "Block{supplementaries:trapped_present_lime}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_magenta": {
+  "id": "supplementaries:trapped_present_magenta",
+  "state": "Block{supplementaries:trapped_present_magenta}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_orange": {
+  "id": "supplementaries:trapped_present_orange",
+  "state": "Block{supplementaries:trapped_present_orange}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_pink": {
+  "id": "supplementaries:trapped_present_pink",
+  "state": "Block{supplementaries:trapped_present_pink}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_purple": {
+  "id": "supplementaries:trapped_present_purple",
+  "state": "Block{supplementaries:trapped_present_purple}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_red": {
+  "id": "supplementaries:trapped_present_red",
+  "state": "Block{supplementaries:trapped_present_red}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_white": {
+  "id": "supplementaries:trapped_present_white",
+  "state": "Block{supplementaries:trapped_present_white}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:trapped_present_yellow": {
+  "id": "supplementaries:trapped_present_yellow",
+  "state": "Block{supplementaries:trapped_present_yellow}[facing=north,packed=false,triggered=false,waterlogged=false]",
+  "block_entity": "supplementaries:trapped_present",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:turn_table": {
+  "id": "supplementaries:turn_table",
+  "state": "Block{supplementaries:turn_table}[facing=up,inverted=false,power=0,rotating=false]",
+  "block_entity": "supplementaries:turn_table"
+ },
+ "supplementaries:urn": {
+  "id": "supplementaries:urn",
+  "state": "Block{supplementaries:urn}[treasure=false,waterlogged=false]",
+  "block_entity": "supplementaries:urn",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "supplementaries:way_sign": {
+  "id": "supplementaries:way_sign",
+  "state": "Block{supplementaries:way_sign}[rotate_tile=none,waterlogged=false]",
+  "block_entity": "supplementaries:way_sign"
+ },
+ "supplementaries:way_sign_wall": {
+  "id": "supplementaries:way_sign_wall",
+  "state": "Block{supplementaries:way_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "supplementaries:way_sign"
+ },
+ "supplementaries:wind_vane": {
+  "id": "supplementaries:wind_vane",
+  "state": "Block{supplementaries:wind_vane}[waterlogged=false,wind_strength=0]",
+  "block_entity": "supplementaries:wind_vane"
+ }
+}

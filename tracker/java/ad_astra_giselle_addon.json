@@ -1,0 +1,407 @@
+{
+ "ad_astra_giselle_addon:automation_nasa_workbench": {
+  "id": "ad_astra_giselle_addon:automation_nasa_workbench",
+  "state": "Block{ad_astra_giselle_addon:automation_nasa_workbench}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra_giselle_addon:automation_nasa_workbench",
+  "energy": {
+   "any": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "down": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "up": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "north": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "south": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "west": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "east": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 16,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "ad_astra_giselle_addon:automation_nasa_workbench",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    36.0,
+    20.0
+   ],
+   [
+    27.0,
+    38.0
+   ],
+   [
+    45.0,
+    38.0
+   ],
+   [
+    27.0,
+    56.0
+   ],
+   [
+    45.0,
+    56.0
+   ],
+   [
+    27.0,
+    74.0
+   ],
+   [
+    45.0,
+    74.0
+   ],
+   [
+    9.0,
+    92.0
+   ],
+   [
+    27.0,
+    92.0
+   ],
+   [
+    45.0,
+    92.0
+   ],
+   [
+    63.0,
+    92.0
+   ],
+   [
+    9.0,
+    110.0
+   ],
+   [
+    36.0,
+    110.0
+   ],
+   [
+    63.0,
+    110.0
+   ],
+   [
+    109.0,
+    56.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    142.0
+   ],
+   [
+    152.0,
+    200.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra_giselle_addon:fuel_loader": {
+  "id": "ad_astra_giselle_addon:fuel_loader",
+  "state": "Block{ad_astra_giselle_addon:fuel_loader}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra_giselle_addon:fuel_loader",
+  "fluid": {
+   "any": [
+    8000.0
+   ],
+   "down": [
+    8000.0
+   ],
+   "up": [
+    8000.0
+   ],
+   "north": [
+    8000.0
+   ],
+   "south": [
+    8000.0
+   ],
+   "west": [
+    8000.0
+   ],
+   "east": [
+    8000.0
+   ]
+  },
+  "menu": "ad_astra_giselle_addon:fuel_loader",
+  "slots": [
+   [
+    95.0,
+    28.0
+   ],
+   [
+    95.0,
+    58.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    100.0
+   ],
+   [
+    152.0,
+    158.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra_giselle_addon:gravity_normalizer": {
+  "id": "ad_astra_giselle_addon:gravity_normalizer",
+  "state": "Block{ad_astra_giselle_addon:gravity_normalizer}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra_giselle_addon:gravity_normalizer",
+  "energy": {
+   "any": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "down": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "up": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "north": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "south": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "west": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   },
+   "east": {
+    "max": 9600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 9600
+   }
+  },
+  "menu": "ad_astra_giselle_addon:gravity_normalizer",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    114.0
+   ],
+   [
+    152.0,
+    172.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "ad_astra_giselle_addon:rocket_sensor": {
+  "id": "ad_astra_giselle_addon:rocket_sensor",
+  "state": "Block{ad_astra_giselle_addon:rocket_sensor}[facing=north,lit=false,powered=false]",
+  "block_entity": "ad_astra_giselle_addon:rocket_sensor",
+  "menu": "ad_astra_giselle_addon:rocket_sensor",
+  "slots": [],
+  "player_slots": [],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

@@ -1,0 +1,400 @@
+{
+ "everythingcopper:copper_hopper": {
+  "id": "everythingcopper:copper_hopper",
+  "state": "Block{everythingcopper:copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:exposed_copper_hopper": {
+  "id": "everythingcopper:exposed_copper_hopper",
+  "state": "Block{everythingcopper:exposed_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:oxidized_copper_hopper": {
+  "id": "everythingcopper:oxidized_copper_hopper",
+  "state": "Block{everythingcopper:oxidized_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:waxed_copper_hopper": {
+  "id": "everythingcopper:waxed_copper_hopper",
+  "state": "Block{everythingcopper:waxed_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:waxed_exposed_copper_hopper": {
+  "id": "everythingcopper:waxed_exposed_copper_hopper",
+  "state": "Block{everythingcopper:waxed_exposed_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:waxed_oxidized_copper_hopper": {
+  "id": "everythingcopper:waxed_oxidized_copper_hopper",
+  "state": "Block{everythingcopper:waxed_oxidized_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:waxed_weathered_copper_hopper": {
+  "id": "everythingcopper:waxed_weathered_copper_hopper",
+  "state": "Block{everythingcopper:waxed_weathered_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:weathered_copper_hopper": {
+  "id": "everythingcopper:weathered_copper_hopper",
+  "state": "Block{everythingcopper:weathered_copper_hopper}[enabled=true,facing=down]",
+  "block_entity": "everythingcopper:copper_hopper",
+  "menu": "minecraft:hopper",
+  "slots": [
+   [
+    44.0,
+    20.0
+   ],
+   [
+    62.0,
+    20.0
+   ],
+   [
+    80.0,
+    20.0
+   ],
+   [
+    98.0,
+    20.0
+   ],
+   [
+    116.0,
+    20.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    51.0
+   ],
+   [
+    152.0,
+    109.0
+   ],
+   36.0
+  ]
+ },
+ "everythingcopper:weathering_station": {
+  "id": "everythingcopper:weathering_station",
+  "state": "Block{everythingcopper:weathering_station}[wet=false]",
+  "block_entity": "everythingcopper:weathering_station",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ }
+}

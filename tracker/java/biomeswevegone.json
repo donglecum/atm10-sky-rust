@@ -1,0 +1,696 @@
+{
+ "biomeswevegone:aspen_hanging_sign": {
+  "id": "biomeswevegone:aspen_hanging_sign",
+  "state": "Block{biomeswevegone:aspen_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:aspen_sign": {
+  "id": "biomeswevegone:aspen_sign",
+  "state": "Block{biomeswevegone:aspen_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:aspen_wall_hanging_sign": {
+  "id": "biomeswevegone:aspen_wall_hanging_sign",
+  "state": "Block{biomeswevegone:aspen_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:aspen_wall_sign": {
+  "id": "biomeswevegone:aspen_wall_sign",
+  "state": "Block{biomeswevegone:aspen_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:baobab_hanging_sign": {
+  "id": "biomeswevegone:baobab_hanging_sign",
+  "state": "Block{biomeswevegone:baobab_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:baobab_sign": {
+  "id": "biomeswevegone:baobab_sign",
+  "state": "Block{biomeswevegone:baobab_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:baobab_wall_hanging_sign": {
+  "id": "biomeswevegone:baobab_wall_hanging_sign",
+  "state": "Block{biomeswevegone:baobab_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:baobab_wall_sign": {
+  "id": "biomeswevegone:baobab_wall_sign",
+  "state": "Block{biomeswevegone:baobab_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:blue_enchanted_hanging_sign": {
+  "id": "biomeswevegone:blue_enchanted_hanging_sign",
+  "state": "Block{biomeswevegone:blue_enchanted_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:blue_enchanted_sign": {
+  "id": "biomeswevegone:blue_enchanted_sign",
+  "state": "Block{biomeswevegone:blue_enchanted_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:blue_enchanted_wall_hanging_sign": {
+  "id": "biomeswevegone:blue_enchanted_wall_hanging_sign",
+  "state": "Block{biomeswevegone:blue_enchanted_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:blue_enchanted_wall_sign": {
+  "id": "biomeswevegone:blue_enchanted_wall_sign",
+  "state": "Block{biomeswevegone:blue_enchanted_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:cika_hanging_sign": {
+  "id": "biomeswevegone:cika_hanging_sign",
+  "state": "Block{biomeswevegone:cika_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cika_sign": {
+  "id": "biomeswevegone:cika_sign",
+  "state": "Block{biomeswevegone:cika_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cika_wall_hanging_sign": {
+  "id": "biomeswevegone:cika_wall_hanging_sign",
+  "state": "Block{biomeswevegone:cika_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cika_wall_sign": {
+  "id": "biomeswevegone:cika_wall_sign",
+  "state": "Block{biomeswevegone:cika_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cypress_hanging_sign": {
+  "id": "biomeswevegone:cypress_hanging_sign",
+  "state": "Block{biomeswevegone:cypress_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cypress_sign": {
+  "id": "biomeswevegone:cypress_sign",
+  "state": "Block{biomeswevegone:cypress_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cypress_wall_hanging_sign": {
+  "id": "biomeswevegone:cypress_wall_hanging_sign",
+  "state": "Block{biomeswevegone:cypress_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:cypress_wall_sign": {
+  "id": "biomeswevegone:cypress_wall_sign",
+  "state": "Block{biomeswevegone:cypress_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ebony_hanging_sign": {
+  "id": "biomeswevegone:ebony_hanging_sign",
+  "state": "Block{biomeswevegone:ebony_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ebony_sign": {
+  "id": "biomeswevegone:ebony_sign",
+  "state": "Block{biomeswevegone:ebony_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ebony_wall_hanging_sign": {
+  "id": "biomeswevegone:ebony_wall_hanging_sign",
+  "state": "Block{biomeswevegone:ebony_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ebony_wall_sign": {
+  "id": "biomeswevegone:ebony_wall_sign",
+  "state": "Block{biomeswevegone:ebony_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:fir_hanging_sign": {
+  "id": "biomeswevegone:fir_hanging_sign",
+  "state": "Block{biomeswevegone:fir_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:fir_sign": {
+  "id": "biomeswevegone:fir_sign",
+  "state": "Block{biomeswevegone:fir_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:fir_wall_hanging_sign": {
+  "id": "biomeswevegone:fir_wall_hanging_sign",
+  "state": "Block{biomeswevegone:fir_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:fir_wall_sign": {
+  "id": "biomeswevegone:fir_wall_sign",
+  "state": "Block{biomeswevegone:fir_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:florus_hanging_sign": {
+  "id": "biomeswevegone:florus_hanging_sign",
+  "state": "Block{biomeswevegone:florus_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:florus_sign": {
+  "id": "biomeswevegone:florus_sign",
+  "state": "Block{biomeswevegone:florus_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:florus_wall_hanging_sign": {
+  "id": "biomeswevegone:florus_wall_hanging_sign",
+  "state": "Block{biomeswevegone:florus_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:florus_wall_sign": {
+  "id": "biomeswevegone:florus_wall_sign",
+  "state": "Block{biomeswevegone:florus_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:green_enchanted_hanging_sign": {
+  "id": "biomeswevegone:green_enchanted_hanging_sign",
+  "state": "Block{biomeswevegone:green_enchanted_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:green_enchanted_sign": {
+  "id": "biomeswevegone:green_enchanted_sign",
+  "state": "Block{biomeswevegone:green_enchanted_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:green_enchanted_wall_hanging_sign": {
+  "id": "biomeswevegone:green_enchanted_wall_hanging_sign",
+  "state": "Block{biomeswevegone:green_enchanted_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:green_enchanted_wall_sign": {
+  "id": "biomeswevegone:green_enchanted_wall_sign",
+  "state": "Block{biomeswevegone:green_enchanted_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:holly_hanging_sign": {
+  "id": "biomeswevegone:holly_hanging_sign",
+  "state": "Block{biomeswevegone:holly_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:holly_sign": {
+  "id": "biomeswevegone:holly_sign",
+  "state": "Block{biomeswevegone:holly_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:holly_wall_hanging_sign": {
+  "id": "biomeswevegone:holly_wall_hanging_sign",
+  "state": "Block{biomeswevegone:holly_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:holly_wall_sign": {
+  "id": "biomeswevegone:holly_wall_sign",
+  "state": "Block{biomeswevegone:holly_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ironwood_hanging_sign": {
+  "id": "biomeswevegone:ironwood_hanging_sign",
+  "state": "Block{biomeswevegone:ironwood_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ironwood_sign": {
+  "id": "biomeswevegone:ironwood_sign",
+  "state": "Block{biomeswevegone:ironwood_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ironwood_wall_hanging_sign": {
+  "id": "biomeswevegone:ironwood_wall_hanging_sign",
+  "state": "Block{biomeswevegone:ironwood_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:ironwood_wall_sign": {
+  "id": "biomeswevegone:ironwood_wall_sign",
+  "state": "Block{biomeswevegone:ironwood_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:jacaranda_hanging_sign": {
+  "id": "biomeswevegone:jacaranda_hanging_sign",
+  "state": "Block{biomeswevegone:jacaranda_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:jacaranda_sign": {
+  "id": "biomeswevegone:jacaranda_sign",
+  "state": "Block{biomeswevegone:jacaranda_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:jacaranda_wall_hanging_sign": {
+  "id": "biomeswevegone:jacaranda_wall_hanging_sign",
+  "state": "Block{biomeswevegone:jacaranda_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:jacaranda_wall_sign": {
+  "id": "biomeswevegone:jacaranda_wall_sign",
+  "state": "Block{biomeswevegone:jacaranda_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:mahogany_hanging_sign": {
+  "id": "biomeswevegone:mahogany_hanging_sign",
+  "state": "Block{biomeswevegone:mahogany_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:mahogany_sign": {
+  "id": "biomeswevegone:mahogany_sign",
+  "state": "Block{biomeswevegone:mahogany_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:mahogany_wall_hanging_sign": {
+  "id": "biomeswevegone:mahogany_wall_hanging_sign",
+  "state": "Block{biomeswevegone:mahogany_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:mahogany_wall_sign": {
+  "id": "biomeswevegone:mahogany_wall_sign",
+  "state": "Block{biomeswevegone:mahogany_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:maple_hanging_sign": {
+  "id": "biomeswevegone:maple_hanging_sign",
+  "state": "Block{biomeswevegone:maple_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:maple_sign": {
+  "id": "biomeswevegone:maple_sign",
+  "state": "Block{biomeswevegone:maple_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:maple_wall_hanging_sign": {
+  "id": "biomeswevegone:maple_wall_hanging_sign",
+  "state": "Block{biomeswevegone:maple_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:maple_wall_sign": {
+  "id": "biomeswevegone:maple_wall_sign",
+  "state": "Block{biomeswevegone:maple_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:palm_hanging_sign": {
+  "id": "biomeswevegone:palm_hanging_sign",
+  "state": "Block{biomeswevegone:palm_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:palm_sign": {
+  "id": "biomeswevegone:palm_sign",
+  "state": "Block{biomeswevegone:palm_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:palm_wall_hanging_sign": {
+  "id": "biomeswevegone:palm_wall_hanging_sign",
+  "state": "Block{biomeswevegone:palm_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:palm_wall_sign": {
+  "id": "biomeswevegone:palm_wall_sign",
+  "state": "Block{biomeswevegone:palm_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:pine_hanging_sign": {
+  "id": "biomeswevegone:pine_hanging_sign",
+  "state": "Block{biomeswevegone:pine_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:pine_sign": {
+  "id": "biomeswevegone:pine_sign",
+  "state": "Block{biomeswevegone:pine_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:pine_wall_hanging_sign": {
+  "id": "biomeswevegone:pine_wall_hanging_sign",
+  "state": "Block{biomeswevegone:pine_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:pine_wall_sign": {
+  "id": "biomeswevegone:pine_wall_sign",
+  "state": "Block{biomeswevegone:pine_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:pumpkin_burrow": {
+  "id": "biomeswevegone:pumpkin_burrow",
+  "state": "Block{biomeswevegone:pumpkin_burrow}[facing=north,occupied=false]",
+  "block_entity": "biomeswevegone:pumpkin_burrow",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:rainbow_eucalyptus_hanging_sign": {
+  "id": "biomeswevegone:rainbow_eucalyptus_hanging_sign",
+  "state": "Block{biomeswevegone:rainbow_eucalyptus_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:rainbow_eucalyptus_sign": {
+  "id": "biomeswevegone:rainbow_eucalyptus_sign",
+  "state": "Block{biomeswevegone:rainbow_eucalyptus_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:rainbow_eucalyptus_wall_hanging_sign": {
+  "id": "biomeswevegone:rainbow_eucalyptus_wall_hanging_sign",
+  "state": "Block{biomeswevegone:rainbow_eucalyptus_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:rainbow_eucalyptus_wall_sign": {
+  "id": "biomeswevegone:rainbow_eucalyptus_wall_sign",
+  "state": "Block{biomeswevegone:rainbow_eucalyptus_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:redwood_hanging_sign": {
+  "id": "biomeswevegone:redwood_hanging_sign",
+  "state": "Block{biomeswevegone:redwood_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:redwood_sign": {
+  "id": "biomeswevegone:redwood_sign",
+  "state": "Block{biomeswevegone:redwood_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:redwood_wall_hanging_sign": {
+  "id": "biomeswevegone:redwood_wall_hanging_sign",
+  "state": "Block{biomeswevegone:redwood_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:redwood_wall_sign": {
+  "id": "biomeswevegone:redwood_wall_sign",
+  "state": "Block{biomeswevegone:redwood_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:sakura_hanging_sign": {
+  "id": "biomeswevegone:sakura_hanging_sign",
+  "state": "Block{biomeswevegone:sakura_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:sakura_sign": {
+  "id": "biomeswevegone:sakura_sign",
+  "state": "Block{biomeswevegone:sakura_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:sakura_wall_hanging_sign": {
+  "id": "biomeswevegone:sakura_wall_hanging_sign",
+  "state": "Block{biomeswevegone:sakura_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:sakura_wall_sign": {
+  "id": "biomeswevegone:sakura_wall_sign",
+  "state": "Block{biomeswevegone:sakura_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:skyris_hanging_sign": {
+  "id": "biomeswevegone:skyris_hanging_sign",
+  "state": "Block{biomeswevegone:skyris_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:skyris_sign": {
+  "id": "biomeswevegone:skyris_sign",
+  "state": "Block{biomeswevegone:skyris_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:skyris_wall_hanging_sign": {
+  "id": "biomeswevegone:skyris_wall_hanging_sign",
+  "state": "Block{biomeswevegone:skyris_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:skyris_wall_sign": {
+  "id": "biomeswevegone:skyris_wall_sign",
+  "state": "Block{biomeswevegone:skyris_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:spirit_hanging_sign": {
+  "id": "biomeswevegone:spirit_hanging_sign",
+  "state": "Block{biomeswevegone:spirit_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:spirit_sign": {
+  "id": "biomeswevegone:spirit_sign",
+  "state": "Block{biomeswevegone:spirit_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:spirit_wall_hanging_sign": {
+  "id": "biomeswevegone:spirit_wall_hanging_sign",
+  "state": "Block{biomeswevegone:spirit_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:spirit_wall_sign": {
+  "id": "biomeswevegone:spirit_wall_sign",
+  "state": "Block{biomeswevegone:spirit_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:white_mangrove_hanging_sign": {
+  "id": "biomeswevegone:white_mangrove_hanging_sign",
+  "state": "Block{biomeswevegone:white_mangrove_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:white_mangrove_sign": {
+  "id": "biomeswevegone:white_mangrove_sign",
+  "state": "Block{biomeswevegone:white_mangrove_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:white_mangrove_wall_hanging_sign": {
+  "id": "biomeswevegone:white_mangrove_wall_hanging_sign",
+  "state": "Block{biomeswevegone:white_mangrove_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:white_mangrove_wall_sign": {
+  "id": "biomeswevegone:white_mangrove_wall_sign",
+  "state": "Block{biomeswevegone:white_mangrove_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "biomeswevegone:willow_hanging_sign": {
+  "id": "biomeswevegone:willow_hanging_sign",
+  "state": "Block{biomeswevegone:willow_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:willow_sign": {
+  "id": "biomeswevegone:willow_sign",
+  "state": "Block{biomeswevegone:willow_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:willow_wall_hanging_sign": {
+  "id": "biomeswevegone:willow_wall_hanging_sign",
+  "state": "Block{biomeswevegone:willow_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:willow_wall_sign": {
+  "id": "biomeswevegone:willow_wall_sign",
+  "state": "Block{biomeswevegone:willow_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:witch_hazel_hanging_sign": {
+  "id": "biomeswevegone:witch_hazel_hanging_sign",
+  "state": "Block{biomeswevegone:witch_hazel_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:witch_hazel_sign": {
+  "id": "biomeswevegone:witch_hazel_sign",
+  "state": "Block{biomeswevegone:witch_hazel_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:witch_hazel_wall_hanging_sign": {
+  "id": "biomeswevegone:witch_hazel_wall_hanging_sign",
+  "state": "Block{biomeswevegone:witch_hazel_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:witch_hazel_wall_sign": {
+  "id": "biomeswevegone:witch_hazel_wall_sign",
+  "state": "Block{biomeswevegone:witch_hazel_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:zelkova_hanging_sign": {
+  "id": "biomeswevegone:zelkova_hanging_sign",
+  "state": "Block{biomeswevegone:zelkova_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:zelkova_sign": {
+  "id": "biomeswevegone:zelkova_sign",
+  "state": "Block{biomeswevegone:zelkova_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:zelkova_wall_hanging_sign": {
+  "id": "biomeswevegone:zelkova_wall_hanging_sign",
+  "state": "Block{biomeswevegone:zelkova_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:hanging_sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20].",
+  "menu": null
+ },
+ "biomeswevegone:zelkova_wall_sign": {
+  "id": "biomeswevegone:zelkova_wall_sign",
+  "state": "Block{biomeswevegone:zelkova_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "biomeswevegone:sign",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

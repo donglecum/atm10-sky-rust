@@ -1,0 +1,12 @@
+{
+ "simplemagnets:advanced_demagnetization_coil": {
+  "id": "simplemagnets:advanced_demagnetization_coil",
+  "state": "Block{simplemagnets:advanced_demagnetization_coil}[facing=down]",
+  "block_entity": "simplemagnets:advanced_demagnetization_coil_tile"
+ },
+ "simplemagnets:basic_demagnetization_coil": {
+  "id": "simplemagnets:basic_demagnetization_coil",
+  "state": "Block{simplemagnets:basic_demagnetization_coil}[facing=down]",
+  "block_entity": "simplemagnets:basic_demagnetization_coil_tile"
+ }
+}

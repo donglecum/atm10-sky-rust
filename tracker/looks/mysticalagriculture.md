@@ -1,0 +1,78 @@
+# mysticalagriculture: looks against the original's files
+
+## block model differs (3)
+soulstone_bricks_stairs: original 3 models/13 boxes, ours 3/3, 1 equal
+soulstone_cobble_stairs: original 3 models/13 boxes, ours 3/3, 1 equal
+soulstone_stairs: original 3 models/13 boxes, ours 3/3, 1 equal
+
+## no blockstate (9)
+awakened_draconium_crop
+awakened_supremium_reprocessor
+dragon_egg_crop
+gaia_spirit_crop
+mystical_mob_crop
+mystical_resource_crop
+nether_star_crop
+neutronium_crop
+nitro_crystal_crop
+
+## no item model (59)
+awakened_supremium_bow_pulling_0
+awakened_supremium_bow_pulling_1
+awakened_supremium_bow_pulling_2
+awakened_supremium_crossbow_arrow
+awakened_supremium_crossbow_firework
+awakened_supremium_crossbow_pulling_0
+awakened_supremium_crossbow_pulling_1
+awakened_supremium_crossbow_pulling_2
+awakened_supremium_fishing_rod_cast
+imperium_bow_pulling_0
+imperium_bow_pulling_1
+imperium_bow_pulling_2
+imperium_crossbow_arrow
+imperium_crossbow_firework
+imperium_crossbow_pulling_0
+imperium_crossbow_pulling_1
+imperium_crossbow_pulling_2
+imperium_fishing_rod_cast
+imperium_growth_accelerator_static
+inferium_bow_pulling_0
+inferium_bow_pulling_1
+inferium_bow_pulling_2
+inferium_crossbow_arrow
+inferium_crossbow_firework
+inferium_crossbow_pulling_0
+inferium_crossbow_pulling_1
+inferium_crossbow_pulling_2
+inferium_fishing_rod_cast
+inferium_growth_accelerator_static
+prudentium_bow_pulling_0
+prudentium_bow_pulling_1
+prudentium_bow_pulling_2
+prudentium_crossbow_arrow
+prudentium_crossbow_firework
+prudentium_crossbow_pulling_0
+prudentium_crossbow_pulling_1
+prudentium_crossbow_pulling_2
+prudentium_fishing_rod_cast
+prudentium_growth_accelerator_static
+supremium_bow_pulling_0
+supremium_bow_pulling_1
+supremium_bow_pulling_2
+supremium_crossbow_arrow
+supremium_crossbow_firework
+supremium_crossbow_pulling_0
+supremium_crossbow_pulling_1
+supremium_crossbow_pulling_2
+supremium_fishing_rod_cast
+supremium_growth_accelerator_static
+tertium_bow_pulling_0
+tertium_bow_pulling_1
+tertium_bow_pulling_2
+tertium_crossbow_arrow
+tertium_crossbow_firework
+tertium_crossbow_pulling_0
+tertium_crossbow_pulling_1
+tertium_crossbow_pulling_2
+tertium_fishing_rod_cast
+tertium_growth_accelerator_static

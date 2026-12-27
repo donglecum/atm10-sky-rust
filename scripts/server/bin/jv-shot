@@ -1,0 +1,3 @@
+#!/bin/bash
+# jv-shot <name>: screenshot of virtual screen :78 to ~/horizon/shots/<name>.png
+mkdir -p ~/horizon/shots; import -display :78 -window root ~/horizon/shots/$1.png && echo ~/horizon/shots/$1.png

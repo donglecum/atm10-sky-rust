@@ -1,0 +1,720 @@
+{
+ "expandedae:exp_crafting_accelerator_128": {
+  "id": "expandedae:exp_crafting_accelerator_128",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_128][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_128k": {
+  "id": "expandedae:exp_crafting_accelerator_128k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_128k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_16": {
+  "id": "expandedae:exp_crafting_accelerator_16",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_16][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_16k": {
+  "id": "expandedae:exp_crafting_accelerator_16k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_16k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_1k": {
+  "id": "expandedae:exp_crafting_accelerator_1k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_1k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_1m": {
+  "id": "expandedae:exp_crafting_accelerator_1m",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_1m][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_2": {
+  "id": "expandedae:exp_crafting_accelerator_2",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_2][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_256": {
+  "id": "expandedae:exp_crafting_accelerator_256",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_256][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_256k": {
+  "id": "expandedae:exp_crafting_accelerator_256k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_256k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_2k": {
+  "id": "expandedae:exp_crafting_accelerator_2k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_2k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_32": {
+  "id": "expandedae:exp_crafting_accelerator_32",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_32][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_32k": {
+  "id": "expandedae:exp_crafting_accelerator_32k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_32k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_4": {
+  "id": "expandedae:exp_crafting_accelerator_4",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_4][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_4k": {
+  "id": "expandedae:exp_crafting_accelerator_4k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_4k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_512": {
+  "id": "expandedae:exp_crafting_accelerator_512",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_512][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_512k": {
+  "id": "expandedae:exp_crafting_accelerator_512k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_512k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_64": {
+  "id": "expandedae:exp_crafting_accelerator_64",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_64][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_64k": {
+  "id": "expandedae:exp_crafting_accelerator_64k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_64k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_8": {
+  "id": "expandedae:exp_crafting_accelerator_8",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_8][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_accelerator_8k": {
+  "id": "expandedae:exp_crafting_accelerator_8k",
+  "state": "CraftingUnitBlock[exp_crafting_accelerator_8k][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_crafting_unit": {
+  "id": "expandedae:exp_crafting_unit",
+  "state": "CraftingUnitBlock[exp_crafting_unit][formed=false,powered=false]",
+  "block_entity": "expandedae:exp_cpus"
+ },
+ "expandedae:exp_io_port": {
+  "id": "expandedae:exp_io_port",
+  "state": "ExpIOPortBlock[exp_io_port][facing=north,powered=false,spin=0]",
+  "block_entity": "expandedae:exp_io_port",
+  "menu": "ae2:ioport",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ },
+ "expandedae:exp_pattern_provider": {
+  "id": "expandedae:exp_pattern_provider",
+  "state": "ExpPatternProviderBlock[exp_pattern_provider][push_direction=all]",
+  "block_entity": "expandedae:exp_pattern_provider",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "up": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "north": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "south": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "west": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ],
+   "east": [
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0,
+    4000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "expandedae:exp_pattern_provider",
+  "slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "player_slots": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   36.0
+  ]
+ }
+}

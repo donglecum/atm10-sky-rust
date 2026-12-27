@@ -1,0 +1,11 @@
+#!/bin/bash
+# reactor-look: after F3+T, build a Powah reactor on the test platform of NORMAL1 and take pictures (half built, finished, menu, idle old one)
+export HZ_PIN=4d72ee1; hz=~/horizon/bin/hz; $hz close >/dev/null 2>&1
+$hz command "/tp @s 306.5 200 304.5 0 25" >/dev/null; sleep 4; $hz command "/fill 303 200 304 309 206 310 minecraft:air" >/dev/null; $hz command "/clear" >/dev/null; $hz command "/give @s powah:reactor_nitro 36" >/dev/null; sleep 1
+$hz select 1 >/dev/null; $hz look-at 306.5 199.99 307.5 >/dev/null; sleep 1; $hz place 306 200 307 | cut -c1-100
+$hz tp 311 201 302 >/dev/null; $hz look-at 306.5 202 307.5 >/dev/null; sleep 4; ~/horizon/bin/hz-shot rl-half; sleep 9; ~/horizon/bin/hz-shot rl-done
+python3 -c "
+from PIL import Image
+o=Image.new('RGB',(1280,1080))
+for i,n in enumerate(('rl-half','rl-done')): o.paste(Image.open('$HOME/horizon/shots/%s.png'%n).convert('RGB').crop((160,90,1120,630)),(0,i*540))
+o.save('$HOME/horizon/shots/rl.png')"

@@ -1,0 +1,40 @@
+# createaddition: 29 of 52 ids missing, 6 exist without the recipe the original has
+
+## Missing ids
+createaddition:accumulator
+createaddition:barbed_wire
+createaddition:bioethanol
+createaddition:bioethanol_bucket
+createaddition:biomass
+createaddition:biomass_pellet
+createaddition:biomass_pellet_block
+createaddition:brass_rod
+createaddition:cake_base
+createaddition:cake_base_baked
+createaddition:chocolate_cake
+createaddition:copper_rod
+createaddition:diamond_grit
+createaddition:diamond_grit_sandpaper
+createaddition:digital_adapter
+createaddition:electrum_amulet
+createaddition:electrum_block
+createaddition:electrum_ingot
+createaddition:electrum_nugget
+createaddition:electrum_rod
+createaddition:electrum_sheet
+createaddition:gold_rod
+createaddition:honey_cake
+createaddition:iron_rod
+createaddition:liquid_blaze_burner
+createaddition:seed_oil
+createaddition:seed_oil_bucket
+createaddition:servo_motor
+createaddition:zinc_sheet
+
+## Exist, but nothing makes them (the original has a recipe)
+createaddition:connector
+createaddition:festive_spool
+createaddition:large_connector
+createaddition:modular_accumulator
+createaddition:redstone_relay
+createaddition:small_light_connector

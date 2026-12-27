@@ -1,0 +1,82 @@
+{
+ "little_big_redstone:black_microchip": {
+  "id": "little_big_redstone:black_microchip",
+  "state": "Block{little_big_redstone:black_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:blue_microchip": {
+  "id": "little_big_redstone:blue_microchip",
+  "state": "Block{little_big_redstone:blue_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:brown_microchip": {
+  "id": "little_big_redstone:brown_microchip",
+  "state": "Block{little_big_redstone:brown_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:cyan_microchip": {
+  "id": "little_big_redstone:cyan_microchip",
+  "state": "Block{little_big_redstone:cyan_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:gray_microchip": {
+  "id": "little_big_redstone:gray_microchip",
+  "state": "Block{little_big_redstone:gray_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:green_microchip": {
+  "id": "little_big_redstone:green_microchip",
+  "state": "Block{little_big_redstone:green_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:light_blue_microchip": {
+  "id": "little_big_redstone:light_blue_microchip",
+  "state": "Block{little_big_redstone:light_blue_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:light_gray_microchip": {
+  "id": "little_big_redstone:light_gray_microchip",
+  "state": "Block{little_big_redstone:light_gray_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:lime_microchip": {
+  "id": "little_big_redstone:lime_microchip",
+  "state": "Block{little_big_redstone:lime_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:magenta_microchip": {
+  "id": "little_big_redstone:magenta_microchip",
+  "state": "Block{little_big_redstone:magenta_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:orange_microchip": {
+  "id": "little_big_redstone:orange_microchip",
+  "state": "Block{little_big_redstone:orange_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:pink_microchip": {
+  "id": "little_big_redstone:pink_microchip",
+  "state": "Block{little_big_redstone:pink_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:purple_microchip": {
+  "id": "little_big_redstone:purple_microchip",
+  "state": "Block{little_big_redstone:purple_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:red_microchip": {
+  "id": "little_big_redstone:red_microchip",
+  "state": "Block{little_big_redstone:red_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:white_microchip": {
+  "id": "little_big_redstone:white_microchip",
+  "state": "Block{little_big_redstone:white_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ },
+ "little_big_redstone:yellow_microchip": {
+  "id": "little_big_redstone:yellow_microchip",
+  "state": "Block{little_big_redstone:yellow_microchip}[down=false,east=false,north=false,south=false,up=false,west=false]",
+  "block_entity": "little_big_redstone:microchip"
+ }
+}

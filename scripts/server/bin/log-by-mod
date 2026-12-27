@@ -1,0 +1,15 @@
+#!/usr/bin/env python3
+"""log-by-mod [mod]: what the engine itself complained about at the last start of `atm10`, by mod (recipes, models, windows); tracker/ours/log/<mod>.md. The first thing to repair: no test sees these."""
+import collections, pathlib, re, sys
+P = pathlib.Path("$REPO/tracker/ours/log"); P.mkdir(parents=True, exist_ok=True)
+L = (pathlib.Path.home() / ".local/share/horizon/instances/atm10/logs/latest.log").read_text(errors="replace").splitlines()
+D = collections.defaultdict(set)
+for l in L:
+    m = re.match(r"\[[\d:]+\] \[[^\]]*/(WARN|ERROR)\]: (.*)", l)
+    if not m or "wgpu" in l: continue
+    t = m[2]; k = re.search(r"\bmod ([a-z0-9_]+):", t) or re.search(r"(?:data|assets)/([a-z0-9_]+)/", t) or re.search(r"\b([a-z0-9_]+):[a-z0-9_/]+", t)
+    D[k[1] if k else "?"].add(t)
+for k, v in D.items(): (P / f"{k}.md").write_text(f"# {k}: complaints of the engine at the last start\n" + "\n".join(sorted(v)) + "\n")
+for k, v in sorted(D.items(), key=lambda e: -len(e[1])):
+    if sys.argv[1:] and k not in sys.argv[1:]: continue
+    print(len(v), k); [print("   ", x[:240]) for x in sorted(v)[:200 if sys.argv[1:] else 0]]

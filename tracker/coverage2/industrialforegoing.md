@@ -1,0 +1,38 @@
+# industrialforegoing: 31 of 123 ids missing, 2 exist without the recipe the original has
+
+## Missing ids
+industrialforegoing:adult_filter
+industrialforegoing:advanced_black_hole_tank
+industrialforegoing:advanced_black_hole_unit
+industrialforegoing:artificial_dye
+industrialforegoing:black_hole_controller
+industrialforegoing:book_manual
+industrialforegoing:common_black_hole_tank
+industrialforegoing:common_black_hole_unit
+industrialforegoing:dark_glass
+industrialforegoing:dye_mixer
+industrialforegoing:energy_field_addon
+industrialforegoing:essence_bucket
+industrialforegoing:fermented_ore_meat_bucket
+industrialforegoing:fortune_addon
+industrialforegoing:infinity_launcher
+industrialforegoing:leaf_shearing
+industrialforegoing:machine_settings_copier
+industrialforegoing:machinehull
+industrialforegoing:mechanical_dirt
+industrialforegoing:pity_black_hole_tank
+industrialforegoing:pity_black_hole_unit
+industrialforegoing:raw_ore_meat_bucket
+industrialforegoing:redstone_inverted
+industrialforegoing:simple_black_hole_tank
+industrialforegoing:simple_black_hole_unit
+industrialforegoing:spores_recreator
+industrialforegoing:straw
+industrialforegoing:supreme_black_hole_tank
+industrialforegoing:supreme_black_hole_unit
+industrialforegoing:tinydryrubber
+industrialforegoing:world_transporter_type
+
+## Exist, but nothing makes them (the original has a recipe)
+industrialforegoing:mycelial_meatallurgic
+industrialforegoing:washing_factory

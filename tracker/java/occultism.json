@@ -1,0 +1,1644 @@
+{
+ "occultism:celestial_chalice": {
+  "id": "occultism:celestial_chalice",
+  "state": "Block{occultism:celestial_chalice}",
+  "block_entity": "occultism:golden_sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:copper_sacrificial_bowl": {
+  "id": "occultism:copper_sacrificial_bowl",
+  "state": "Block{occultism:copper_sacrificial_bowl}[facing=up]",
+  "block_entity": "occultism:sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:dark_copper_sacrificial_bowl": {
+  "id": "occultism:dark_copper_sacrificial_bowl",
+  "state": "Block{occultism:dark_copper_sacrificial_bowl}[facing=up]",
+  "block_entity": "occultism:sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:dark_golden_sacrificial_bowl": {
+  "id": "occultism:dark_golden_sacrificial_bowl",
+  "state": "Block{occultism:dark_golden_sacrificial_bowl}",
+  "block_entity": "occultism:golden_sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:dark_iesnium_sacrificial_bowl": {
+  "id": "occultism:dark_iesnium_sacrificial_bowl",
+  "state": "Block{occultism:dark_iesnium_sacrificial_bowl}",
+  "block_entity": "occultism:golden_sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:dark_sacrificial_bowl": {
+  "id": "occultism:dark_sacrificial_bowl",
+  "state": "Block{occultism:dark_sacrificial_bowl}[facing=up]",
+  "block_entity": "occultism:sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:dark_silver_sacrificial_bowl": {
+  "id": "occultism:dark_silver_sacrificial_bowl",
+  "state": "Block{occultism:dark_silver_sacrificial_bowl}[facing=up]",
+  "block_entity": "occultism:sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:dimensional_battlefield": {
+  "id": "occultism:dimensional_battlefield",
+  "state": "Block{occultism:dimensional_battlefield}[rotation=0]",
+  "block_entity": "occultism:dimensional_battlefield",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 25,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 28,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 28,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 28,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 28,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "occultism:otherworld_butcher",
+  "slots": [
+   [
+    80.0,
+    17.0
+   ],
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    152.0,
+    17.0
+   ],
+   [
+    80.0,
+    35.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    152.0,
+    35.0
+   ],
+   [
+    80.0,
+    53.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ],
+   [
+    152.0,
+    53.0
+   ],
+   [
+    80.0,
+    71.0
+   ],
+   [
+    98.0,
+    71.0
+   ],
+   [
+    116.0,
+    71.0
+   ],
+   [
+    134.0,
+    71.0
+   ],
+   [
+    152.0,
+    71.0
+   ],
+   [
+    80.0,
+    89.0
+   ],
+   [
+    98.0,
+    89.0
+   ],
+   [
+    116.0,
+    89.0
+   ],
+   [
+    134.0,
+    89.0
+   ],
+   [
+    152.0,
+    89.0
+   ],
+   [
+    27.0,
+    37.0
+   ],
+   [
+    40.0,
+    59.0
+   ],
+   [
+    14.0,
+    59.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    111.0
+   ],
+   [
+    152.0,
+    169.0
+   ],
+   36.0
+  ]
+ },
+ "occultism:dimensional_mineshaft": {
+  "id": "occultism:dimensional_mineshaft",
+  "state": "Block{occultism:dimensional_mineshaft}[rotation=0]",
+  "block_entity": "occultism:dimensional_mineshaft",
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "occultism:otherworld_miner",
+  "slots": [
+   [
+    98.0,
+    17.0
+   ],
+   [
+    116.0,
+    17.0
+   ],
+   [
+    134.0,
+    17.0
+   ],
+   [
+    98.0,
+    35.0
+   ],
+   [
+    116.0,
+    35.0
+   ],
+   [
+    134.0,
+    35.0
+   ],
+   [
+    98.0,
+    53.0
+   ],
+   [
+    116.0,
+    53.0
+   ],
+   [
+    134.0,
+    53.0
+   ],
+   [
+    26.0,
+    35.0
+   ]
+  ],
+  "player_slots": [
+   [
+    8.0,
+    84.0
+   ],
+   [
+    152.0,
+    142.0
+   ],
+   36.0
+  ]
+ },
+ "occultism:eldritch_chalice": {
+  "id": "occultism:eldritch_chalice",
+  "state": "Block{occultism:eldritch_chalice}",
+  "block_entity": "occultism:golden_sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:entity_wormhole": {
+  "id": "occultism:entity_wormhole",
+  "state": "Block{occultism:entity_wormhole}[exit_rotation_x=0,exit_rotation_y=0,facing=north]",
+  "block_entity": "occultism:entity_wormhole",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:entity_wormhole_dark": {
+  "id": "occultism:entity_wormhole_dark",
+  "state": "Block{occultism:entity_wormhole_dark}[exit_rotation_x=0,exit_rotation_y=0,facing=north]",
+  "block_entity": "occultism:entity_wormhole",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:golden_sacrificial_bowl": {
+  "id": "occultism:golden_sacrificial_bowl",
+  "state": "Block{occultism:golden_sacrificial_bowl}",
+  "block_entity": "occultism:golden_sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:iesnium_sacrificial_bowl": {
+  "id": "occultism:iesnium_sacrificial_bowl",
+  "state": "Block{occultism:iesnium_sacrificial_bowl}",
+  "block_entity": "occultism:golden_sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:otherplanks_hanging_sign": {
+  "id": "occultism:otherplanks_hanging_sign",
+  "state": "Block{occultism:otherplanks_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "occultism:otherplanks_hanging_sign",
+  "menu": null
+ },
+ "occultism:otherplanks_sign": {
+  "id": "occultism:otherplanks_sign",
+  "state": "Block{occultism:otherplanks_sign}[rotation=0,waterlogged=false]",
+  "block_entity": "occultism:otheplanks_sign",
+  "menu": null
+ },
+ "occultism:otherplanks_wall_hanging_sign": {
+  "id": "occultism:otherplanks_wall_hanging_sign",
+  "state": "Block{occultism:otherplanks_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "occultism:otherplanks_hanging_sign",
+  "menu": null
+ },
+ "occultism:otherplanks_wall_sign": {
+  "id": "occultism:otherplanks_wall_sign",
+  "state": "Block{occultism:otherplanks_wall_sign}[facing=north,waterlogged=false]",
+  "block_entity": "occultism:otheplanks_sign",
+  "menu": null
+ },
+ "occultism:sacrificial_bowl": {
+  "id": "occultism:sacrificial_bowl",
+  "state": "Block{occultism:sacrificial_bowl}[facing=up]",
+  "block_entity": "occultism:sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:silver_sacrificial_bowl": {
+  "id": "occultism:silver_sacrificial_bowl",
+  "state": "Block{occultism:silver_sacrificial_bowl}[facing=up]",
+  "block_entity": "occultism:sacrificial_bowl",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "occultism:spirit_campfire": {
+  "id": "occultism:spirit_campfire",
+  "state": "Block{occultism:spirit_campfire}[facing=north,lit=true,signal_fire=false,waterlogged=false]",
+  "block_entity": "minecraft:campfire",
+  "menu": null
+ },
+ "occultism:stable_wormhole": {
+  "id": "occultism:stable_wormhole",
+  "state": "Block{occultism:stable_wormhole}[facing=north,linked=false]",
+  "block_entity": "occultism:stable_wormhole",
+  "menu": null
+ },
+ "occultism:stable_wormhole_dark": {
+  "id": "occultism:stable_wormhole_dark",
+  "state": "Block{occultism:stable_wormhole_dark}[facing=north,linked=false]",
+  "block_entity": "occultism:stable_wormhole",
+  "menu": null
+ },
+ "occultism:storage_controller": {
+  "id": "occultism:storage_controller",
+  "state": "Block{occultism:storage_controller}",
+  "block_entity": "occultism:storage_controller",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": "occultism:storage_controller",
+  "slots": [
+   [
+    178.0,
+    18.0
+   ],
+   [
+    85.0,
+    0.0
+   ],
+   [
+    103.0,
+    0.0
+   ],
+   [
+    121.0,
+    0.0
+   ],
+   [
+    85.0,
+    18.0
+   ],
+   [
+    103.0,
+    18.0
+   ],
+   [
+    121.0,
+    18.0
+   ],
+   [
+    85.0,
+    36.0
+   ],
+   [
+    103.0,
+    36.0
+   ],
+   [
+    121.0,
+    36.0
+   ],
+   [
+    13.0,
+    18.0
+   ]
+  ],
+  "player_slots": [
+   [
+    56.0,
+    61.0
+   ],
+   [
+    200.0,
+    119.0
+   ],
+   36.0
+  ]
+ },
+ "occultism:storage_controller_dark": {
+  "id": "occultism:storage_controller_dark",
+  "state": "Block{occultism:storage_controller_dark}",
+  "block_entity": "occultism:storage_controller",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": "occultism:storage_controller",
+  "slots": [
+   [
+    178.0,
+    18.0
+   ],
+   [
+    85.0,
+    0.0
+   ],
+   [
+    103.0,
+    0.0
+   ],
+   [
+    121.0,
+    0.0
+   ],
+   [
+    85.0,
+    18.0
+   ],
+   [
+    103.0,
+    18.0
+   ],
+   [
+    121.0,
+    18.0
+   ],
+   [
+    85.0,
+    36.0
+   ],
+   [
+    103.0,
+    36.0
+   ],
+   [
+    121.0,
+    36.0
+   ],
+   [
+    13.0,
+    18.0
+   ]
+  ],
+  "player_slots": [
+   [
+    56.0,
+    61.0
+   ],
+   [
+    200.0,
+    119.0
+   ],
+   36.0
+  ]
+ },
+ "occultism:storage_controller_stabilized": {
+  "id": "occultism:storage_controller_stabilized",
+  "state": "Block{occultism:storage_controller_stabilized}",
+  "block_entity": "occultism:storage_controller",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": "occultism:storage_controller",
+  "slots": [
+   [
+    178.0,
+    18.0
+   ],
+   [
+    85.0,
+    0.0
+   ],
+   [
+    103.0,
+    0.0
+   ],
+   [
+    121.0,
+    0.0
+   ],
+   [
+    85.0,
+    18.0
+   ],
+   [
+    103.0,
+    18.0
+   ],
+   [
+    121.0,
+    18.0
+   ],
+   [
+    85.0,
+    36.0
+   ],
+   [
+    103.0,
+    36.0
+   ],
+   [
+    121.0,
+    36.0
+   ],
+   [
+    13.0,
+    18.0
+   ]
+  ],
+  "player_slots": [
+   [
+    56.0,
+    61.0
+   ],
+   [
+    200.0,
+    119.0
+   ],
+   36.0
+  ]
+ },
+ "occultism:storage_controller_stabilized_dark": {
+  "id": "occultism:storage_controller_stabilized_dark",
+  "state": "Block{occultism:storage_controller_stabilized_dark}",
+  "block_entity": "occultism:storage_controller",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     2147483647.0
+    ]
+   }
+  },
+  "menu": "occultism:storage_controller",
+  "slots": [
+   [
+    178.0,
+    18.0
+   ],
+   [
+    85.0,
+    0.0
+   ],
+   [
+    103.0,
+    0.0
+   ],
+   [
+    121.0,
+    0.0
+   ],
+   [
+    85.0,
+    18.0
+   ],
+   [
+    103.0,
+    18.0
+   ],
+   [
+    121.0,
+    18.0
+   ],
+   [
+    85.0,
+    36.0
+   ],
+   [
+    103.0,
+    36.0
+   ],
+   [
+    121.0,
+    36.0
+   ],
+   [
+    13.0,
+    18.0
+   ]
+  ],
+  "player_slots": [
+   [
+    56.0,
+    61.0
+   ],
+   [
+    200.0,
+    119.0
+   ],
+   36.0
+  ]
+ }
+}

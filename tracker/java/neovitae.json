@@ -1,0 +1,1319 @@
+{
+ "neovitae:alchemy_array": {
+  "id": "neovitae:alchemy_array",
+  "state": "Block{neovitae:alchemy_array}[waterlogged=false]",
+  "block_entity": "neovitae:alchemy_array"
+ },
+ "neovitae:alternator": {
+  "id": "neovitae:alternator",
+  "state": "Block{neovitae:alternator}[active=false,running=false]",
+  "block_entity": "neovitae:dungeon_alternator"
+ },
+ "neovitae:ara_vitae": {
+  "id": "neovitae:ara_vitae",
+  "state": "Block{neovitae:ara_vitae}[facing=north]",
+  "block_entity": "neovitae:ara_vitae",
+  "fluid": {
+   "any": [
+    10000.0,
+    1000.0,
+    1000.0
+   ],
+   "down": [
+    10000.0,
+    1000.0,
+    1000.0
+   ],
+   "up": [
+    10000.0,
+    1000.0,
+    1000.0
+   ],
+   "north": [
+    10000.0,
+    1000.0,
+    1000.0
+   ],
+   "south": [
+    10000.0,
+    1000.0,
+    1000.0
+   ],
+   "west": [
+    10000.0,
+    1000.0,
+    1000.0
+   ],
+   "east": [
+    10000.0,
+    1000.0,
+    1000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "neovitae:athanor": {
+  "id": "neovitae:athanor",
+  "state": "Block{neovitae:athanor}[facing=north,glow=0,lit=true,type=raw]",
+  "block_entity": "neovitae:athanor",
+  "fluid": {
+   "any": [
+    20000.0
+   ],
+   "down": [
+    20000.0
+   ],
+   "up": [
+    20000.0
+   ],
+   "north": [
+    20000.0
+   ],
+   "south": [
+    20000.0
+   ],
+   "west": [
+    20000.0
+   ],
+   "east": [
+    20000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 14,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     1.0,
+     1.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "neovitae:aug_shaped_charge": {
+  "id": "neovitae:aug_shaped_charge",
+  "state": "Block{neovitae:aug_shaped_charge}[attached=up]",
+  "block_entity": "neovitae:shaped_explosive"
+ },
+ "neovitae:blood_battery": {
+  "id": "neovitae:blood_battery",
+  "state": "Block{neovitae:blood_battery}",
+  "block_entity": "neovitae:blood_battery",
+  "energy": {
+   "any": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "down": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "up": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "north": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "south": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "west": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   },
+   "east": {
+    "max": 10000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 100000
+   }
+  }
+ },
+ "neovitae:blood_light": {
+  "id": "neovitae:blood_light",
+  "state": "Block{neovitae:blood_light}[brightness=15,powered=true,waterlogged=false]",
+  "block_entity": "neovitae:blood_light"
+ },
+ "neovitae:blood_tank": {
+  "id": "neovitae:blood_tank",
+  "state": "Block{neovitae:blood_tank}",
+  "block_entity": "neovitae:blood_tank",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "down": [
+    1000.0
+   ],
+   "up": [
+    1000.0
+   ],
+   "north": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ],
+   "west": [
+    1000.0
+   ],
+   "east": [
+    1000.0
+   ]
+  }
+ },
+ "neovitae:crystallarium_maleficum": {
+  "id": "neovitae:crystallarium_maleficum",
+  "state": "Block{neovitae:crystallarium_maleficum}",
+  "block_entity": "neovitae:crystallarium_maleficum"
+ },
+ "neovitae:deforester_charge": {
+  "id": "neovitae:deforester_charge",
+  "state": "Block{neovitae:deforester_charge}[attached=up]",
+  "block_entity": "neovitae:deforester_charge"
+ },
+ "neovitae:demon_lantern": {
+  "id": "neovitae:demon_lantern",
+  "state": "Block{neovitae:demon_lantern}[hanging=false,waterlogged=false]",
+  "block_entity": "neovitae:demon_lantern"
+ },
+ "neovitae:dungeon_controller": {
+  "id": "neovitae:dungeon_controller",
+  "state": "Block{neovitae:dungeon_controller}",
+  "block_entity": "neovitae:dungeon_controller"
+ },
+ "neovitae:dungeon_seal": {
+  "id": "neovitae:dungeon_seal",
+  "state": "Block{neovitae:dungeon_seal}[special=false]",
+  "block_entity": "neovitae:dungeon_seal"
+ },
+ "neovitae:ethereal_mimic": {
+  "id": "neovitae:ethereal_mimic",
+  "state": "Block{neovitae:ethereal_mimic}",
+  "block_entity": "neovitae:mimic"
+ },
+ "neovitae:fungal_charge": {
+  "id": "neovitae:fungal_charge",
+  "state": "Block{neovitae:fungal_charge}[attached=up]",
+  "block_entity": "neovitae:fungal_charge"
+ },
+ "neovitae:hellfire_forge": {
+  "id": "neovitae:hellfire_forge",
+  "state": "Block{neovitae:hellfire_forge}",
+  "block_entity": "neovitae:hellfire_forge",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "neovitae:imperfect_ritual_stone": {
+  "id": "neovitae:imperfect_ritual_stone",
+  "state": "Block{neovitae:imperfect_ritual_stone}",
+  "block_entity": "neovitae:imperfect_ritual_stone"
+ },
+ "neovitae:incense_altar": {
+  "id": "neovitae:incense_altar",
+  "state": "Block{neovitae:incense_altar}",
+  "block_entity": "neovitae:incense_altar"
+ },
+ "neovitae:input_routing_node": {
+  "id": "neovitae:input_routing_node",
+  "state": "Block{neovitae:input_routing_node}[down=true,east=false,north=false,south=false,tint=none,up=false,west=false]",
+  "block_entity": "neovitae:input_routing_node"
+ },
+ "neovitae:inversion_pillar": {
+  "id": "neovitae:inversion_pillar",
+  "state": "Block{neovitae:inversion_pillar}[accent=default,rift_return=false]",
+  "block_entity": "neovitae:inversion_pillar"
+ },
+ "neovitae:inverted_master_ritual_stone": {
+  "id": "neovitae:inverted_master_ritual_stone",
+  "state": "Block{neovitae:inverted_master_ritual_stone}[facing=north]",
+  "block_entity": "neovitae:master_ritual_stone"
+ },
+ "neovitae:master_ritual_stone": {
+  "id": "neovitae:master_ritual_stone",
+  "state": "Block{neovitae:master_ritual_stone}[facing=north]",
+  "block_entity": "neovitae:master_ritual_stone"
+ },
+ "neovitae:master_routing_node": {
+  "id": "neovitae:master_routing_node",
+  "state": "Block{neovitae:master_routing_node}[down=true,east=false,north=false,south=false,tint=none,up=false,west=false]",
+  "block_entity": "neovitae:master_routing_node"
+ },
+ "neovitae:mimic": {
+  "id": "neovitae:mimic",
+  "state": "Block{neovitae:mimic}",
+  "block_entity": "neovitae:mimic"
+ },
+ "neovitae:omni_routing_node": {
+  "id": "neovitae:omni_routing_node",
+  "state": "Block{neovitae:omni_routing_node}[tint=none]",
+  "block_entity": "neovitae:omni_routing_node"
+ },
+ "neovitae:orb_filling_link": {
+  "id": "neovitae:orb_filling_link",
+  "state": "Block{neovitae:orb_filling_link}[facing=north]",
+  "block_entity": "neovitae:orb_filling_link",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "neovitae:output_routing_node": {
+  "id": "neovitae:output_routing_node",
+  "state": "Block{neovitae:output_routing_node}[down=true,east=false,north=false,south=false,tint=none,up=false,west=false]",
+  "block_entity": "neovitae:output_routing_node"
+ },
+ "neovitae:phantom_bridge": {
+  "id": "neovitae:phantom_bridge",
+  "state": "Block{neovitae:phantom_bridge}",
+  "block_entity": "neovitae:phantom_bridge"
+ },
+ "neovitae:raw_spiritus_crystal": {
+  "id": "neovitae:raw_spiritus_crystal",
+  "state": "Block{neovitae:raw_spiritus_crystal}[age=0,attached=up]",
+  "block_entity": "neovitae:spiritus_crystal"
+ },
+ "neovitae:ritual_anchor": {
+  "id": "neovitae:ritual_anchor",
+  "state": "Block{neovitae:ritual_anchor}[aura=dormant]",
+  "block_entity": "neovitae:ritual_anchor"
+ },
+ "neovitae:routing_conduit": {
+  "id": "neovitae:routing_conduit",
+  "state": "Block{neovitae:routing_conduit}[down=true,east=false,north=false,south=false,tint=none,up=false,west=false]",
+  "block_entity": "neovitae:routing_conduit"
+ },
+ "neovitae:sanguine_crafter": {
+  "id": "neovitae:sanguine_crafter",
+  "state": "Block{neovitae:sanguine_crafter}[active=false,facing=north,formed=false]",
+  "block_entity": "neovitae:sanguine_crafter",
+  "items": {
+   "any": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "neovitae:shaped_charge": {
+  "id": "neovitae:shaped_charge",
+  "state": "Block{neovitae:shaped_charge}[attached=up]",
+  "block_entity": "neovitae:shaped_explosive"
+ },
+ "neovitae:spatial_rift": {
+  "id": "neovitae:spatial_rift",
+  "state": "Block{neovitae:spatial_rift}",
+  "block_entity": "neovitae:spatial_rift"
+ },
+ "neovitae:spectral_block": {
+  "id": "neovitae:spectral_block",
+  "state": "Block{neovitae:spectral_block}",
+  "block_entity": "neovitae:spectral_block"
+ },
+ "neovitae:spike_trap": {
+  "id": "neovitae:spike_trap",
+  "state": "Block{neovitae:spike_trap}[active=false,facing=up]",
+  "block_entity": "neovitae:spike_trap"
+ },
+ "neovitae:spira_infernalis": {
+  "id": "neovitae:spira_infernalis",
+  "state": "Block{neovitae:spira_infernalis}",
+  "block_entity": "neovitae:spira_infernalis"
+ },
+ "neovitae:spirit_accumulator": {
+  "id": "neovitae:spirit_accumulator",
+  "state": "Block{neovitae:spirit_accumulator}",
+  "block_entity": "neovitae:spirit_accumulator"
+ },
+ "neovitae:spirit_cache": {
+  "id": "neovitae:spirit_cache",
+  "state": "Block{neovitae:spirit_cache}[facing=north]",
+  "block_entity": "neovitae:spirit_cache",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "neovitae:spiritus_invictus_crystal": {
+  "id": "neovitae:spiritus_invictus_crystal",
+  "state": "Block{neovitae:spiritus_invictus_crystal}[age=0,attached=up]",
+  "block_entity": "neovitae:spiritus_crystal"
+ },
+ "neovitae:spiritus_nihilum_crystal": {
+  "id": "neovitae:spiritus_nihilum_crystal",
+  "state": "Block{neovitae:spiritus_nihilum_crystal}[age=0,attached=up]",
+  "block_entity": "neovitae:spiritus_crystal"
+ },
+ "neovitae:spiritus_ruina_crystal": {
+  "id": "neovitae:spiritus_ruina_crystal",
+  "state": "Block{neovitae:spiritus_ruina_crystal}[age=0,attached=up]",
+  "block_entity": "neovitae:spiritus_crystal"
+ },
+ "neovitae:spiritus_vindicta_crystal": {
+  "id": "neovitae:spiritus_vindicta_crystal",
+  "state": "Block{neovitae:spiritus_vindicta_crystal}[age=0,attached=up]",
+  "block_entity": "neovitae:spiritus_crystal"
+ },
+ "neovitae:tabula_vitae": {
+  "id": "neovitae:tabula_vitae",
+  "state": "Block{neovitae:tabula_vitae}[direction=north,invisible=false]",
+  "block_entity": "neovitae:tabula_vitae",
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "neovitae:teleposer": {
+  "id": "neovitae:teleposer",
+  "state": "Block{neovitae:teleposer}",
+  "block_entity": "neovitae:teleposer"
+ },
+ "neovitae:vas_maleficum": {
+  "id": "neovitae:vas_maleficum",
+  "state": "Block{neovitae:vas_maleficum}",
+  "block_entity": "neovitae:vas_maleficum",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "neovitae:veinmine_charge": {
+  "id": "neovitae:veinmine_charge",
+  "state": "Block{neovitae:veinmine_charge}[attached=up]",
+  "block_entity": "neovitae:veinmine_charge"
+ },
+ "neovitae:vitae_link": {
+  "id": "neovitae:vitae_link",
+  "state": "Block{neovitae:vitae_link}[facing=north]",
+  "block_entity": "neovitae:vitae_link",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ }
+}

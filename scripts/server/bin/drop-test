@@ -1,0 +1,6 @@
+#!/bin/bash
+# drop-test <block>...: in the running game: puts 7 iron into the block, breaks it, picks up, says how many came back (more = doubled, fewer = lost)
+export HZ_PIN=4d72ee1; hz=~/horizon/bin/hz; c(){ $hz command "$1" | cut -c1-${2:-200}; }
+c "/gamemode survival" >/dev/null; c "/fill -2 120 -8 4 124 6 minecraft:air" >/dev/null
+for b in "$@"; do c "/kill @e[type=minecraft:item]" >/dev/null; c "/clear" >/dev/null; $hz tp 0.5 120 -1.5 >/dev/null; c "/setblock 0 120 -5 minecraft:air" >/dev/null; c "/setblock 0 120 -5 $b" >/dev/null; k=0; for s in 0 1 2 3 4 5 6; do c "/item replace block 0 120 -5 container.$s with minecraft:raw_iron 1" | grep -q eplaced && k=$((k+1)); done
+sleep .6; c "/setblock 0 120 -5 minecraft:air destroy" >/dev/null; sleep .9; for p in "0.5 120 -4.5" "0.9 120 -4.1" "0.1 120 -4.9" "1.2 120 -4.5" "-0.3 120 -4.5"; do $hz tp $p >/dev/null; sleep .5; done; echo "$b put $k back: $(c "/clear @s minecraft:raw_iron" | grep -oE "Removed [0-9]+|No items")"; done; c "/gamemode creative" >/dev/null; $hz tp 0.5 120 -3 >/dev/null

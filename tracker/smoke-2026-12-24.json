@@ -1,0 +1,4101 @@
+{
+ "additional_lights": {
+  "problems": [
+   "[Render thread/ERROR]: recipes: invalid ingredient (unresolved tag or malformed input): \"#ad_astra:oil\"",
+   "[Render thread/ERROR]: recipes: invalid ingredient (unresolved tag or malformed input): \"#minecraft:convertible_to_mud\""
+  ],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "allthecompressed": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "alltheores": {
+  "problems": [],
+  "blocks": [
+   31,
+   31
+  ],
+  "menus": 0,
+  "items": [
+   36,
+   36
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "chipped": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   12,
+   12
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "connectedglass": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "dyenamics": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   18,
+   18
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "factory_blocks": {
+  "problems": [],
+  "blocks": [
+   25,
+   25
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "luminax": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwbridges": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwdoors": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   12,
+   12
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwfences": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwholidays": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwpaths": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwroofs": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwstairs": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwtrpdoors": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 0,
+  "items": [
+   12,
+   12
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mifa": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   19,
+   19
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pamhc2foodextended": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "regions_unexplored": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "silentgems": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 0,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "simplylight": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "xtonesreworked": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "actuallyadditions": {
+  "problems": [],
+  "blocks": [
+   29,
+   29
+  ],
+  "menus": 0,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ad_astra": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 0,
+  "items": [
+   39,
+   39
+  ],
+  "entities": [
+   12,
+   12
+  ]
+ },
+ "ad_astra_giselle_addon": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 1,
+  "items": [
+   12,
+   12
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "advanced_ae": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 1,
+  "items": [
+   26,
+   26
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "advancedperipherals": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 0,
+  "items": [
+   23,
+   23
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ae2_horizon": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 3,
+  "items": [
+   39,
+   39
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ae2importexportcard": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   3,
+   3
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ae2netanalyser": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ae2wtlib": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "aeinfinitybooster": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "aether": {
+  "problems": [],
+  "blocks": [
+   33,
+   33
+  ],
+  "menus": 0,
+  "items": [
+   33,
+   33
+  ],
+  "entities": [
+   30,
+   30
+  ]
+ },
+ "akashictome": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "allthearcanistgear": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   12,
+   12
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "allthemodium": {
+  "problems": [],
+  "blocks": [
+   33,
+   33
+  ],
+  "menus": 0,
+  "items": [
+   29,
+   29
+  ],
+  "entities": [
+   1,
+   1
+  ]
+ },
+ "allthetweaks": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 0,
+  "items": [
+   13,
+   13
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "allthewizardgear": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   15,
+   15
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "amendments": {
+  "problems": [],
+  "blocks": [
+   32,
+   32
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "apotheosis": {
+  "problems": [],
+  "blocks": [
+   9,
+   9
+  ],
+  "menus": 4,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "apothic_enchanting": {
+  "problems": [],
+  "blocks": [
+   31,
+   31
+  ],
+  "menus": 1,
+  "items": [
+   22,
+   22
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "appflux": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "appmek": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   12,
+   12
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "aquaculture": {
+  "problems": [],
+  "blocks": [
+   11,
+   11
+  ],
+  "menus": 0,
+  "items": [
+   39,
+   39
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_additions": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 0,
+  "items": [
+   33,
+   33
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_controle": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   11,
+   11
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_creo": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_elemancy": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   36,
+   36
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_elemental": {
+  "problems": [],
+  "blocks": [
+   33,
+   33
+  ],
+  "menus": 0,
+  "items": [
+   37,
+   37
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_nouveau": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   35,
+   35
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_ocultas": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ars_technica": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 0,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "arseng": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   14,
+   14
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "artifacts": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   32,
+   32
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "astralsorcery": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 1,
+  "items": [
+   27,
+   27
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "atmcompat": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   6,
+   6
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "auroral": {
+  "problems": [],
+  "blocks": [
+   12,
+   12
+  ],
+  "menus": 0,
+  "items": [
+   31,
+   31
+  ],
+  "entities": [
+   2,
+   2
+  ]
+ },
+ "bellsandwhistles": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "bhc": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "bibliobiomes": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "bibliocraft": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 1,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "bibliowoods": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "bigreactors": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 0,
+  "items": [
+   15,
+   15
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "biomeswevegone": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   28,
+   28
+  ],
+  "entities": [
+   3,
+   3
+  ]
+ },
+ "botanypots": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 6,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "buildinggadgets2": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 1,
+  "items": [
+   7,
+   7
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "cabletiers": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 6,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "cataclysm": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 0,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   40,
+   40
+  ]
+ },
+ "charginggadgets": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "chisel": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "chromacarvings": {
+  "problems": [],
+  "blocks": [
+   24,
+   24
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "cloudglass": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "cobblegengalore": {
+  "problems": [],
+  "blocks": [
+   7,
+   7
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "comforts": {
+  "problems": [],
+  "blocks": [
+   33,
+   33
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "compactmachines": {
+  "problems": [],
+  "blocks": [
+   5,
+   5
+  ],
+  "menus": 0,
+  "items": [
+   3,
+   3
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "computercraft": {
+  "problems": [],
+  "blocks": [
+   14,
+   14
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "constructionstick": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   10,
+   10
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "cookingforblockheads": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 3,
+  "items": [
+   6,
+   6
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "copycats": {
+  "problems": [],
+  "blocks": [
+   23,
+   23
+  ],
+  "menus": 5,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "crafting_on_a_stick": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "create_aquatic_ambitions": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "create_dragons_plus": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "create_hypertube": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "create_rs": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "createaddition": {
+  "problems": [],
+  "blocks": [
+   6,
+   6
+  ],
+  "menus": 0,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "creeperoverhaul": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   16,
+   16
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "crystalix": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "deeperdarker": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "dimstorage": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 2,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "disenchanting_table": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "domum_ornamentum": {
+  "problems": [],
+  "blocks": [
+   34,
+   34
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "draconicevolution": {
+  "problems": [],
+  "blocks": [
+   26,
+   26
+  ],
+  "menus": 1,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   3,
+   3
+  ]
+ },
+ "dummmmmmy": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   1,
+   1
+  ]
+ },
+ "dyenamicsandfriends": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 0,
+  "items": [
+   18,
+   18
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "dysoncubeproject": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 1,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "easy_villagers": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 4,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "elevatorid": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 6,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "enderdrives": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   20,
+   20
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "enderio": {
+  "problems": [],
+  "blocks": [
+   9,
+   9
+  ],
+  "menus": 5,
+  "items": [
+   25,
+   25
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "endermanoverhaul": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   13,
+   13
+  ]
+ },
+ "enderstorage": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "energymeter": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "entangled": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "eternal_starlight": {
+  "problems": [],
+  "blocks": [
+   22,
+   22
+  ],
+  "menus": 0,
+  "items": [
+   8,
+   8
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "everythingcopper": {
+  "problems": [],
+  "blocks": [
+   34,
+   34
+  ],
+  "menus": 0,
+  "items": [
+   32,
+   32
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "evilcraft": {
+  "problems": [],
+  "blocks": [
+   32,
+   32
+  ],
+  "menus": 2,
+  "items": [
+   23,
+   23
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "expandedae": {
+  "problems": [],
+  "blocks": [
+   25,
+   25
+  ],
+  "menus": 5,
+  "items": [
+   7,
+   7
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "explorerscompass": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "extended_industrialization": {
+  "problems": [],
+  "blocks": [
+   27,
+   27
+  ],
+  "menus": 0,
+  "items": [
+   27,
+   27
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "extendedae": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 0,
+  "items": [
+   23,
+   23
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "extradisks": {
+  "problems": [],
+  "blocks": [
+   14,
+   14
+  ],
+  "menus": 1,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "extrastorage": {
+  "problems": [],
+  "blocks": [
+   14,
+   14
+  ],
+  "menus": 2,
+  "items": [
+   18,
+   18
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "farmersdelight": {
+  "problems": [],
+  "blocks": [
+   32,
+   32
+  ],
+  "menus": 3,
+  "items": [
+   30,
+   30
+  ],
+  "entities": [
+   1,
+   1
+  ]
+ },
+ "farmingforblockheads": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 0,
+  "items": [
+   3,
+   3
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "fireproofboats": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "fluxnetworks": {
+  "problems": [],
+  "blocks": [
+   7,
+   7
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "forbidden_arcanus": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 1,
+  "items": [
+   38,
+   38
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "framedblocks": {
+  "problems": [],
+  "blocks": [
+   28,
+   28
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ftbquests": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "functionalstorage": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 5,
+  "items": [
+   14,
+   14
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "gateways": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "generatorgalore": {
+  "problems": [],
+  "blocks": [
+   23,
+   23
+  ],
+  "menus": 4,
+  "items": [
+   14,
+   14
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "glassential": {
+  "problems": [],
+  "blocks": [
+   31,
+   31
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "gmut": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "handcrafted": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   18,
+   18
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "herbsandharvest": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 0,
+  "items": [
+   39,
+   39
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "hostilenetworks": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   8,
+   8
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "iceandfire": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   18,
+   18
+  ],
+  "entities": [
+   1,
+   1
+  ]
+ },
+ "immeng": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "immersiveengineering": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 1,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   4,
+   4
+  ]
+ },
+ "industrialforegoing": {
+  "problems": [],
+  "blocks": [
+   24,
+   24
+  ],
+  "menus": 0,
+  "items": [
+   29,
+   29
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "industrialforegoingsouls": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "industrialization_overdrive": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "integratedcrafting": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "integrateddynamics": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 0,
+  "items": [
+   17,
+   17
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "integratedscripting": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 1,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "integratedterminals": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 2,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "integratedtunnels": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   22,
+   22
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "interdimensionalwirelesstransmitter": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 6,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ironfurnaces": {
+  "problems": [],
+  "blocks": [
+   12,
+   12
+  ],
+  "menus": 2,
+  "items": [
+   22,
+   22
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "ironjetpacks": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "irons_jewelry": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   11,
+   11
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "irons_spellbooks": {
+  "problems": [],
+  "blocks": [
+   29,
+   29
+  ],
+  "menus": 0,
+  "items": [
+   36,
+   36
+  ],
+  "entities": [
+   68,
+   61
+  ]
+ },
+ "itemcollectors": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "justdirethings": {
+  "problems": [],
+  "blocks": [
+   9,
+   9
+  ],
+  "menus": 1,
+  "items": [
+   17,
+   17
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "laserbridges": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 3,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "laserio": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "little_big_redstone": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 0,
+  "items": [
+   37,
+   37
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "livingthings": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   26,
+   26
+  ],
+  "entities": [
+   10,
+   10
+  ]
+ },
+ "logisticsnetworks": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "lootr": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mahoutsukai": {
+  "problems": [],
+  "blocks": [
+   31,
+   31
+  ],
+  "menus": 0,
+  "items": [
+   27,
+   27
+  ],
+  "entities": [
+   4,
+   4
+  ]
+ },
+ "mcwfurnitures": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 4,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwlights": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mcwwindows": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "measurements": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "megacells": {
+  "problems": [],
+  "blocks": [
+   15,
+   15
+  ],
+  "menus": 1,
+  "items": [
+   32,
+   32
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mekanism": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 0,
+  "items": [
+   37,
+   37
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mekanismcovers": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mekanismgenerators": {
+  "problems": [],
+  "blocks": [
+   21,
+   21
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mekanismtools": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   36,
+   36
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mekanisticrouters": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mekmm": {
+  "problems": [],
+  "blocks": [
+   9,
+   9
+  ],
+  "menus": 1,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "merequester": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "merrymaking": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   30,
+   30
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mffs": {
+  "problems": [],
+  "blocks": [
+   6,
+   6
+  ],
+  "menus": 3,
+  "items": [
+   21,
+   21
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "minecolonies": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   1,
+   1
+  ]
+ },
+ "mininggadgets": {
+  "problems": [],
+  "blocks": [
+   3,
+   3
+  ],
+  "menus": 1,
+  "items": [
+   27,
+   27
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mob_grinding_utils": {
+  "problems": [],
+  "blocks": [
+   20,
+   20
+  ],
+  "menus": 0,
+  "items": [
+   26,
+   26
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "modern_industrialization": {
+  "problems": [],
+  "blocks": [
+   37,
+   37
+  ],
+  "menus": 0,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "moderndynamics": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "modularbees": {
+  "problems": [],
+  "blocks": [
+   21,
+   21
+  ],
+  "menus": 0,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "modularrouters": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   22,
+   22
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "morered": {
+  "problems": [],
+  "blocks": [
+   21,
+   21
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "multipiston": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mysticalagradditions": {
+  "problems": [],
+  "blocks": [
+   23,
+   23
+  ],
+  "menus": 0,
+  "items": [
+   33,
+   33
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "mysticalagriculture": {
+  "problems": [],
+  "blocks": [
+   30,
+   30
+  ],
+  "menus": 0,
+  "items": [
+   31,
+   31
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "naturesaura": {
+  "problems": [],
+  "blocks": [
+   15,
+   15
+  ],
+  "menus": 0,
+  "items": [
+   8,
+   8
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "naturescompass": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "neovitae": {
+  "problems": [],
+  "blocks": [
+   25,
+   25
+  ],
+  "menus": 1,
+  "items": [
+   10,
+   10
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "not_enough_glyphs": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   27,
+   27
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "occultism": {
+  "problems": [],
+  "blocks": [
+   14,
+   31
+  ],
+  "menus": 0,
+  "items": [
+   33,
+   36
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "occultism_horizon": {
+  "problems": [],
+  "blocks": [
+   32,
+   32
+  ],
+  "menus": 0,
+  "items": [
+   38,
+   38
+  ],
+  "entities": [
+   6,
+   6
+  ]
+ },
+ "oritech": {
+  "problems": [],
+  "blocks": [
+   28,
+   28
+  ],
+  "menus": 0,
+  "items": [
+   24,
+   24
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pamhc2crops": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 0,
+  "items": [
+   36,
+   36
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pamhc2foodcore": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pamhc2trees": {
+  "problems": [],
+  "blocks": [
+   34,
+   34
+  ],
+  "menus": 0,
+  "items": [
+   28,
+   28
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pipez": {
+  "problems": [],
+  "blocks": [
+   5,
+   5
+  ],
+  "menus": 4,
+  "items": [
+   7,
+   7
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pneumaticcraft": {
+  "problems": [],
+  "blocks": [
+   7,
+   7
+  ],
+  "menus": 0,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pocketstorage": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "potionsmaster": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 1,
+  "items": [
+   37,
+   37
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "powah": {
+  "problems": [],
+  "blocks": [
+   36,
+   36
+  ],
+  "menus": 4,
+  "items": [
+   37,
+   37
+  ],
+  "entities": [
+   1,
+   1
+  ]
+ },
+ "productivebees": {
+  "problems": [],
+  "blocks": [
+   33,
+   33
+  ],
+  "menus": 0,
+  "items": [
+   32,
+   32
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "productivemetalworks": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 1,
+  "items": [
+   10,
+   10
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "productivetrees": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 1,
+  "items": [
+   35,
+   35
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "pylons": {
+  "problems": [],
+  "blocks": [
+   5,
+   5
+  ],
+  "menus": 2,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "quarryplus": {
+  "problems": [],
+  "blocks": [
+   8,
+   8
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "railcraft": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   35,
+   35
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rangedpumps": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rechiseled": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rechiseledcreate": {
+  "problems": [],
+  "blocks": [
+   35,
+   35
+  ],
+  "menus": 2,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "redstonepen": {
+  "problems": [],
+  "blocks": [
+   6,
+   6
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "refinedfluidsubstitution": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "refinedstorage": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 4,
+  "items": [
+   22,
+   22
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "refinedstorage_mekanism_integration": {
+  "problems": [],
+  "blocks": [
+   5,
+   5
+  ],
+  "menus": 0,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "refinedstorage_quartz_arsenal": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "refinedtypes": {
+  "problems": [],
+  "blocks": [
+   31,
+   31
+  ],
+  "menus": 1,
+  "items": [
+   29,
+   29
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "refurbished_furniture": {
+  "problems": [],
+  "blocks": [
+   38,
+   38
+  ],
+  "menus": 1,
+  "items": [
+   23,
+   23
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "relics": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   25,
+   25
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "reliquary": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   29,
+   29
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "reliquified_artifacts": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "restrictions": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rftoolsbase": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   9,
+   9
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rftoolsbuilder": {
+  "problems": [],
+  "blocks": [
+   11,
+   11
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rftoolspower": {
+  "problems": [],
+  "blocks": [
+   16,
+   16
+  ],
+  "menus": 3,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rftoolsstorage": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 0,
+  "items": [
+   3,
+   3
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rftoolsutility": {
+  "problems": [],
+  "blocks": [
+   24,
+   24
+  ],
+  "menus": 0,
+  "items": [
+   22,
+   22
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rootsclassic": {
+  "problems": [],
+  "blocks": [
+   17,
+   17
+  ],
+  "menus": 0,
+  "items": [
+   24,
+   24
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "rsinsertexportupgrade": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "sawmill": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "securitycraft": {
+  "problems": [],
+  "blocks": [
+   33,
+   33
+  ],
+  "menus": 0,
+  "items": [
+   8,
+   8
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "sfm": {
+  "problems": [],
+  "blocks": [
+   14,
+   14
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "sgearmetalworks": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   36,
+   36
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "shrink": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "silentgear": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   35,
+   35
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "simplemagnets": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "solcarrot": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "sophisticatedcore": {
+  "problems": [],
+  "blocks": [
+   27,
+   27
+  ],
+  "menus": 1,
+  "items": [
+   40,
+   40
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "sophisticatedstorageinmotion": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "starbunclemania": {
+  "problems": [],
+  "blocks": [
+   11,
+   11
+  ],
+  "menus": 0,
+  "items": [
+   24,
+   24
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "stepcrafter": {
+  "problems": [],
+  "blocks": [
+   2,
+   2
+  ],
+  "menus": 1,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "stevescarts": {
+  "problems": [],
+  "blocks": [
+   30,
+   30
+  ],
+  "menus": 0,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "storagedelight": {
+  "problems": [],
+  "blocks": [
+   34,
+   34
+  ],
+  "menus": 4,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "supplementaries": {
+  "problems": [],
+  "blocks": [
+   39,
+   39
+  ],
+  "menus": 0,
+  "items": [
+   26,
+   26
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "sushigocrafting": {
+  "problems": [],
+  "blocks": [
+   14,
+   14
+  ],
+  "menus": 0,
+  "items": [
+   30,
+   30
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "tempad": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   8,
+   8
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "theurgy": {
+  "problems": [],
+  "blocks": [
+   25,
+   25
+  ],
+  "menus": 0,
+  "items": [
+   39,
+   39
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "tiab": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "tombstone": {
+  "problems": [],
+  "blocks": [
+   34,
+   34
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "toolbelt": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "torchmaster": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "transfer_labels": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "trashcans": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 2,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "treetap": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 0,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "trophymanager": {
+  "problems": [],
+  "blocks": [
+   1,
+   1
+  ],
+  "menus": 0,
+  "items": [
+   1,
+   1
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "undergarden": {
+  "problems": [],
+  "blocks": [
+   27,
+   27
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "universalgrid": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   2,
+   2
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "utilitarian": {
+  "problems": [],
+  "blocks": [
+   26,
+   26
+  ],
+  "menus": 0,
+  "items": [
+   6,
+   6
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "utilityvest": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   5,
+   5
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "variantsandventures": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   4,
+   4
+  ]
+ },
+ "waystones": {
+  "problems": [],
+  "blocks": [
+   22,
+   22
+  ],
+  "menus": 2,
+  "items": [
+   13,
+   13
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "wirelesschargers": {
+  "problems": [],
+  "blocks": [
+   4,
+   4
+  ],
+  "menus": 4,
+  "items": [
+   0,
+   0
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "wstweaks": {
+  "problems": [],
+  "blocks": [
+   0,
+   0
+  ],
+  "menus": 0,
+  "items": [
+   4,
+   4
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "xnet": {
+  "problems": [],
+  "blocks": [
+   24,
+   24
+  ],
+  "menus": 3,
+  "items": [
+   23,
+   23
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "xycraft_machines": {
+  "problems": [],
+  "blocks": [
+   22,
+   22
+  ],
+  "menus": 0,
+  "items": [
+   34,
+   34
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ },
+ "xycraft_world": {
+  "problems": [],
+  "blocks": [
+   40,
+   40
+  ],
+  "menus": 0,
+  "items": [
+   8,
+   8
+  ],
+  "entities": [
+   0,
+   0
+  ]
+ }
+}

@@ -1,0 +1,4840 @@
+{
+ "securitycraft:alarm": {
+  "id": "securitycraft:alarm",
+  "state": "Block{securitycraft:alarm}[facing=up,lit=false,waterlogged=false]",
+  "block_entity": "securitycraft:alarm"
+ },
+ "securitycraft:ancient_debris_mine": {
+  "id": "securitycraft:ancient_debris_mine",
+  "state": "Block{securitycraft:ancient_debris_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:blast_furnace_mine": {
+  "id": "securitycraft:blast_furnace_mine",
+  "state": "Block{securitycraft:blast_furnace_mine}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:block_change_detector": {
+  "id": "securitycraft:block_change_detector",
+  "state": "Block{securitycraft:block_change_detector}[face=floor,facing=north,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:block_change_detector"
+ },
+ "securitycraft:block_pocket_manager": {
+  "id": "securitycraft:block_pocket_manager",
+  "state": "Block{securitycraft:block_pocket_manager}[facing=north]",
+  "block_entity": "securitycraft:block_pocket_manager",
+  "items": {
+   "any": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 56,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:block_pocket_wall": {
+  "id": "securitycraft:block_pocket_wall",
+  "state": "Block{securitycraft:block_pocket_wall}[see_through=true,solid=false]",
+  "block_entity": "securitycraft:block_pocket"
+ },
+ "securitycraft:bouncing_betty": {
+  "id": "securitycraft:bouncing_betty",
+  "state": "Block{securitycraft:bouncing_betty}[deactivated=false,waterlogged=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:cage_trap": {
+  "id": "securitycraft:cage_trap",
+  "state": "Block{securitycraft:cage_trap}[deactivated=false,waterlogged=false]",
+  "block_entity": "securitycraft:cage_trap"
+ },
+ "securitycraft:claymore": {
+  "id": "securitycraft:claymore",
+  "state": "Block{securitycraft:claymore}[deactivated=false,facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:claymore",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "securitycraft:coal_mine": {
+  "id": "securitycraft:coal_mine",
+  "state": "Block{securitycraft:coal_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:cobbled_deepslate_mine": {
+  "id": "securitycraft:cobbled_deepslate_mine",
+  "state": "Block{securitycraft:cobbled_deepslate_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:cobblestone_mine": {
+  "id": "securitycraft:cobblestone_mine",
+  "state": "Block{securitycraft:cobblestone_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:copper_mine": {
+  "id": "securitycraft:copper_mine",
+  "state": "Block{securitycraft:copper_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_coal_mine": {
+  "id": "securitycraft:deepslate_coal_mine",
+  "state": "Block{securitycraft:deepslate_coal_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_copper_mine": {
+  "id": "securitycraft:deepslate_copper_mine",
+  "state": "Block{securitycraft:deepslate_copper_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_diamond_mine": {
+  "id": "securitycraft:deepslate_diamond_mine",
+  "state": "Block{securitycraft:deepslate_diamond_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_emerald_mine": {
+  "id": "securitycraft:deepslate_emerald_mine",
+  "state": "Block{securitycraft:deepslate_emerald_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_gold_mine": {
+  "id": "securitycraft:deepslate_gold_mine",
+  "state": "Block{securitycraft:deepslate_gold_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_iron_mine": {
+  "id": "securitycraft:deepslate_iron_mine",
+  "state": "Block{securitycraft:deepslate_iron_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_lapis_mine": {
+  "id": "securitycraft:deepslate_lapis_mine",
+  "state": "Block{securitycraft:deepslate_lapis_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_mine": {
+  "id": "securitycraft:deepslate_mine",
+  "state": "Block{securitycraft:deepslate_mine}[axis=y]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:deepslate_redstone_mine": {
+  "id": "securitycraft:deepslate_redstone_mine",
+  "state": "Block{securitycraft:deepslate_redstone_mine}[lit=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:diamond_mine": {
+  "id": "securitycraft:diamond_mine",
+  "state": "Block{securitycraft:diamond_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:dirt_mine": {
+  "id": "securitycraft:dirt_mine",
+  "state": "Block{securitycraft:dirt_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:display_case": {
+  "id": "securitycraft:display_case",
+  "state": "Block{securitycraft:display_case}[face=wall,facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:display_case"
+ },
+ "securitycraft:electrified_iron_fence": {
+  "id": "securitycraft:electrified_iron_fence",
+  "state": "Block{securitycraft:electrified_iron_fence}[east=false,north=false,south=false,west=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:emerald_mine": {
+  "id": "securitycraft:emerald_mine",
+  "state": "Block{securitycraft:emerald_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:end_stone_mine": {
+  "id": "securitycraft:end_stone_mine",
+  "state": "Block{securitycraft:end_stone_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:floor_trap": {
+  "id": "securitycraft:floor_trap",
+  "state": "Block{securitycraft:floor_trap}[invisible=false,waterlogged=false]",
+  "block_entity": "securitycraft:floor_trap"
+ },
+ "securitycraft:furnace_mine": {
+  "id": "securitycraft:furnace_mine",
+  "state": "Block{securitycraft:furnace_mine}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:gilded_blackstone_mine": {
+  "id": "securitycraft:gilded_blackstone_mine",
+  "state": "Block{securitycraft:gilded_blackstone_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:glow_display_case": {
+  "id": "securitycraft:glow_display_case",
+  "state": "Block{securitycraft:glow_display_case}[face=wall,facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:glow_display_case"
+ },
+ "securitycraft:gold_mine": {
+  "id": "securitycraft:gold_mine",
+  "state": "Block{securitycraft:gold_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:gravel_mine": {
+  "id": "securitycraft:gravel_mine",
+  "state": "Block{securitycraft:gravel_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:horizontal_reinforced_iron_bars": {
+  "id": "securitycraft:horizontal_reinforced_iron_bars",
+  "state": "Block{securitycraft:horizontal_reinforced_iron_bars}[waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:ims": {
+  "id": "securitycraft:ims",
+  "state": "Block{securitycraft:ims}[mines=4,waterlogged=false]",
+  "block_entity": "securitycraft:ims"
+ },
+ "securitycraft:inventory_scanner": {
+  "id": "securitycraft:inventory_scanner",
+  "state": "Block{securitycraft:inventory_scanner}[facing=north,horizontal=false,waterlogged=false]",
+  "block_entity": "securitycraft:inventory_scanner",
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  }
+ },
+ "securitycraft:inventory_scanner_field": {
+  "id": "securitycraft:inventory_scanner_field",
+  "state": "Block{securitycraft:inventory_scanner_field}[facing=north,horizontal=false,waterlogged=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:iron_door_reinforced": {
+  "id": "securitycraft:iron_door_reinforced",
+  "state": "Block{securitycraft:iron_door_reinforced}[facing=north,half=lower,hinge=left,open=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:iron_mine": {
+  "id": "securitycraft:iron_mine",
+  "state": "Block{securitycraft:iron_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:key_panel": {
+  "id": "securitycraft:key_panel",
+  "state": "Block{securitycraft:key_panel}[face=wall,facing=north,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:key_panel"
+ },
+ "securitycraft:keycard_lock": {
+  "id": "securitycraft:keycard_lock",
+  "state": "Block{securitycraft:keycard_lock}[face=wall,facing=north,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:keycard_lock"
+ },
+ "securitycraft:keycard_reader": {
+  "id": "securitycraft:keycard_reader",
+  "state": "Block{securitycraft:keycard_reader}[facing=north,powered=false,rotation=north,waterlogged=false]",
+  "block_entity": "securitycraft:keycard_reader"
+ },
+ "securitycraft:keypad": {
+  "id": "securitycraft:keypad",
+  "state": "Block{securitycraft:keypad}[facing=north,powered=false,rotation=north,waterlogged=false]",
+  "block_entity": "securitycraft:keypad"
+ },
+ "securitycraft:keypad_barrel": {
+  "id": "securitycraft:keypad_barrel",
+  "state": "Block{securitycraft:keypad_barrel}[facing=north,frog=false,lid_facing=up,open=false,waterlogged=false]",
+  "block_entity": "securitycraft:keypad_barrel",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:keypad_blast_furnace": {
+  "id": "securitycraft:keypad_blast_furnace",
+  "state": "Block{securitycraft:keypad_blast_furnace}[facing=north,lit=false,open=false,waterlogged=false]",
+  "block_entity": "securitycraft:keypad_blast_furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:keypad_chest": {
+  "id": "securitycraft:keypad_chest",
+  "state": "Block{securitycraft:keypad_chest}[facing=north,type=single,waterlogged=false]",
+  "block_entity": "securitycraft:keypad_chest",
+  "items": {
+   "any": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 27,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:keypad_door": {
+  "id": "securitycraft:keypad_door",
+  "state": "Block{securitycraft:keypad_door}[facing=north,half=lower,hinge=left,open=false,powered=false]",
+  "block_entity": "securitycraft:keypad_door"
+ },
+ "securitycraft:keypad_frame": {
+  "id": "securitycraft:keypad_frame",
+  "state": "Block{securitycraft:keypad_frame}[facing=north,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:frame"
+ },
+ "securitycraft:keypad_furnace": {
+  "id": "securitycraft:keypad_furnace",
+  "state": "Block{securitycraft:keypad_furnace}[facing=north,lit=false,open=false,waterlogged=false]",
+  "block_entity": "securitycraft:keypad_furnace",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:keypad_smoker": {
+  "id": "securitycraft:keypad_smoker",
+  "state": "Block{securitycraft:keypad_smoker}[facing=north,lit=false,open=false,waterlogged=false]",
+  "block_entity": "securitycraft:keypad_smoker",
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:keypad_trapdoor": {
+  "id": "securitycraft:keypad_trapdoor",
+  "state": "Block{securitycraft:keypad_trapdoor}[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:keypad_trapdoor"
+ },
+ "securitycraft:lapis_mine": {
+  "id": "securitycraft:lapis_mine",
+  "state": "Block{securitycraft:lapis_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:laser": {
+  "id": "securitycraft:laser",
+  "state": "Block{securitycraft:laser}[boundtype=1,waterlogged=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:laser_block": {
+  "id": "securitycraft:laser_block",
+  "state": "Block{securitycraft:laser_block}[powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:laser_block",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "securitycraft:mine": {
+  "id": "securitycraft:mine",
+  "state": "Block{securitycraft:mine}[deactivated=false,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:motion_activated_light": {
+  "id": "securitycraft:motion_activated_light",
+  "state": "Block{securitycraft:motion_activated_light}[facing=north,lit=false,waterlogged=false]",
+  "block_entity": "securitycraft:motion_light"
+ },
+ "securitycraft:nether_gold_mine": {
+  "id": "securitycraft:nether_gold_mine",
+  "state": "Block{securitycraft:nether_gold_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:netherrack_mine": {
+  "id": "securitycraft:netherrack_mine",
+  "state": "Block{securitycraft:netherrack_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:panic_button": {
+  "id": "securitycraft:panic_button",
+  "state": "Block{securitycraft:panic_button}[face=wall,facing=north,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:portable_radar": {
+  "id": "securitycraft:portable_radar",
+  "state": "Block{securitycraft:portable_radar}[facing=up,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:portable_radar"
+ },
+ "securitycraft:projector": {
+  "id": "securitycraft:projector",
+  "state": "Block{securitycraft:projector}[facing=north,hanging=false,waterlogged=false]",
+  "block_entity": "securitycraft:projector"
+ },
+ "securitycraft:protecto": {
+  "id": "securitycraft:protecto",
+  "state": "Block{securitycraft:protecto}[enabled=false,waterlogged=false]",
+  "block_entity": "securitycraft:protecto"
+ },
+ "securitycraft:quartz_mine": {
+  "id": "securitycraft:quartz_mine",
+  "state": "Block{securitycraft:quartz_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:redstone_mine": {
+  "id": "securitycraft:redstone_mine",
+  "state": "Block{securitycraft:redstone_mine}[lit=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:reinforced_acacia_button": {
+  "id": "securitycraft:reinforced_acacia_button",
+  "state": "Block{securitycraft:reinforced_acacia_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_acacia_fence": {
+  "id": "securitycraft:reinforced_acacia_fence",
+  "state": "Block{securitycraft:reinforced_acacia_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_acacia_fence_gate": {
+  "id": "securitycraft:reinforced_acacia_fence_gate",
+  "state": "Block{securitycraft:reinforced_acacia_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_acacia_log": {
+  "id": "securitycraft:reinforced_acacia_log",
+  "state": "Block{securitycraft:reinforced_acacia_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_acacia_planks": {
+  "id": "securitycraft:reinforced_acacia_planks",
+  "state": "Block{securitycraft:reinforced_acacia_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_acacia_pressure_plate": {
+  "id": "securitycraft:reinforced_acacia_pressure_plate",
+  "state": "Block{securitycraft:reinforced_acacia_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_acacia_slab": {
+  "id": "securitycraft:reinforced_acacia_slab",
+  "state": "Block{securitycraft:reinforced_acacia_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_acacia_stairs": {
+  "id": "securitycraft:reinforced_acacia_stairs",
+  "state": "Block{securitycraft:reinforced_acacia_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_acacia_wood": {
+  "id": "securitycraft:reinforced_acacia_wood",
+  "state": "Block{securitycraft:reinforced_acacia_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_amethyst_block": {
+  "id": "securitycraft:reinforced_amethyst_block",
+  "state": "Block{securitycraft:reinforced_amethyst_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_andesite": {
+  "id": "securitycraft:reinforced_andesite",
+  "state": "Block{securitycraft:reinforced_andesite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_andesite_slab": {
+  "id": "securitycraft:reinforced_andesite_slab",
+  "state": "Block{securitycraft:reinforced_andesite_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_andesite_stairs": {
+  "id": "securitycraft:reinforced_andesite_stairs",
+  "state": "Block{securitycraft:reinforced_andesite_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_andesite_wall": {
+  "id": "securitycraft:reinforced_andesite_wall",
+  "state": "Block{securitycraft:reinforced_andesite_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_block": {
+  "id": "securitycraft:reinforced_bamboo_block",
+  "state": "Block{securitycraft:reinforced_bamboo_block}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_button": {
+  "id": "securitycraft:reinforced_bamboo_button",
+  "state": "Block{securitycraft:reinforced_bamboo_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_bamboo_fence": {
+  "id": "securitycraft:reinforced_bamboo_fence",
+  "state": "Block{securitycraft:reinforced_bamboo_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_fence_gate": {
+  "id": "securitycraft:reinforced_bamboo_fence_gate",
+  "state": "Block{securitycraft:reinforced_bamboo_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_bamboo_mosaic": {
+  "id": "securitycraft:reinforced_bamboo_mosaic",
+  "state": "Block{securitycraft:reinforced_bamboo_mosaic}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_mosaic_slab": {
+  "id": "securitycraft:reinforced_bamboo_mosaic_slab",
+  "state": "Block{securitycraft:reinforced_bamboo_mosaic_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_mosaic_stairs": {
+  "id": "securitycraft:reinforced_bamboo_mosaic_stairs",
+  "state": "Block{securitycraft:reinforced_bamboo_mosaic_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_planks": {
+  "id": "securitycraft:reinforced_bamboo_planks",
+  "state": "Block{securitycraft:reinforced_bamboo_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_pressure_plate": {
+  "id": "securitycraft:reinforced_bamboo_pressure_plate",
+  "state": "Block{securitycraft:reinforced_bamboo_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_bamboo_slab": {
+  "id": "securitycraft:reinforced_bamboo_slab",
+  "state": "Block{securitycraft:reinforced_bamboo_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bamboo_stairs": {
+  "id": "securitycraft:reinforced_bamboo_stairs",
+  "state": "Block{securitycraft:reinforced_bamboo_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_basalt": {
+  "id": "securitycraft:reinforced_basalt",
+  "state": "Block{securitycraft:reinforced_basalt}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_birch_button": {
+  "id": "securitycraft:reinforced_birch_button",
+  "state": "Block{securitycraft:reinforced_birch_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_birch_fence": {
+  "id": "securitycraft:reinforced_birch_fence",
+  "state": "Block{securitycraft:reinforced_birch_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_birch_fence_gate": {
+  "id": "securitycraft:reinforced_birch_fence_gate",
+  "state": "Block{securitycraft:reinforced_birch_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_birch_log": {
+  "id": "securitycraft:reinforced_birch_log",
+  "state": "Block{securitycraft:reinforced_birch_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_birch_planks": {
+  "id": "securitycraft:reinforced_birch_planks",
+  "state": "Block{securitycraft:reinforced_birch_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_birch_pressure_plate": {
+  "id": "securitycraft:reinforced_birch_pressure_plate",
+  "state": "Block{securitycraft:reinforced_birch_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_birch_slab": {
+  "id": "securitycraft:reinforced_birch_slab",
+  "state": "Block{securitycraft:reinforced_birch_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_birch_stairs": {
+  "id": "securitycraft:reinforced_birch_stairs",
+  "state": "Block{securitycraft:reinforced_birch_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_birch_wood": {
+  "id": "securitycraft:reinforced_birch_wood",
+  "state": "Block{securitycraft:reinforced_birch_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_carpet": {
+  "id": "securitycraft:reinforced_black_carpet",
+  "state": "Block{securitycraft:reinforced_black_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_concrete": {
+  "id": "securitycraft:reinforced_black_concrete",
+  "state": "Block{securitycraft:reinforced_black_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_glazed_terracotta": {
+  "id": "securitycraft:reinforced_black_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_black_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_stained_glass": {
+  "id": "securitycraft:reinforced_black_stained_glass",
+  "state": "Block{securitycraft:reinforced_black_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_stained_glass_pane": {
+  "id": "securitycraft:reinforced_black_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_black_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_terracotta": {
+  "id": "securitycraft:reinforced_black_terracotta",
+  "state": "Block{securitycraft:reinforced_black_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_black_wool": {
+  "id": "securitycraft:reinforced_black_wool",
+  "state": "Block{securitycraft:reinforced_black_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blackstone": {
+  "id": "securitycraft:reinforced_blackstone",
+  "state": "Block{securitycraft:reinforced_blackstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blackstone_slab": {
+  "id": "securitycraft:reinforced_blackstone_slab",
+  "state": "Block{securitycraft:reinforced_blackstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blackstone_stairs": {
+  "id": "securitycraft:reinforced_blackstone_stairs",
+  "state": "Block{securitycraft:reinforced_blackstone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blackstone_wall": {
+  "id": "securitycraft:reinforced_blackstone_wall",
+  "state": "Block{securitycraft:reinforced_blackstone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_carpet": {
+  "id": "securitycraft:reinforced_blue_carpet",
+  "state": "Block{securitycraft:reinforced_blue_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_concrete": {
+  "id": "securitycraft:reinforced_blue_concrete",
+  "state": "Block{securitycraft:reinforced_blue_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_glazed_terracotta": {
+  "id": "securitycraft:reinforced_blue_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_blue_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_ice": {
+  "id": "securitycraft:reinforced_blue_ice",
+  "state": "Block{securitycraft:reinforced_blue_ice}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_stained_glass": {
+  "id": "securitycraft:reinforced_blue_stained_glass",
+  "state": "Block{securitycraft:reinforced_blue_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_stained_glass_pane": {
+  "id": "securitycraft:reinforced_blue_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_blue_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_terracotta": {
+  "id": "securitycraft:reinforced_blue_terracotta",
+  "state": "Block{securitycraft:reinforced_blue_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_blue_wool": {
+  "id": "securitycraft:reinforced_blue_wool",
+  "state": "Block{securitycraft:reinforced_blue_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bone_block": {
+  "id": "securitycraft:reinforced_bone_block",
+  "state": "Block{securitycraft:reinforced_bone_block}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bookshelf": {
+  "id": "securitycraft:reinforced_bookshelf",
+  "state": "Block{securitycraft:reinforced_bookshelf}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brick_slab": {
+  "id": "securitycraft:reinforced_brick_slab",
+  "state": "Block{securitycraft:reinforced_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brick_stairs": {
+  "id": "securitycraft:reinforced_brick_stairs",
+  "state": "Block{securitycraft:reinforced_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brick_wall": {
+  "id": "securitycraft:reinforced_brick_wall",
+  "state": "Block{securitycraft:reinforced_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_bricks": {
+  "id": "securitycraft:reinforced_bricks",
+  "state": "Block{securitycraft:reinforced_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_carpet": {
+  "id": "securitycraft:reinforced_brown_carpet",
+  "state": "Block{securitycraft:reinforced_brown_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_concrete": {
+  "id": "securitycraft:reinforced_brown_concrete",
+  "state": "Block{securitycraft:reinforced_brown_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_glazed_terracotta": {
+  "id": "securitycraft:reinforced_brown_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_brown_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_stained_glass": {
+  "id": "securitycraft:reinforced_brown_stained_glass",
+  "state": "Block{securitycraft:reinforced_brown_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_stained_glass_pane": {
+  "id": "securitycraft:reinforced_brown_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_brown_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_terracotta": {
+  "id": "securitycraft:reinforced_brown_terracotta",
+  "state": "Block{securitycraft:reinforced_brown_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_brown_wool": {
+  "id": "securitycraft:reinforced_brown_wool",
+  "state": "Block{securitycraft:reinforced_brown_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_calcite": {
+  "id": "securitycraft:reinforced_calcite",
+  "state": "Block{securitycraft:reinforced_calcite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cauldron": {
+  "id": "securitycraft:reinforced_cauldron",
+  "state": "Block{securitycraft:reinforced_cauldron}",
+  "block_entity": "securitycraft:reinforced_cauldron"
+ },
+ "securitycraft:reinforced_chain": {
+  "id": "securitycraft:reinforced_chain",
+  "state": "Block{securitycraft:reinforced_chain}[axis=y,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cherry_button": {
+  "id": "securitycraft:reinforced_cherry_button",
+  "state": "Block{securitycraft:reinforced_cherry_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_cherry_fence": {
+  "id": "securitycraft:reinforced_cherry_fence",
+  "state": "Block{securitycraft:reinforced_cherry_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cherry_fence_gate": {
+  "id": "securitycraft:reinforced_cherry_fence_gate",
+  "state": "Block{securitycraft:reinforced_cherry_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_cherry_log": {
+  "id": "securitycraft:reinforced_cherry_log",
+  "state": "Block{securitycraft:reinforced_cherry_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cherry_planks": {
+  "id": "securitycraft:reinforced_cherry_planks",
+  "state": "Block{securitycraft:reinforced_cherry_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cherry_pressure_plate": {
+  "id": "securitycraft:reinforced_cherry_pressure_plate",
+  "state": "Block{securitycraft:reinforced_cherry_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_cherry_slab": {
+  "id": "securitycraft:reinforced_cherry_slab",
+  "state": "Block{securitycraft:reinforced_cherry_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cherry_stairs": {
+  "id": "securitycraft:reinforced_cherry_stairs",
+  "state": "Block{securitycraft:reinforced_cherry_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cherry_wood": {
+  "id": "securitycraft:reinforced_cherry_wood",
+  "state": "Block{securitycraft:reinforced_cherry_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_bookshelf": {
+  "id": "securitycraft:reinforced_chiseled_bookshelf",
+  "state": "Block{securitycraft:reinforced_chiseled_bookshelf}[facing=north,slot_0_occupied=false,slot_1_occupied=false,slot_2_occupied=false,slot_3_occupied=false,slot_4_occupied=false,slot_5_occupied=false]",
+  "block_entity": "securitycraft:reinforced_chiseled_bookshelf",
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 6,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ },
+ "securitycraft:reinforced_chiseled_copper": {
+  "id": "securitycraft:reinforced_chiseled_copper",
+  "state": "Block{securitycraft:reinforced_chiseled_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_crystal_quartz_block": {
+  "id": "securitycraft:reinforced_chiseled_crystal_quartz_block",
+  "state": "Block{securitycraft:reinforced_chiseled_crystal_quartz_block}",
+  "block_entity": "securitycraft:block_pocket"
+ },
+ "securitycraft:reinforced_chiseled_deepslate": {
+  "id": "securitycraft:reinforced_chiseled_deepslate",
+  "state": "Block{securitycraft:reinforced_chiseled_deepslate}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_nether_bricks": {
+  "id": "securitycraft:reinforced_chiseled_nether_bricks",
+  "state": "Block{securitycraft:reinforced_chiseled_nether_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_polished_blackstone": {
+  "id": "securitycraft:reinforced_chiseled_polished_blackstone",
+  "state": "Block{securitycraft:reinforced_chiseled_polished_blackstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_quartz_block": {
+  "id": "securitycraft:reinforced_chiseled_quartz_block",
+  "state": "Block{securitycraft:reinforced_chiseled_quartz_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_red_sandstone": {
+  "id": "securitycraft:reinforced_chiseled_red_sandstone",
+  "state": "Block{securitycraft:reinforced_chiseled_red_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_sandstone": {
+  "id": "securitycraft:reinforced_chiseled_sandstone",
+  "state": "Block{securitycraft:reinforced_chiseled_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_stone_bricks": {
+  "id": "securitycraft:reinforced_chiseled_stone_bricks",
+  "state": "Block{securitycraft:reinforced_chiseled_stone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_tuff": {
+  "id": "securitycraft:reinforced_chiseled_tuff",
+  "state": "Block{securitycraft:reinforced_chiseled_tuff}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_chiseled_tuff_bricks": {
+  "id": "securitycraft:reinforced_chiseled_tuff_bricks",
+  "state": "Block{securitycraft:reinforced_chiseled_tuff_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_clay": {
+  "id": "securitycraft:reinforced_clay",
+  "state": "Block{securitycraft:reinforced_clay}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_coal_block": {
+  "id": "securitycraft:reinforced_coal_block",
+  "state": "Block{securitycraft:reinforced_coal_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_coarse_dirt": {
+  "id": "securitycraft:reinforced_coarse_dirt",
+  "state": "Block{securitycraft:reinforced_coarse_dirt}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobbled_deepslate": {
+  "id": "securitycraft:reinforced_cobbled_deepslate",
+  "state": "Block{securitycraft:reinforced_cobbled_deepslate}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobbled_deepslate_slab": {
+  "id": "securitycraft:reinforced_cobbled_deepslate_slab",
+  "state": "Block{securitycraft:reinforced_cobbled_deepslate_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobbled_deepslate_stairs": {
+  "id": "securitycraft:reinforced_cobbled_deepslate_stairs",
+  "state": "Block{securitycraft:reinforced_cobbled_deepslate_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobbled_deepslate_wall": {
+  "id": "securitycraft:reinforced_cobbled_deepslate_wall",
+  "state": "Block{securitycraft:reinforced_cobbled_deepslate_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobblestone": {
+  "id": "securitycraft:reinforced_cobblestone",
+  "state": "Block{securitycraft:reinforced_cobblestone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobblestone_slab": {
+  "id": "securitycraft:reinforced_cobblestone_slab",
+  "state": "Block{securitycraft:reinforced_cobblestone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobblestone_stairs": {
+  "id": "securitycraft:reinforced_cobblestone_stairs",
+  "state": "Block{securitycraft:reinforced_cobblestone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobblestone_wall": {
+  "id": "securitycraft:reinforced_cobblestone_wall",
+  "state": "Block{securitycraft:reinforced_cobblestone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cobweb": {
+  "id": "securitycraft:reinforced_cobweb",
+  "state": "Block{securitycraft:reinforced_cobweb}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_copper_block": {
+  "id": "securitycraft:reinforced_copper_block",
+  "state": "Block{securitycraft:reinforced_copper_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_copper_bulb": {
+  "id": "securitycraft:reinforced_copper_bulb",
+  "state": "Block{securitycraft:reinforced_copper_bulb}[lit=false,powered=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_copper_grate": {
+  "id": "securitycraft:reinforced_copper_grate",
+  "state": "Block{securitycraft:reinforced_copper_grate}[waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cracked_deepslate_bricks": {
+  "id": "securitycraft:reinforced_cracked_deepslate_bricks",
+  "state": "Block{securitycraft:reinforced_cracked_deepslate_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cracked_deepslate_tiles": {
+  "id": "securitycraft:reinforced_cracked_deepslate_tiles",
+  "state": "Block{securitycraft:reinforced_cracked_deepslate_tiles}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cracked_nether_bricks": {
+  "id": "securitycraft:reinforced_cracked_nether_bricks",
+  "state": "Block{securitycraft:reinforced_cracked_nether_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cracked_polished_blackstone_bricks": {
+  "id": "securitycraft:reinforced_cracked_polished_blackstone_bricks",
+  "state": "Block{securitycraft:reinforced_cracked_polished_blackstone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cracked_stone_bricks": {
+  "id": "securitycraft:reinforced_cracked_stone_bricks",
+  "state": "Block{securitycraft:reinforced_cracked_stone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_button": {
+  "id": "securitycraft:reinforced_crimson_button",
+  "state": "Block{securitycraft:reinforced_crimson_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_crimson_fence": {
+  "id": "securitycraft:reinforced_crimson_fence",
+  "state": "Block{securitycraft:reinforced_crimson_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_fence_gate": {
+  "id": "securitycraft:reinforced_crimson_fence_gate",
+  "state": "Block{securitycraft:reinforced_crimson_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_crimson_hyphae": {
+  "id": "securitycraft:reinforced_crimson_hyphae",
+  "state": "Block{securitycraft:reinforced_crimson_hyphae}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_nylium": {
+  "id": "securitycraft:reinforced_crimson_nylium",
+  "state": "Block{securitycraft:reinforced_crimson_nylium}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_planks": {
+  "id": "securitycraft:reinforced_crimson_planks",
+  "state": "Block{securitycraft:reinforced_crimson_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_pressure_plate": {
+  "id": "securitycraft:reinforced_crimson_pressure_plate",
+  "state": "Block{securitycraft:reinforced_crimson_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_crimson_slab": {
+  "id": "securitycraft:reinforced_crimson_slab",
+  "state": "Block{securitycraft:reinforced_crimson_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_stairs": {
+  "id": "securitycraft:reinforced_crimson_stairs",
+  "state": "Block{securitycraft:reinforced_crimson_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crimson_stem": {
+  "id": "securitycraft:reinforced_crimson_stem",
+  "state": "Block{securitycraft:reinforced_crimson_stem}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crying_obsidian": {
+  "id": "securitycraft:reinforced_crying_obsidian",
+  "state": "Block{securitycraft:reinforced_crying_obsidian}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crystal_quartz_block": {
+  "id": "securitycraft:reinforced_crystal_quartz_block",
+  "state": "Block{securitycraft:reinforced_crystal_quartz_block}",
+  "block_entity": "securitycraft:block_pocket"
+ },
+ "securitycraft:reinforced_crystal_quartz_bricks": {
+  "id": "securitycraft:reinforced_crystal_quartz_bricks",
+  "state": "Block{securitycraft:reinforced_crystal_quartz_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crystal_quartz_pillar": {
+  "id": "securitycraft:reinforced_crystal_quartz_pillar",
+  "state": "Block{securitycraft:reinforced_crystal_quartz_pillar}[axis=y]",
+  "block_entity": "securitycraft:block_pocket"
+ },
+ "securitycraft:reinforced_crystal_quartz_slab": {
+  "id": "securitycraft:reinforced_crystal_quartz_slab",
+  "state": "Block{securitycraft:reinforced_crystal_quartz_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_crystal_quartz_stairs": {
+  "id": "securitycraft:reinforced_crystal_quartz_stairs",
+  "state": "Block{securitycraft:reinforced_crystal_quartz_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_copper": {
+  "id": "securitycraft:reinforced_cut_copper",
+  "state": "Block{securitycraft:reinforced_cut_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_copper_slab": {
+  "id": "securitycraft:reinforced_cut_copper_slab",
+  "state": "Block{securitycraft:reinforced_cut_copper_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_copper_stairs": {
+  "id": "securitycraft:reinforced_cut_copper_stairs",
+  "state": "Block{securitycraft:reinforced_cut_copper_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_red_sandstone": {
+  "id": "securitycraft:reinforced_cut_red_sandstone",
+  "state": "Block{securitycraft:reinforced_cut_red_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_red_sandstone_slab": {
+  "id": "securitycraft:reinforced_cut_red_sandstone_slab",
+  "state": "Block{securitycraft:reinforced_cut_red_sandstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_sandstone": {
+  "id": "securitycraft:reinforced_cut_sandstone",
+  "state": "Block{securitycraft:reinforced_cut_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cut_sandstone_slab": {
+  "id": "securitycraft:reinforced_cut_sandstone_slab",
+  "state": "Block{securitycraft:reinforced_cut_sandstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_carpet": {
+  "id": "securitycraft:reinforced_cyan_carpet",
+  "state": "Block{securitycraft:reinforced_cyan_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_concrete": {
+  "id": "securitycraft:reinforced_cyan_concrete",
+  "state": "Block{securitycraft:reinforced_cyan_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_glazed_terracotta": {
+  "id": "securitycraft:reinforced_cyan_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_cyan_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_stained_glass": {
+  "id": "securitycraft:reinforced_cyan_stained_glass",
+  "state": "Block{securitycraft:reinforced_cyan_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_stained_glass_pane": {
+  "id": "securitycraft:reinforced_cyan_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_cyan_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_terracotta": {
+  "id": "securitycraft:reinforced_cyan_terracotta",
+  "state": "Block{securitycraft:reinforced_cyan_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_cyan_wool": {
+  "id": "securitycraft:reinforced_cyan_wool",
+  "state": "Block{securitycraft:reinforced_cyan_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_oak_button": {
+  "id": "securitycraft:reinforced_dark_oak_button",
+  "state": "Block{securitycraft:reinforced_dark_oak_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_dark_oak_fence": {
+  "id": "securitycraft:reinforced_dark_oak_fence",
+  "state": "Block{securitycraft:reinforced_dark_oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_oak_fence_gate": {
+  "id": "securitycraft:reinforced_dark_oak_fence_gate",
+  "state": "Block{securitycraft:reinforced_dark_oak_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_dark_oak_log": {
+  "id": "securitycraft:reinforced_dark_oak_log",
+  "state": "Block{securitycraft:reinforced_dark_oak_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_oak_planks": {
+  "id": "securitycraft:reinforced_dark_oak_planks",
+  "state": "Block{securitycraft:reinforced_dark_oak_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_oak_pressure_plate": {
+  "id": "securitycraft:reinforced_dark_oak_pressure_plate",
+  "state": "Block{securitycraft:reinforced_dark_oak_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_dark_oak_slab": {
+  "id": "securitycraft:reinforced_dark_oak_slab",
+  "state": "Block{securitycraft:reinforced_dark_oak_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_oak_stairs": {
+  "id": "securitycraft:reinforced_dark_oak_stairs",
+  "state": "Block{securitycraft:reinforced_dark_oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_oak_wood": {
+  "id": "securitycraft:reinforced_dark_oak_wood",
+  "state": "Block{securitycraft:reinforced_dark_oak_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_prismarine": {
+  "id": "securitycraft:reinforced_dark_prismarine",
+  "state": "Block{securitycraft:reinforced_dark_prismarine}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_prismarine_slab": {
+  "id": "securitycraft:reinforced_dark_prismarine_slab",
+  "state": "Block{securitycraft:reinforced_dark_prismarine_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dark_prismarine_stairs": {
+  "id": "securitycraft:reinforced_dark_prismarine_stairs",
+  "state": "Block{securitycraft:reinforced_dark_prismarine_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate": {
+  "id": "securitycraft:reinforced_deepslate",
+  "state": "Block{securitycraft:reinforced_deepslate}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_brick_slab": {
+  "id": "securitycraft:reinforced_deepslate_brick_slab",
+  "state": "Block{securitycraft:reinforced_deepslate_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_brick_stairs": {
+  "id": "securitycraft:reinforced_deepslate_brick_stairs",
+  "state": "Block{securitycraft:reinforced_deepslate_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_brick_wall": {
+  "id": "securitycraft:reinforced_deepslate_brick_wall",
+  "state": "Block{securitycraft:reinforced_deepslate_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_bricks": {
+  "id": "securitycraft:reinforced_deepslate_bricks",
+  "state": "Block{securitycraft:reinforced_deepslate_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_tile_slab": {
+  "id": "securitycraft:reinforced_deepslate_tile_slab",
+  "state": "Block{securitycraft:reinforced_deepslate_tile_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_tile_stairs": {
+  "id": "securitycraft:reinforced_deepslate_tile_stairs",
+  "state": "Block{securitycraft:reinforced_deepslate_tile_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_tile_wall": {
+  "id": "securitycraft:reinforced_deepslate_tile_wall",
+  "state": "Block{securitycraft:reinforced_deepslate_tile_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_deepslate_tiles": {
+  "id": "securitycraft:reinforced_deepslate_tiles",
+  "state": "Block{securitycraft:reinforced_deepslate_tiles}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_diamond_block": {
+  "id": "securitycraft:reinforced_diamond_block",
+  "state": "Block{securitycraft:reinforced_diamond_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_diorite": {
+  "id": "securitycraft:reinforced_diorite",
+  "state": "Block{securitycraft:reinforced_diorite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_diorite_slab": {
+  "id": "securitycraft:reinforced_diorite_slab",
+  "state": "Block{securitycraft:reinforced_diorite_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_diorite_stairs": {
+  "id": "securitycraft:reinforced_diorite_stairs",
+  "state": "Block{securitycraft:reinforced_diorite_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_diorite_wall": {
+  "id": "securitycraft:reinforced_diorite_wall",
+  "state": "Block{securitycraft:reinforced_diorite_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dirt": {
+  "id": "securitycraft:reinforced_dirt",
+  "state": "Block{securitycraft:reinforced_dirt}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dispenser": {
+  "id": "securitycraft:reinforced_dispenser",
+  "state": "Block{securitycraft:reinforced_dispenser}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "securitycraft:reinforced_dispenser",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:reinforced_dripstone_block": {
+  "id": "securitycraft:reinforced_dripstone_block",
+  "state": "Block{securitycraft:reinforced_dripstone_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_dropper": {
+  "id": "securitycraft:reinforced_dropper",
+  "state": "Block{securitycraft:reinforced_dropper}[facing=north,triggered=false,waterlogged=false]",
+  "block_entity": "securitycraft:reinforced_dropper",
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:reinforced_emerald_block": {
+  "id": "securitycraft:reinforced_emerald_block",
+  "state": "Block{securitycraft:reinforced_emerald_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_end_rod": {
+  "id": "securitycraft:reinforced_end_rod",
+  "state": "Block{securitycraft:reinforced_end_rod}[facing=up]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_end_stone": {
+  "id": "securitycraft:reinforced_end_stone",
+  "state": "Block{securitycraft:reinforced_end_stone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_end_stone_brick_slab": {
+  "id": "securitycraft:reinforced_end_stone_brick_slab",
+  "state": "Block{securitycraft:reinforced_end_stone_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_end_stone_brick_stairs": {
+  "id": "securitycraft:reinforced_end_stone_brick_stairs",
+  "state": "Block{securitycraft:reinforced_end_stone_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_end_stone_brick_wall": {
+  "id": "securitycraft:reinforced_end_stone_brick_wall",
+  "state": "Block{securitycraft:reinforced_end_stone_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_end_stone_bricks": {
+  "id": "securitycraft:reinforced_end_stone_bricks",
+  "state": "Block{securitycraft:reinforced_end_stone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_chiseled_copper": {
+  "id": "securitycraft:reinforced_exposed_chiseled_copper",
+  "state": "Block{securitycraft:reinforced_exposed_chiseled_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_copper": {
+  "id": "securitycraft:reinforced_exposed_copper",
+  "state": "Block{securitycraft:reinforced_exposed_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_copper_bulb": {
+  "id": "securitycraft:reinforced_exposed_copper_bulb",
+  "state": "Block{securitycraft:reinforced_exposed_copper_bulb}[lit=false,powered=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_copper_grate": {
+  "id": "securitycraft:reinforced_exposed_copper_grate",
+  "state": "Block{securitycraft:reinforced_exposed_copper_grate}[waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_cut_copper": {
+  "id": "securitycraft:reinforced_exposed_cut_copper",
+  "state": "Block{securitycraft:reinforced_exposed_cut_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_cut_copper_slab": {
+  "id": "securitycraft:reinforced_exposed_cut_copper_slab",
+  "state": "Block{securitycraft:reinforced_exposed_cut_copper_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_exposed_cut_copper_stairs": {
+  "id": "securitycraft:reinforced_exposed_cut_copper_stairs",
+  "state": "Block{securitycraft:reinforced_exposed_cut_copper_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_fence_gate": {
+  "id": "securitycraft:reinforced_fence_gate",
+  "state": "Block{securitycraft:reinforced_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:reinforced_glass": {
+  "id": "securitycraft:reinforced_glass",
+  "state": "Block{securitycraft:reinforced_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_glass_pane": {
+  "id": "securitycraft:reinforced_glass_pane",
+  "state": "Block{securitycraft:reinforced_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_glowstone": {
+  "id": "securitycraft:reinforced_glowstone",
+  "state": "Block{securitycraft:reinforced_glowstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gold_block": {
+  "id": "securitycraft:reinforced_gold_block",
+  "state": "Block{securitycraft:reinforced_gold_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_granite": {
+  "id": "securitycraft:reinforced_granite",
+  "state": "Block{securitycraft:reinforced_granite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_granite_slab": {
+  "id": "securitycraft:reinforced_granite_slab",
+  "state": "Block{securitycraft:reinforced_granite_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_granite_stairs": {
+  "id": "securitycraft:reinforced_granite_stairs",
+  "state": "Block{securitycraft:reinforced_granite_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_granite_wall": {
+  "id": "securitycraft:reinforced_granite_wall",
+  "state": "Block{securitycraft:reinforced_granite_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_grass_block": {
+  "id": "securitycraft:reinforced_grass_block",
+  "state": "Block{securitycraft:reinforced_grass_block}[snowy=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_grass_path": {
+  "id": "securitycraft:reinforced_grass_path",
+  "state": "Block{securitycraft:reinforced_grass_path}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gravel": {
+  "id": "securitycraft:reinforced_gravel",
+  "state": "Block{securitycraft:reinforced_gravel}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_carpet": {
+  "id": "securitycraft:reinforced_gray_carpet",
+  "state": "Block{securitycraft:reinforced_gray_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_concrete": {
+  "id": "securitycraft:reinforced_gray_concrete",
+  "state": "Block{securitycraft:reinforced_gray_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_glazed_terracotta": {
+  "id": "securitycraft:reinforced_gray_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_gray_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_stained_glass": {
+  "id": "securitycraft:reinforced_gray_stained_glass",
+  "state": "Block{securitycraft:reinforced_gray_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_stained_glass_pane": {
+  "id": "securitycraft:reinforced_gray_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_gray_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_terracotta": {
+  "id": "securitycraft:reinforced_gray_terracotta",
+  "state": "Block{securitycraft:reinforced_gray_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_gray_wool": {
+  "id": "securitycraft:reinforced_gray_wool",
+  "state": "Block{securitycraft:reinforced_gray_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_carpet": {
+  "id": "securitycraft:reinforced_green_carpet",
+  "state": "Block{securitycraft:reinforced_green_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_concrete": {
+  "id": "securitycraft:reinforced_green_concrete",
+  "state": "Block{securitycraft:reinforced_green_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_glazed_terracotta": {
+  "id": "securitycraft:reinforced_green_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_green_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_stained_glass": {
+  "id": "securitycraft:reinforced_green_stained_glass",
+  "state": "Block{securitycraft:reinforced_green_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_stained_glass_pane": {
+  "id": "securitycraft:reinforced_green_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_green_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_terracotta": {
+  "id": "securitycraft:reinforced_green_terracotta",
+  "state": "Block{securitycraft:reinforced_green_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_green_wool": {
+  "id": "securitycraft:reinforced_green_wool",
+  "state": "Block{securitycraft:reinforced_green_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_hardened_clay": {
+  "id": "securitycraft:reinforced_hardened_clay",
+  "state": "Block{securitycraft:reinforced_hardened_clay}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_hopper": {
+  "id": "securitycraft:reinforced_hopper",
+  "state": "Block{securitycraft:reinforced_hopper}[enabled=true,facing=down]",
+  "block_entity": "securitycraft:reinforced_hopper",
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  }
+ },
+ "securitycraft:reinforced_ice": {
+  "id": "securitycraft:reinforced_ice",
+  "state": "Block{securitycraft:reinforced_ice}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_iron_bars": {
+  "id": "securitycraft:reinforced_iron_bars",
+  "state": "Block{securitycraft:reinforced_iron_bars}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:reinforced_iron_bars"
+ },
+ "securitycraft:reinforced_iron_block": {
+  "id": "securitycraft:reinforced_iron_block",
+  "state": "Block{securitycraft:reinforced_iron_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_iron_trapdoor": {
+  "id": "securitycraft:reinforced_iron_trapdoor",
+  "state": "Block{securitycraft:reinforced_iron_trapdoor}[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_jungle_button": {
+  "id": "securitycraft:reinforced_jungle_button",
+  "state": "Block{securitycraft:reinforced_jungle_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_jungle_fence": {
+  "id": "securitycraft:reinforced_jungle_fence",
+  "state": "Block{securitycraft:reinforced_jungle_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_jungle_fence_gate": {
+  "id": "securitycraft:reinforced_jungle_fence_gate",
+  "state": "Block{securitycraft:reinforced_jungle_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_jungle_log": {
+  "id": "securitycraft:reinforced_jungle_log",
+  "state": "Block{securitycraft:reinforced_jungle_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_jungle_planks": {
+  "id": "securitycraft:reinforced_jungle_planks",
+  "state": "Block{securitycraft:reinforced_jungle_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_jungle_pressure_plate": {
+  "id": "securitycraft:reinforced_jungle_pressure_plate",
+  "state": "Block{securitycraft:reinforced_jungle_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_jungle_slab": {
+  "id": "securitycraft:reinforced_jungle_slab",
+  "state": "Block{securitycraft:reinforced_jungle_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_jungle_stairs": {
+  "id": "securitycraft:reinforced_jungle_stairs",
+  "state": "Block{securitycraft:reinforced_jungle_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_jungle_wood": {
+  "id": "securitycraft:reinforced_jungle_wood",
+  "state": "Block{securitycraft:reinforced_jungle_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_ladder": {
+  "id": "securitycraft:reinforced_ladder",
+  "state": "Block{securitycraft:reinforced_ladder}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lantern": {
+  "id": "securitycraft:reinforced_lantern",
+  "state": "Block{securitycraft:reinforced_lantern}[hanging=false,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lapis_block": {
+  "id": "securitycraft:reinforced_lapis_block",
+  "state": "Block{securitycraft:reinforced_lapis_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lava_cauldron": {
+  "id": "securitycraft:reinforced_lava_cauldron",
+  "state": "Block{securitycraft:reinforced_lava_cauldron}",
+  "block_entity": "securitycraft:reinforced_cauldron"
+ },
+ "securitycraft:reinforced_lectern": {
+  "id": "securitycraft:reinforced_lectern",
+  "state": "Block{securitycraft:reinforced_lectern}[facing=north,has_book=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_lectern"
+ },
+ "securitycraft:reinforced_lever": {
+  "id": "securitycraft:reinforced_lever",
+  "state": "Block{securitycraft:reinforced_lever}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_light_blue_carpet": {
+  "id": "securitycraft:reinforced_light_blue_carpet",
+  "state": "Block{securitycraft:reinforced_light_blue_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_blue_concrete": {
+  "id": "securitycraft:reinforced_light_blue_concrete",
+  "state": "Block{securitycraft:reinforced_light_blue_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_blue_glazed_terracotta": {
+  "id": "securitycraft:reinforced_light_blue_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_light_blue_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_blue_stained_glass": {
+  "id": "securitycraft:reinforced_light_blue_stained_glass",
+  "state": "Block{securitycraft:reinforced_light_blue_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_blue_stained_glass_pane": {
+  "id": "securitycraft:reinforced_light_blue_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_light_blue_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_blue_terracotta": {
+  "id": "securitycraft:reinforced_light_blue_terracotta",
+  "state": "Block{securitycraft:reinforced_light_blue_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_blue_wool": {
+  "id": "securitycraft:reinforced_light_blue_wool",
+  "state": "Block{securitycraft:reinforced_light_blue_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_carpet": {
+  "id": "securitycraft:reinforced_light_gray_carpet",
+  "state": "Block{securitycraft:reinforced_light_gray_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_concrete": {
+  "id": "securitycraft:reinforced_light_gray_concrete",
+  "state": "Block{securitycraft:reinforced_light_gray_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_glazed_terracotta": {
+  "id": "securitycraft:reinforced_light_gray_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_light_gray_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_stained_glass": {
+  "id": "securitycraft:reinforced_light_gray_stained_glass",
+  "state": "Block{securitycraft:reinforced_light_gray_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_stained_glass_pane": {
+  "id": "securitycraft:reinforced_light_gray_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_light_gray_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_terracotta": {
+  "id": "securitycraft:reinforced_light_gray_terracotta",
+  "state": "Block{securitycraft:reinforced_light_gray_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_light_gray_wool": {
+  "id": "securitycraft:reinforced_light_gray_wool",
+  "state": "Block{securitycraft:reinforced_light_gray_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lightning_rod": {
+  "id": "securitycraft:reinforced_lightning_rod",
+  "state": "Block{securitycraft:reinforced_lightning_rod}[facing=up,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_carpet": {
+  "id": "securitycraft:reinforced_lime_carpet",
+  "state": "Block{securitycraft:reinforced_lime_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_concrete": {
+  "id": "securitycraft:reinforced_lime_concrete",
+  "state": "Block{securitycraft:reinforced_lime_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_glazed_terracotta": {
+  "id": "securitycraft:reinforced_lime_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_lime_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_stained_glass": {
+  "id": "securitycraft:reinforced_lime_stained_glass",
+  "state": "Block{securitycraft:reinforced_lime_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_stained_glass_pane": {
+  "id": "securitycraft:reinforced_lime_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_lime_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_terracotta": {
+  "id": "securitycraft:reinforced_lime_terracotta",
+  "state": "Block{securitycraft:reinforced_lime_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_lime_wool": {
+  "id": "securitycraft:reinforced_lime_wool",
+  "state": "Block{securitycraft:reinforced_lime_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_carpet": {
+  "id": "securitycraft:reinforced_magenta_carpet",
+  "state": "Block{securitycraft:reinforced_magenta_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_concrete": {
+  "id": "securitycraft:reinforced_magenta_concrete",
+  "state": "Block{securitycraft:reinforced_magenta_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_glazed_terracotta": {
+  "id": "securitycraft:reinforced_magenta_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_magenta_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_stained_glass": {
+  "id": "securitycraft:reinforced_magenta_stained_glass",
+  "state": "Block{securitycraft:reinforced_magenta_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_stained_glass_pane": {
+  "id": "securitycraft:reinforced_magenta_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_magenta_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_terracotta": {
+  "id": "securitycraft:reinforced_magenta_terracotta",
+  "state": "Block{securitycraft:reinforced_magenta_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magenta_wool": {
+  "id": "securitycraft:reinforced_magenta_wool",
+  "state": "Block{securitycraft:reinforced_magenta_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_magma_block": {
+  "id": "securitycraft:reinforced_magma_block",
+  "state": "Block{securitycraft:reinforced_magma_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mangrove_button": {
+  "id": "securitycraft:reinforced_mangrove_button",
+  "state": "Block{securitycraft:reinforced_mangrove_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_mangrove_fence": {
+  "id": "securitycraft:reinforced_mangrove_fence",
+  "state": "Block{securitycraft:reinforced_mangrove_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mangrove_fence_gate": {
+  "id": "securitycraft:reinforced_mangrove_fence_gate",
+  "state": "Block{securitycraft:reinforced_mangrove_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_mangrove_log": {
+  "id": "securitycraft:reinforced_mangrove_log",
+  "state": "Block{securitycraft:reinforced_mangrove_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mangrove_planks": {
+  "id": "securitycraft:reinforced_mangrove_planks",
+  "state": "Block{securitycraft:reinforced_mangrove_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mangrove_pressure_plate": {
+  "id": "securitycraft:reinforced_mangrove_pressure_plate",
+  "state": "Block{securitycraft:reinforced_mangrove_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_mangrove_slab": {
+  "id": "securitycraft:reinforced_mangrove_slab",
+  "state": "Block{securitycraft:reinforced_mangrove_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mangrove_stairs": {
+  "id": "securitycraft:reinforced_mangrove_stairs",
+  "state": "Block{securitycraft:reinforced_mangrove_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mangrove_wood": {
+  "id": "securitycraft:reinforced_mangrove_wood",
+  "state": "Block{securitycraft:reinforced_mangrove_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_moss_block": {
+  "id": "securitycraft:reinforced_moss_block",
+  "state": "Block{securitycraft:reinforced_moss_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_moss_carpet": {
+  "id": "securitycraft:reinforced_moss_carpet",
+  "state": "Block{securitycraft:reinforced_moss_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_cobblestone": {
+  "id": "securitycraft:reinforced_mossy_cobblestone",
+  "state": "Block{securitycraft:reinforced_mossy_cobblestone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_cobblestone_slab": {
+  "id": "securitycraft:reinforced_mossy_cobblestone_slab",
+  "state": "Block{securitycraft:reinforced_mossy_cobblestone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_cobblestone_stairs": {
+  "id": "securitycraft:reinforced_mossy_cobblestone_stairs",
+  "state": "Block{securitycraft:reinforced_mossy_cobblestone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_cobblestone_wall": {
+  "id": "securitycraft:reinforced_mossy_cobblestone_wall",
+  "state": "Block{securitycraft:reinforced_mossy_cobblestone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_stone_brick_slab": {
+  "id": "securitycraft:reinforced_mossy_stone_brick_slab",
+  "state": "Block{securitycraft:reinforced_mossy_stone_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_stone_brick_stairs": {
+  "id": "securitycraft:reinforced_mossy_stone_brick_stairs",
+  "state": "Block{securitycraft:reinforced_mossy_stone_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_stone_brick_wall": {
+  "id": "securitycraft:reinforced_mossy_stone_brick_wall",
+  "state": "Block{securitycraft:reinforced_mossy_stone_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mossy_stone_bricks": {
+  "id": "securitycraft:reinforced_mossy_stone_bricks",
+  "state": "Block{securitycraft:reinforced_mossy_stone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_moving_piston": {
+  "id": "securitycraft:reinforced_moving_piston",
+  "state": "Block{securitycraft:reinforced_moving_piston}[facing=north,type=normal]"
+ },
+ "securitycraft:reinforced_mud": {
+  "id": "securitycraft:reinforced_mud",
+  "state": "Block{securitycraft:reinforced_mud}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mud_brick_slab": {
+  "id": "securitycraft:reinforced_mud_brick_slab",
+  "state": "Block{securitycraft:reinforced_mud_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mud_brick_stairs": {
+  "id": "securitycraft:reinforced_mud_brick_stairs",
+  "state": "Block{securitycraft:reinforced_mud_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mud_brick_wall": {
+  "id": "securitycraft:reinforced_mud_brick_wall",
+  "state": "Block{securitycraft:reinforced_mud_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mud_bricks": {
+  "id": "securitycraft:reinforced_mud_bricks",
+  "state": "Block{securitycraft:reinforced_mud_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_mycelium": {
+  "id": "securitycraft:reinforced_mycelium",
+  "state": "Block{securitycraft:reinforced_mycelium}[snowy=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_nether_brick_fence": {
+  "id": "securitycraft:reinforced_nether_brick_fence",
+  "state": "Block{securitycraft:reinforced_nether_brick_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_nether_brick_slab": {
+  "id": "securitycraft:reinforced_nether_brick_slab",
+  "state": "Block{securitycraft:reinforced_nether_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_nether_brick_stairs": {
+  "id": "securitycraft:reinforced_nether_brick_stairs",
+  "state": "Block{securitycraft:reinforced_nether_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_nether_brick_wall": {
+  "id": "securitycraft:reinforced_nether_brick_wall",
+  "state": "Block{securitycraft:reinforced_nether_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_nether_bricks": {
+  "id": "securitycraft:reinforced_nether_bricks",
+  "state": "Block{securitycraft:reinforced_nether_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_nether_wart_block": {
+  "id": "securitycraft:reinforced_nether_wart_block",
+  "state": "Block{securitycraft:reinforced_nether_wart_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_netherite_block": {
+  "id": "securitycraft:reinforced_netherite_block",
+  "state": "Block{securitycraft:reinforced_netherite_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_netherrack": {
+  "id": "securitycraft:reinforced_netherrack",
+  "state": "Block{securitycraft:reinforced_netherrack}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_normal_stone_slab": {
+  "id": "securitycraft:reinforced_normal_stone_slab",
+  "state": "Block{securitycraft:reinforced_normal_stone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oak_button": {
+  "id": "securitycraft:reinforced_oak_button",
+  "state": "Block{securitycraft:reinforced_oak_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_oak_fence": {
+  "id": "securitycraft:reinforced_oak_fence",
+  "state": "Block{securitycraft:reinforced_oak_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oak_fence_gate": {
+  "id": "securitycraft:reinforced_oak_fence_gate",
+  "state": "Block{securitycraft:reinforced_oak_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_oak_log": {
+  "id": "securitycraft:reinforced_oak_log",
+  "state": "Block{securitycraft:reinforced_oak_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oak_planks": {
+  "id": "securitycraft:reinforced_oak_planks",
+  "state": "Block{securitycraft:reinforced_oak_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oak_pressure_plate": {
+  "id": "securitycraft:reinforced_oak_pressure_plate",
+  "state": "Block{securitycraft:reinforced_oak_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_oak_slab": {
+  "id": "securitycraft:reinforced_oak_slab",
+  "state": "Block{securitycraft:reinforced_oak_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oak_stairs": {
+  "id": "securitycraft:reinforced_oak_stairs",
+  "state": "Block{securitycraft:reinforced_oak_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oak_wood": {
+  "id": "securitycraft:reinforced_oak_wood",
+  "state": "Block{securitycraft:reinforced_oak_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_observer": {
+  "id": "securitycraft:reinforced_observer",
+  "state": "Block{securitycraft:reinforced_observer}[facing=south,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:observer"
+ },
+ "securitycraft:reinforced_obsidian": {
+  "id": "securitycraft:reinforced_obsidian",
+  "state": "Block{securitycraft:reinforced_obsidian}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_ochre_froglight": {
+  "id": "securitycraft:reinforced_ochre_froglight",
+  "state": "Block{securitycraft:reinforced_ochre_froglight}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_carpet": {
+  "id": "securitycraft:reinforced_orange_carpet",
+  "state": "Block{securitycraft:reinforced_orange_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_concrete": {
+  "id": "securitycraft:reinforced_orange_concrete",
+  "state": "Block{securitycraft:reinforced_orange_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_glazed_terracotta": {
+  "id": "securitycraft:reinforced_orange_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_orange_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_stained_glass": {
+  "id": "securitycraft:reinforced_orange_stained_glass",
+  "state": "Block{securitycraft:reinforced_orange_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_stained_glass_pane": {
+  "id": "securitycraft:reinforced_orange_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_orange_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_terracotta": {
+  "id": "securitycraft:reinforced_orange_terracotta",
+  "state": "Block{securitycraft:reinforced_orange_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_orange_wool": {
+  "id": "securitycraft:reinforced_orange_wool",
+  "state": "Block{securitycraft:reinforced_orange_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_chiseled_copper": {
+  "id": "securitycraft:reinforced_oxidized_chiseled_copper",
+  "state": "Block{securitycraft:reinforced_oxidized_chiseled_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_copper": {
+  "id": "securitycraft:reinforced_oxidized_copper",
+  "state": "Block{securitycraft:reinforced_oxidized_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_copper_bulb": {
+  "id": "securitycraft:reinforced_oxidized_copper_bulb",
+  "state": "Block{securitycraft:reinforced_oxidized_copper_bulb}[lit=false,powered=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_copper_grate": {
+  "id": "securitycraft:reinforced_oxidized_copper_grate",
+  "state": "Block{securitycraft:reinforced_oxidized_copper_grate}[waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_cut_copper": {
+  "id": "securitycraft:reinforced_oxidized_cut_copper",
+  "state": "Block{securitycraft:reinforced_oxidized_cut_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_cut_copper_slab": {
+  "id": "securitycraft:reinforced_oxidized_cut_copper_slab",
+  "state": "Block{securitycraft:reinforced_oxidized_cut_copper_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_oxidized_cut_copper_stairs": {
+  "id": "securitycraft:reinforced_oxidized_cut_copper_stairs",
+  "state": "Block{securitycraft:reinforced_oxidized_cut_copper_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_packed_ice": {
+  "id": "securitycraft:reinforced_packed_ice",
+  "state": "Block{securitycraft:reinforced_packed_ice}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_packed_mud": {
+  "id": "securitycraft:reinforced_packed_mud",
+  "state": "Block{securitycraft:reinforced_packed_mud}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pearlescent_froglight": {
+  "id": "securitycraft:reinforced_pearlescent_froglight",
+  "state": "Block{securitycraft:reinforced_pearlescent_froglight}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_carpet": {
+  "id": "securitycraft:reinforced_pink_carpet",
+  "state": "Block{securitycraft:reinforced_pink_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_concrete": {
+  "id": "securitycraft:reinforced_pink_concrete",
+  "state": "Block{securitycraft:reinforced_pink_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_glazed_terracotta": {
+  "id": "securitycraft:reinforced_pink_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_pink_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_stained_glass": {
+  "id": "securitycraft:reinforced_pink_stained_glass",
+  "state": "Block{securitycraft:reinforced_pink_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_stained_glass_pane": {
+  "id": "securitycraft:reinforced_pink_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_pink_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_terracotta": {
+  "id": "securitycraft:reinforced_pink_terracotta",
+  "state": "Block{securitycraft:reinforced_pink_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_pink_wool": {
+  "id": "securitycraft:reinforced_pink_wool",
+  "state": "Block{securitycraft:reinforced_pink_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_piston": {
+  "id": "securitycraft:reinforced_piston",
+  "state": "Block{securitycraft:reinforced_piston}[extended=false,facing=north]",
+  "block_entity": "securitycraft:validation_ownable"
+ },
+ "securitycraft:reinforced_piston_head": {
+  "id": "securitycraft:reinforced_piston_head",
+  "state": "Block{securitycraft:reinforced_piston_head}[facing=north,short=false,type=normal]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_podzol": {
+  "id": "securitycraft:reinforced_podzol",
+  "state": "Block{securitycraft:reinforced_podzol}[snowy=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_andesite": {
+  "id": "securitycraft:reinforced_polished_andesite",
+  "state": "Block{securitycraft:reinforced_polished_andesite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_andesite_slab": {
+  "id": "securitycraft:reinforced_polished_andesite_slab",
+  "state": "Block{securitycraft:reinforced_polished_andesite_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_andesite_stairs": {
+  "id": "securitycraft:reinforced_polished_andesite_stairs",
+  "state": "Block{securitycraft:reinforced_polished_andesite_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_basalt": {
+  "id": "securitycraft:reinforced_polished_basalt",
+  "state": "Block{securitycraft:reinforced_polished_basalt}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone": {
+  "id": "securitycraft:reinforced_polished_blackstone",
+  "state": "Block{securitycraft:reinforced_polished_blackstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_brick_slab": {
+  "id": "securitycraft:reinforced_polished_blackstone_brick_slab",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_brick_stairs": {
+  "id": "securitycraft:reinforced_polished_blackstone_brick_stairs",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_brick_wall": {
+  "id": "securitycraft:reinforced_polished_blackstone_brick_wall",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_bricks": {
+  "id": "securitycraft:reinforced_polished_blackstone_bricks",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_button": {
+  "id": "securitycraft:reinforced_polished_blackstone_button",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_polished_blackstone_pressure_plate": {
+  "id": "securitycraft:reinforced_polished_blackstone_pressure_plate",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_polished_blackstone_slab": {
+  "id": "securitycraft:reinforced_polished_blackstone_slab",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_stairs": {
+  "id": "securitycraft:reinforced_polished_blackstone_stairs",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_blackstone_wall": {
+  "id": "securitycraft:reinforced_polished_blackstone_wall",
+  "state": "Block{securitycraft:reinforced_polished_blackstone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_deepslate": {
+  "id": "securitycraft:reinforced_polished_deepslate",
+  "state": "Block{securitycraft:reinforced_polished_deepslate}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_deepslate_slab": {
+  "id": "securitycraft:reinforced_polished_deepslate_slab",
+  "state": "Block{securitycraft:reinforced_polished_deepslate_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_deepslate_stairs": {
+  "id": "securitycraft:reinforced_polished_deepslate_stairs",
+  "state": "Block{securitycraft:reinforced_polished_deepslate_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_deepslate_wall": {
+  "id": "securitycraft:reinforced_polished_deepslate_wall",
+  "state": "Block{securitycraft:reinforced_polished_deepslate_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_diorite": {
+  "id": "securitycraft:reinforced_polished_diorite",
+  "state": "Block{securitycraft:reinforced_polished_diorite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_diorite_slab": {
+  "id": "securitycraft:reinforced_polished_diorite_slab",
+  "state": "Block{securitycraft:reinforced_polished_diorite_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_diorite_stairs": {
+  "id": "securitycraft:reinforced_polished_diorite_stairs",
+  "state": "Block{securitycraft:reinforced_polished_diorite_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_granite": {
+  "id": "securitycraft:reinforced_polished_granite",
+  "state": "Block{securitycraft:reinforced_polished_granite}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_granite_slab": {
+  "id": "securitycraft:reinforced_polished_granite_slab",
+  "state": "Block{securitycraft:reinforced_polished_granite_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_granite_stairs": {
+  "id": "securitycraft:reinforced_polished_granite_stairs",
+  "state": "Block{securitycraft:reinforced_polished_granite_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_tuff": {
+  "id": "securitycraft:reinforced_polished_tuff",
+  "state": "Block{securitycraft:reinforced_polished_tuff}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_tuff_slab": {
+  "id": "securitycraft:reinforced_polished_tuff_slab",
+  "state": "Block{securitycraft:reinforced_polished_tuff_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_tuff_stairs": {
+  "id": "securitycraft:reinforced_polished_tuff_stairs",
+  "state": "Block{securitycraft:reinforced_polished_tuff_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_polished_tuff_wall": {
+  "id": "securitycraft:reinforced_polished_tuff_wall",
+  "state": "Block{securitycraft:reinforced_polished_tuff_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_powder_snow_cauldron": {
+  "id": "securitycraft:reinforced_powder_snow_cauldron",
+  "state": "Block{securitycraft:reinforced_powder_snow_cauldron}[level=1]",
+  "block_entity": "securitycraft:reinforced_cauldron"
+ },
+ "securitycraft:reinforced_prismarine": {
+  "id": "securitycraft:reinforced_prismarine",
+  "state": "Block{securitycraft:reinforced_prismarine}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_prismarine_brick_slab": {
+  "id": "securitycraft:reinforced_prismarine_brick_slab",
+  "state": "Block{securitycraft:reinforced_prismarine_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_prismarine_brick_stairs": {
+  "id": "securitycraft:reinforced_prismarine_brick_stairs",
+  "state": "Block{securitycraft:reinforced_prismarine_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_prismarine_bricks": {
+  "id": "securitycraft:reinforced_prismarine_bricks",
+  "state": "Block{securitycraft:reinforced_prismarine_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_prismarine_slab": {
+  "id": "securitycraft:reinforced_prismarine_slab",
+  "state": "Block{securitycraft:reinforced_prismarine_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_prismarine_stairs": {
+  "id": "securitycraft:reinforced_prismarine_stairs",
+  "state": "Block{securitycraft:reinforced_prismarine_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_prismarine_wall": {
+  "id": "securitycraft:reinforced_prismarine_wall",
+  "state": "Block{securitycraft:reinforced_prismarine_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_carpet": {
+  "id": "securitycraft:reinforced_purple_carpet",
+  "state": "Block{securitycraft:reinforced_purple_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_concrete": {
+  "id": "securitycraft:reinforced_purple_concrete",
+  "state": "Block{securitycraft:reinforced_purple_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_glazed_terracotta": {
+  "id": "securitycraft:reinforced_purple_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_purple_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_stained_glass": {
+  "id": "securitycraft:reinforced_purple_stained_glass",
+  "state": "Block{securitycraft:reinforced_purple_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_stained_glass_pane": {
+  "id": "securitycraft:reinforced_purple_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_purple_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_terracotta": {
+  "id": "securitycraft:reinforced_purple_terracotta",
+  "state": "Block{securitycraft:reinforced_purple_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purple_wool": {
+  "id": "securitycraft:reinforced_purple_wool",
+  "state": "Block{securitycraft:reinforced_purple_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purpur_block": {
+  "id": "securitycraft:reinforced_purpur_block",
+  "state": "Block{securitycraft:reinforced_purpur_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purpur_pillar": {
+  "id": "securitycraft:reinforced_purpur_pillar",
+  "state": "Block{securitycraft:reinforced_purpur_pillar}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purpur_slab": {
+  "id": "securitycraft:reinforced_purpur_slab",
+  "state": "Block{securitycraft:reinforced_purpur_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_purpur_stairs": {
+  "id": "securitycraft:reinforced_purpur_stairs",
+  "state": "Block{securitycraft:reinforced_purpur_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_quartz_block": {
+  "id": "securitycraft:reinforced_quartz_block",
+  "state": "Block{securitycraft:reinforced_quartz_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_quartz_bricks": {
+  "id": "securitycraft:reinforced_quartz_bricks",
+  "state": "Block{securitycraft:reinforced_quartz_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_quartz_pillar": {
+  "id": "securitycraft:reinforced_quartz_pillar",
+  "state": "Block{securitycraft:reinforced_quartz_pillar}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_quartz_slab": {
+  "id": "securitycraft:reinforced_quartz_slab",
+  "state": "Block{securitycraft:reinforced_quartz_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_quartz_stairs": {
+  "id": "securitycraft:reinforced_quartz_stairs",
+  "state": "Block{securitycraft:reinforced_quartz_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_raw_copper_block": {
+  "id": "securitycraft:reinforced_raw_copper_block",
+  "state": "Block{securitycraft:reinforced_raw_copper_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_raw_gold_block": {
+  "id": "securitycraft:reinforced_raw_gold_block",
+  "state": "Block{securitycraft:reinforced_raw_gold_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_raw_iron_block": {
+  "id": "securitycraft:reinforced_raw_iron_block",
+  "state": "Block{securitycraft:reinforced_raw_iron_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_carpet": {
+  "id": "securitycraft:reinforced_red_carpet",
+  "state": "Block{securitycraft:reinforced_red_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_concrete": {
+  "id": "securitycraft:reinforced_red_concrete",
+  "state": "Block{securitycraft:reinforced_red_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_glazed_terracotta": {
+  "id": "securitycraft:reinforced_red_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_red_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_nether_brick_slab": {
+  "id": "securitycraft:reinforced_red_nether_brick_slab",
+  "state": "Block{securitycraft:reinforced_red_nether_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_nether_brick_stairs": {
+  "id": "securitycraft:reinforced_red_nether_brick_stairs",
+  "state": "Block{securitycraft:reinforced_red_nether_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_nether_brick_wall": {
+  "id": "securitycraft:reinforced_red_nether_brick_wall",
+  "state": "Block{securitycraft:reinforced_red_nether_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_nether_bricks": {
+  "id": "securitycraft:reinforced_red_nether_bricks",
+  "state": "Block{securitycraft:reinforced_red_nether_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_sand": {
+  "id": "securitycraft:reinforced_red_sand",
+  "state": "Block{securitycraft:reinforced_red_sand}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_sandstone": {
+  "id": "securitycraft:reinforced_red_sandstone",
+  "state": "Block{securitycraft:reinforced_red_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_sandstone_slab": {
+  "id": "securitycraft:reinforced_red_sandstone_slab",
+  "state": "Block{securitycraft:reinforced_red_sandstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_sandstone_stairs": {
+  "id": "securitycraft:reinforced_red_sandstone_stairs",
+  "state": "Block{securitycraft:reinforced_red_sandstone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_sandstone_wall": {
+  "id": "securitycraft:reinforced_red_sandstone_wall",
+  "state": "Block{securitycraft:reinforced_red_sandstone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_stained_glass": {
+  "id": "securitycraft:reinforced_red_stained_glass",
+  "state": "Block{securitycraft:reinforced_red_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_stained_glass_pane": {
+  "id": "securitycraft:reinforced_red_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_red_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_terracotta": {
+  "id": "securitycraft:reinforced_red_terracotta",
+  "state": "Block{securitycraft:reinforced_red_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_red_wool": {
+  "id": "securitycraft:reinforced_red_wool",
+  "state": "Block{securitycraft:reinforced_red_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_redstone_block": {
+  "id": "securitycraft:reinforced_redstone_block",
+  "state": "Block{securitycraft:reinforced_redstone_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_redstone_lamp": {
+  "id": "securitycraft:reinforced_redstone_lamp",
+  "state": "Block{securitycraft:reinforced_redstone_lamp}[lit=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_rooted_dirt": {
+  "id": "securitycraft:reinforced_rooted_dirt",
+  "state": "Block{securitycraft:reinforced_rooted_dirt}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sand": {
+  "id": "securitycraft:reinforced_sand",
+  "state": "Block{securitycraft:reinforced_sand}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sandstone": {
+  "id": "securitycraft:reinforced_sandstone",
+  "state": "Block{securitycraft:reinforced_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sandstone_slab": {
+  "id": "securitycraft:reinforced_sandstone_slab",
+  "state": "Block{securitycraft:reinforced_sandstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sandstone_stairs": {
+  "id": "securitycraft:reinforced_sandstone_stairs",
+  "state": "Block{securitycraft:reinforced_sandstone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sandstone_wall": {
+  "id": "securitycraft:reinforced_sandstone_wall",
+  "state": "Block{securitycraft:reinforced_sandstone_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_scaffolding": {
+  "id": "securitycraft:reinforced_scaffolding",
+  "state": "Block{securitycraft:reinforced_scaffolding}[bottom=false,distance=7,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sea_lantern": {
+  "id": "securitycraft:reinforced_sea_lantern",
+  "state": "Block{securitycraft:reinforced_sea_lantern}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_shroomlight": {
+  "id": "securitycraft:reinforced_shroomlight",
+  "state": "Block{securitycraft:reinforced_shroomlight}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_basalt": {
+  "id": "securitycraft:reinforced_smooth_basalt",
+  "state": "Block{securitycraft:reinforced_smooth_basalt}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_crystal_quartz": {
+  "id": "securitycraft:reinforced_smooth_crystal_quartz",
+  "state": "Block{securitycraft:reinforced_smooth_crystal_quartz}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_crystal_quartz_slab": {
+  "id": "securitycraft:reinforced_smooth_crystal_quartz_slab",
+  "state": "Block{securitycraft:reinforced_smooth_crystal_quartz_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_crystal_quartz_stairs": {
+  "id": "securitycraft:reinforced_smooth_crystal_quartz_stairs",
+  "state": "Block{securitycraft:reinforced_smooth_crystal_quartz_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_quartz": {
+  "id": "securitycraft:reinforced_smooth_quartz",
+  "state": "Block{securitycraft:reinforced_smooth_quartz}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_quartz_slab": {
+  "id": "securitycraft:reinforced_smooth_quartz_slab",
+  "state": "Block{securitycraft:reinforced_smooth_quartz_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_quartz_stairs": {
+  "id": "securitycraft:reinforced_smooth_quartz_stairs",
+  "state": "Block{securitycraft:reinforced_smooth_quartz_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_red_sandstone": {
+  "id": "securitycraft:reinforced_smooth_red_sandstone",
+  "state": "Block{securitycraft:reinforced_smooth_red_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_red_sandstone_slab": {
+  "id": "securitycraft:reinforced_smooth_red_sandstone_slab",
+  "state": "Block{securitycraft:reinforced_smooth_red_sandstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_red_sandstone_stairs": {
+  "id": "securitycraft:reinforced_smooth_red_sandstone_stairs",
+  "state": "Block{securitycraft:reinforced_smooth_red_sandstone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_sandstone": {
+  "id": "securitycraft:reinforced_smooth_sandstone",
+  "state": "Block{securitycraft:reinforced_smooth_sandstone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_sandstone_slab": {
+  "id": "securitycraft:reinforced_smooth_sandstone_slab",
+  "state": "Block{securitycraft:reinforced_smooth_sandstone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_sandstone_stairs": {
+  "id": "securitycraft:reinforced_smooth_sandstone_stairs",
+  "state": "Block{securitycraft:reinforced_smooth_sandstone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_smooth_stone": {
+  "id": "securitycraft:reinforced_smooth_stone",
+  "state": "Block{securitycraft:reinforced_smooth_stone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_snow_block": {
+  "id": "securitycraft:reinforced_snow_block",
+  "state": "Block{securitycraft:reinforced_snow_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_soul_lantern": {
+  "id": "securitycraft:reinforced_soul_lantern",
+  "state": "Block{securitycraft:reinforced_soul_lantern}[hanging=false,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_soul_sand": {
+  "id": "securitycraft:reinforced_soul_sand",
+  "state": "Block{securitycraft:reinforced_soul_sand}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_soul_soil": {
+  "id": "securitycraft:reinforced_soul_soil",
+  "state": "Block{securitycraft:reinforced_soul_soil}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_spruce_button": {
+  "id": "securitycraft:reinforced_spruce_button",
+  "state": "Block{securitycraft:reinforced_spruce_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_spruce_fence": {
+  "id": "securitycraft:reinforced_spruce_fence",
+  "state": "Block{securitycraft:reinforced_spruce_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_spruce_fence_gate": {
+  "id": "securitycraft:reinforced_spruce_fence_gate",
+  "state": "Block{securitycraft:reinforced_spruce_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_spruce_log": {
+  "id": "securitycraft:reinforced_spruce_log",
+  "state": "Block{securitycraft:reinforced_spruce_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_spruce_planks": {
+  "id": "securitycraft:reinforced_spruce_planks",
+  "state": "Block{securitycraft:reinforced_spruce_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_spruce_pressure_plate": {
+  "id": "securitycraft:reinforced_spruce_pressure_plate",
+  "state": "Block{securitycraft:reinforced_spruce_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_spruce_slab": {
+  "id": "securitycraft:reinforced_spruce_slab",
+  "state": "Block{securitycraft:reinforced_spruce_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_spruce_stairs": {
+  "id": "securitycraft:reinforced_spruce_stairs",
+  "state": "Block{securitycraft:reinforced_spruce_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_spruce_wood": {
+  "id": "securitycraft:reinforced_spruce_wood",
+  "state": "Block{securitycraft:reinforced_spruce_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_sticky_piston": {
+  "id": "securitycraft:reinforced_sticky_piston",
+  "state": "Block{securitycraft:reinforced_sticky_piston}[extended=false,facing=north]",
+  "block_entity": "securitycraft:validation_ownable"
+ },
+ "securitycraft:reinforced_stone": {
+  "id": "securitycraft:reinforced_stone",
+  "state": "Block{securitycraft:reinforced_stone}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stone_brick_slab": {
+  "id": "securitycraft:reinforced_stone_brick_slab",
+  "state": "Block{securitycraft:reinforced_stone_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stone_brick_stairs": {
+  "id": "securitycraft:reinforced_stone_brick_stairs",
+  "state": "Block{securitycraft:reinforced_stone_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stone_brick_wall": {
+  "id": "securitycraft:reinforced_stone_brick_wall",
+  "state": "Block{securitycraft:reinforced_stone_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stone_bricks": {
+  "id": "securitycraft:reinforced_stone_bricks",
+  "state": "Block{securitycraft:reinforced_stone_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stone_button": {
+  "id": "securitycraft:reinforced_stone_button",
+  "state": "Block{securitycraft:reinforced_stone_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_stone_pressure_plate": {
+  "id": "securitycraft:reinforced_stone_pressure_plate",
+  "state": "Block{securitycraft:reinforced_stone_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_stone_slab": {
+  "id": "securitycraft:reinforced_stone_slab",
+  "state": "Block{securitycraft:reinforced_stone_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stone_stairs": {
+  "id": "securitycraft:reinforced_stone_stairs",
+  "state": "Block{securitycraft:reinforced_stone_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_acacia_log": {
+  "id": "securitycraft:reinforced_stripped_acacia_log",
+  "state": "Block{securitycraft:reinforced_stripped_acacia_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_acacia_wood": {
+  "id": "securitycraft:reinforced_stripped_acacia_wood",
+  "state": "Block{securitycraft:reinforced_stripped_acacia_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_bamboo_block": {
+  "id": "securitycraft:reinforced_stripped_bamboo_block",
+  "state": "Block{securitycraft:reinforced_stripped_bamboo_block}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_birch_log": {
+  "id": "securitycraft:reinforced_stripped_birch_log",
+  "state": "Block{securitycraft:reinforced_stripped_birch_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_birch_wood": {
+  "id": "securitycraft:reinforced_stripped_birch_wood",
+  "state": "Block{securitycraft:reinforced_stripped_birch_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_cherry_log": {
+  "id": "securitycraft:reinforced_stripped_cherry_log",
+  "state": "Block{securitycraft:reinforced_stripped_cherry_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_cherry_wood": {
+  "id": "securitycraft:reinforced_stripped_cherry_wood",
+  "state": "Block{securitycraft:reinforced_stripped_cherry_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_crimson_hyphae": {
+  "id": "securitycraft:reinforced_stripped_crimson_hyphae",
+  "state": "Block{securitycraft:reinforced_stripped_crimson_hyphae}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_crimson_stem": {
+  "id": "securitycraft:reinforced_stripped_crimson_stem",
+  "state": "Block{securitycraft:reinforced_stripped_crimson_stem}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_dark_oak_log": {
+  "id": "securitycraft:reinforced_stripped_dark_oak_log",
+  "state": "Block{securitycraft:reinforced_stripped_dark_oak_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_dark_oak_wood": {
+  "id": "securitycraft:reinforced_stripped_dark_oak_wood",
+  "state": "Block{securitycraft:reinforced_stripped_dark_oak_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_jungle_log": {
+  "id": "securitycraft:reinforced_stripped_jungle_log",
+  "state": "Block{securitycraft:reinforced_stripped_jungle_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_jungle_wood": {
+  "id": "securitycraft:reinforced_stripped_jungle_wood",
+  "state": "Block{securitycraft:reinforced_stripped_jungle_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_mangrove_log": {
+  "id": "securitycraft:reinforced_stripped_mangrove_log",
+  "state": "Block{securitycraft:reinforced_stripped_mangrove_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_mangrove_wood": {
+  "id": "securitycraft:reinforced_stripped_mangrove_wood",
+  "state": "Block{securitycraft:reinforced_stripped_mangrove_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_oak_log": {
+  "id": "securitycraft:reinforced_stripped_oak_log",
+  "state": "Block{securitycraft:reinforced_stripped_oak_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_oak_wood": {
+  "id": "securitycraft:reinforced_stripped_oak_wood",
+  "state": "Block{securitycraft:reinforced_stripped_oak_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_spruce_log": {
+  "id": "securitycraft:reinforced_stripped_spruce_log",
+  "state": "Block{securitycraft:reinforced_stripped_spruce_log}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_spruce_wood": {
+  "id": "securitycraft:reinforced_stripped_spruce_wood",
+  "state": "Block{securitycraft:reinforced_stripped_spruce_wood}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_warped_hyphae": {
+  "id": "securitycraft:reinforced_stripped_warped_hyphae",
+  "state": "Block{securitycraft:reinforced_stripped_warped_hyphae}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_stripped_warped_stem": {
+  "id": "securitycraft:reinforced_stripped_warped_stem",
+  "state": "Block{securitycraft:reinforced_stripped_warped_stem}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tinted_glass": {
+  "id": "securitycraft:reinforced_tinted_glass",
+  "state": "Block{securitycraft:reinforced_tinted_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff": {
+  "id": "securitycraft:reinforced_tuff",
+  "state": "Block{securitycraft:reinforced_tuff}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_brick_slab": {
+  "id": "securitycraft:reinforced_tuff_brick_slab",
+  "state": "Block{securitycraft:reinforced_tuff_brick_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_brick_stairs": {
+  "id": "securitycraft:reinforced_tuff_brick_stairs",
+  "state": "Block{securitycraft:reinforced_tuff_brick_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_brick_wall": {
+  "id": "securitycraft:reinforced_tuff_brick_wall",
+  "state": "Block{securitycraft:reinforced_tuff_brick_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_bricks": {
+  "id": "securitycraft:reinforced_tuff_bricks",
+  "state": "Block{securitycraft:reinforced_tuff_bricks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_slab": {
+  "id": "securitycraft:reinforced_tuff_slab",
+  "state": "Block{securitycraft:reinforced_tuff_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_stairs": {
+  "id": "securitycraft:reinforced_tuff_stairs",
+  "state": "Block{securitycraft:reinforced_tuff_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_tuff_wall": {
+  "id": "securitycraft:reinforced_tuff_wall",
+  "state": "Block{securitycraft:reinforced_tuff_wall}[east=none,north=none,south=none,up=true,waterlogged=false,west=none]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_verdant_froglight": {
+  "id": "securitycraft:reinforced_verdant_froglight",
+  "state": "Block{securitycraft:reinforced_verdant_froglight}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_button": {
+  "id": "securitycraft:reinforced_warped_button",
+  "state": "Block{securitycraft:reinforced_warped_button}[face=wall,facing=north,powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_warped_fence": {
+  "id": "securitycraft:reinforced_warped_fence",
+  "state": "Block{securitycraft:reinforced_warped_fence}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_fence_gate": {
+  "id": "securitycraft:reinforced_warped_fence_gate",
+  "state": "Block{securitycraft:reinforced_warped_fence_gate}[facing=north,in_wall=false,open=false,powered=false]",
+  "block_entity": "securitycraft:reinforced_fence_gate"
+ },
+ "securitycraft:reinforced_warped_hyphae": {
+  "id": "securitycraft:reinforced_warped_hyphae",
+  "state": "Block{securitycraft:reinforced_warped_hyphae}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_nylium": {
+  "id": "securitycraft:reinforced_warped_nylium",
+  "state": "Block{securitycraft:reinforced_warped_nylium}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_planks": {
+  "id": "securitycraft:reinforced_warped_planks",
+  "state": "Block{securitycraft:reinforced_warped_planks}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_pressure_plate": {
+  "id": "securitycraft:reinforced_warped_pressure_plate",
+  "state": "Block{securitycraft:reinforced_warped_pressure_plate}[powered=false]",
+  "block_entity": "securitycraft:reinforced_pressure_plate"
+ },
+ "securitycraft:reinforced_warped_slab": {
+  "id": "securitycraft:reinforced_warped_slab",
+  "state": "Block{securitycraft:reinforced_warped_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_stairs": {
+  "id": "securitycraft:reinforced_warped_stairs",
+  "state": "Block{securitycraft:reinforced_warped_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_stem": {
+  "id": "securitycraft:reinforced_warped_stem",
+  "state": "Block{securitycraft:reinforced_warped_stem}[axis=y]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_warped_wart_block": {
+  "id": "securitycraft:reinforced_warped_wart_block",
+  "state": "Block{securitycraft:reinforced_warped_wart_block}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_water_cauldron": {
+  "id": "securitycraft:reinforced_water_cauldron",
+  "state": "Block{securitycraft:reinforced_water_cauldron}[level=1]",
+  "block_entity": "securitycraft:reinforced_cauldron"
+ },
+ "securitycraft:reinforced_weathered_chiseled_copper": {
+  "id": "securitycraft:reinforced_weathered_chiseled_copper",
+  "state": "Block{securitycraft:reinforced_weathered_chiseled_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_weathered_copper": {
+  "id": "securitycraft:reinforced_weathered_copper",
+  "state": "Block{securitycraft:reinforced_weathered_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_weathered_copper_bulb": {
+  "id": "securitycraft:reinforced_weathered_copper_bulb",
+  "state": "Block{securitycraft:reinforced_weathered_copper_bulb}[lit=false,powered=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_weathered_copper_grate": {
+  "id": "securitycraft:reinforced_weathered_copper_grate",
+  "state": "Block{securitycraft:reinforced_weathered_copper_grate}[waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_weathered_cut_copper": {
+  "id": "securitycraft:reinforced_weathered_cut_copper",
+  "state": "Block{securitycraft:reinforced_weathered_cut_copper}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_weathered_cut_copper_slab": {
+  "id": "securitycraft:reinforced_weathered_cut_copper_slab",
+  "state": "Block{securitycraft:reinforced_weathered_cut_copper_slab}[type=bottom,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_weathered_cut_copper_stairs": {
+  "id": "securitycraft:reinforced_weathered_cut_copper_stairs",
+  "state": "Block{securitycraft:reinforced_weathered_cut_copper_stairs}[facing=north,half=bottom,shape=straight,waterlogged=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_carpet": {
+  "id": "securitycraft:reinforced_white_carpet",
+  "state": "Block{securitycraft:reinforced_white_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_concrete": {
+  "id": "securitycraft:reinforced_white_concrete",
+  "state": "Block{securitycraft:reinforced_white_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_glazed_terracotta": {
+  "id": "securitycraft:reinforced_white_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_white_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_stained_glass": {
+  "id": "securitycraft:reinforced_white_stained_glass",
+  "state": "Block{securitycraft:reinforced_white_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_stained_glass_pane": {
+  "id": "securitycraft:reinforced_white_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_white_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_terracotta": {
+  "id": "securitycraft:reinforced_white_terracotta",
+  "state": "Block{securitycraft:reinforced_white_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_white_wool": {
+  "id": "securitycraft:reinforced_white_wool",
+  "state": "Block{securitycraft:reinforced_white_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_carpet": {
+  "id": "securitycraft:reinforced_yellow_carpet",
+  "state": "Block{securitycraft:reinforced_yellow_carpet}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_concrete": {
+  "id": "securitycraft:reinforced_yellow_concrete",
+  "state": "Block{securitycraft:reinforced_yellow_concrete}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_glazed_terracotta": {
+  "id": "securitycraft:reinforced_yellow_glazed_terracotta",
+  "state": "Block{securitycraft:reinforced_yellow_glazed_terracotta}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_stained_glass": {
+  "id": "securitycraft:reinforced_yellow_stained_glass",
+  "state": "Block{securitycraft:reinforced_yellow_stained_glass}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_stained_glass_pane": {
+  "id": "securitycraft:reinforced_yellow_stained_glass_pane",
+  "state": "Block{securitycraft:reinforced_yellow_stained_glass_pane}[east=false,north=false,south=false,waterlogged=false,west=false]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_terracotta": {
+  "id": "securitycraft:reinforced_yellow_terracotta",
+  "state": "Block{securitycraft:reinforced_yellow_terracotta}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:reinforced_yellow_wool": {
+  "id": "securitycraft:reinforced_yellow_wool",
+  "state": "Block{securitycraft:reinforced_yellow_wool}",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:retinal_scanner": {
+  "id": "securitycraft:retinal_scanner",
+  "state": "Block{securitycraft:retinal_scanner}[facing=north,powered=false,rotation=north,waterlogged=false]",
+  "block_entity": "securitycraft:retinal_scanner"
+ },
+ "securitycraft:rift_stabilizer": {
+  "id": "securitycraft:rift_stabilizer",
+  "state": "Block{securitycraft:rift_stabilizer}[facing=north,half=lower,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:rift_stabilizer"
+ },
+ "securitycraft:sand_mine": {
+  "id": "securitycraft:sand_mine",
+  "state": "Block{securitycraft:sand_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:scanner_door": {
+  "id": "securitycraft:scanner_door",
+  "state": "Block{securitycraft:scanner_door}[facing=north,half=lower,hinge=left,open=false,powered=false]",
+  "block_entity": "securitycraft:scanner_door"
+ },
+ "securitycraft:scanner_trapdoor": {
+  "id": "securitycraft:scanner_trapdoor",
+  "state": "Block{securitycraft:scanner_trapdoor}[facing=north,half=bottom,open=false,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:scanner_trapdoor"
+ },
+ "securitycraft:secret_acacia_hanging_sign": {
+  "id": "securitycraft:secret_acacia_hanging_sign",
+  "state": "Block{securitycraft:secret_acacia_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_acacia_sign_standing": {
+  "id": "securitycraft:secret_acacia_sign_standing",
+  "state": "Block{securitycraft:secret_acacia_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_acacia_sign_wall": {
+  "id": "securitycraft:secret_acacia_sign_wall",
+  "state": "Block{securitycraft:secret_acacia_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_acacia_wall_hanging_sign": {
+  "id": "securitycraft:secret_acacia_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_acacia_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_bamboo_hanging_sign": {
+  "id": "securitycraft:secret_bamboo_hanging_sign",
+  "state": "Block{securitycraft:secret_bamboo_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_bamboo_sign_standing": {
+  "id": "securitycraft:secret_bamboo_sign_standing",
+  "state": "Block{securitycraft:secret_bamboo_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_bamboo_sign_wall": {
+  "id": "securitycraft:secret_bamboo_sign_wall",
+  "state": "Block{securitycraft:secret_bamboo_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_bamboo_wall_hanging_sign": {
+  "id": "securitycraft:secret_bamboo_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_bamboo_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_birch_hanging_sign": {
+  "id": "securitycraft:secret_birch_hanging_sign",
+  "state": "Block{securitycraft:secret_birch_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_birch_sign_standing": {
+  "id": "securitycraft:secret_birch_sign_standing",
+  "state": "Block{securitycraft:secret_birch_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_birch_sign_wall": {
+  "id": "securitycraft:secret_birch_sign_wall",
+  "state": "Block{securitycraft:secret_birch_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_birch_wall_hanging_sign": {
+  "id": "securitycraft:secret_birch_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_birch_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_cherry_hanging_sign": {
+  "id": "securitycraft:secret_cherry_hanging_sign",
+  "state": "Block{securitycraft:secret_cherry_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_cherry_sign_standing": {
+  "id": "securitycraft:secret_cherry_sign_standing",
+  "state": "Block{securitycraft:secret_cherry_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_cherry_sign_wall": {
+  "id": "securitycraft:secret_cherry_sign_wall",
+  "state": "Block{securitycraft:secret_cherry_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_cherry_wall_hanging_sign": {
+  "id": "securitycraft:secret_cherry_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_cherry_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_crimson_hanging_sign": {
+  "id": "securitycraft:secret_crimson_hanging_sign",
+  "state": "Block{securitycraft:secret_crimson_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_crimson_sign_standing": {
+  "id": "securitycraft:secret_crimson_sign_standing",
+  "state": "Block{securitycraft:secret_crimson_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_crimson_sign_wall": {
+  "id": "securitycraft:secret_crimson_sign_wall",
+  "state": "Block{securitycraft:secret_crimson_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_crimson_wall_hanging_sign": {
+  "id": "securitycraft:secret_crimson_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_crimson_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_dark_oak_hanging_sign": {
+  "id": "securitycraft:secret_dark_oak_hanging_sign",
+  "state": "Block{securitycraft:secret_dark_oak_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_dark_oak_sign_standing": {
+  "id": "securitycraft:secret_dark_oak_sign_standing",
+  "state": "Block{securitycraft:secret_dark_oak_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_dark_oak_sign_wall": {
+  "id": "securitycraft:secret_dark_oak_sign_wall",
+  "state": "Block{securitycraft:secret_dark_oak_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_dark_oak_wall_hanging_sign": {
+  "id": "securitycraft:secret_dark_oak_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_dark_oak_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_jungle_hanging_sign": {
+  "id": "securitycraft:secret_jungle_hanging_sign",
+  "state": "Block{securitycraft:secret_jungle_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_jungle_sign_standing": {
+  "id": "securitycraft:secret_jungle_sign_standing",
+  "state": "Block{securitycraft:secret_jungle_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_jungle_sign_wall": {
+  "id": "securitycraft:secret_jungle_sign_wall",
+  "state": "Block{securitycraft:secret_jungle_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_jungle_wall_hanging_sign": {
+  "id": "securitycraft:secret_jungle_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_jungle_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_mangrove_hanging_sign": {
+  "id": "securitycraft:secret_mangrove_hanging_sign",
+  "state": "Block{securitycraft:secret_mangrove_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_mangrove_sign_standing": {
+  "id": "securitycraft:secret_mangrove_sign_standing",
+  "state": "Block{securitycraft:secret_mangrove_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_mangrove_sign_wall": {
+  "id": "securitycraft:secret_mangrove_sign_wall",
+  "state": "Block{securitycraft:secret_mangrove_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_mangrove_wall_hanging_sign": {
+  "id": "securitycraft:secret_mangrove_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_mangrove_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_oak_hanging_sign": {
+  "id": "securitycraft:secret_oak_hanging_sign",
+  "state": "Block{securitycraft:secret_oak_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_oak_wall_hanging_sign": {
+  "id": "securitycraft:secret_oak_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_oak_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_sign_standing": {
+  "id": "securitycraft:secret_sign_standing",
+  "state": "Block{securitycraft:secret_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_sign_wall": {
+  "id": "securitycraft:secret_sign_wall",
+  "state": "Block{securitycraft:secret_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_spruce_hanging_sign": {
+  "id": "securitycraft:secret_spruce_hanging_sign",
+  "state": "Block{securitycraft:secret_spruce_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_spruce_sign_standing": {
+  "id": "securitycraft:secret_spruce_sign_standing",
+  "state": "Block{securitycraft:secret_spruce_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_spruce_sign_wall": {
+  "id": "securitycraft:secret_spruce_sign_wall",
+  "state": "Block{securitycraft:secret_spruce_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_spruce_wall_hanging_sign": {
+  "id": "securitycraft:secret_spruce_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_spruce_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_warped_hanging_sign": {
+  "id": "securitycraft:secret_warped_hanging_sign",
+  "state": "Block{securitycraft:secret_warped_hanging_sign}[attached=false,rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secret_warped_sign_standing": {
+  "id": "securitycraft:secret_warped_sign_standing",
+  "state": "Block{securitycraft:secret_warped_sign_standing}[rotation=0,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_warped_sign_wall": {
+  "id": "securitycraft:secret_warped_sign_wall",
+  "state": "Block{securitycraft:secret_warped_sign_wall}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_sign"
+ },
+ "securitycraft:secret_warped_wall_hanging_sign": {
+  "id": "securitycraft:secret_warped_wall_hanging_sign",
+  "state": "Block{securitycraft:secret_warped_wall_hanging_sign}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:secret_hanging_sign"
+ },
+ "securitycraft:secure_redstone_interface": {
+  "id": "securitycraft:secure_redstone_interface",
+  "state": "Block{securitycraft:secure_redstone_interface}[facing=up,sender=true,waterlogged=false]",
+  "block_entity": "securitycraft:secure_redstone_interface"
+ },
+ "securitycraft:secure_trading_station": {
+  "id": "securitycraft:secure_trading_station",
+  "state": "Block{securitycraft:secure_trading_station}[facing=north,has_reward=false,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:secure_trading_station"
+ },
+ "securitycraft:security_camera": {
+  "id": "securitycraft:security_camera",
+  "state": "Block{securitycraft:security_camera}[being_viewed=false,facing=north,powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:security_camera",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "securitycraft:sentry_disguise": {
+  "id": "securitycraft:sentry_disguise",
+  "state": "Block{securitycraft:sentry_disguise}[invisible=true,waterlogged=false]",
+  "block_entity": "securitycraft:disguisable"
+ },
+ "securitycraft:smoker_mine": {
+  "id": "securitycraft:smoker_mine",
+  "state": "Block{securitycraft:smoker_mine}[facing=north]",
+  "block_entity": "securitycraft:ownable"
+ },
+ "securitycraft:sonic_security_system": {
+  "id": "securitycraft:sonic_security_system",
+  "state": "Block{securitycraft:sonic_security_system}[powered=false,waterlogged=false]",
+  "block_entity": "securitycraft:sonic_security_system"
+ },
+ "securitycraft:stone_mine": {
+  "id": "securitycraft:stone_mine",
+  "state": "Block{securitycraft:stone_mine}",
+  "block_entity": "securitycraft:abstract"
+ },
+ "securitycraft:suspicious_gravel_mine": {
+  "id": "securitycraft:suspicious_gravel_mine",
+  "state": "Block{securitycraft:suspicious_gravel_mine}[dusted=0,safe=false]",
+  "block_entity": "securitycraft:brushable_mine"
+ },
+ "securitycraft:suspicious_sand_mine": {
+  "id": "securitycraft:suspicious_sand_mine",
+  "state": "Block{securitycraft:suspicious_sand_mine}[dusted=0,safe=false]",
+  "block_entity": "securitycraft:brushable_mine"
+ },
+ "securitycraft:track_mine": {
+  "id": "securitycraft:track_mine",
+  "state": "Block{securitycraft:track_mine}[shape=north_south,waterlogged=false]",
+  "block_entity": "securitycraft:track_mine"
+ },
+ "securitycraft:trophy_system": {
+  "id": "securitycraft:trophy_system",
+  "state": "Block{securitycraft:trophy_system}[waterlogged=false]",
+  "block_entity": "securitycraft:trophy_system",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     1.0
+    ]
+   }
+  }
+ },
+ "securitycraft:username_logger": {
+  "id": "securitycraft:username_logger",
+  "state": "Block{securitycraft:username_logger}[facing=north,waterlogged=false]",
+  "block_entity": "securitycraft:username_logger"
+ }
+}

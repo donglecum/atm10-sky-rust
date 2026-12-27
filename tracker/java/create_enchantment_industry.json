@@ -1,0 +1,412 @@
+{
+ "create_enchantment_industry:affix_augmentor": {
+  "id": "create_enchantment_industry:affix_augmentor",
+  "state": "Block{create_enchantment_industry:affix_augmentor}[facing=north]",
+  "block_entity": "create_enchantment_industry:affix_augmentor",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:blaze_composer": {
+  "id": "create_enchantment_industry:blaze_composer",
+  "state": "Block{create_enchantment_industry:blaze_composer}[blaze=smouldering,facing=north]",
+  "block_entity": "create_enchantment_industry:blaze_composer",
+  "fluid": {
+   "any": [
+    8000.0,
+    8000.0
+   ],
+   "down": [
+    8000.0,
+    8000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:blaze_enchanter": {
+  "id": "create_enchantment_industry:blaze_enchanter",
+  "state": "Block{create_enchantment_industry:blaze_enchanter}[blaze=smouldering,facing=north]",
+  "block_entity": "create_enchantment_industry:blaze_enchanter",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:blaze_forger": {
+  "id": "create_enchantment_industry:blaze_forger",
+  "state": "Block{create_enchantment_industry:blaze_forger}[blaze=smouldering,facing=north]",
+  "block_entity": "create_enchantment_industry:blaze_forger",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:brass_bookshelf": {
+  "id": "create_enchantment_industry:brass_bookshelf",
+  "state": "Block{create_enchantment_industry:brass_bookshelf}[facing=north]",
+  "block_entity": "create_enchantment_industry:brass_bookshelf",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:classic_blaze_enchanter": {
+  "id": "create_enchantment_industry:classic_blaze_enchanter",
+  "state": "Block{create_enchantment_industry:classic_blaze_enchanter}[blaze=smouldering,facing=north]",
+  "block_entity": "create_enchantment_industry:classic_blaze_enchanter",
+  "fluid": {
+   "any": [
+    4000.0,
+    4000.0
+   ],
+   "down": [
+    4000.0,
+    4000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:creative_bookshelf": {
+  "id": "create_enchantment_industry:creative_bookshelf",
+  "state": "Block{create_enchantment_industry:creative_bookshelf}[facing=north]",
+  "block_entity": "create_enchantment_industry:creative_bookshelf",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:ender_woven_bag": {
+  "id": "create_enchantment_industry:ender_woven_bag",
+  "state": "Block{create_enchantment_industry:ender_woven_bag}[facing=north,powered=false]",
+  "block_entity": "create_enchantment_industry:ender_woven_bag",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:experience_hatch": {
+  "id": "create_enchantment_industry:experience_hatch",
+  "state": "Block{create_enchantment_industry:experience_hatch}[facing=north,waterlogged=false]",
+  "block_entity": "create_enchantment_industry:experience_hatch",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:experience_lantern": {
+  "id": "create_enchantment_industry:experience_lantern",
+  "state": "Block{create_enchantment_industry:experience_lantern}[facing=north,light=0]",
+  "block_entity": "create_enchantment_industry:experience_lantern",
+  "fluid": {
+   "any": [
+    1000.0
+   ],
+   "south": [
+    1000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:gem_cutter": {
+  "id": "create_enchantment_industry:gem_cutter",
+  "state": "Block{create_enchantment_industry:gem_cutter}[facing=north]",
+  "block_entity": "create_enchantment_industry:gem_cutter",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:grindstone_drain": {
+  "id": "create_enchantment_industry:grindstone_drain",
+  "state": "Block{create_enchantment_industry:grindstone_drain}[facing=north]",
+  "block_entity": "create_enchantment_industry:grindstone_drain",
+  "fluid": {
+   "any": [
+    5000.0
+   ],
+   "south": [
+    5000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 32,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 32,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 32,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 32,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 32,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 32,
+    "limits": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:infuser": {
+  "id": "create_enchantment_industry:infuser",
+  "state": "Block{create_enchantment_industry:infuser}[facing=north]",
+  "block_entity": "create_enchantment_industry:infuser",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:mechanical_grindstone": {
+  "id": "create_enchantment_industry:mechanical_grindstone",
+  "state": "Block{create_enchantment_industry:mechanical_grindstone}[axis=y]",
+  "block_entity": "create_enchantment_industry:mechanical_grindstone",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "create_enchantment_industry:printer": {
+  "id": "create_enchantment_industry:printer",
+  "state": "Block{create_enchantment_industry:printer}[facing=north]",
+  "block_entity": "create_enchantment_industry:printer",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

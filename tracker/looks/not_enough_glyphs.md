@@ -1,0 +1,17 @@
+# not_enough_glyphs: looks against the original's files
+
+## no item model (14)
+glyph_propagate_orbit
+thread_air_focus_icon
+thread_cheap_damage_icon
+thread_earth_focus_icon
+thread_fire_focus_icon
+thread_knockback_icon
+thread_scritchance_icon
+thread_scritdamage_icon
+thread_shaper_focus_icon
+thread_sharp_paper_icon
+thread_slow_power_icon
+thread_summon_focus_icon
+thread_water_focus_icon
+thread_wild_magic_icon

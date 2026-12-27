@@ -1,0 +1,1246 @@
+{
+ "evilcraft:blood_chest": {
+  "id": "evilcraft:blood_chest",
+  "state": "Block{evilcraft:blood_chest}[facing=north]",
+  "block_entity": "evilcraft:blood_chest",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 10,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "evilcraft:blood_chest",
+  "slots": [
+   [
+    100.0,
+    27.0
+   ],
+   [
+    118.0,
+    27.0
+   ],
+   [
+    136.0,
+    27.0
+   ],
+   [
+    154.0,
+    27.0
+   ],
+   [
+    172.0,
+    27.0
+   ],
+   [
+    100.0,
+    45.0
+   ],
+   [
+    118.0,
+    45.0
+   ],
+   [
+    136.0,
+    45.0
+   ],
+   [
+    154.0,
+    45.0
+   ],
+   [
+    172.0,
+    45.0
+   ],
+   [
+    28.0,
+    36.0
+   ]
+  ],
+  "player_slots": [
+   [
+    28.0,
+    142.0
+   ],
+   [
+    6.0,
+    140.0
+   ],
+   40.0
+  ]
+ },
+ "evilcraft:blood_infuser": {
+  "id": "evilcraft:blood_infuser",
+  "state": "Block{evilcraft:blood_infuser}[facing=north,on=false]",
+  "block_entity": "evilcraft:blood_infuser",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "evilcraft:blood_infuser",
+  "slots": [
+   [
+    36.0,
+    36.0
+   ],
+   [
+    107.0,
+    36.0
+   ],
+   [
+    161.0,
+    36.0
+   ],
+   [
+    6.0,
+    6.0
+   ],
+   [
+    6.0,
+    24.0
+   ],
+   [
+    6.0,
+    42.0
+   ],
+   [
+    6.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    36.0,
+    142.0
+   ],
+   [
+    180.0,
+    120.0
+   ],
+   36.0
+  ]
+ },
+ "evilcraft:blood_stain": {
+  "id": "evilcraft:blood_stain",
+  "state": "Block{evilcraft:blood_stain}",
+  "block_entity": "evilcraft:blood_stain",
+  "fluid": {
+   "any": [
+    5000.0
+   ],
+   "down": [
+    5000.0
+   ],
+   "up": [
+    5000.0
+   ],
+   "north": [
+    5000.0
+   ],
+   "south": [
+    5000.0
+   ],
+   "west": [
+    5000.0
+   ],
+   "east": [
+    5000.0
+   ]
+  },
+  "menu": null
+ },
+ "evilcraft:box_of_eternal_closure": {
+  "id": "evilcraft:box_of_eternal_closure",
+  "state": "Block{evilcraft:box_of_eternal_closure}[facing=north]",
+  "block_entity": "evilcraft:box_of_eternal_closure",
+  "menu": null
+ },
+ "evilcraft:colossal_blood_chest": {
+  "id": "evilcraft:colossal_blood_chest",
+  "state": "Block{evilcraft:colossal_blood_chest}[active=false]",
+  "block_entity": "evilcraft:colossal_blood_chest",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 46,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 46,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 46,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 46,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 46,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 46,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "evilcraft:dark_tank": {
+  "id": "evilcraft:dark_tank",
+  "state": "Block{evilcraft:dark_tank}",
+  "block_entity": "evilcraft:dark_tank",
+  "fluid": {
+   "any": [
+    16000.0
+   ],
+   "down": [
+    16000.0
+   ],
+   "up": [
+    16000.0
+   ],
+   "north": [
+    16000.0
+   ],
+   "south": [
+    16000.0
+   ],
+   "west": [
+    16000.0
+   ],
+   "east": [
+    16000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 0,
+    "limits": []
+   },
+   "down": {
+    "slots": 0,
+    "limits": []
+   },
+   "up": {
+    "slots": 0,
+    "limits": []
+   },
+   "north": {
+    "slots": 0,
+    "limits": []
+   },
+   "south": {
+    "slots": 0,
+    "limits": []
+   },
+   "west": {
+    "slots": 0,
+    "limits": []
+   },
+   "east": {
+    "slots": 0,
+    "limits": []
+   }
+  },
+  "menu": null
+ },
+ "evilcraft:entangled_chalice": {
+  "id": "evilcraft:entangled_chalice",
+  "state": "Block{evilcraft:entangled_chalice}[draining=false]",
+  "block_entity": "evilcraft:entangled_chalice",
+  "fluid": {
+   "any": [
+    4000.0
+   ],
+   "down": [
+    4000.0
+   ],
+   "up": [
+    4000.0
+   ],
+   "north": [
+    4000.0
+   ],
+   "south": [
+    4000.0
+   ],
+   "west": [
+    4000.0
+   ],
+   "east": [
+    4000.0
+   ]
+  },
+  "menu": null
+ },
+ "evilcraft:environmental_accumulator": {
+  "id": "evilcraft:environmental_accumulator",
+  "state": "Block{evilcraft:environmental_accumulator}",
+  "block_entity": "evilcraft:environmental_accumulator",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "evilcraft:eternal_water": {
+  "id": "evilcraft:eternal_water",
+  "state": "Block{evilcraft:eternal_water}",
+  "block_entity": "evilcraft:eternal_water",
+  "fluid": {
+   "any": [
+    2147483647.0
+   ],
+   "down": [
+    2147483647.0
+   ],
+   "up": [
+    2147483647.0
+   ],
+   "north": [
+    2147483647.0
+   ],
+   "south": [
+    2147483647.0
+   ],
+   "west": [
+    2147483647.0
+   ],
+   "east": [
+    2147483647.0
+   ]
+  },
+  "menu": null
+ },
+ "evilcraft:invisible_redstone": {
+  "id": "evilcraft:invisible_redstone",
+  "state": "Block{evilcraft:invisible_redstone}",
+  "block_entity": "evilcraft:invisible_redstone"
+ },
+ "evilcraft:purifier": {
+  "id": "evilcraft:purifier",
+  "state": "Block{evilcraft:purifier}",
+  "block_entity": "evilcraft:purifier",
+  "fluid": {
+   "any": [
+    3000.0
+   ],
+   "down": [
+    3000.0
+   ],
+   "up": [
+    3000.0
+   ],
+   "north": [
+    3000.0
+   ],
+   "south": [
+    3000.0
+   ],
+   "west": [
+    3000.0
+   ],
+   "east": [
+    3000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "evilcraft:sanguinary_environmental_accumulator": {
+  "id": "evilcraft:sanguinary_environmental_accumulator",
+  "state": "Block{evilcraft:sanguinary_environmental_accumulator}[on=false]",
+  "block_entity": "evilcraft:sanguinary_environmental_accumulator",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   }
+  },
+  "menu": "evilcraft:sanguinary_environmental_accumulator",
+  "slots": [
+   [
+    82.0,
+    36.0
+   ],
+   [
+    136.0,
+    36.0
+   ],
+   [
+    6.0,
+    6.0
+   ],
+   [
+    6.0,
+    24.0
+   ],
+   [
+    6.0,
+    42.0
+   ],
+   [
+    6.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    36.0,
+    142.0
+   ],
+   [
+    180.0,
+    120.0
+   ],
+   36.0
+  ]
+ },
+ "evilcraft:sanguinary_pedestal_0": {
+  "id": "evilcraft:sanguinary_pedestal_0",
+  "state": "Block{evilcraft:sanguinary_pedestal_0}",
+  "block_entity": "evilcraft:sanguinary_pedestal",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "menu": null
+ },
+ "evilcraft:sanguinary_pedestal_1": {
+  "id": "evilcraft:sanguinary_pedestal_1",
+  "state": "Block{evilcraft:sanguinary_pedestal_1}",
+  "block_entity": "evilcraft:sanguinary_pedestal",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "menu": null
+ },
+ "evilcraft:spirit_furnace": {
+  "id": "evilcraft:spirit_furnace",
+  "state": "Block{evilcraft:spirit_furnace}[active=false]",
+  "block_entity": "evilcraft:spirit_furnace",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     64.0,
+     64.0,
+     64.0,
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": null
+ },
+ "evilcraft:spirit_reanimator": {
+  "id": "evilcraft:spirit_reanimator",
+  "state": "Block{evilcraft:spirit_reanimator}[facing=north,on=false]",
+  "block_entity": "evilcraft:spirit_reanimator",
+  "fluid": {
+   "any": [
+    10000.0
+   ],
+   "down": [
+    10000.0
+   ],
+   "up": [
+    10000.0
+   ],
+   "north": [
+    10000.0
+   ],
+   "south": [
+    10000.0
+   ],
+   "west": [
+    10000.0
+   ],
+   "east": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     64.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     64.0,
+     64.0
+    ]
+   }
+  },
+  "menu": "evilcraft:spirit_reanimator",
+  "slots": [
+   [
+    36.0,
+    36.0
+   ],
+   [
+    125.0,
+    22.0
+   ],
+   [
+    163.0,
+    22.0
+   ],
+   [
+    144.0,
+    52.0
+   ],
+   [
+    6.0,
+    6.0
+   ],
+   [
+    6.0,
+    24.0
+   ],
+   [
+    6.0,
+    42.0
+   ],
+   [
+    6.0,
+    60.0
+   ]
+  ],
+  "player_slots": [
+   [
+    36.0,
+    142.0
+   ],
+   [
+    180.0,
+    120.0
+   ],
+   36.0
+  ]
+ }
+}

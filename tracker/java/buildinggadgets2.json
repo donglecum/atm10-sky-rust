@@ -1,0 +1,87 @@
+{
+ "buildinggadgets2:render_block": {
+  "id": "buildinggadgets2:render_block",
+  "state": "Block{buildinggadgets2:render_block}",
+  "block_entity": "buildinggadgets2:renderblock",
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ },
+ "buildinggadgets2:template_manager": {
+  "id": "buildinggadgets2:template_manager",
+  "state": "Block{buildinggadgets2:template_manager}[facing=south]",
+  "block_entity": "buildinggadgets2:templatemanager",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "up": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     1.0,
+     1.0
+    ]
+   }
+  },
+  "menu": "buildinggadgets2:templatemanager",
+  "slots": [
+   [
+    132.0,
+    18.0
+   ],
+   [
+    132.0,
+    63.0
+   ]
+  ],
+  "player_slots": [
+   [
+    -12.0,
+    156.0
+   ],
+   [
+    132.0,
+    134.0
+   ],
+   36.0
+  ],
+  "menu_error": "TypeError: Cannot find function closeContainer in object ServerPlayer['PLAYER'/1896, l='ServerLevel[New World]', x=2.60, y=120.00, z=-2.20]."
+ }
+}

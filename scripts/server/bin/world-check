@@ -1,0 +1,9 @@
+#!/bin/bash
+# world-check [world]: build the pack, see that the game takes it, open the world with pictures and leave it running; says what stops it
+W=${1:-NORMAL1}; L=~/.local/share/horizon/instances/atm10/logs/latest.log
+export HZ_LEAD=1; pkill -x horizon-client; sleep 2; pkill -9 -x horizon-client
+[ "$2" = nobuild ] || { ~/horizon/bin/slim-build > ~/horizon/work/wc.log 2>&1 || { grep -A12 "STOPPED\|build exit" ~/horizon/work/wc.log | cut -c1-300; echo "STOPPED at the build"; exit 1; }; }
+: > $L; : > ~/horizon/work/start.log; ~/horizon/bin/hz-start atm10 $W > ~/horizon/work/start.log 2>&1 & S=$!
+while kill -0 $S 2>/dev/null; do sleep 3; grep -aqE "Horizon crashed|can't proceed with server load" $L && { sleep 2; pkill -P $S; kill $S; pkill -x horizon-client; break; }; done
+if grep -q "^ready:" ~/horizon/work/start.log; then echo "WORLD OPEN"; else echo "WORLD NOT OPEN"; fi
+grep -aE -A4 "crashed|refused:|can't proceed" $L | cut -c1-300 | head; grep -aE "content not loaded|Couldn't parse data file" $L | sed 's/.*Horizon: //' | sort -u | cut -c1-240 | head -12

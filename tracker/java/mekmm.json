@@ -1,0 +1,8159 @@
+{
+ "mekmm:advanced_centrifuging_factory": {
+  "id": "mekmm:advanced_centrifuging_factory",
+  "state": "Block{mekmm:advanced_centrifuging_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_centrifuging_factory",
+  "energy": {
+   "any": {
+    "max": 160000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    111
+   ],
+   [
+    152,
+    169
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_crystallizing_factory": {
+  "id": "mekmm:advanced_crystallizing_factory",
+  "state": "Block{mekmm:advanced_crystallizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_crystallizing_factory",
+  "energy": {
+   "any": {
+    "max": 320000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    70
+   ],
+   [
+    61,
+    70
+   ],
+   [
+    87,
+    70
+   ],
+   [
+    113,
+    70
+   ],
+   [
+    139,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_dissolving_factory": {
+  "id": "mekmm:advanced_dissolving_factory",
+  "state": "Block{mekmm:advanced_dissolving_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_dissolving_factory",
+  "energy": {
+   "any": {
+    "max": 320000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    7,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    108
+   ],
+   [
+    152,
+    166
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_lathing_factory": {
+  "id": "mekmm:advanced_lathing_factory",
+  "state": "Block{mekmm:advanced_lathing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_lathing_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_liquifying_factory": {
+  "id": "mekmm:advanced_liquifying_factory",
+  "state": "Block{mekmm:advanced_liquifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_liquifying_factory",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    50000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 13,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_max_chemical_tank": {
+  "id": "mekmm:advanced_max_chemical_tank",
+  "state": "Block{mekmm:advanced_max_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_max_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:advanced_mid_chemical_tank": {
+  "id": "mekmm:advanced_mid_chemical_tank",
+  "state": "Block{mekmm:advanced_mid_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_mid_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:advanced_oxidizing_factory": {
+  "id": "mekmm:advanced_oxidizing_factory",
+  "state": "Block{mekmm:advanced_oxidizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_oxidizing_factory",
+  "energy": {
+   "any": {
+    "max": 160000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_painting_factory": {
+  "id": "mekmm:advanced_painting_factory",
+  "state": "Block{mekmm:advanced_painting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_painting_factory",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    95
+   ],
+   [
+    152,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_pigment_extracting_factory": {
+  "id": "mekmm:advanced_pigment_extracting_factory",
+  "state": "Block{mekmm:advanced_pigment_extracting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_pigment_extracting_factory",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_planting_factory": {
+  "id": "mekmm:advanced_planting_factory",
+  "state": "Block{mekmm:advanced_planting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_planting_factory",
+  "energy": {
+   "any": {
+    "max": 80000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 17,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    35,
+    77
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    61,
+    77
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    87,
+    77
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    113,
+    77
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    139,
+    77
+   ],
+   [
+    7,
+    77
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    115
+   ],
+   [
+    152,
+    173
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_pressing_factory": {
+  "id": "mekmm:advanced_pressing_factory",
+  "state": "Block{mekmm:advanced_pressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_pressing_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 13,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    37
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_pressurised_reacting_factory": {
+  "id": "mekmm:advanced_pressurised_reacting_factory",
+  "state": "Block{mekmm:advanced_pressurised_reacting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_pressurised_reacting_factory",
+  "energy": {
+   "any": {
+    "max": 4000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    50000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    103
+   ],
+   [
+    152,
+    161
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_recycling_factory": {
+  "id": "mekmm:advanced_recycling_factory",
+  "state": "Block{mekmm:advanced_recycling_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_recycling_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_replicating_factory": {
+  "id": "mekmm:advanced_replicating_factory",
+  "state": "Block{mekmm:advanced_replicating_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_replicating_factory",
+  "energy": {
+   "any": {
+    "max": 102400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    95
+   ],
+   [
+    152,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_rolling_mill_factory": {
+  "id": "mekmm:advanced_rolling_mill_factory",
+  "state": "Block{mekmm:advanced_rolling_mill_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_rolling_mill_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_stamping_factory": {
+  "id": "mekmm:advanced_stamping_factory",
+  "state": "Block{mekmm:advanced_stamping_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_stamping_factory",
+  "energy": {
+   "any": {
+    "max": 20000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 12,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    35,
+    13
+   ],
+   [
+    35,
+    57
+   ],
+   [
+    61,
+    13
+   ],
+   [
+    61,
+    57
+   ],
+   [
+    87,
+    13
+   ],
+   [
+    87,
+    57
+   ],
+   [
+    113,
+    13
+   ],
+   [
+    113,
+    57
+   ],
+   [
+    139,
+    13
+   ],
+   [
+    139,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:advanced_washing_factory": {
+  "id": "mekmm:advanced_washing_factory",
+  "state": "Block{mekmm:advanced_washing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:advanced_washing_factory",
+  "energy": {
+   "any": {
+    "max": 160000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    250000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    121
+   ],
+   [
+    152,
+    179
+   ],
+   36
+  ]
+ },
+ "mekmm:ambient_gas_collector": {
+  "id": "mekmm:ambient_gas_collector",
+  "state": "Block{mekmm:ambient_gas_collector}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ambient_gas_collector",
+  "energy": {
+   "any": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "down": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "north": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "south": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "west": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   },
+   "east": {
+    "max": 16000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 16000
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:ambient_gas_collector",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    28,
+    35
+   ],
+   [
+    143,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:author_doll": {
+  "id": "mekmm:author_doll",
+  "state": "Block{mekmm:author_doll}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:author_doll",
+  "menu": null
+ },
+ "mekmm:basic_centrifuging_factory": {
+  "id": "mekmm:basic_centrifuging_factory",
+  "state": "Block{mekmm:basic_centrifuging_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_centrifuging_factory",
+  "energy": {
+   "any": {
+    "max": 96000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    111
+   ],
+   [
+    152,
+    169
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_crystallizing_factory": {
+  "id": "mekmm:basic_crystallizing_factory",
+  "state": "Block{mekmm:basic_crystallizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_crystallizing_factory",
+  "energy": {
+   "any": {
+    "max": 192000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    70
+   ],
+   [
+    93,
+    70
+   ],
+   [
+    131,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_dissolving_factory": {
+  "id": "mekmm:basic_dissolving_factory",
+  "state": "Block{mekmm:basic_dissolving_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_dissolving_factory",
+  "energy": {
+   "any": {
+    "max": 192000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    7,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    108
+   ],
+   [
+    152,
+    166
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_lathing_factory": {
+  "id": "mekmm:basic_lathing_factory",
+  "state": "Block{mekmm:basic_lathing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_lathing_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_liquifying_factory": {
+  "id": "mekmm:basic_liquifying_factory",
+  "state": "Block{mekmm:basic_liquifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_liquifying_factory",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    30000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_max_chemical_tank": {
+  "id": "mekmm:basic_max_chemical_tank",
+  "state": "Block{mekmm:basic_max_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_max_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:basic_mid_chemical_tank": {
+  "id": "mekmm:basic_mid_chemical_tank",
+  "state": "Block{mekmm:basic_mid_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_mid_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:basic_oxidizing_factory": {
+  "id": "mekmm:basic_oxidizing_factory",
+  "state": "Block{mekmm:basic_oxidizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_oxidizing_factory",
+  "energy": {
+   "any": {
+    "max": 96000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_painting_factory": {
+  "id": "mekmm:basic_painting_factory",
+  "state": "Block{mekmm:basic_painting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_painting_factory",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    95
+   ],
+   [
+    152,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_pigment_extracting_factory": {
+  "id": "mekmm:basic_pigment_extracting_factory",
+  "state": "Block{mekmm:basic_pigment_extracting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_pigment_extracting_factory",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_planting_factory": {
+  "id": "mekmm:basic_planting_factory",
+  "state": "Block{mekmm:basic_planting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_planting_factory",
+  "energy": {
+   "any": {
+    "max": 48000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    55,
+    77
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    93,
+    77
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    131,
+    77
+   ],
+   [
+    7,
+    77
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    115
+   ],
+   [
+    152,
+    173
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_pressing_factory": {
+  "id": "mekmm:basic_pressing_factory",
+  "state": "Block{mekmm:basic_pressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_pressing_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    37
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_pressurised_reacting_factory": {
+  "id": "mekmm:basic_pressurised_reacting_factory",
+  "state": "Block{mekmm:basic_pressurised_reacting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_pressurised_reacting_factory",
+  "energy": {
+   "any": {
+    "max": 2400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    30000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    103
+   ],
+   [
+    152,
+    161
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_recycling_factory": {
+  "id": "mekmm:basic_recycling_factory",
+  "state": "Block{mekmm:basic_recycling_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_recycling_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_replicating_factory": {
+  "id": "mekmm:basic_replicating_factory",
+  "state": "Block{mekmm:basic_replicating_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_replicating_factory",
+  "energy": {
+   "any": {
+    "max": 61440000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    95
+   ],
+   [
+    152,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_rolling_mill_factory": {
+  "id": "mekmm:basic_rolling_mill_factory",
+  "state": "Block{mekmm:basic_rolling_mill_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_rolling_mill_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_stamping_factory": {
+  "id": "mekmm:basic_stamping_factory",
+  "state": "Block{mekmm:basic_stamping_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_stamping_factory",
+  "energy": {
+   "any": {
+    "max": 12000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    55,
+    13
+   ],
+   [
+    55,
+    57
+   ],
+   [
+    93,
+    13
+   ],
+   [
+    93,
+    57
+   ],
+   [
+    131,
+    13
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:basic_washing_factory": {
+  "id": "mekmm:basic_washing_factory",
+  "state": "Block{mekmm:basic_washing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:basic_washing_factory",
+  "energy": {
+   "any": {
+    "max": 96000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    90000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    121
+   ],
+   [
+    152,
+    179
+   ],
+   36
+  ]
+ },
+ "mekmm:chemical_replicator": {
+  "id": "mekmm:chemical_replicator",
+  "state": "Block{mekmm:chemical_replicator}[active=false,facing=north]",
+  "block_entity": "mekmm:chemical_replicator",
+  "energy": {
+   "any": {
+    "max": 40960000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_replicator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    65
+   ],
+   [
+    8,
+    65
+   ],
+   [
+    132,
+    65
+   ],
+   [
+    152,
+    65
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:cnc_lathe": {
+  "id": "mekmm:cnc_lathe",
+  "state": "Block{mekmm:cnc_lathe}[active=false,facing=north]",
+  "block_entity": "mekmm:cnc_lathe",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:cnc_lathe",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    64,
+    17
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    64,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:cnc_rolling_mill": {
+  "id": "mekmm:cnc_rolling_mill",
+  "state": "Block{mekmm:cnc_rolling_mill}[active=false,facing=north]",
+  "block_entity": "mekmm:cnc_rolling_mill",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:cnc_rolling_mill",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    64,
+    17
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    64,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:cnc_stamper": {
+  "id": "mekmm:cnc_stamper",
+  "state": "Block{mekmm:cnc_stamper}[active=false,facing=north]",
+  "block_entity": "mekmm:cnc_stamper",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:cnc_stamper",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    64,
+    17
+   ],
+   [
+    64,
+    53
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    39,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_centrifuging_factory": {
+  "id": "mekmm:elite_centrifuging_factory",
+  "state": "Block{mekmm:elite_centrifuging_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_centrifuging_factory",
+  "energy": {
+   "any": {
+    "max": 224000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    111
+   ],
+   [
+    152,
+    169
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_crystallizing_factory": {
+  "id": "mekmm:elite_crystallizing_factory",
+  "state": "Block{mekmm:elite_crystallizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_crystallizing_factory",
+  "energy": {
+   "any": {
+    "max": 448000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    70
+   ],
+   [
+    48,
+    70
+   ],
+   [
+    67,
+    70
+   ],
+   [
+    86,
+    70
+   ],
+   [
+    105,
+    70
+   ],
+   [
+    124,
+    70
+   ],
+   [
+    143,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_dissolving_factory": {
+  "id": "mekmm:elite_dissolving_factory",
+  "state": "Block{mekmm:elite_dissolving_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_dissolving_factory",
+  "energy": {
+   "any": {
+    "max": 448000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 9,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    7,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    108
+   ],
+   [
+    152,
+    166
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_lathing_factory": {
+  "id": "mekmm:elite_lathing_factory",
+  "state": "Block{mekmm:elite_lathing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_lathing_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_liquifying_factory": {
+  "id": "mekmm:elite_liquifying_factory",
+  "state": "Block{mekmm:elite_liquifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_liquifying_factory",
+  "energy": {
+   "any": {
+    "max": 112000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    70000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 17,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_max_chemical_tank": {
+  "id": "mekmm:elite_max_chemical_tank",
+  "state": "Block{mekmm:elite_max_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_max_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:elite_mid_chemical_tank": {
+  "id": "mekmm:elite_mid_chemical_tank",
+  "state": "Block{mekmm:elite_mid_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_mid_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:elite_oxidizing_factory": {
+  "id": "mekmm:elite_oxidizing_factory",
+  "state": "Block{mekmm:elite_oxidizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_oxidizing_factory",
+  "energy": {
+   "any": {
+    "max": 224000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_painting_factory": {
+  "id": "mekmm:elite_painting_factory",
+  "state": "Block{mekmm:elite_painting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_painting_factory",
+  "energy": {
+   "any": {
+    "max": 112000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    95
+   ],
+   [
+    152,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_pigment_extracting_factory": {
+  "id": "mekmm:elite_pigment_extracting_factory",
+  "state": "Block{mekmm:elite_pigment_extracting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_pigment_extracting_factory",
+  "energy": {
+   "any": {
+    "max": 112000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 8,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_planting_factory": {
+  "id": "mekmm:elite_planting_factory",
+  "state": "Block{mekmm:elite_planting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_planting_factory",
+  "energy": {
+   "any": {
+    "max": 112000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 23,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    29,
+    77
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    48,
+    77
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    67,
+    77
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    86,
+    77
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    105,
+    77
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    124,
+    77
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    143,
+    77
+   ],
+   [
+    7,
+    77
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    115
+   ],
+   [
+    152,
+    173
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_pressing_factory": {
+  "id": "mekmm:elite_pressing_factory",
+  "state": "Block{mekmm:elite_pressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_pressing_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 17,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    37
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_pressurised_reacting_factory": {
+  "id": "mekmm:elite_pressurised_reacting_factory",
+  "state": "Block{mekmm:elite_pressurised_reacting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_pressurised_reacting_factory",
+  "energy": {
+   "any": {
+    "max": 5600,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    70000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    103
+   ],
+   [
+    152,
+    161
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_recycling_factory": {
+  "id": "mekmm:elite_recycling_factory",
+  "state": "Block{mekmm:elite_recycling_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_recycling_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_replicating_factory": {
+  "id": "mekmm:elite_replicating_factory",
+  "state": "Block{mekmm:elite_replicating_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_replicating_factory",
+  "energy": {
+   "any": {
+    "max": 143360000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    95
+   ],
+   [
+    152,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_rolling_mill_factory": {
+  "id": "mekmm:elite_rolling_mill_factory",
+  "state": "Block{mekmm:elite_rolling_mill_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_rolling_mill_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 15,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_stamping_factory": {
+  "id": "mekmm:elite_stamping_factory",
+  "state": "Block{mekmm:elite_stamping_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_stamping_factory",
+  "energy": {
+   "any": {
+    "max": 28000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 16,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    13
+   ],
+   [
+    29,
+    57
+   ],
+   [
+    48,
+    13
+   ],
+   [
+    48,
+    57
+   ],
+   [
+    67,
+    13
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    86,
+    13
+   ],
+   [
+    86,
+    57
+   ],
+   [
+    105,
+    13
+   ],
+   [
+    105,
+    57
+   ],
+   [
+    124,
+    13
+   ],
+   [
+    124,
+    57
+   ],
+   [
+    143,
+    13
+   ],
+   [
+    143,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    85
+   ],
+   [
+    152,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:elite_washing_factory": {
+  "id": "mekmm:elite_washing_factory",
+  "state": "Block{mekmm:elite_washing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:elite_washing_factory",
+  "energy": {
+   "any": {
+    "max": 224000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    490000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    121
+   ],
+   [
+    152,
+    179
+   ],
+   36
+  ]
+ },
+ "mekmm:fluid_replicator": {
+  "id": "mekmm:fluid_replicator",
+  "state": "Block{mekmm:fluid_replicator}[active=false,facing=north]",
+  "block_entity": "mekmm:fluid_replicator",
+  "energy": {
+   "any": {
+    "max": 40960000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    5000.0,
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 6,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:fluid_replicator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    180,
+    71
+   ],
+   [
+    180,
+    102
+   ],
+   [
+    29,
+    65
+   ],
+   [
+    132,
+    65
+   ],
+   [
+    8,
+    65
+   ],
+   [
+    152,
+    65
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:large_antiprotonic_nucleosynthesizer": {
+  "id": "mekmm:large_antiprotonic_nucleosynthesizer",
+  "state": "Block{mekmm:large_antiprotonic_nucleosynthesizer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_antiprotonic_nucleosynthesizer",
+  "energy": {
+   "any": {
+    "max": 2147483647,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     792.0,
+     792.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_antiprotonic_nucleosynthesizer",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    69
+   ],
+   [
+    26,
+    40
+   ],
+   [
+    152,
+    40
+   ],
+   [
+    173,
+    69
+   ]
+  ],
+  "player_slots": [
+   [
+    18,
+    111
+   ],
+   [
+    162,
+    169
+   ],
+   36
+  ]
+ },
+ "mekmm:large_chemical_infuser": {
+  "id": "mekmm:large_chemical_infuser",
+  "state": "Block{mekmm:large_chemical_infuser}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_chemical_infuser",
+  "energy": {
+   "any": {
+    "max": 1638400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_chemical_infuser",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    56
+   ],
+   [
+    154,
+    56
+   ],
+   [
+    80,
+    65
+   ],
+   [
+    154,
+    14
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:large_electrolytic_separator": {
+  "id": "mekmm:large_electrolytic_separator",
+  "state": "Block{mekmm:large_electrolytic_separator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_electrolytic_separator",
+  "energy": {
+   "any": {
+    "max": 1638400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    24000000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_electrolytic_separator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    26,
+    35
+   ],
+   [
+    59,
+    52
+   ],
+   [
+    101,
+    52
+   ],
+   [
+    143,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:large_gas_burning_generator": {
+  "id": "mekmm:large_gas_burning_generator",
+  "state": "Block{mekmm:large_gas_burning_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_gas_burning_generator",
+  "energy": {
+   "any": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "up": {
+    "max": 1638400000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_gas_burning_generator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    17,
+    35
+   ],
+   [
+    143,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    83
+   ],
+   41
+  ]
+ },
+ "mekmm:large_heat_generator": {
+  "id": "mekmm:large_heat_generator",
+  "state": "Block{mekmm:large_heat_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_heat_generator",
+  "energy": {
+   "any": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    240000.0
+   ],
+   "south": [
+    240000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_heat_generator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    17,
+    35
+   ],
+   [
+    143,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    83
+   ],
+   41
+  ]
+ },
+ "mekmm:large_pigment_mixer": {
+  "id": "mekmm:large_pigment_mixer",
+  "state": "Block{mekmm:large_pigment_mixer}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_pigment_mixer",
+  "energy": {
+   "any": {
+    "max": 1638400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_pigment_mixer",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    6,
+    56
+   ],
+   [
+    154,
+    56
+   ],
+   [
+    80,
+    65
+   ],
+   [
+    154,
+    14
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:large_rotary_condensentrator": {
+  "id": "mekmm:large_rotary_condensentrator",
+  "state": "Block{mekmm:large_rotary_condensentrator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_rotary_condensentrator",
+  "energy": {
+   "any": {
+    "max": 1638400,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_rotary_condensentrator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    5,
+    25
+   ],
+   [
+    5,
+    56
+   ],
+   [
+    155,
+    25
+   ],
+   [
+    155,
+    56
+   ],
+   [
+    155,
+    5
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:large_solar_neutron_activator": {
+  "id": "mekmm:large_solar_neutron_activator",
+  "state": "Block{mekmm:large_solar_neutron_activator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_solar_neutron_activator",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_solar_neutron_activator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    5,
+    56
+   ],
+   [
+    155,
+    56
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:large_wind_generator": {
+  "id": "mekmm:large_wind_generator",
+  "state": "Block{mekmm:large_wind_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:large_wind_generator",
+  "energy": {
+   "any": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "west": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "east": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:large_wind_generator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    143,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    83
+   ],
+   41
+  ]
+ },
+ "mekmm:modeler_doll": {
+  "id": "mekmm:modeler_doll",
+  "state": "Block{mekmm:modeler_doll}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:modeler_doll",
+  "menu": null
+ },
+ "mekmm:planting_station": {
+  "id": "mekmm:planting_station",
+  "state": "Block{mekmm:planting_station}[active=false,facing=north]",
+  "block_entity": "mekmm:planting_station",
+  "energy": {
+   "any": {
+    "max": 32000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:planting_station",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    56,
+    17
+   ],
+   [
+    56,
+    53
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    132,
+    35
+   ],
+   [
+    31,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:presser": {
+  "id": "mekmm:presser",
+  "state": "Block{mekmm:presser}[active=false,facing=north]",
+  "block_entity": "mekmm:presser",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:presser",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    64,
+    16
+   ],
+   [
+    64,
+    35
+   ],
+   [
+    64,
+    54
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    41,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:recycler": {
+  "id": "mekmm:recycler",
+  "state": "Block{mekmm:recycler}[active=false,facing=north]",
+  "block_entity": "mekmm:recycler",
+  "energy": {
+   "any": {
+    "max": 8000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:recycler",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    64,
+    17
+   ],
+   [
+    116,
+    35
+   ],
+   [
+    64,
+    53
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:replicator": {
+  "id": "mekmm:replicator",
+  "state": "Block{mekmm:replicator}[active=false,facing=north]",
+  "block_entity": "mekmm:replicator",
+  "energy": {
+   "any": {
+    "max": 40960000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:replicator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    29,
+    32
+   ],
+   [
+    131,
+    32
+   ],
+   [
+    8,
+    65
+   ],
+   [
+    152,
+    65
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:solar_heat_generator": {
+  "id": "mekmm:solar_heat_generator",
+  "state": "Block{mekmm:solar_heat_generator}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:solar_heat_generator",
+  "energy": {
+   "any": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "north": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   },
+   "south": {
+    "max": 102640000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    24000000.0
+   ],
+   "south": [
+    24000000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 5,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 4,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:solar_heat_generator",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    67,
+    57
+   ],
+   [
+    85,
+    57
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    121,
+    57
+   ],
+   [
+    180,
+    57
+   ]
+  ],
+  "player_slots": [
+   [
+    22,
+    87
+   ],
+   [
+    -20,
+    83
+   ],
+   41
+  ]
+ },
+ "mekmm:ultimate_centrifuging_factory": {
+  "id": "mekmm:ultimate_centrifuging_factory",
+  "state": "Block{mekmm:ultimate_centrifuging_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_centrifuging_factory",
+  "energy": {
+   "any": {
+    "max": 288000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    111
+   ],
+   [
+    170,
+    169
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_crystallizing_factory": {
+  "id": "mekmm:ultimate_crystallizing_factory",
+  "state": "Block{mekmm:ultimate_crystallizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_crystallizing_factory",
+  "energy": {
+   "any": {
+    "max": 576000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    70
+   ],
+   [
+    46,
+    70
+   ],
+   [
+    65,
+    70
+   ],
+   [
+    84,
+    70
+   ],
+   [
+    103,
+    70
+   ],
+   [
+    122,
+    70
+   ],
+   [
+    141,
+    70
+   ],
+   [
+    160,
+    70
+   ],
+   [
+    179,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    98
+   ],
+   [
+    170,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_dissolving_factory": {
+  "id": "mekmm:ultimate_dissolving_factory",
+  "state": "Block{mekmm:ultimate_dissolving_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_dissolving_factory",
+  "energy": {
+   "any": {
+    "max": 576000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 11,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    7,
+    70
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    108
+   ],
+   [
+    170,
+    166
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_lathing_factory": {
+  "id": "mekmm:ultimate_lathing_factory",
+  "state": "Block{mekmm:ultimate_lathing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_lathing_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    85
+   ],
+   [
+    170,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_liquifying_factory": {
+  "id": "mekmm:ultimate_liquifying_factory",
+  "state": "Block{mekmm:ultimate_liquifying_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_liquifying_factory",
+  "energy": {
+   "any": {
+    "max": 144000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    90000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 21,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    214,
+    71
+   ],
+   [
+    214,
+    102
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    85
+   ],
+   [
+    170,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_max_chemical_tank": {
+  "id": "mekmm:ultimate_max_chemical_tank",
+  "state": "Block{mekmm:ultimate_max_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_max_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:ultimate_mid_chemical_tank": {
+  "id": "mekmm:ultimate_mid_chemical_tank",
+  "state": "Block{mekmm:ultimate_mid_chemical_tank}[facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_mid_chemical_tank",
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:chemical_tank",
+  "slots": [
+   [
+    16,
+    16
+   ],
+   [
+    16,
+    48
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    -20,
+    139
+   ],
+   41
+  ]
+ },
+ "mekmm:ultimate_oxidizing_factory": {
+  "id": "mekmm:ultimate_oxidizing_factory",
+  "state": "Block{mekmm:ultimate_oxidizing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_oxidizing_factory",
+  "energy": {
+   "any": {
+    "max": 288000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    98
+   ],
+   [
+    170,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_painting_factory": {
+  "id": "mekmm:ultimate_painting_factory",
+  "state": "Block{mekmm:ultimate_painting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_painting_factory",
+  "energy": {
+   "any": {
+    "max": 144000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    95
+   ],
+   [
+    170,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_pigment_extracting_factory": {
+  "id": "mekmm:ultimate_pigment_extracting_factory",
+  "state": "Block{mekmm:ultimate_pigment_extracting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_pigment_extracting_factory",
+  "energy": {
+   "any": {
+    "max": 144000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 10,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    98
+   ],
+   [
+    170,
+    156
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_planting_factory": {
+  "id": "mekmm:ultimate_planting_factory",
+  "state": "Block{mekmm:ultimate_planting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_planting_factory",
+  "energy": {
+   "any": {
+    "max": 144000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 29,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    27,
+    77
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    46,
+    77
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    65,
+    77
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    84,
+    77
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    103,
+    77
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    122,
+    77
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    141,
+    77
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    160,
+    77
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    179,
+    77
+   ],
+   [
+    7,
+    77
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    115
+   ],
+   [
+    170,
+    173
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_pressing_factory": {
+  "id": "mekmm:ultimate_pressing_factory",
+  "state": "Block{mekmm:ultimate_pressing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_pressing_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 21,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    37
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    85
+   ],
+   [
+    170,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_pressurised_reacting_factory": {
+  "id": "mekmm:ultimate_pressurised_reacting_factory",
+  "state": "Block{mekmm:ultimate_pressurised_reacting_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_pressurised_reacting_factory",
+  "energy": {
+   "any": {
+    "max": 7200,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    90000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    103
+   ],
+   [
+    170,
+    161
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_recycling_factory": {
+  "id": "mekmm:ultimate_recycling_factory",
+  "state": "Block{mekmm:ultimate_recycling_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_recycling_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    85
+   ],
+   [
+    170,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_replicating_factory": {
+  "id": "mekmm:ultimate_replicating_factory",
+  "state": "Block{mekmm:ultimate_replicating_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_replicating_factory",
+  "energy": {
+   "any": {
+    "max": 184320000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    95
+   ],
+   [
+    170,
+    153
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_rolling_mill_factory": {
+  "id": "mekmm:ultimate_rolling_mill_factory",
+  "state": "Block{mekmm:ultimate_rolling_mill_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_rolling_mill_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 19,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    85
+   ],
+   [
+    170,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_stamping_factory": {
+  "id": "mekmm:ultimate_stamping_factory",
+  "state": "Block{mekmm:ultimate_stamping_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_stamping_factory",
+  "energy": {
+   "any": {
+    "max": 36000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 20,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    27,
+    13
+   ],
+   [
+    27,
+    57
+   ],
+   [
+    46,
+    13
+   ],
+   [
+    46,
+    57
+   ],
+   [
+    65,
+    13
+   ],
+   [
+    65,
+    57
+   ],
+   [
+    84,
+    13
+   ],
+   [
+    84,
+    57
+   ],
+   [
+    103,
+    13
+   ],
+   [
+    103,
+    57
+   ],
+   [
+    122,
+    13
+   ],
+   [
+    122,
+    57
+   ],
+   [
+    141,
+    13
+   ],
+   [
+    141,
+    57
+   ],
+   [
+    160,
+    13
+   ],
+   [
+    160,
+    57
+   ],
+   [
+    179,
+    13
+   ],
+   [
+    179,
+    57
+   ],
+   [
+    7,
+    57
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    85
+   ],
+   [
+    170,
+    143
+   ],
+   36
+  ]
+ },
+ "mekmm:ultimate_washing_factory": {
+  "id": "mekmm:ultimate_washing_factory",
+  "state": "Block{mekmm:ultimate_washing_factory}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:ultimate_washing_factory",
+  "energy": {
+   "any": {
+    "max": 288000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    810000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 3,
+    "limits": [
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:advanced_factory",
+  "slots": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    214,
+    71
+   ],
+   [
+    214,
+    102
+   ],
+   [
+    7,
+    13
+   ]
+  ],
+  "player_slots": [
+   [
+    26,
+    121
+   ],
+   [
+    170,
+    179
+   ],
+   36
+  ]
+ },
+ "mekmm:wireless_charging_station": {
+  "id": "mekmm:wireless_charging_station",
+  "state": "Block{mekmm:wireless_charging_station}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:wireless_charging_station",
+  "energy": {
+   "any": {
+    "max": 16000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "items": {
+   "any": {
+    "slots": 2,
+    "limits": [
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:wireless_charging_station",
+  "slots": [
+   [
+    17,
+    35
+   ],
+   [
+    143,
+    35
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    84
+   ],
+   [
+    152,
+    142
+   ],
+   36
+  ]
+ },
+ "mekmm:wireless_transmission_station": {
+  "id": "mekmm:wireless_transmission_station",
+  "state": "Block{mekmm:wireless_transmission_station}[active=false,facing=north,fluid_logged=empty]",
+  "block_entity": "mekmm:wireless_transmission_station",
+  "energy": {
+   "any": {
+    "max": 160000000,
+    "takes": true,
+    "gives": true,
+    "take_1_tick": 0
+   }
+  },
+  "fluid": {
+   "any": [
+    10000.0
+   ]
+  },
+  "items": {
+   "any": {
+    "slots": 7,
+    "limits": [
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0,
+     99.0
+    ]
+   }
+  },
+  "menu": "mekmm:wireless_transmission_station",
+  "slots": [
+   [
+    8,
+    77
+   ],
+   [
+    28,
+    15
+   ],
+   [
+    28,
+    57
+   ],
+   [
+    131,
+    15
+   ],
+   [
+    131,
+    57
+   ],
+   [
+    131,
+    36
+   ],
+   [
+    28,
+    36
+   ]
+  ],
+  "player_slots": [
+   [
+    8,
+    98
+   ],
+   [
+    152,
+    156
+   ],
+   36
+  ]
+ }
+}

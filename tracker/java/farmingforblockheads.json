@@ -1,0 +1,105 @@
+{
+ "farmingforblockheads:chicken_nest": {
+  "id": "farmingforblockheads:chicken_nest",
+  "state": "Block{farmingforblockheads:chicken_nest}[facing=north]",
+  "block_entity": "farmingforblockheads:chicken_nest",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     4.0
+    ]
+   }
+  }
+ },
+ "farmingforblockheads:feeding_trough": {
+  "id": "farmingforblockheads:feeding_trough",
+  "state": "Block{farmingforblockheads:feeding_trough}",
+  "block_entity": "farmingforblockheads:feeding_trough",
+  "items": {
+   "any": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "down": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "up": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "north": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "south": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "west": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   },
+   "east": {
+    "slots": 1,
+    "limits": [
+     99.0
+    ]
+   }
+  }
+ },
+ "farmingforblockheads:market": {
+  "id": "farmingforblockheads:market",
+  "state": "Block{farmingforblockheads:market}[facing=north,half=upper]",
+  "block_entity": "farmingforblockheads:market"
+ }
+}
