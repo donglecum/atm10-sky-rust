@@ -92,9 +92,11 @@ Some mods cannot be built from the shared repository yet; its README lists them.
 ```sh
 cd <mod>
 cargo horizon-mod build          # FIRST: this also fetches the engine's toolkit into .horizon/
-cargo test --lib
+cd ..
+python3 tools/test.py <mod>      # tests, then clippy with warnings as errors
 ```
-A test that cannot find `../<other mod>/data` needs `setup <other mod>` too.
+Mods named under `[dependencies]` in `horizon-mod.toml` need `setup <that mod>` too. For such a mod `cargo horizon-mod build` writes the `.hmod` and then complains `cannot find module or crate <that mod>`: that is expected, because only the launcher and `tools/test.py` join mods. Every other error is real.
+A test that cannot find `../<other mod>/data` also needs `setup <other mod>`.
 
 **Step 5: make the list.** Go through the original point by point and fill `<mod>/FULL.md`, one line each: `| check | result | how checked |`. Results: `same`, `coded` (in code, never seen in the game), `partial: …`, `missing: …`, `impossible: …`. The nine areas:
 
@@ -113,8 +115,8 @@ Always test: input is taken exactly once; a result over 1 is given in full; a fu
 
 **Step 7: check.** All must be green:
 ```sh
-cargo test --lib
-cargo clippy --all-targets -- -D warnings
+python3 tools/test.py <mod>
+cd <mod>
 cargo horizon-mod build
 cargo horizon-mod check target/horizon-mod/<id>.hmod
 ```
