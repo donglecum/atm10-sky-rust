@@ -7,7 +7,7 @@ the original game shows when run. **Never** open, decompile, read or search clas
 unknown in the port's own gap list and leave that part out.
 
 **Where things are**
-- Missing ids: `tracker/sky-gaps/<mod>.md` (asked of the running game on 2026-12-30). Missing machine recipes: `tracker/sky-gaps/machine-missing.json` (recipe id -> type, jar).
+- Missing ids: `tracker/sky-gaps/<mod>.md` (asked of the running game on 2026-12-30 at 10:17 PST). **Check the current source first:** later commits on 2026-12-30 added many ids, so an id listed here may already exist; do not re-add it. Missing machine recipes: `tracker/sky-gaps/machine-missing.json` (recipe id -> type, jar).
   An id that only exists in the jar's lang file but in no recipe, loot table, tab or guide page may be a leftover: say so instead of building it.
 - Original jars: `~/horizon/work/sky-combined/org/sky/` (read with `unzip -p`, unpack only into your own empty folder).
 - Everything the running game knows (items, blocks): `tracker/sky-gaps/known-game.json`.
