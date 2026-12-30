@@ -780,7 +780,7 @@ def main(argv):
         "2. Rebuild the pack folder and its `.zip`:",
         "",
         "   ```sh",
-        "   cd \"%USERPROFILE%\\OneDrive\\Desktop\\Projects\\Minecraft Horizon Port\"",
+        "   cd \"C:\\Users\\USER\\OneDrive\\Desktop\\Projects\\Minecraft Horizon Port\"",
         "   python -I scripts/make_fix_pack.py",
         "   ```",
         "",

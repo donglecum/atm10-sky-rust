@@ -53,3 +53,12 @@ notices). Nothing goes back to them: our copy stays local (D-008, D-009).
 | ftbxmodcompat | `$HOME/hzn/ftbxmodcompat` | native | ours | fe2aeab | blocked (missing parent API; stub checked) | lead / delegated |
 | towntalk | `$HOME/hzn/towntalk` | native | ours | fe2aeab | blocked (missing parent API; stub checked) | lead / delegated |
 | stylecolonies | `$HOME/hzn/stylecolonies` | native | ours | fe2aeab | blocked (missing parent API; stub checked) | lead / delegated |
+| findme | `$HOME/hzn/findme` | native | ours | fe2aeab | Sky, played chest search, keypad pulls and horizontal range on 4d72ee1 | Sonnet 5.6 medium |
+| cosmeticarmorreworked | `$HOME/hzn/cosmeticarmorreworked` | native | ours | fe2aeab | Sky, 8 tests, helmet survived reload, other slots open | Sonnet 5.6 medium |
+| sophisticateditemactions | `$HOME/hzn/sophisticateditemactions` | native | ours | fe2aeab | Sky, 8 tests, chest transfers and highlight played, integrations open | Sonnet 5.6 medium |
+| skyguis | `$HOME/hzn/skyguis` | native | ours | fe2aeab | Sky, 18 tests, created team in GuiVoid, full preset failed (BUG-0018) | Sonnet 5.6 medium |
+| zume | `$HOME/hzn/zume` | native | ours | fe2aeab | Sky, 15 tests, first and third person played, Java comparison open | Sonnet 5.6 medium |
+| retrofactorymanager | `$HOME/hzn/retrofactorymanager` | native | ours | fe2aeab | Sky, 176 tests, played Disk and manager editor, moved 16 diamonds | Sonnet 5.6 medium |
+| happyhallows | `$HOME/hzn/happyhallows` | native | ours | fe2aeab | Sky, played on 4d72ee1 after startup data fixes | Sonnet 5.6 medium |
+| cb_multipart | `$HOME/hzn/cb_multipart` | native | ours | fe2aeab | Sky, played saw crafting, placement and breaking | Sonnet 5.6 medium |
+| jadeaddons | `$HOME/hzn/jadeaddons` | native | ours | fe2aeab | Sky, played Machine Infuser tooltip on 4d72ee1 | Sonnet 5.6 medium |

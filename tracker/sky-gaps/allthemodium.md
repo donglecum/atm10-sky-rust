@@ -1,0 +1,30 @@
+# allthemodium: 12 of 203 ids missing, 13 exist without the recipe the original has
+
+## Missing ids
+allthemodium:allthemodium_capacitor
+allthemodium:allthemodium_grinding_ball
+allthemodium:allthemodium_source_jar
+allthemodium:lootr_suspicious_clay
+allthemodium:lootr_suspicious_soul_sand
+allthemodium:unobtainium_capacitor
+allthemodium:unobtainium_grinding_ball
+allthemodium:vapor_allthemodium_bucket
+allthemodium:vapor_unobtainium_bucket
+allthemodium:vapor_vibranium_bucket
+allthemodium:vibranium_capacitor
+allthemodium:vibranium_grinding_ball
+
+## Exist, but nothing makes them (the original has a recipe)
+allthemodium:allthemodium_clump
+allthemodium:allthemodium_crystal
+allthemodium:allthemodium_shard
+allthemodium:ancient_log_0
+allthemodium:dirty_allthemodium_dust
+allthemodium:dirty_unobtainium_dust
+allthemodium:dirty_vibranium_dust
+allthemodium:unobtainium_clump
+allthemodium:unobtainium_crystal
+allthemodium:unobtainium_shard
+allthemodium:vibranium_clump
+allthemodium:vibranium_crystal
+allthemodium:vibranium_shard

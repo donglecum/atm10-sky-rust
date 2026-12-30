@@ -2,11 +2,13 @@
 """coverage.py [mod ids...] [--lists DIR]: per original ATM10 mod, how many of its items/blocks/creatures exist in our pack, and how many craftable things can be crafted.
 
 Original ids: named in the jar's en_us.json AND with an item model / blockstate file (data and assets only, no code).
+Sky: --jars DIR,DIR (the original jars) --ask FILE writes all original ids for the running game; --jars … --known FILE takes its answer instead of our files.
 Ours: item ids of the newest build of atm10 (.horizon-cache) + definitions in ~/horizon/pending. Recipes: result ids of recipe JSON.
 """
 import collections, glob, io, json, os, pathlib, re, sys, zipfile
 H = pathlib.Path.home(); I = H / ".local/share/horizon/instances"; A = sys.argv[1:]; OUT = pathlib.Path(A[A.index("--lists") + 1]) if "--lists" in A else None
-WANT = {a for i, a in enumerate(A) if not a.startswith("--") and (i == 0 or A[i - 1] != "--lists")}
+opt = lambda k: A[A.index(k) + 1] if k in A else None
+WANT = {a for i, a in enumerate(A) if not a.startswith("--") and (i == 0 or not A[i - 1].startswith("--"))}
 def load(b):
     try: return json.loads(re.sub(rb"^\s*//.*$", b"", b, flags=re.M), strict=False)
     except Exception: return None
@@ -36,14 +38,16 @@ def scan(z, ids, made, orig):
         for k in lang:
             if (m := re.fullmatch(r"(item|block)\.([a-z0-9_]+)\.([a-z0-9_]+)", k)) and m[3] in model[m[2]]: ids.add(f"{m[2]}:{m[3]}")
 O, OM, U, UM = set(), set(), set(), set(); own = collections.defaultdict(set)
-for j in sorted((I / "atm10-java/mods").glob("*.jar")):
+for j in sorted(j for d in (opt("--jars") or str(I / "atm10-java/mods")).split(",") for j in pathlib.Path(d).glob("**/*.jar")):
     a = set(); scan(zipfile.ZipFile(j), a, OM, True); O |= a
-for p in [*(I / "atm10-next").glob("horizon-*mods/*.hmod"), *(H / "horizon/pending").glob("*.hmod")]: scan(zipfile.ZipFile(p), U, UM, False)
+if opt("--ask"): json.dump(sorted(O), open(opt("--ask"), "w")); sys.exit(print(len(O), "original ids"))
+for p in [*pathlib.Path(opt("--packages")).glob("*.hmod")] if opt("--packages") else [*(I / "atm10-next").glob("horizon-*mods/*.hmod"), *(H / "horizon/pending").glob("*.hmod")]: scan(zipfile.ZipFile(p), U, UM, False)
 for i in ("atm10", "atm10-next"):
     c = glob.glob(str(I / i / ".horizon-cache/mod-content/*/items.json"))
     if c: U |= set(json.load(open(max(c, key=os.path.getmtime))))
 g = pathlib.Path(__file__).parent.parent / "tracker/coverage/in-game.json"
 if g.exists(): U |= set(json.loads(g.read_text()))  # made in code: the running game knows them (coverage_ask.py)
+if opt("--known"): U = set(json.load(open(opt("--known"))))
 rows = []
 for ns in sorted({x.split(":")[0] for x in O}):
     if ns == "minecraft" or (WANT and ns not in WANT): continue

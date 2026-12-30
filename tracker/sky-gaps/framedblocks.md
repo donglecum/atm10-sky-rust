@@ -1,0 +1,21 @@
+# framedblocks: 0 of 242 ids missing, 15 exist without the recipe the original has
+
+## Missing ids
+
+
+## Exist, but nothing makes them (the original has a recipe)
+framedblocks:framed_chain
+framedblocks:framed_corner_slope_edge
+framedblocks:framed_elev_double_corner_slope_edge
+framedblocks:framed_elev_double_inner_corner_slope_edge
+framedblocks:framed_elevated_corner_slope_edge
+framedblocks:framed_elevated_inner_corner_slope_edge
+framedblocks:framed_hopper
+framedblocks:framed_inner_corner_slope_edge
+framedblocks:framed_inner_threeway_corner_slope_edge
+framedblocks:framed_layered_cube
+framedblocks:framed_lightning_rod
+framedblocks:framed_path
+framedblocks:framed_stacked_corner_slope_edge
+framedblocks:framed_stacked_inner_corner_slope_edge
+framedblocks:framed_threeway_corner_slope_edge

@@ -1,0 +1,33 @@
+# megacells: 0 of 110 ids missing, 27 exist without the recipe the original has
+
+## Missing ids
+
+
+## Exist, but nothing makes them (the original has a recipe)
+megacells:experience_storage_cell_16m
+megacells:experience_storage_cell_1m
+megacells:experience_storage_cell_256m
+megacells:experience_storage_cell_4m
+megacells:experience_storage_cell_64m
+megacells:mana_storage_cell_16m
+megacells:mana_storage_cell_1m
+megacells:mana_storage_cell_256m
+megacells:mana_storage_cell_4m
+megacells:mana_storage_cell_64m
+megacells:mega_experience_cell_housing
+megacells:mega_soul_cell_housing
+megacells:portable_experience_cell_16m
+megacells:portable_experience_cell_1m
+megacells:portable_experience_cell_256m
+megacells:portable_experience_cell_4m
+megacells:portable_experience_cell_64m
+megacells:portable_mana_cell_16m
+megacells:portable_mana_cell_1m
+megacells:portable_mana_cell_256m
+megacells:portable_mana_cell_4m
+megacells:portable_mana_cell_64m
+megacells:soul_storage_cell_16m
+megacells:soul_storage_cell_1m
+megacells:soul_storage_cell_256m
+megacells:soul_storage_cell_4m
+megacells:soul_storage_cell_64m

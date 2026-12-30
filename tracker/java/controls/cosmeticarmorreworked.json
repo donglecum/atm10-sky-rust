@@ -1,0 +1,34 @@
+{
+  "observed": "2026-12-28, sky-controls-java test instance, Minecraft 1.21.1, NeoForge 21.1.265. Survival in a flat creative test world. Player at 0.5 -60 0.5, chests at Y -60. Screenshots in ~/horizon/work/sky-controls/.",
+  "versions": "Sky versions of the three mods, Architectury, Sophisticated Core, Storage and Backpacks only. Four Sophisticated jars match Modrinth by SHA-512 and Sky by filename and version, but differ from the pack SHA-1. FindMe and Cosmetic Armor match the pack SHA-1. No JEI or other pack integrations.",
+  "defaults": {
+    "cosmeticarmorreworked-client.toml": {
+      "Client": {
+        "CosArmorGuiButton_Hidden": false,
+        "CosArmorGuiButton_Left": 65,
+        "CosArmorGuiButton_Top": 67,
+        "CosArmorToggleButton_Hidden": false,
+        "CosArmorToggleButton_Left": 59,
+        "CosArmorToggleButton_Top": 72,
+        "CosArmorCreativeGuiButton_Hidden": false,
+        "CosArmorCreativeGuiButton_Left": 95,
+        "CosArmorCreativeGuiButton_Top": 38
+      }
+    },
+    "cosmeticarmorreworked-common.toml": {
+      "Common": {
+        "CosArmorKeepThroughDeath": false,
+        "CosArmorDisableRecipeBook": false,
+        "CosArmorDisableCosHatCommand": false
+      }
+    }
+  },
+  "bindings": {
+    "key_cos.key.opencosarmorinventory": "key.keyboard.unknown"
+  },
+  "observations": [
+    "Survival inventory at GUI scale 2, 1600x900. Click (763,426) on the little chestplate. Four cosmetic slots run left to right helmet, chest, legs and boots, centers near (836,424), (872,424), (908,424), (944,424). See inventory.png and cosmetic.png.",
+    "Wear an iron helmet. Drop a diamond helmet in the cosmetic head slot. Preview showed diamond. Clicking (822,410) hid the helmet, retaining both stacks. Click again to turn it back on. See cosmetic-worn.png and cosmetic-hidden.png.",
+    "With both helmets equipped /attribute @s minecraft:generic.armor get returned 2.0. /clearcosarmor @s reported 1 removed and armor stayed 2.0. Iron remained visible in the ordinary slot and on the player. See cosmetic-cleared.png."
+  ]
+}

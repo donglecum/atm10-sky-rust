@@ -2,6 +2,23 @@
 
 Some names differ only because a port has another id (ae2 = ae2_horizon, create = create_rs, occultism = occultism_horizon, jei = jei_hzn, jade = jade_horizon, enchdesc = ench_desc, ftbultimine = horizon_ultimine); libraries need no port.
 
+## Private port assignments, 2026-12-28
+
+These Sky-only assignments are tracked here because the base pack CSV has no rows for them.
+The comparison below is the 2026-12-26 snapshot. A claim does not put a mod in the pack.
+
+| Mod | Version | Issue | Agent | Status |
+|---|---|---|---|---|
+| findme | 3.3.5 | #72 | Sonnet 5.6 medium | 15 tests, played search and keypad pulls including unlocked north-facing double chests across the range boundary on 4d72ee1 |
+| cosmeticarmorreworked | 1.21.1-v1-neoforge | #70 | Sonnet 5.6 medium | 10 tests, helmet reload, death drops, solo visibility and survival hotkey checked on 4d72ee1. Multiplayer view open |
+| sophisticateditemactions | 0.5.20 | #84 | Sonnet 5.6 medium | 8 tests, chest transfers and highlight played, integrations open |
+| skyguis | 21.1.10 | #83 | Sonnet 5.6 medium | 18 tests, created team in GuiVoid, full preset failed (BUG-0018) |
+| zume | 1.2.2 | #89 | Sonnet 5.6 medium | 15 tests, first and third person played, Java comparison open |
+| retrofactorymanager | 1.0.6 | #82 | Sonnet 5.6 medium | 176 tests, played Disk and manager editor, moved 16 diamonds |
+| happyhallows | 1.21.1-5 | #78 | Sonnet 5.6 medium | played on 4d72ee1 after startup data fixes |
+| cb_multipart | 3.5.0.155 | #68 | Sonnet 5.6 medium | played saw crafting, placement and breaking |
+| jadeaddons | 6.1.2+neoforge | #75 | Sonnet 5.6 medium | played Machine Infuser tooltip on 4d72ee1 |
+
 ## In Sky, not in ours
 aaron, ae2, ae2things, alltheleaks, almostunified, almostunified_ie, apothic_attributes, appleskin, architectury, ars_caelum, athena, balm, bcc, bookshelf, borderlesswindow, brandonscore, caelus, cb_multipart, chisel_chipped_integration, clickmachine, cloth_config, clumps, codechickenlib, commoncapabilities, configured, connectivity, coroutil, cosmeticarmorreworked, crash_assistant, create, cryonicconfig, ctm, cucumber, cupboard, curios, cyclopscore, defaultoptions, edivadlib, elytraslot, enchdesc, envirocore, envirotech, epitaphs, euphoria_patcher, exmachinis, fastbench, fastfurnace, fastleafdecay, fastsuite, ferritecore, findme, flickerfix, forcecraft, forgivingvoid, ftbchunks, ftbfiltersystem, ftblibrary, ftbquestslangsplitter, ftbteams, ftbultimine, fuelgoeshere, fzzy_config, geckolib, geore, georenouveau, glodium, growthacceleratortiers, guideme, happyhallows, iris, jade, jadeaddons, jei, jeimultiblocks, justtieredgens, kleeslabs, konkrete, kubejs, kubejstweaks, libx, lithium, lmft, lootjs, matc, mcjtylib, mcwpaintings, melody, memorysettings, mi_sound_addon, modernfix, modonomicon, moonlight, mysticalcustomization, neo_auth, neoforge, nerb, notenoughwands, novillagerdm, observable, occultism, occultism_kubejs, octolib, oracle_index, owo, patchouli, pickletweaks, pipe_connector, pipezlagfix, placebo, playeranimator, plonk, polylib, prickle, productivefarming, puzzleslib, resourcefullib, retrofactorymanager, rhino, routers, searchables, silentlib, skyguis, smartbrainlib, sodium, sophisticatedbackpacks, sophisticateditemactions, sophisticatedstorage, soulshards, sound_physics_remastered, spark, spikyspikes, squatgrow, supermartijn642configlib, supermartijn642corelib, tesseract_api, titanium, toofast, translocators, usefulslime, valhelsia_core, valkyrielib, watut, xycraft_core, xycraft_override, yet_another_config_lib_v3, zerocore, zume
 

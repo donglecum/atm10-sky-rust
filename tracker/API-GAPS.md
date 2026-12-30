@@ -65,3 +65,21 @@ Process: docs/09 "Filing API gaps". **Re-check each gap when moving to a new Hor
 - Workaround used meanwhile: `screen_render_background` dark panel overlay on container/creative screens,
   recorded as `adapted` (darkmodeeverywhere B13)
 - Draft issue title: `mod API: GUI render-pipeline override or GUI post-process hook`
+
+### G-006 Hovered items outside a normal inventory menu
+- Suspected at fe2aeab, FindMe B2/B5/B6. The port uses screen_menu and hovered_slot. Creative inventory and recipe viewer entries lack a usable menu slot on this path.
+- The NeoForge screen key action needs an item under the pointer. No workaround in the port.
+
+### G-007 Container access in claimed areas
+- Suspected at fe2aeab, FindMe B9. The port uses may_interact and vanilla lock checks. No claim permission check equivalent to a block interaction event has been verified.
+- Do not treat ordinary spawn protection as proof of claim protection.
+
+### G-008 Storage and recipe viewer integrations
+- Suspected on fe2aeab. Sophisticated Item Actions B1 needs public backpack transfers from sophisticatedcore. A1 needs network transfers from ae2_horizon. J1 overlaps G-006 and J2 needs an extension point on recipe screens in jei_hzn. S1 also needs G-007.
+- Vanilla chest tests do not prove these integrations.
+
+### G-009 Sky team commands and data
+- Installed Skyblock Builder 0.1.0 on 4d72ee1. Sky GUIs B11–B15 need template selection, member removal, typed spawn positions, dates and spawn markers. See the command list in mods-src/skyguis/PORT.md.
+
+### G-010 Switch between text and node editors
+- On fe2aeab Retro Factory Manager lacks a parent editor switch in the installed SFM Rust port. Tracked in its PORT.md.

@@ -41,7 +41,7 @@ for a in [x for x in sys.argv[1:] if x != "--apply"]:
         s = s[:m.end()] + f"        crate::entity_rows::declare({m[1]});\n" + s[m.end():]
     lib = s if host == "src/lib.rs" else files["src/lib.rs"].decode()
     if "mod entity_rows;" not in lib:
-        k = re.search(r"(?m)^(?:pub )?mod \w+;", lib) or re.search(r"(?m)^use ", lib); lib = lib[:k.start()] + "mod entity_rows;\n" + lib[k.start():]
+        k = re.search(r"(?m)^(?:#\[[^\n]*\]\r?\n)*(?:pub )?mod \w+;", lib) or re.search(r"(?m)^use ", lib); lib = lib[:k.start()] + "mod entity_rows;\n" + lib[k.start():]
     if host == "src/lib.rs": new[host] = lib.encode()
     else: new[host] = s.encode(); new["src/lib.rs"] = lib.encode()
     ch = [n for n, b in new.items() if files.get(n) != b]; print(p.name, len(rows), "creatures", ch)

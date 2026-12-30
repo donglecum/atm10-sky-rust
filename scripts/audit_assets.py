@@ -39,7 +39,7 @@ import sys
 import zipfile
 from datetime import date
 
-DEFAULT_INSTANCE = r"%USERPROFILE%\AppData\Roaming\horizon\instances\atm10-community"
+DEFAULT_INSTANCE = r"C:\Users\USER\AppData\Roaming\horizon\instances\atm10-community"
 HORIZON_BUILD = ("nightly-2026-12-13-7ec3f5b / native-7ec3f5b-e1678ae7eee4 "
                  "(commit 7ec3f5b46c2cd06bff377e8080bffef3e7edff19)")
 CAP_DEFAULT = 30  # max ids listed per mod

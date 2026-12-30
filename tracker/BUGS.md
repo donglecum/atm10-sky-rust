@@ -27,6 +27,22 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 
 ## Open
 
+### BUG-0022: Pipez: after Submit in the filter editor the inventory can be drawn in the wrong rows
+- Mod: `pipez` 87b30b97 (0c780be) on 4d72ee1. Seen in pipez-08, 09 and 10.
+- Only the picture is wrong: `/data get` shows every item unmoved, and opening any menu again clears it. Cause unknown.
+- Proof: `mods-src/pipez/evidence/pipez-10/README.md`, `extract-after-submit.png`. Next: compare the slot count of the menu that is replaced in place with the new one (BUG-0007 is similar).
+
+### BUG-0023 (tool fixed): `scripts/add_entity_rows.py` could switch a mod off on the PC
+- It put `mod entity_rows;` between `#[cfg(test)]` and `mod tests;`, so the module was missing in a normal build and the launcher left `happyhallows` out. Now it goes before the attribute lines. No other package had the fault (all 239 checked).
+
+### BUG-0017 (resolved for FindMe) FindMe is omitted when the Sky launcher builds
+- Follow-up on 4d72ee1. The successful build in ~/horizon/work/sky-controls/batch5-build.log compiled FindMe and Utilitarian. The deployment package retained uses.json and omitted dev dependencies. Pending and the installed test copy match byte for byte. Package check and fits passed.
+- 2026-12-28. Source pin fe2aeab, Sky runtime 4d72ee1, throwaway instance sky-controls-port. Native build exits successfully after checking zero remaining mods.
+- The first package lacked uses.json. The second reported a local Config literal as an SDK incompatibility. Renaming the local type fixed the SDK check. The third build still omitted FindMe after native.pins.
+- Future review only. Cosmetic Armor needed a deployment copy cleaned with scripts/server/clean-cargo.py to remove dev dependencies. This has not been tested on FindMe.
+- Three attempts reached. See mods-src/findme/NOTES.md and ~/horizon/work/sky-controls/findme-third-native.log. The package is out of pending. No in-game proof.
+
+
 ### BUG-0009: Five registry natives answer other mods' commands
 - Found: 2026-12-20 (audit `mods-src/_relink2/AUDIT.md`); confirmed in game 2026-12-23 by Claude Opus 5.6 on testserver (atm10-native)
 - Component: upstream ports naturesaura, justdirethings, pocketstorage, toolbelt, universalgrid (dimstorage already patched, D-015)
@@ -148,6 +164,44 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 
 
 ## Fixed
+
+### BUG-0024 Sky combined test pack lost 100 block drops
+- Found 2026-12-30 on 4d72ee1. Our pack scripts. Wrong behaviour.
+- Place geore:budding_silver and run /loot spawn 3012 131 3000 mine 3012 130 3000 minecraft:diamond_pickaxe at its position.
+- Expected one block from Sky georedrop.js. Actual “Block Budding Silver GeOre has no loot table”.
+- Fixed the stale item check in 258e923. Convert the generated overlay before applying it again. Validate block data before sync writes anything.
+- Played on Windows. All 100 missing tables now drop the right item and count. See mods-src/skypack/PORT.md B1 and ~/horizon/work/sky-combined/drops.out.
+
+### BUG-0021 Sky spawn template skips 96 Chipped blocks
+- Fixed on 4d72ee1 with Chipped 2a8bfa9. All 7769 blocks placed. Ordinary rendered launch loaded 24583 layers at 64 px in 13 arrays with zero overflow warnings. All eight restored variants visible in ~/horizon/shots/chipped-c2-normal-row.png. Automated --control still needs F3+T.
+- 2026-12-29. On 4d72ee1 the automated --control launch loaded 16384 layers at 128 px before GPU selection. F3+T then loaded 24583 at 64 px and all six checkerboards cleared with the same package. See ~/horizon/work/chipped-c2/controlled2-after-reload.log and ~/horizon/shots/chipped-c2-{before,after}-wide.png. Ordinary launch still needs verification.
+- 2026-12-29. Chipped 2a8bfa9 on 4d72ee1 placed 7769 of 7769 and survived reload. Six variants still show missing textures. The log reports 16384 layers before GPU selection. Test resource loading after adapter initialization.
+- 2026-12-29, full Sky profile on 4d72ee1, seed 424242. Expected 7769 blocks from spawn.snbt. Observed 7673 placed, 96 unknown, 0 failed. Eight missing Chipped IDs are listed in Skyblock Builder NOTES.md. Check atlas capacity and assets before restoring them.
+
+### BUG-0020 Full Ex Deorum crucible shows false cobblestone loss
+- Fixed by 750cf75 on 4d72ee1. Client and server both held four after clicks five and six, save and reload. Tested and staged a47e8103.
+- 2026-12-29, 4d72ee1, bc32282b. Survival, porcelain crucible above torch. Use eight cobblestones and click six times. Four fit.
+- Expected from original 3.12: four remain. Server and save have four. Client shows two even after opening inventory, waiting 20 ticks and saving. World reload restores four on screen.
+- Evidence in ~/horizon/work/sky-deepseek-exdeorum/exdeorum-02-verify/inventory-after-wait20.json. Investigate client prediction.
+
+
+### BUG-0019 Sky loads the base ATM10 quest book
+- Fixed by 8c0e1ff. Disposable Sky sync used 76003c64. The book loaded with 3910 quests on both launches, starter rewards paid once. Verify the separate generator override before live rollout.
+- 2026-12-29. Native 76003c64 passed the gates and reload test. Staged under pending/sky only. Keep open until sky_sync.py preserves the Sky book during pack assembly.
+- 2026-12-29. Disposable full profile loaded the separate Sky build c85207e7 twice. Starter quests and repeat-claim protection worked. Keep open for release checks and integration.
+- 2026-12-29, FTB Quests, 4d72ee1, wrong behaviour. In a fresh world in a disposable full Sky profile, run /ftbquests status and pick up an oak log.
+- Expected from Sky chapter_1_starting_out.snbt: Starting Out on Overworld entry, then Punching Trees on pickup.
+- Observed: 3/4249 then 4/4249 base quests. Sky IDs 7ADFD864139BF2F2, 145917B219D0D28D and 62C9E87ECD00CA84 were unknown. See ~/horizon/work/sky-quest-start/game-proof.log.
+- The correct config is present. src/lib.rs loads the compiled book instead. Build a separate Sky package and recheck in a fresh world.
+
+
+### BUG-0018 Skyblock Builder preset fails with unknown biome source
+- Fixed in 092a1c9. Full disposable Sky profile on 4d72ee1 opened seed 424242 and reloaded without placing the island twice. Rebuild the native version after replacing the package. Staged c41ceac3. Missing decorations tracked separately as BUG-0021.
+- 2026-12-29. Isolated 4d72ee1 seed 424242 opened with surface only. Spawn and reload passed, 23 biomes in 5249 chunks. 133 unknown blocks skipped. Keep open until full-profile verification of 092a1c9.
+- 2026-12-29. On 4d72ee1 the test and Sky instances have identical Skyblock Builder packages. The no-stage generator looks up a biome source, but land is a biome mapper. Testing surface alone to use the staged generator with the same preset. Full pack unverified.
+- 2026-12-28. Engine 4d72ee1, installed Skyblock Builder 0.1.0 and Sky GUIs 0.1.0 in sky-gui-test. IslandGui created from the sky-world.py preset stopped at unknown biome source skyblockbuilder:land before joining.
+- GuiTest with ordinary terrain correctly rejected team creation. GuiVoid with an empty flat plains overworld and the Skyblock marker allowed team creation. This isolates GUI tests. The original preset remains unverified in the full pack.
+
 
 ### BUG-0014: A Refined Storage machine beside an RFTools Endergenic Generator crashes the world
 - Found: 2026-12-23 by big-base.py. Component: horizon 7ec3f5b. `panicked: not implemented: LevelHost::state_property` (refinedstorage `block_signal`, asked by rftoolspower's `best_neighbor_signal`).

@@ -1,0 +1,42 @@
+{
+  "observed": "2026-12-28, sky-controls-java test instance, Minecraft 1.21.1, NeoForge 21.1.265. Survival in a flat creative test world. Player at 0.5 -60 0.5, chests at Y -60. Screenshots in ~/horizon/work/sky-controls/.",
+  "versions": "Sky versions of the three mods, Architectury, Sophisticated Core, Storage and Backpacks only. Four Sophisticated jars match Modrinth by SHA-512 and Sky by filename and version, but differ from the pack SHA-1. FindMe and Cosmetic Armor match the pack SHA-1. No JEI or other pack integrations.",
+  "defaults": {
+    "sophisticateditemactions-client.toml": {
+      "client": {
+        "discoveryNudges": {
+          "enabled": true,
+          "globalCooldownTicks": 144000,
+          "maxNudgesPerSession": 3,
+          "actionCooldownTicks": 288000,
+          "maxSuccessfulUsesBeforeSuppressing": 5,
+          "highlightActionThreshold": 4,
+          "restockActionThreshold": 3,
+          "depositActionThreshold": 3,
+          "highlightEnabled": true,
+          "restockEnabled": true,
+          "depositEnabled": true,
+          "checkIntervalTicks": 40,
+          "debugLogging": false
+        }
+      }
+    },
+    "sophisticateditemactions-server.toml": {
+      "server": {
+        "recipeRestockEnabled": true
+      }
+    }
+  },
+  "bindings": {
+    "key_key.sophisticateditemactions.item_highlight": "key.keyboard.semicolon",
+    "key_key.sophisticateditemactions.deposit_item": "key.keyboard.apostrophe",
+    "key_key.sophisticateditemactions.restock_item": "key.keyboard.backslash"
+  },
+  "observations": [
+    "Apostrophe on 21 diamonds with an empty vanilla chest at (0,4) failed. Put 64 diamonds in chest slot 0. Backslash refilled the hotbar stack to 64. Apostrophe moved it back. /data get block showed 64 and 21 in the chest.",
+    "Semicolon on a diamond closed inventory and outlined the matching chest green. Status said one exact location. See soph-search-chest.png.",
+    "With stacks of 64 and 1, apostrophe over the 64 transferred only those 64. The other stack stayed. See soph-deposit-two.png.",
+    "Restock, all chests at feet Y. Start 27. Chests at (8,0), (0,9), (-8,8), (0,-8) with 2,4,8,16. Result 49. The diagonal 8 did not move.",
+    "Start 1. Chests at (-10,0), (0,-11), (12,0), (0,14), (-16,0) with 1,2,4,8,16. No transfer. Add (10,0), (-9,3), (6,8), (-6,-7) with 2,4,8,16. Result 21. Add (7,-7), (9,4), (-5,8) with 1,4,16. Result 42. See soph-distance*.png. Fits horizontal distance under 10. Vertical range untested."
+  ]
+}

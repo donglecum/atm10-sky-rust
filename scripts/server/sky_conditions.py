@@ -29,6 +29,10 @@ class Facts:
                         try: tag(m[2], f"{m[1]}:{m[3]}", json.loads(z.read(n)))
                         except ValueError: pass
                     elif m := re.match(r"assets/([^/]+)/items/(.+)\.json$", n): self.items.add(f"{m[1]}:{m[2]}")
+                    elif m := re.match(r"data/([^/]+)/horizon/(item|block)/(.+)\.json$", n):  # the game's item list can be older than a package
+                        try: d = json.loads(z.read(n))
+                        except ValueError: continue
+                        if m[2] == "item" or d.get("item") is not False: self.items.add(f"{m[1]}:{m[3]}")
                     elif m := re.match(r"data/([^/]+)/productivebees/(.+)\.json$", n): self.bees.add(m[2].split("/")[-1])
         self.full = {"item": self._filled(tags, self.items), "fluid": self._filled(self.fluidtags, None)}
 

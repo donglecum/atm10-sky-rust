@@ -25,6 +25,7 @@ t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent.parent / "
 if "; 0 wrong templates" not in t: bad.append(t.strip())
 REP = pathlib.Path.home() / ".local/share/horizon-launcher/versions/nightly-2026-12-23-fe2aeab/.local/datagen/out/reports/blocks.json"
 VAN = {k: v.get("properties", {}) for k, v in json.loads(REP.read_text()).items()} if REP.exists() else {}
+bad += [f"{p.relative_to(d)}: only .rs and .toml files may lie in src/ (the launcher: \"unexpected package path\")" for p in files if p.relative_to(d).parts[0] == "src" and p.suffix not in (".rs", ".toml")]
 for p in files:
     if not re.search(r"/horizon/block/.+\.json$", p.as_posix()): continue
     b = json.loads(p.read_text(encoding="utf-8")); t = VAN.get(b.get("template") or "", {})
@@ -34,8 +35,9 @@ for p in files:
         if k in t and not vals <= set(t[k]): bad.append(f"{p.name}: property {k} has other values than its template {b['template']}; take a template without {k} (minecraft:stone, minecraft:iron_block ...)")
 rust = "\n".join(p.read_text(encoding="utf-8", errors="replace") for p in files if p.suffix == ".rs")
 if "declare_world_fluid(" in rust:
+    lit = re.findall(r'declare_world_fluid\(\s*("[^"]+")?', rust); lit = {x.strip('"') for x in lit} if all(lit) else None  # the ids, when the code names each outright
     fluids = {p.stem for p in files if "/horizon/fluid/" in p.as_posix() and p.suffix == ".json"} | set(re.findall(r'declare_world_fluid\(\s*"([^"]+)"', rust))
-    bad += [f"fluid {p.stem}: \"world\" in its JSON and declare_world_fluid in code make its block twice; drop \"world\"" for p in files if "/horizon/fluid/" in p.as_posix() and p.suffix == ".json" and "world" in json.loads(p.read_text(encoding="utf-8")) and f'"{p.stem}"' in rust]
+    bad += [f"fluid {p.stem}: \"world\" in its JSON and declare_world_fluid in code make its block twice; drop \"world\"" for p in files if "/horizon/fluid/" in p.as_posix() and p.suffix == ".json" and "world" in json.loads(p.read_text(encoding="utf-8")) and (p.stem in lit if lit is not None else f'"{p.stem}"' in rust)]
     named = set(re.findall(r'bucket_item\s*[:=]\s*Some\("[^":]*:?([^"]+)"', rust))
     bad += [f"{p.name}: declare_world_fluid already makes this bucket; drop the JSON" for p in files if "/horizon/item/" in p.as_posix() and (p.stem in named or p.stem.endswith("_bucket") and p.stem[:-7] in fluids and f'"{p.stem[:-7]}"' in rust and not named)]
 t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent.parent / "check_shapes.py"), str(d)], capture_output=True, text=True)
@@ -45,5 +47,7 @@ for c in ("check_keys.py", "check_types.py"):
     if t.returncode and not (c == "check_types.py" and mod_id in ("computercraft", "mekanismgenerators", "mekanism")): bad.append((t.stdout + t.stderr[-300:]).strip())
 t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent.parent / "twice.py"), str(d)], capture_output=True, text=True)
 if t.returncode: bad.append("the same part attached twice (block_part and block entity part; `python3 scripts/twice.py <mod> --fix` drops the first):\n" + t.stdout.strip())
+t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / "known_keys.py"), str(out / f"{mod_id}.hmod"), str(pathlib.Path(__file__).parent / "known_keys.json")], capture_output=True, text=True)
+if t.returncode: bad.append((t.stdout + t.stderr[-300:]).strip() + "\n(the game refuses a whole package for a field it does not know; is it in the engine's docs? then add it to known_keys.json)")
 if bad: (out / f"{mod_id}.hmod").unlink(); sys.exit(f"NOT PACKED {mod_id}: " + "\n".join(bad))
 print(mod_id, len(files) + 1, "files")

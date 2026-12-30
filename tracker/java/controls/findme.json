@@ -1,0 +1,29 @@
+{
+  "observed": "2026-12-28, sky-controls-java test instance, Minecraft 1.21.1, NeoForge 21.1.265. Survival in a flat creative test world. Player at 0.5 -60 0.5, chests at Y -60. Screenshots in ~/horizon/work/sky-controls/.",
+  "versions": "Sky versions of the three mods, Architectury, Sophisticated Core, Storage and Backpacks only. Four Sophisticated jars match Modrinth by SHA-512 and Sky by filename and version, but differ from the pack SHA-1. FindMe and Cosmetic Armor match the pack SHA-1. No JEI or other pack integrations.",
+  "defaults": {
+    "findme.json": {
+      "COMMON": {
+        "RADIUS_RANGE": 8,
+        "IGNORE_ITEM_DAMAGE": false
+      },
+      "CLIENT": {
+        "CONTAINER_TRACK_TIME": 600,
+        "CONTAINER_TRACKING": true,
+        "CONTAINER_HIGHLIGHT_COLOR": "#cf9d15",
+        "PARTICLE_HIGHLIGHT_COLOR": "#ffffff"
+      }
+    }
+  },
+  "bindings": {
+    "key_key.findme.search": "key.keyboard.y",
+    "key_key.findme.pull_one": "key.keyboard.keypad.0",
+    "key_key.findme.pull_stack": "key.keyboard.keypad.1"
+  },
+  "observations": [
+    "Y on the hovered diamond closed the inventory. White particles appeared on the normal chest four blocks ahead. See findme-Y.png.",
+    "With 3 diamonds in the hotbar and 18 in the chest, keypad 0 made 4. Keypad 1 then made 21. Both kept the inventory open.",
+    "With 1 in the hotbar and 85 in a chest, keypad 1 produced two stacks of 64 and 1. It pulls a full stack even when the hovered stack is partly full. See findme-stack-limit.png.",
+    "Place single chests with 2, 4, 8 and 16 diamonds at X,Z (8,0), (0,9), (-8,8), (0,-8). Start with 1 diamond. Keypad 1 gave 27. The diagonal chest was empty and (0,9) still had 4 by /data get block. See findme-distance.png."
+  ]
+}

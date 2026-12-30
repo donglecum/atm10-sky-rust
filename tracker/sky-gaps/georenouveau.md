@@ -1,0 +1,35 @@
+# georenouveau: 0 of 58 ids missing, 29 exist without the recipe the original has
+
+## Missing ids
+
+
+## Exist, but nothing makes them (the original has a recipe)
+georenouveau:allthemodium_geore_dowsing_rod
+georenouveau:aluminum_geore_dowsing_rod
+georenouveau:ancient_debris_geore_dowsing_rod
+georenouveau:black_quartz_geore_dowsing_rod
+georenouveau:coal_geore_dowsing_rod
+georenouveau:copper_geore_dowsing_rod
+georenouveau:diamond_geore_dowsing_rod
+georenouveau:emerald_geore_dowsing_rod
+georenouveau:gold_geore_dowsing_rod
+georenouveau:iron_geore_dowsing_rod
+georenouveau:lapis_geore_dowsing_rod
+georenouveau:lead_geore_dowsing_rod
+georenouveau:monazite_geore_dowsing_rod
+georenouveau:nickel_geore_dowsing_rod
+georenouveau:osmium_geore_dowsing_rod
+georenouveau:platinum_geore_dowsing_rod
+georenouveau:quartz_geore_dowsing_rod
+georenouveau:redstone_geore_dowsing_rod
+georenouveau:ruby_geore_dowsing_rod
+georenouveau:sapphire_geore_dowsing_rod
+georenouveau:silver_geore_dowsing_rod
+georenouveau:tin_geore_dowsing_rod
+georenouveau:topaz_geore_dowsing_rod
+georenouveau:tungsten_geore_dowsing_rod
+georenouveau:unobtainium_geore_dowsing_rod
+georenouveau:uraninite_geore_dowsing_rod
+georenouveau:uranium_geore_dowsing_rod
+georenouveau:vibranium_geore_dowsing_rod
+georenouveau:zinc_geore_dowsing_rod

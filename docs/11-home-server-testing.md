@@ -8,6 +8,29 @@ Use this for every `played:` proof you can get: commands, chat text, block/item 
 **and how things look** (screenshots: textures, models, GUIs, tooltips). Ask the human only for judgement calls
 ("does it feel right", "does this match the Java mod you remember").
 
+## Keep test sessions separate (4d72ee1, 2026-12-30)
+
+The control socket is shared by all instances. A successful state query can be another agent's game.
+Run the whole test driver under `flock -x -o "$HOME/horizon/work/sky-deepseek-game.lock" bash your-driver.sh`.
+Keep that driver alive through clean quit. The -o option prevents background programs inheriting the lock.
+Do not send commands from a second shell while the driver is queued. Inside the driver, stop if a client
+already exists. Check the exact ready line for your instance and world, and confirm the new client PID
+and its world before commands. Abort on a missing ready line, changed client or mismatch. Never quit an
+unidentified session. On this build hz-start can return success even after printing NOT READY.
+
+## Second test place: the Windows PC (allowed by the human, 2026-12-30)
+
+In-game tests may run on the human's Windows PC at the same time as one on the server. It has its own lock:
+run the whole driver under `flock -x -o "$HOME/horizon/work/pc-game.lock" bash your-driver.sh`. Never hold both locks.
+
+- Use a separate instance (`sky-combined-test` or your own `<mod>-test`). Never build, start or change the instance
+  `atm10` or its worlds: that is the human's own game. After `instance create`, run `instance select atm10`.
+- Before starting, check that no `horizon-client` or `java` game is running there. If one is, the human may be playing:
+  stop and report. Check `pc-hz input-log` for input by a person before you click anything in a running game.
+- `INST=<instance> pc-start-in <world>` starts the game and opens the world as saved. `pc-hz <command>` controls it.
+  `pc <script.ps1>` runs a script. Quit with `pc-hz quit` when done and check the process is gone.
+- Test programs run faster on the PC itself (Python 3.11 is installed) than one `pc-hz` call per click.
+
 ## The machine
 
 | What | Value |
@@ -20,10 +43,14 @@ Use this for every `played:` proof you can get: commands, chat text, block/item 
 | Helpers | `$HOME/horizon/bin/hz-start`, `hz`, `hz-shot`, `hz-stop` (copies: `scripts/server/server-helpers.txt`) |
 | Rendering | GPU (NVIDIA, Vulkan) into a virtual screen `Xvfb :77`, 1280x720; `hz-start` starts it, `hz-stop` stops it |
 
-**Rules (D-012):** install only native mods from Horizon's reviewed registry or our own ports, and touch only the game's own folders.
+**Rules (D-012):** the game runs as `USER`, who controls Docker and every service. So: only install native mods from
+Horizon's registry or our own ports; never unreviewed GitHub natives; never read, print or copy any other file on the
+server (no `.env`, no Docker configs, no `accounts.json`). Touch only `~/horizon/` and
+`~/.local/share/horizon*/`. One game at a time.
 
 ## Running commands on the server from Windows
 
+Git Bash's `ssh` can't use the human's 1Password SSH key; Windows' own `ssh.exe` can. Write the remote commands to a
 script file and run it with our helper:
 
 ```bash
@@ -36,7 +63,8 @@ EOF
 "PROJECT/scripts/server/remote.sh" $S/job.sh
 ```
 
-
+The first SSH call of a session may pop up a 1Password approval on the human's PC. If it fails with
+`Permission denied (publickey)`, 1Password is locked: ask the human to unlock it.
 
 ## The helpers
 

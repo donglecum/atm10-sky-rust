@@ -2,7 +2,7 @@
 """make.py <db.json> <kube.json> <kubejs folder> <mod folder>: writes the content package that carries the pack's own recipes, tags and data.
 Removed recipes become recipe filters (Horizon removes them itself); a recipe under an id that exists gets a new id and the old one is filtered,
 so the order of the packages does not matter. What cannot be carried is written to REPORT.md, never dropped silently."""
-import collections, glob, json, os, re, shutil, sys, zipfile
+import collections, glob, json, os, re, shutil, subprocess, sys, zipfile
 db, kube, src, out = json.load(open(sys.argv[1])), json.load(open(sys.argv[2])), sys.argv[3], sys.argv[4]
 I = os.path.expanduser("~/.local/share/horizon/instances/atm10-next/"); REC, ITEMS, TAGS = db["recipes"], set(db["items"]), db["tags"]; rep = collections.defaultdict(list); NS = set(db["mods"])
 newtags = {"#" + t["tag"] for t in kube["tags"]}
@@ -61,7 +61,8 @@ for p in glob.glob(I + "horizon-*mods/*.hmod"):
         for x in z.namelist():
             q = x.split("/")
             if len(q) > 2 and q[0] in ("data", "assets"): OWN.setdefault(q[1], os.path.basename(p)[:-5])
-for x in ("data", "overlay"): shutil.rmtree(f"{out}/{x}", ignore_errors=True)
+NAMED = {os.path.basename(p)[:-5] for f in ("horizon-native-mods", "horizon-mods") for p in glob.glob(f"{I}{f}/*.hmod")}; OWN.update({k: k for k in OWN if k in NAMED})  # the mod itself before a package that only adds to it
+for x in ("data", "overlay"): shutil.rmtree(f"{out}/{x}", ignore_errors=True)  # hand-made files belong in original/<package>/, which stays
 mine = set()
 def write(rel, d):
     # a package may only use its own names, vanilla's and the c tags: what belongs to another mod goes to overlay/<package>/ and scripts/pack/overlay.py puts it in there
@@ -111,6 +112,12 @@ for r, _, fs in os.walk(src + "/data"):
         if q[1] == "recipe": add(q[0] + ":" + "/".join(q[2:])[:-5], j, rel)
         elif q[0] not in OWN and q[0] not in ("minecraft", "c"): rep["data of a mod we do not have"].append(rel)
         else: write(rel, j); other[q[1]] += 1
+# The last overlay runs after package repairs. Convert the generated copy too,
+# or it will put the old conditions back over the repaired loot tables.
+overlay = os.path.join(out, "overlay")
+if os.path.isdir(overlay):
+    converter = os.path.join(os.path.dirname(__file__), "..", "fix_loot.py")
+    subprocess.run([sys.executable, converter, "--apply", overlay], check=True)
 gone = {g for g in gone if g in REC or g in db["foreign"]}
 write("skypack/recipe_filter/removed.json", {"filters": [{"id": g, "remove": True} for g in sorted(gone)]}); n["removed"] = len(gone)
 tg = collections.defaultdict(lambda: {"values": [], "remove": []})
