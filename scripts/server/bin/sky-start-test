@@ -1,7 +1,9 @@
 #!/bin/bash
 # sky-start-test: the first minutes on a sky island, in the running game: pebbles from dirt, cobblestone from pebbles, hammer cobble -> gravel, sieve
 export HZ_PIN=4d72ee1; hz="timeout 40 $HOME/horizon/bin/hz"; c(){ $hz command "$1" | cut -c1-${2:-200}; }; q(){ $hz "$@" >/dev/null 2>&1; }
-q close; c "/gamemode creative" >/dev/null; c "/fill -6 120 -6 8 126 8 minecraft:air" >/dev/null; c "/clear" >/dev/null; q tp 0.5 120 -2.5; c "/gamemode survival" >/dev/null; c "/gamerule spawn_mobs false" >/dev/null; c "/kill @e[type=minecraft:item]" >/dev/null; c "/setblock 0 120 0 minecraft:dirt" >/dev/null
+q close; c "/gamemode creative" >/dev/null; c "/fill -6 120 -6 8 126 8 minecraft:air" >/dev/null; c "/fill -2 119 -4 2 119 -1 minecraft:smooth_stone" >/dev/null; c "/clear" >/dev/null; c "/tp @s 0.5 120 -2.5 0 30" >/dev/null; sleep 1; c "/gamemode survival" >/dev/null; c "/gamerule spawn_mobs false" >/dev/null; c "/kill @e[type=minecraft:item]" >/dev/null; c "/setblock 0 120 0 minecraft:dirt" >/dev/null
+# the driver's own tp only does short hops: from the island the server put the player back and every click was "out of reach" (12-31)
+if ! $hz block 0 120 0 >/dev/null 2>&1 || $hz interact 0 119 -1 2>&1 | grep -q "out of reach"; then echo "INVALID: the player is not at the test place"; exit 1; fi
 count(){ $hz inventory | python3 -c "import json,sys; print({k:v for k,v in json.load(sys.stdin)['counts'].items()})"; }
 ground(){ $hz entities | python3 -c "
 import json,sys,collections; d=json.load(sys.stdin); c=collections.Counter()
@@ -20,3 +22,5 @@ q select 1; hold 0 exdeorum:iron_mesh; c "/enchant @s minecraft:fortune 3" >/dev
 put exdeorum:oak_barrel; hold 0 "minecraft:oak_sapling 20"; q select 1; for i in $(seq 1 14); do q interact 0 120 0; done; echo "14 saplings clicked into the barrel, left: $(count) $(data)"; sleep 14; echo "after 14 s: $(data)"; q interact 0 120 0; sleep .7; echo "taken out: $(count)"
 hold 1 minecraft:water_bucket; q select 2; q interact 0 120 0; echo "water bucket: $(count) $(data)"; q interact 0 120 0; echo "and back: $(count)"
 put exdeorum:porcelain_crucible; c "/setblock 0 119 0 minecraft:magma_block" >/dev/null; c "/setblock 0 119 0 minecraft:lava" >/dev/null; hold 0 "minecraft:cobblestone 10"; q select 1; for i in $(seq 1 6); do q interact 0 120 0; done; echo "6 cobblestone clicked in over lava, left: $(count) $(data)"; sleep 10; echo "after 10 s: $(data)"; c "/setblock 0 119 0 minecraft:smooth_stone" >/dev/null; c "/gamemode creative" >/dev/null
+# a dead player clicks nothing: every line above is worthless then (12-31: fell 60 blocks, looked like a broken sieve)
+if c "/data get entity @s Health" 300 | grep -qE 'data: 0(\.0)?f'; then echo "INVALID: the player is dead"; else echo "player alive: test valid"; fi

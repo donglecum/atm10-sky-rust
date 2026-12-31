@@ -190,3 +190,13 @@ If it's not here: `tracker/BUGS.md`, the `NOTES.md` of every port listed in `por
 | Pink blocks only on the server | Its graphics card holds 16,384 block textures (log: `block textures past the 16384 layers`), the PC's 32,768 |
 
 All repairs at once: `~/horizon/bin/repair-data`. Everything (install waiting packages, repair, build, open a world): `~/horizon/bin/combo <world>`.
+
+## 2026-12-30 Ender IO interaction and display checks
+
+[jqkeyyy's play-test report](https://github.com/donglecum/atm10-sky-rust/issues/91#issuecomment-8242061254)
+covers Horizon nightly 2026-12-28 and Ender IO port commit b1b47158. The report gives no Horizon commit.
+Recheck these symptoms on the target build before changing a mod.
+
+- **A tool works and a menu opens on the same click.** Log which hand each callback receives. jqkeyyy saw the empty off hand open the menu after the main hand used a tool. Test ordinary empty-hand access too.
+- **The client cannot identify the held item.** jqkeyyy got no result from `inventory_slots` on the client. For held-item display, pin 4d72ee1 provides `ClientHost::local_held_stack(hand)`. An empty hand or missing local player gives `None`. Use server inventory counts to verify consumption.
+- **A tooltip swaps red and blue.** jqkeyyy saw this with a numeric colour on a `TooltipEvent` line. A named text colour displayed correctly. Compare the rendered tooltip on the target build before changing colour values elsewhere.

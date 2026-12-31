@@ -83,3 +83,7 @@ Process: docs/09 "Filing API gaps". **Re-check each gap when moving to a new Hor
 
 ### G-010 Switch between text and node editors
 - On fe2aeab Retro Factory Manager lacks a parent editor switch in the installed SFM Rust port. Tracked in its PORT.md.
+
+### G-011 Routers cannot move compressed air
+- Confirmed in the PneumaticCraft Rust port 0.2.14+hzport7 at fe2aeab. Horizon supports custom capabilities. PneumaticCraft exposes no public air transfer provider for routers-02.
+- Keep PneumaticCraft optional. Require side and volume checks, transaction rollback and persistence through the next machine tick. Never edit private air save data from Routers. See mods-src/routers/TASKS.md.

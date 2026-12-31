@@ -1,0 +1,35 @@
+#!/bin/bash
+# game-slot [--big] <command...>: run a whole test driver in its own sandboxed game slot; waits for a free one.
+# Inside: own process list (pgrep/pkill see only this slot), own /run/user socket, own display ($HZ_DISPLAY).
+# When the command ends, every process it started is gone. Files, instances and network are shared as usual.
+# --big: Java games and full packs (over ~3 GB). One at a time, waits for 13 GB free memory. Others need 5 GB.
+set -u
+[ -n "${GAME_SLOT:-}" ] && exec "$@"
+BIG=0; [ "${1:-}" = --big ] && { BIG=1; shift; }
+[ $# -gt 0 ] || { sed -n 2,5p "$0"; exit 2; }
+D=$HOME/horizon/work/slots; mkdir -p $D
+N=${GAME_SLOTS:-4}; T0=$(date +%s); NEED=5; [ $BIG = 1 ] && NEED=13
+if [ $BIG = 1 ]; then exec 8>$D/big.lock; flock 8; fi
+while :; do
+  for i in $(seq $N); do
+    exec 9>$D/$i.lock
+    if flock -n 9; then
+      exec 7>$D/mem.lock; flock 7        # one admission at a time, so two starts do not count the same memory
+      FREE=$(( $(awk '/MemAvailable/{print $2}' /proc/meminfo) / 1048576 ))
+      if [ $FREE -ge $NEED ]; then ( sleep 25 ) 7>&7 8>&- 9>&- >/dev/null 2>&1 & exec 7>&-; break 2; fi
+      exec 7>&-; exec 9>&-
+    fi
+  done
+  sleep $((8 + RANDOM % 8))
+done
+R=$D/$i; rm -rf $R; mkdir -p $R/run $R/x11; chmod 700 $R/run; : > $R/play.log; : > $R/ready.txt; chmod 1777 $R/x11
+mkdir -p /tmp/horizon-test-$(id -u) /tmp/.X11-unix; touch /tmp/horizon-test-$(id -u)/ready.txt ~/horizon/play.log
+rm -f /tmp/.X$((80+i))-lock; [ $BIG = 1 ] && rm -f /tmp/.X78-lock
+echo "game-slot $i$([ $BIG = 1 ] && echo ' (big)'): waited $(( $(date +%s) - T0 )) s, display :$((80+i)), log $R/play.log"
+echo "$(date '+%F %T') $i started" >> $D/history.log
+bwrap --dev-bind / / --unshare-pid --proc /proc --die-with-parent \
+  --bind $R/run /run/user/$(id -u) --bind $R/x11 /tmp/.X11-unix \
+  --bind $R/play.log $HOME/horizon/play.log --bind $R/ready.txt /tmp/horizon-test-$(id -u)/ready.txt \
+  --setenv GAME_SLOT $i --setenv HZ_DISPLAY $((80+i)) --chdir "$PWD" "$@" 7>&- 8>&- 9>&-
+rc=$?; echo "$(date '+%F %T') $i end rc=$rc" >> $D/history.log
+exit $rc

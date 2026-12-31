@@ -72,7 +72,7 @@ def write(rel, d):
     else: base = "data"; mine.add(q[0])
     p = os.path.join(out, base, rel); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w").write(json.dumps(d, indent=1, ensure_ascii=False) + "\n")
 gone = set(kube["removed"]) | set(db["foreign"]); n = collections.Counter(); seen = {}
-def add(rid, j, frm, original=False):
+def add(rid, j, frm, original=False, exact=False):
     t = j.get("type", ""); t = t if ":" in t else "minecraft:" + t
     if any(c.get("type") == "neoforge:mod_loaded" and c.get("modid") not in NS for c in j.get("neoforge:conditions") or []): rep["needs a mod that is not in our pack"].append(f"{rid} ({t})"); return
     cs = j.pop("neoforge:conditions", None) or []; left = []
@@ -92,9 +92,19 @@ def add(rid, j, frm, original=False):
     if m: return
     if REC.get(rid) == d and rid not in gone: n["the same already in a mod"] += 1; return
     ns, path = rid.split(":", 1); path = re.sub(r"[^a-z0-9_./-]", "_", path)
-    if rid in REC or rid in gone: gone.add(rid); n["instead of a mod's recipe"] += 1
+    exact = exact and ns != "minecraft"  # a package may not add recipes in vanilla's namespace
+    if rid in REC or rid in gone: n["instead of a mod's recipe"] += 1
+    if exact:
+        # KubeJS-shaped/shapeless Sky recipes keep their original id: own or unowned
+        # namespaces go into our data (namespaces list), other mods' via overlay/.
+        gone.discard(rid)
+        write(f"{ns}/recipe/{path}.json", d); n["recipes"] += 1; seen[rid] = t
+        return
+    if rid in REC or rid in gone: gone.add(rid)
     write(f"skypack/recipe/{ns}/{path}.json", d); n["recipes"] += 1; seen[rid] = t
-for rid, a in kube["added"].items(): add(rid, a["json"], a["file"])
+for rid, a in kube["added"].items():
+    j = a["json"]
+    add(rid, j, a["file"], exact=(not a.get("instead") and j.get("type") in ("minecraft:crafting_shaped", "minecraft:crafting_shapeless")))
 other = collections.Counter()
 for k, j in kube["other"].items():
     ns, path = k.split(":", 1); path = path.removesuffix(".json")

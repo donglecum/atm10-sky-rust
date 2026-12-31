@@ -10,13 +10,19 @@ Use this for every `played:` proof you can get: commands, chat text, block/item 
 
 ## Keep test sessions separate (4d72ee1, 2026-12-30)
 
-The control socket is shared by all instances. A successful state query can be another agent's game.
-Run the whole test driver under `flock -x -o "$HOME/horizon/work/sky-deepseek-game.lock" bash your-driver.sh`.
-Keep that driver alive through clean quit. The -o option prevents background programs inheriting the lock.
-Do not send commands from a second shell while the driver is queued. Inside the driver, stop if a client
-already exists. Check the exact ready line for your instance and world, and confirm the new client PID
-and its world before commands. Abort on a missing ready line, changed client or mismatch. Never quit an
-unidentified session. On this build hz-start can return success even after printing NOT READY.
+Game launch arguments can contain credentials. Use `pgrep -x horizon-client` or
+`ps -eo pid,ppid,comm` for process discovery. Never print full command lines, environments
+or session files. Check ownership inside the driver and print only the match result, PID,
+instance and world. Keep login details out of logs, screenshots and tool output.
+
+**Since 2026-12-30 22:40 use game slots, not the old lock.** Run the whole driver with
+`~/horizon/bin/game-slot bash your-driver.sh` (`--big` for Java games and full packs, one of those at a time). It waits for one of
+4 slots and enough free memory. Inside, the driver has its own process list, control socket, `play.log` and display (`:$HZ_DISPLAY`), so several
+games run at once, and `pgrep`/`pkill` reach only its own game. When the driver ends, everything it started is gone.
+`hz-start` refuses to run outside a slot. Slot history: `~/horizon/work/slots/history.log`.
+Proof: `tag-test` and `sky-ranks-test` played beside a Java game on 2026-12-30.
+Inside the driver, still check the exact ready line for your instance and world, and abort when it is missing: on this build hz-start can
+return success even after printing NOT READY. Never quit an unidentified session.
 
 ## Second test place: the Windows PC (allowed by the human, 2026-12-30)
 

@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""quest_sources.py <needs.json>: quest items that nothing in the pack makes: no recipe result, no loot table, no trade or reward names them.
+"""quest_sources.py <needs.json> [instance]: quest items that nothing in the pack makes: no recipe result, no loot table, no trade or reward names them.
 A static look at the packages' data (and vanilla's), so a machine whose recipes are in code shows up here too: read the list, do not trust it blindly."""
 import collections, glob, json, os, re, sys, zipfile
-H = os.path.expanduser("~"); I = H + "/.local/share/horizon/instances/atm10-next/"; off = {l.split(":")[0][4:] for l in open(I + "horizon-mods.txt") if l.strip().endswith(":false")}
+H = os.path.expanduser("~"); I = H + "/.local/share/horizon/instances/" + (sys.argv[2] if len(sys.argv) > 2 else "atm10-next") + "/"; off = {l.split(":")[0][4:] for l in open(I + "horizon-mods.txt") if l.strip().endswith(":false")}
 P = [p for p in glob.glob(I + "horizon-*mods/*.hmod") if os.path.basename(p)[:-5] not in off]; ID = re.compile(rb'"([a-z0-9_.-]+:[a-z0-9_./-]+)"')
 made = set(); code = set(); van = set()
 def recipe(d):

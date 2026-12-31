@@ -9,3 +9,4 @@ wait $p; cat "$T/facts.out"; { printf '//! Written by scripts/server/sky_final.s
 python3 scripts/server/pack-mod.py $M "$T"; cp "$T/zz_sky_items.hmod" "$I/horizon-native-mods/.new" && mv "$I/horizon-native-mods/.new" "$I/horizon-native-mods/zz_sky_items.hmod"
 grep -q '^mod.zz_sky_items:' "$I/horizon-mods.txt" || printf 'mod.zz_sky_items:true\n' >> "$I/horizon-mods.txt"
 python3 scripts/server/check_tables.py "$I"  # one bad drop table and no world opens
+python3 scripts/server/fill_jars.py "$I"  # every picture archive a mod borrows is there

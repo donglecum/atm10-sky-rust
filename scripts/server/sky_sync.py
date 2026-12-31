@@ -14,18 +14,18 @@ import glob, hashlib, io, json, os, pathlib, re, shutil, subprocess, sys, tempfi
 H = pathlib.Path.home()
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 
-# Verified Sky-only FTB Quests native package (book hash 9a42447c0072e66f, 76003c64... SHA-256).
+# Verified Sky-only FTB Quests native package (book hash 9a42447c0072e66f, 400e4863... SHA-256).
 EXPECTED_SKY_FTBQUESTS_SHA256 = os.environ.get(
     "SKY_SYNC_FTBQUESTS_SHA256",
-    "76003c64ff0eb9e7393b9aa425f9250f8d5e86829da230f0243310b9ca90d009",
+    "400e4863980e6d1baa255df3481837d857e67f9f05d0f9ece54a9c89c9baa7fc",
 )
 DEFAULT_SKY_FTBQUESTS = pathlib.Path(
     os.environ.get("SKY_SYNC_FTBQUESTS", H / "horizon/pending/sky/ftbquests.hmod")
 )
-# Verified Sky-only Skyblock Builder native package (c41ceac3... SHA-256).
+# Verified Sky-only Skyblock Builder native package (measured island start 8af8098, 437b7960... SHA-256).
 EXPECTED_SKY_SKYBLOCKBUILDER_SHA256 = os.environ.get(
     "SKY_SYNC_SKYBLOCKBUILDER_SHA256",
-    "c41ceac3f42a69b47cbece59665c2d0d30932b1cc016bd99778a59a096ad8a72",
+    "437b79600d363a5ba755648401f8d7df8990d7e0a1627605d80d702443560a6d",
 )
 DEFAULT_SKY_SKYBLOCKBUILDER = pathlib.Path(
     os.environ.get("SKY_SYNC_SKYBLOCKBUILDER", H / "horizon/pending/skyblockbuilder.hmod")
@@ -556,6 +556,12 @@ def main(argv: list[str] | None = None) -> None:
 
     # Copy Sky's config files (singularities, quests, skyblockbuilder, etc.).
     subprocess.run([sys.executable, str(CONFIG_SCRIPT), SKY.name], check=True)
+    # Names the pack as Sky (modpackProjectID 1298402): mekanismgenerators takes Sky's numbers only then. Never copy it to atm10.
+    pack_id = H / "horizon/work/sky/config/bcc-common.toml"
+    if pack_id.exists():
+        atomic_write_bytes(SKY / "config" / "bcc-common.toml", pack_id.read_bytes())
+    else:
+        print(f"sky_sync: WARNING {pack_id} is missing: Sky's own generator numbers stay off")
 
     print(f"sky_sync: {len(keep_stems)} Sky mods synced to {SKY} ({len(final_jars)} packed jars, {sum(1 for j,(nj,_) in jar_remap.items() if nj!=j)} jars rewritten; recipe conditions: {answered['open']} answered yes, {answered['drop']} no; ftbquests Sky package {override_pkgs[SKY_QUEST_STEM]['sha256']}; skyblockbuilder Sky package {override_pkgs[SKY_SKYBLOCKBUILDER_STEM]['sha256']})")
 

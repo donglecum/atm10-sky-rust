@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""sky-world.py <new world> [template world]: a new, empty Skyblock world in the instance `atm10` (level.dat and world_gen_settings.dat of an existing world,
+"""sky-world.py <new world> [template world]: a new, empty Skyblock world in the instance $INST (default `atm10`; level.dat and world_gen_settings.dat of an existing world,
 the preset's generators and `horizon:world_preset` = skyblockbuilder:skyblock put in, no land, no player). For tests without the Create World screen."""
-import gzip, json, pathlib, shutil, struct, sys
-I = pathlib.Path.home() / ".local/share/horizon/instances/atm10/saves"; N = I / sys.argv[1]; T = I / (sys.argv[2] if len(sys.argv) > 2 else "SLIM5")
+import gzip, json, os, pathlib, shutil, struct, sys
+S = pathlib.Path.home() / ".local/share/horizon/instances"  # INST=<instance> for the new world, TINST=<instance> that holds the template world
+I = S / os.environ.get("INST", "atm10") / "saves"; N = I / sys.argv[1]; T = S / os.environ.get("TINST", "atm10") / "saves" / (sys.argv[2] if len(sys.argv) > 2 else "SLIM5")
 R = pathlib.Path(__file__).resolve().parents[2] / "mods-src/skyblockbuilder/data/skyblockbuilder/worldgen/world_preset/skyblock.json"
 FM = {1: ">b", 2: ">h", 3: ">i", 4: ">q", 5: ">f", 6: ">d"}
 def rd(b, p, t):

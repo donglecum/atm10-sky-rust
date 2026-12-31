@@ -27,6 +27,37 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 
 ## Open
 
+### BUG-0029 (unconfirmed): Mekanism cable does not fill an energy cube behind it
+- Reported 2026-12-31 on 4d72ee1 by the Excessive Utilities helper (its NOTES.md, "Other mods' behaviour seen"): an ultimate universal cable powered a smelter, but an ultimate energy cube behind the cable got nothing. Generator straight into the cube works. No log or cube direction recorded.
+- Check first which side of the cube touched the cable: the front gives power and may refuse it in the original too. Test all six sides, cable into cube and cube into cable.
+- Same report: a Powah cable works between Powah cells but takes nothing from another mod's block. Compare with the original before calling it a bug.
+- 2026-12-31, full Sky pack, Basic cube at default sides, ultimate universal cable from a power source: side +z got 40,000 FE, top 1,600, sides +x, -x, -z nothing; a Powah nitro cable gave nothing on any side. With the Mekanism helper, who measures the original's sides.
+
+### BUG-0028 (fixed and staged 2026-12-31, close after the next full Sky pack): PneumaticCraft filled buckets never load into tanks and compressors
+- Seen 2026-12-30 on 4d72ee1: a filled bucket did nothing unless an empty bucket already lay in the second slot.
+- Fix: pneumaticcraft 85db12b. Played there: compressors, four tanks, lamp, hoppers, reopen; 79 checks passed.
+- Held back: the same commit's new pressure chamber drops item data (names, enchantments) on the way in and has no code that returns its contents when the valve is broken. Found by reading the diff, not seen in the game. Back with the helper.
+- 2026-12-31: f02b905 and 360d650 keep every component on the way in and give the contents back when a wall or the valve is broken; 31 checks played (named, enchanted, damaged sword), nothing lost or doubled.
+
+### BUG-0027 (closed 2026-12-31: full Sky pack `native-4d72ee1-770ee6df01d6`, new world, no false award at join): New Sky players earn two Mekanism advancements without the gear
+- Observed on 4d72ee1. Tasty Paste and True Dedication appear at join.
+- Cause: the game skips item predicates it does not know, so any item passed. Fix: mekanism 9398e93 awards both from code, only for a full paste canteen or the fully upgraded suit and tool.
+- Played 2026-12-30 on 4d72ee1 in a small test game: no award for a fresh join, a book, or a canteen or suit just short; awarded for the real thing. Close after the next full Sky pack shows no award at join.
+- Players who already got the two false awards keep them.
+
+### BUG-0026: More Red soldering table extra stacks and hidden shift-clicks (fixed in pending)
+- Fixed 2026-12-30 by 6c11453. The empty container list shifted the display by one slot. Shift-click could actually store items in the hidden slot. Size on each load (BUG-0007) and refuse insertion.
+- played: 4d72ee1 isolated More Red, MR-DUP-03. Before 14/31 checks passed. After 39/39 including save and reload, hopper, full inventory and break drops.
+- Shift-click now does nothing. Old hidden stacks remain untested after upgrade. Check the full pack and multiplayer separately.
+- Earlier reproduction on fe2aeab in MR-DUP-02.
+
+### BUG-0025 (closed 2026-12-31: Allthemodium ore dug by hand in survival in the full Sky pack, one drop, one tool wear): Three Allthemodium ores do not break in Sky survival
+- Found 2026-12-30 on Horizon 4d72ee1. Wrong behaviour, progression blocker.
+- observed: Allthemodium, Vibranium and Unobtainium ores remained after 600 ticks each with tiered picks. Stone broke in 5 ticks. See mods-src/allthemodium/NOTES.md card 04.
+- data: the original labels ores player mineable only. Assembly copies hardness -1.0 from final/blocks.json. Measure original player timing and drops before changing the rule.
+- Fix: allthemodium 50ded12. The ores stay unbreakable for machines; players dig them at the speed measured in Java (speed/500 a tick with the right tool, speed/3000 with a wrong one, no drop). Played on 4d72ee1 in a copy of the card 04 Sky profile: five ores, tool levels, Silk Touch, Fortune, Haste, a Create drill, save and reopen.
+- Watch: once, the first ore dug after reopening a world broke without a drop or tool wear. Four repeats dropped normally. Cause unknown.
+
 ### BUG-0022: Pipez: after Submit in the filter editor the inventory can be drawn in the wrong rows
 - Mod: `pipez` 87b30b97 (0c780be) on 4d72ee1. Seen in pipez-08, 09 and 10.
 - Only the picture is wrong: `/data get` shows every item unmoved, and opening any menu again clears it. Cause unknown.

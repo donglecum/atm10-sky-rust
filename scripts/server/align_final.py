@@ -206,7 +206,9 @@ def main():
         if notes: left["kept in part"].append([i, notes])
         if b is not None and rc.norm(o) == rc.norm(b): n["only a part that must stay ours differs"] += 1; continue
         n["missing recipes added" if b is None else "recipes corrected"] += 1; new[i] = o; gone.update(x for x in ids if x != i); left["corrected" if b is not None else "added"].append(i)
-    jars = read_once([j for d in ("1", "2", "sky") for j in glob.glob(f"{os.path.dirname(os.path.normpath(src))}/org/{d}/**/*.jar", recursive=True)]); jars = {**{i: (d, "") for i, d in vrec.items()}, **jars}  # the original's own files
+    oj = [j for d in ("1", "2", "sky") for j in glob.glob(f"{os.path.dirname(os.path.normpath(src))}/org/{d}/**/*.jar", recursive=True)];
+    if not oj: sys.exit(f"align_final: no original mod jars under {os.path.dirname(os.path.normpath(src))}/org: without them recipes Sky removed stay in (startup04 kept four omega recipes)")
+    jars = read_once(oj); jars = {**{i: (d, "") for i, d in vrec.items()}, **jars}  # the original's own files
     # ---- machine recipes
     def vanilla_like(d, b):
         o = {**b, **inputs(d)}

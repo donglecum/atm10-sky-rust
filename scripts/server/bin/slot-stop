@@ -1,0 +1,6 @@
+#!/bin/bash
+# slot-stop <slot number>: end the test running in that game slot, and only that. Use this, never kill a parent process by hand:
+# The parent may be the session manager.
+D=~/horizon/work/slots; L=$D/${1:?slot number, see $D/history.log}.lock
+for p in $(fuser "$L" 2>/dev/null); do [ "$(cat /proc/$p/comm)" = systemd ] && continue
+ for c in $(pgrep -P "$p" -x bwrap); do kill "$c" && echo "stopped slot $1 (bwrap $c)"; done; done

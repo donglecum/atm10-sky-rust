@@ -2,6 +2,7 @@
 """make_blocks.py <namespace> <mod folder of ours> <source: jar or folder with assets/> [<source> ...] [--final f] [--vanilla v] [--dry] [--only text]
 
 Adds the original's plain blocks (no block entity) our mod does not declare yet: declaration, block state file, models, pictures, item definition, names.
+Also puts blocks our mod declares back into the original's own-namespace groups (tags) it already has; --only limits that by group name.
 The declaration's template is the game's own block most like it: the same kind of block and the same state properties as the running original said
 (final/blocks.json, "kind" and "states"), then the nearest values. Exact values, shapes, drops, recipes and groups come in the last step of the pack (sky_final.sh)."""
 import argparse, collections, json, os, pathlib, re, zipfile
@@ -64,6 +65,14 @@ def main():
             if d is None: d = json.dumps({"model": {"type": "minecraft:model", "model": f"{ns}:item/{p}"}}, indent=2).encode() + b"\n"
             put(f"assets/{ns}/items/{p}.json", d); [model(m, seen) for m in models(json.loads(d), set())]
         key = f"block.{ns}." + p.replace("/", "."); key in lang and names.__setitem__(key, lang[key]); done["blocks"] += 1
+    def here(kind, x):
+        ns, _, p = x.partition(":"); n = f"data/{ns}/horizon/block/{p}.json" if kind == "block" else f"assets/{ns}/items/{p}.json"
+        return ns == a.ns and (n in new or (a.mod / n).exists())
+    for s in src:  # a restored block goes back into the original's own groups (tags) that our mod has; nothing is removed
+        for n in sorted(s.names):
+            if not (m := re.fullmatch(rf"data/{a.ns}/tags/(block|item)/(.+)\.json", n)) or a.only not in m[2] or not (a.mod / n).exists(): continue
+            d = json.loads(new.get(n) or (a.mod / n).read_text()); add = [x for x in json.loads(s.read(n))["values"] if isinstance(x, str) and x not in d["values"] and here(m[1], x)]
+            if add: d["values"] += add; new[n] = json.dumps(d).encode() + b"\n"; done["group entries"] += len(add)
     f = a.mod / f"assets/{a.ns}/lang/en_us.json"; have = json.loads(f.read_text()) if f.exists() else {}; add = {k: v for k, v in names.items() if k not in have}
     if not a.dry:
         for n, b in new.items(): q = a.mod / n; q.parent.mkdir(parents=True, exist_ok=True); q.write_bytes(b)

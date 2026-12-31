@@ -52,6 +52,7 @@
 "properties.occludes",
 "properties.push_reaction",
 "properties.random_ticks",
+"properties.redstone_conductor",
 "properties.render_shape",
 "properties.replaceable",
 "properties.requires_tool",

@@ -1,0 +1,4 @@
+#!/bin/bash
+# hz <horizon-ctl command...>: talk to the running game
+C=$(ls -d ~/.local/share/horizon-launcher/versions/nightly-*${HZ_PIN:-4d72ee1}/horizon-ctl | tail -1)
+exec $C ${HZ_SOCKET:+--socket "$HZ_SOCKET"} --timeout 60 "$@" # HZ_SOCKET=~/horizon/work/slots/<n>/run/horizon-control.sock talks into a slot from outside

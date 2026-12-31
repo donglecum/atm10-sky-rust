@@ -46,7 +46,13 @@ for c in ("check_keys.py", "check_types.py"):
     t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent.parent / c), str(d)], capture_output=True, text=True)
     if t.returncode and not (c == "check_types.py" and mod_id in ("computercraft", "mekanismgenerators", "mekanism")): bad.append((t.stdout + t.stderr[-300:]).strip())
 t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent.parent / "twice.py"), str(d)], capture_output=True, text=True)
-if t.returncode: bad.append("the same part attached twice (block_part and block entity part; `python3 scripts/twice.py <mod> --fix` drops the first):\n" + t.stdout.strip())
+if t.returncode:
+    if t.stdout.strip():
+        bad.append("Check for duplicate block parts. Repair [proven] matches by hand. "
+                   "Review [nearby] matches before using --fix, which deletes those block_part lines.\n"
+                   + t.stdout.strip())
+    if t.stderr.strip() or not t.stdout.strip():
+        bad.append("twice.py could not complete the registration check.\n" + t.stderr.strip())
 t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / "known_keys.py"), str(out / f"{mod_id}.hmod"), str(pathlib.Path(__file__).parent / "known_keys.json")], capture_output=True, text=True)
 if t.returncode: bad.append((t.stdout + t.stderr[-300:]).strip() + "\n(the game refuses a whole package for a field it does not know; is it in the engine's docs? then add it to known_keys.json)")
 if bad: (out / f"{mod_id}.hmod").unlink(); sys.exit(f"NOT PACKED {mod_id}: " + "\n".join(bad))
