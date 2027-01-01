@@ -2,7 +2,7 @@
 """our-look <regex> [--all] [--max N]: puts each block of tracker/java on a stand in OUR running game (hz-start ...), takes a picture of it and of its menu and compares the menu's slots with the measured ones.
 tracker/ours/shots/<mod>/<block>.{world,menu}.png; tracker/ours/<mod>.md: unknown blocks, menus missing or too many, slots at other places. Skips colour variants unless --all."""
 import json, pathlib, re, subprocess, sys, time
-P = pathlib.Path("$REPO/tracker"); HZ = str(pathlib.Path.home() / "horizon/bin/hz"); A = sys.argv[1:]; RE = re.compile(A[0]); MAX = int(A[A.index("--max") + 1]) if "--max" in A else 10**6
+P = pathlib.Path.home() / "Projects/ATM 10 Rust Port/tracker"; HZ = str(pathlib.Path.home() / "horizon/bin/hz"); A = sys.argv[1:]; RE = re.compile(A[0]); MAX = int(A[A.index("--max") + 1]) if "--max" in A else 10**6
 COL = re.compile(r"(?:^|[/_])(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)_|_(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)$")
 def hz(*a):
     r = subprocess.run([HZ, *map(str, a)], capture_output=True, text=True)
@@ -15,7 +15,7 @@ time.sleep(4); say("/fill -6 119 -6 6 119 6 minecraft:smooth_stone"); say("/fill
 ids = []
 for f in sorted((P / "java").glob("*.json")):
     if f.stem != "bad": ids += [(i, d) for i, d in json.loads(f.read_text()).items() if RE.search(i) and ("--all" in A or not COL.search(i.split(":")[1]))]
-raw = "/tmp/claude-1000/our-look.png"; notes, count = {}, {}
+raw = "/tmp/horizon-agent/our-look.png"; notes, count = {}, {}
 def shot(path, crop): hz("screenshot", raw); subprocess.run(["convert", raw, "-gravity", "center", "-crop", crop, "+repage", str(path)])
 for i, d in ids[:MAX]:
     ns, name = i.split(":"); name = name.replace("/", "_"); o = P / "ours/shots" / ns; o.mkdir(parents=True, exist_ok=True); note = notes.setdefault(ns, []); c = count.setdefault(ns, dict.fromkeys(("blocks", "unknown", "menu same", "menu differs"), 0)); c["blocks"] += 1

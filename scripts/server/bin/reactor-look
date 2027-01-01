@@ -7,5 +7,5 @@ $hz tp 311 201 302 >/dev/null; $hz look-at 306.5 202 307.5 >/dev/null; sleep 4; 
 python3 -c "
 from PIL import Image
 o=Image.new('RGB',(1280,1080))
-for i,n in enumerate(('rl-half','rl-done')): o.paste(Image.open('$HOME/horizon/shots/%s.png'%n).convert('RGB').crop((160,90,1120,630)),(0,i*540))
-o.save('$HOME/horizon/shots/rl.png')"
+for i,n in enumerate(('rl-half','rl-done')): o.paste(Image.open(os.path.expanduser('~/horizon/shots/%s.png')%n).convert('RGB').crop((160,90,1120,630)),(0,i*540))
+o.save(os.path.expanduser('~/horizon/shots/rl.png'))"

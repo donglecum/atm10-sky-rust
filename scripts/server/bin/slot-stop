@@ -1,6 +1,12 @@
 #!/bin/bash
-# slot-stop <slot number>: end the test running in that game slot, and only that. Use this, never kill a parent process by hand:
-# The parent may be the session manager.
-D=~/horizon/work/slots; L=$D/${1:?slot number, see $D/history.log}.lock
+# slot-stop <slot number> <part of YOUR job's folder or script, at least 4 letters>: end the test running in that game slot, and only that.
+# Never kill a parent process by hand: on 2026-12-31 05:12 a helper killed the parent of its background driver; that parent was the user's systemd.
+# The second word is needed since 2026-12-31 18:10: a helper stopped all four slots in a loop and closed the Chapter 1 game of another one.
+D=~/horizon/work/slots; n=${1:?slot number, see $D/history.log}; L=$D/$n.lock
+job=$(awk -v s="$n" '$3==s && $4!="end"{j=$0} $3==s && $4=="end"{j=""} END{print j}' $D/history.log)
+[ -n "$job" ] || { echo "slot $n: nothing is running"; exit 1; }
+w=${2:-}
+if [ ${#w} -lt 4 ] || [[ "${job#* * * }" != *"$w"* ]]; then
+  echo "NOT stopped. Slot $n runs: $job"; echo "If that is YOUR job: slot-stop $n <part of its folder or script>. If not, leave it alone."; exit 2; fi
 for p in $(fuser "$L" 2>/dev/null); do [ "$(cat /proc/$p/comm)" = systemd ] && continue
- for c in $(pgrep -P "$p" -x bwrap); do kill "$c" && echo "stopped slot $1 (bwrap $c)"; done; done
+ for c in $(pgrep -P "$p" -x bwrap); do kill "$c" && echo "stopped slot $n (bwrap $c)"; echo "$(date '+%F %T') $n stopped by slot-stop ($w)" >> $D/stops.log; done; done

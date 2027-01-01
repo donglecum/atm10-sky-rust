@@ -2,7 +2,7 @@
 """Copy a mod's own recipe types from its jar data, evaluating neoforge conditions.
 Usage: jar_mod_recipes.py <mod> <type> [<type>..] [--apply]. Existing files are kept."""
 import json,glob,os,re,sys,zipfile
-H='$HOME'; T=H+'/.local/share/horizon/instances/atm10-next/'
+H=os.path.expanduser('~'); T=H+'/.local/share/horizon/instances/atm10-next/'
 mod=sys.argv[1]; types=[a for a in sys.argv[2:] if not a.startswith('-')]; apply='--apply' in sys.argv
 items=set(json.load(open(max(glob.glob(T+'.horizon-cache/mod-content/*/items.json'),key=os.path.getmtime))))
 tags=set()

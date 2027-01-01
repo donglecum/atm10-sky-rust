@@ -1,5 +1,5 @@
 import json,glob,os,re,sys,zipfile
-H='$HOME'; T=H+'/.local/share/horizon/instances/atm10-next/'; KJ=H+'/.local/share/horizon/instances/atm10-java/kubejs/server_scripts'
+H=os.path.expanduser('~'); T=H+'/.local/share/horizon/instances/atm10-next/'; KJ=os.environ.get('ATM10_REFERENCE_SCRIPTS',H+'/.local/share/horizon/instances/reference-instance/kubejs/server_scripts')
 APPLY='--apply' in sys.argv
 items=set(json.load(open(max(glob.glob(T+'.horizon-cache/mod-content/*/items.json'),key=os.path.getmtime))))
 tags=set()

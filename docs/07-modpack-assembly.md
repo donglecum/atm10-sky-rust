@@ -30,7 +30,7 @@ $L = "$env:LOCALAPPDATA\Programs\Horizon Launcher\horizon-launcher.exe"
 & $L modpack play <pack-folder-name>                           # plays it as its own profile
 ```
 
-Work folders land in `$HOME/.local/share/horizon/ports/<pack>/` (`inventory.json`, `jars/`, `mods/<id>/carry/`,
+Work folders land in `~/.local/share/horizon/ports/<pack>/` (`inventory.json`, `jars/`, `mods/<id>/carry/`,
 `coverage.md`, `home/` = the profile's game folder). **CurseForge downloads aren't supported** (paid API key), so
 use `--from` pointing at an installed ATM10 instance's `mods/` folder (CurseForge app or Prism). Downloading jars
 needs the human's OK (AGENTS.md rule 6).
@@ -41,7 +41,7 @@ carried mods lose their Java code (block entities, entities, mixins).
 
 ## Running it the developer way (`horizon-port-pack` CLI)
 
-From a full Horizon checkout (not our shallow `REFS` clone, which lacks large files; clone fully into `C:\dev\horizon`
+From a full Horizon checkout (not our shallow `REFS` clone, which lacks large files; clone fully into `~/horizon`
 if needed):
 
 ```sh
@@ -127,7 +127,7 @@ local profile** (D-008); a `.hpack` would matter only if the human ever decides 
 ## The ATM10 Community instance (what exists today)
 
 Since 2026-12-18 the launcher instance **ATM10 Community** (`atm10-community`, folder
-`$HOME/.local/share/horizon/instancestm10-community`) holds every community port of an ATM10 mod that the launcher's
+`~/.local/share/horizon/instancesatm10-community`) holds every community port of an ATM10 mod that the launcher's
 signed registry list offers. Our own ports are tested in **Port Test** first, then added here.
 
 - Sandboxed mods: `horizon-launcher mods install --source horizon --instance atm10-community <registry id>`.
@@ -147,5 +147,5 @@ an older Horizon; they come back when their authors update, rebuild then): bette
 Turned off by us: `lootr` (`E_NATIVE_FEATURES`: requests Cargo features; one refused mod stops the whole build, so
 turn it off and rebuild). The launcher had to be updated first (docs/08, 2026-12-18).
 
-**Home server copy (2026-12-18):** the same instance exists on testserver (`atm10-community`, docs/11), same 152 mods,
+**Home server copy (2026-12-18):** the same instance exists on home server (`atm10-community`, docs/11), same 152 mods,
 same 3 off, same 26 left out; natives built in 115 s. Keep both in step: install/disable on both, rebuild on both.

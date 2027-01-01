@@ -43,7 +43,7 @@ if SCRIPT_DIR not in sys.path:
 import audit_assets as A  # noqa: E402  (same folder, read-only import)
 
 PROJECT = os.path.dirname(SCRIPT_DIR)
-DEFAULT_DOWNLOADS = r"C:\dev\hzn\_downloads"
+DEFAULT_DOWNLOADS = os.path.join(os.path.expanduser("~"), "hzn", "_downloads")
 DEFAULT_OUT = os.path.join(PROJECT, "packs", "atm10-community-fixes")
 DEFAULT_ZIP = os.path.join(PROJECT, "packs", "atm10-community-fixes.zip")
 PACK_DESCRIPTION = "ATM10 Community: missing item models and names"
@@ -776,11 +776,11 @@ def main(argv):
         "## How it was made / how to rebuild",
         "",
         "1. Original jar assets (data/lang files only, D-013; never `.class` files) were",
-        "   downloaded into `C:\\dev\\hzn\\_downloads\\<modid>\\` (see `SOURCES.md`).",
+        "   downloaded into `~/hzn/_downloads/<modid>/` (see `SOURCES.md`).",
         "2. Rebuild the pack folder and its `.zip`:",
         "",
         "   ```sh",
-        "   cd \"C:\\Users\\USER\\OneDrive\\Desktop\\Projects\\Minecraft Horizon Port\"",
+        "   cd \"$env:USERPROFILE\\Projects\\ATM 10 Rust Port\"",
         "   python -I scripts/make_fix_pack.py",
         "   ```",
         "",

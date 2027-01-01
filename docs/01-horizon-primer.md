@@ -11,7 +11,7 @@ when this page and the pinned SDK disagree, **the SDK wins**. Then fix this page
 - Plays vanilla worlds and servers. Vanilla behaviour is checked by hundreds of "differential harnesses".
 - **No Java at all.** Fabric/NeoForge/Forge jars do not run. A separate, optional "Java bridge" is mentioned
   upstream as a future player-enabled download; **we do not rely on it**. Our ports are native Rust.
-- The launcher (current: 0.2.110) installs nightly builds into `$HOME/.local/share/horizon-launcher/versions/nightly-<date>-<sha>/`
+- The launcher (current: 0.2.110) installs nightly builds into `~/.local/share/horizon-launcher/versions/nightly-<date>-<sha>/`
   (contains `horizon-client.exe`, `horizon-server.exe`, `horizon-ctl.exe`, `horizon-prepare.exe`).
 
 ## A mod = one `.hmod` file

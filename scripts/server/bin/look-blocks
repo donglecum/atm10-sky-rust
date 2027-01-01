@@ -1,5 +1,5 @@
 #!/bin/bash
-# look-blocks <mod> <block>...: photographs blocks in the running game from the place the original was photographed, beside tracker/java/shots/<mod>/<block>.world.png -> /tmp/claude-1000/blocks.png
+# look-blocks <mod> <block>...: photographs blocks in the running game from the place the original was photographed, beside tracker/java/shots/<mod>/<block>.world.png -> /tmp/horizon-agent/blocks.png
 export HZ_PIN=4d72ee1; hz="timeout 25 $HOME/horizon/bin/hz"; M=$1; shift; c(){ $hz command "$1" >/dev/null; }
 c "/gamemode creative"; c "/clear"; c "/time set noon"; c "/weather clear"; $hz close >/dev/null; c "/fill -6 120 -6 8 126 8 minecraft:air"; c "/fill -20 119 -20 20 119 20 minecraft:smooth_stone"
 $hz set-option hideGui true >/dev/null 2>&1; c "/kill @e[type=minecraft:item]"
@@ -7,12 +7,12 @@ for b in "$@"; do c "/setblock 0 120 0 minecraft:air"; c "/setblock 0 120 0 $M:$
 python3 - "$M" "$@" <<'P'
 import sys, os
 from PIL import Image, ImageDraw
-m, bs = sys.argv[1], sys.argv[2:]; S = os.path.expanduser("~/horizon/shots/"); J = f"$REPO/tracker/java/shots/{m}/"; W, H = 300, 250; n = 3
+m, bs = sys.argv[1], sys.argv[2:]; S = os.path.expanduser("~/horizon/shots/"); J = os.path.expanduser(f"~/Projects/ATM 10 Rust Port/tracker/java/shots/{m}/"); W, H = 300, 250; n = 3
 out = Image.new("RGB", (n * (2 * W + 10), ((len(bs) + n - 1) // n) * (H + 14))); d = ImageDraw.Draw(out)
 def fit(i, box): return i.convert("RGB").crop(box).resize((W, H))
 for k, b in enumerate(bs):
     x, y = k % n * (2 * W + 10), k // n * (H + 14); d.text((x, y), b + "   left: original")
     if os.path.exists(J + b + ".world.png"): i = Image.open(J + b + ".world.png"); w, h = i.size; s = h * W / H; out.paste(fit(i, (int(w / 2 - s / 2), 0, int(w / 2 + s / 2), h)), (x, y + 12))
     i = Image.open(S + f"blk_{b}.png"); w, h = i.size; s = h * W / H; out.paste(fit(i, (int(w / 2 - s / 2), 0, int(w / 2 + s / 2), h)), (x + W, y + 12))
-out.save("/tmp/claude-1000/blocks.png"); print("/tmp/claude-1000/blocks.png", out.size)
+out.save("/tmp/horizon-agent/blocks.png"); print("/tmp/horizon-agent/blocks.png", out.size)
 P

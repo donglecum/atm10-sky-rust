@@ -5,7 +5,7 @@
 # HZ_HEADLESS=1 hz-start ... : no rendering at all (faster, no screenshots).
 set -u
 # Since 2026-12-30 every game runs inside its own slot (docs/11): several games at once, each with its own control socket and display
-if [ -z "${GAME_SLOT:-}" ]; then echo "REFUSED: start your whole driver with  ~/horizon/bin/game-slot bash driver.sh  (docs/11), use one slot per driver"; exit 9; fi
+if [ -z "${GAME_SLOT:-}" ]; then echo "REFUSED: start your whole driver with  ~/horizon/bin/game-slot bash driver.sh  (docs/11), not with flock on sky-test-game.lock"; exit 9; fi
 # ONE GAME at a time: a second one takes the control socket and the memory away from the first (12-25 22:23: a picture tour was ruined)
 for i in 1 2 3 4 5 6 7 8 9 10; do [ "${HZ_LEAD:-0}" = 1 ] && pgrep -x horizon-client >/dev/null && sleep 2; done # the lead's last game may still be closing
 if pgrep -x horizon-client >/dev/null; then echo "REFUSED: the lead has a game running on this server. Helpers do not start games: pack your mod to ~/horizon/pending and write what the lead shall try."; exit 9; fi
@@ -29,6 +29,6 @@ setsid nohup $L play --allow-jar-downloads --instance "$INST" --world "$WORLD" -
 for i in $(seq 1 100); do [ -S /run/user/$(id -u)/horizon-control.sock ] && break; sleep 3; done
 # our test worlds: answer "this world was saved with other versions of these mods" by opening without a backup
 ( for i in $(seq 1 300); do $C --timeout 10 screen 2>/dev/null | grep -q '"Open Without a Backup"' && { $C --timeout 10 click-button "Open Without a Backup" >/dev/null 2>&1; break; }; sleep 3; done ) & ASK=$!
-READY=1; for i in $(seq 60); do $C --timeout 300 wait-ready > /tmp/horizon-test-$(id -u)/ready.txt 2>&1 && { READY=0; break; }; pgrep -f "versions/native-[0-9a-f-]*/horizon-client" >/dev/null || break; sleep 5; done
+READY=1; for i in $(seq 60); do $C --timeout 300 wait-ready > /tmp/horizon-agent/ready.txt 2>&1 && { READY=0; break; }; pgrep -f "versions/native-[0-9a-f-]*/horizon-client" >/dev/null || break; sleep 5; done
 [ $READY = 0 ] && echo "ready: $INST / $WORLD (${MODE[1]})" || { echo "NOT READY"; tail -20 ~/horizon/play.log; tail -5 ~/.local/share/horizon/instances/$INST/logs/latest.log; }
 kill $ASK 2>/dev/null; true

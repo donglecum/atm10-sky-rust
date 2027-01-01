@@ -2,11 +2,11 @@
 
 The player decided: no more "it is in the pack". Go through the mods family by family until each behaves **exactly as in Java ATM10: looks, function, hotkeys, menus, display**. Your message names your family. Order: the mods in your message, first one first; finish one before you touch the next.
 
-**[AGENTS.md](../../../AGENTS.md) comes first and wins where this file differs.** Then `LOOKS.md`, `MENUS-OPEN.md` here and `docs/08-troubleshooting.md`.
+Read first, in this order: `agents/briefs/common.md`, `AGENTS.md`, `agents/briefs/full/BRIEF.md`, `agents/briefs/full/LOOKS.md`, `agents/briefs/full/MENUS-OPEN.md`, `docs/08-troubleshooting.md`. All are in `~/Projects/ATM 10 Rust Port`. Where they differ, this file wins.
 
 ## Rules that are never bent
 - **Never open, unpack, list the contents of, decompile, search or quote `.class`, `.java` or `.kt` files of a Minecraft mod, and do not look at a mod's source on the web.** From a jar take only `assets/` and `data/`. What a machine does you learn from its guide book, lang file, data, configs, wiki pages and our measurements in `tracker/java/`.
-- Push only by pull request to this project's own repositories (D-022); no original files in them; publish nothing anywhere else. Do not use the project's text or code in a web search. Do not open files with logins, tokens or keys (`accounts.json`, `auth.json`, `.env`, `~/.ssh`, `~/.t3`, `~/.pi`, `~/.claude`), no `sudo`, no Docker, no other project on this machine.
+- Private project: publish, push, upload or post nothing. Do not use the project's text or code in a web search. Do not open files with logins, tokens or keys (`accounts.json`, `auth.json`, `.env`, `~/.ssh`, `~/.t3`, `~/.pi`, `~/.agent`), no `sudo`, no Docker, no other project on this machine.
 - Do not start the game, do not touch `~/.local/share/horizon*` (reading is fine), never `pkill`. Start no helpers.
 - Never report something as done that you did not check. "Not checked" is a good answer; a wrong "same" costs a day.
 - Work only in your family's folders. Something broken in another mod: write it in the reply.
@@ -30,7 +30,7 @@ The player decided: no more "it is in the pack". Go through the mods family by f
 For each point write a test where a test is possible (menu ids and slot places against `tracker/java`, recipe results, transfers, save and load). `result` is `same`, `differs: ...`, `missing: ...` or `impossible: <missing Horizon call>`.
 
 ## How to finish a mod
-Tests, build, `check`, `audit_locks.py`, `python3 -I scripts/check_menus.py` green; then `python3 scripts/server/pack-mod.py <folder> $HOME/horizon/pending`. If it says NOT PACKED, repair that. Commit in the mod's folder after every green step (`git add <your files>`, message ends with `Co-Authored-By: Claude Code <noreply@anthropic.com>`). Remove its `target/` afterwards. Then the next mod.
+Tests, build, `check`, `audit_locks.py`, `python3 -I scripts/check_menus.py` green; then `python3 scripts/server/pack-mod.py <folder> ~/horizon/pending`. If it says NOT PACKED, repair that. Commit in the mod's folder after every green step (`git add <your files>`). Remove its `target/` afterwards. Then the next mod.
 
 `export CARGO_BUILD_JOBS=2`, one build at a time, wait while `free -g` shows less than 3 GB available. Compilers may pause for minutes: a gate lets three run at once. That is not a hang.
 
@@ -39,7 +39,7 @@ Not after the first green build, and not with "partly" or "not checked" lines yo
 Mistakes already made (2026-12-25): the window made wider to fit a side panel (moves the whole menu; the window keeps the original's size, panels are drawn outside it with `screen_exclusion_areas`); tooltip areas guessed instead of taken from the drawn rectangle; a unit or word not taken from the jar's `en_us.json`.
 A test loosened so that it passes when its data is missing (never do that: make the data available). A menu file added under another name that nothing opens: a file is no fix, follow the click through the code. "No time left in this session": there is no time limit, go on.
 **`keep()` is not free:** kept vertices are copied and sent to the graphics card in every frame. What stands still belongs in `add_section_geometry`; whole models are cheapest with `draw.model` WITHOUT `keep()` and without `spin()` in the same block (the graphics card draws all copies at once): turn them with `rotate_about(axis, animation_time() * speed, pivot)`.
-**A mod that needs other mods** ("cannot find module or crate `mekanism`"): `python3 "$REPO/scripts/server/addon-check.py" <folder> [cargo arguments]`.
+**A mod that needs other mods** ("cannot find module or crate `mekanism`"): `python3 "~/Projects/ATM 10 Rust Port/scripts/server/addon-check.py" <folder> [cargo arguments]`.
 
 ## Final reply (max 40 lines)
 Per mod: the nine checks with same / differs / missing / impossible; what you changed; what is packed; what you did not get to; three clicks the lead should try, with the expected result.
@@ -47,7 +47,7 @@ Per mod: the nine checks with same / differs / missing / impossible; what you ch
 **"Java opens no menu" in tracker/java means: not in a freshly placed, single block.** Multiblock parts (crafting storages, quantum computer, reactor casings, IE machines) open their menu when the structure is formed. Never delete their menu files; make the click open nothing only while the block is not formed. Never delete or weaken an existing assertion.
 
 ## Compiling: `rcargo` instead of `cargo` (since 2026-12-25 20:50)
-`~/horizon/bin/rcargo test --lib --quiet`, `rcargo clippy --all-targets -- -D warnings`, `rcargo check`: the same as cargo, started in the mod's folder, it compiles on this server (the rented machine is gone since 2026-12-26). Use `cargo` only for what rcargo cannot do (`cargo horizon-mod build` and `check` before packing: once at the end). `scripts/server/addon-check.py` uses rcargo by itself. Tests that read files find `tracker/` and `scripts/` there too. Do not delete `target/` on the way, only at the very end.
+`~/horizon/bin/rcargo test --lib --quiet`, `rcargo clippy --all-targets -- -D warnings`, `rcargo check`: the same as cargo, started in the mod's folder, it compiles on this server (the remote builder is optional). Use `cargo` only for what rcargo cannot do (`cargo horizon-mod build` and `check` before packing: once at the end). `scripts/server/addon-check.py` uses rcargo by itself. Tests that read files find `tracker/` and `scripts/` there too. Do not delete `target/` on the way, only at the very end.
 **World fluids:** `WorldFluid.bucket_item` and `.flowing` are full ids (`"mymod:my_bucket"`). Without a namespace the game refuses to start; left unset the bucket is called `<fluid id>_bucket`, which is wrong when the fluid's id ends in `_source`. Keep `items/` and `models/item/` files of the bucket (example: `mods-src/_upstream/justdirethings/assets/justdirethings/items/refined_t2_fluid_bucket.json`).
 
 **"Impossible" and "does not exist" were wrong four times on 2026-12-25** (mob effects, key bindings that open menus, items of other mods, a formed model). Before you write either: (1) `ls -d mods-src/*/data/*/horizon/* mods-src/_upstream/*/data/*/horizon/* | xargs -n1 basename | sort | uniq -c` shows every kind of thing a data file can declare (mob_effect, entity types, menus, fluids...), (2) `grep -l <word> mods-src/*/src/*.rs mods-src/_upstream/*/src/*.rs` shows which of our mods already does it, (3) `ls mods-src/<other>/data/<other>/horizon/{item,block}` shows whether an item exists. Name what you searched in FULL.md.

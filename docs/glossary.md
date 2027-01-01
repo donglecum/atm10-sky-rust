@@ -33,6 +33,6 @@
 | **Registry** | horizon-rust/horizon-mods: reviewed catalogue of published mods |
 | **Clean room** | Writing a port without ever reading the original's code |
 | **Task card** | A self-contained unit of work for one agent session (`<port_dir>/TASKS.md`) |
-| **REFS** | `$REFS`: our read-only reference clones |
+| **REFS** | `~/horizon-refs`: our read-only reference clones |
 | **horizon-ctl** | CLI that launches and drives the game for automated play tests |
 | **FakeHost** | Test double host in `mod_api::testing` for hook-level tests |

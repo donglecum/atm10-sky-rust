@@ -10,9 +10,9 @@ through them. **Finish (or consciously park) a wave before starting the next.**
 
 - [x] wasm32 target + `cargo-horizon-mod` (rev `7ec3f5b`) installed (2026-12-17)
 - [x] `python scripts/update_refs.py` + `python scripts/refresh_tracker.py` (2026-12-17)
-- [x] D-003 decided: mod source in `C:\dev\hzn\`. Native toolchain: deferred (wasm only until a port needs native; then use `horizon-launcher native-build`)
+- [x] D-003 decided: mod source in `~/hzn/`. Native toolchain: deferred (wasm only until a port needs native; then use `horizon-launcher native-build`)
 - [ ] `git init` this project (recommended so every agent's change is reviewable/revertible)
-- [x] Smoke-test wasm mod `C:\dev\hzn\hello_port` built + `check` passed; installed in launcher instance **Port Test**
+- [x] Smoke-test wasm mod `~/hzn/hello_port` built + `check` passed; installed in launcher instance **Port Test**
 - [x] Smoke-test **played** by the human: greeting seen in chat in Port Test (2026-12-17)
 
 ## Wave 1: Learn the toolchain by the book (Phase 1)

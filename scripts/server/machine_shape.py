@@ -20,7 +20,12 @@ def single(v):
 EMPTY = ({}, [], "", None, {"result": {}}, {"result": {}, "chance": 0.0})
 def undefault(d, file, common, p=""):
     """without what only the game wrote out: values the original's own file leaves away and that are the usual ones for their place"""
-    if isinstance(d, dict) and isinstance(file, dict) and not single(d): return {k: undefault(x, file.get(k), common, p + "." + k) for k, x in d.items() if k in file or json.dumps(x, sort_keys=True) != common.get(p + "." + k)}
+    if isinstance(d, dict) and isinstance(file, dict) and not single(d):
+        # Productive Bees writes honey implicitly in the source data. The Rust centrifuge
+        # needs the measured fluid, even when every comb in a group yields the same amount.
+        keep_fluid = not p and file.get("type") == "productivebees:centrifuge"
+        return {k: undefault(x, file.get(k), common, p + "." + k) for k, x in d.items()
+                if k in file or (keep_fluid and k == "fluid") or json.dumps(x, sort_keys=True) != common.get(p + "." + k)}
     if isinstance(d, list) and isinstance(file, list) and len(d) == len(file): return [undefault(x, y, common, p + "[]") for x, y in zip(d, file)]
     return d
 def canon(v):

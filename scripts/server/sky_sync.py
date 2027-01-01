@@ -14,7 +14,7 @@ import glob, hashlib, io, json, os, pathlib, re, shutil, subprocess, sys, tempfi
 H = pathlib.Path.home()
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[2]
 
-# Verified Sky-only FTB Quests native package (book hash 9a42447c0072e66f, 400e4863... SHA-256).
+# Verified Sky-only FTB Quests native package (book hash 9a42447c0072e66f, Sky-B5 with Sky pictures 1bbb2751... SHA-256).
 EXPECTED_SKY_FTBQUESTS_SHA256 = os.environ.get(
     "SKY_SYNC_FTBQUESTS_SHA256",
     "400e4863980e6d1baa255df3481837d857e67f9f05d0f9ece54a9c89c9baa7fc",

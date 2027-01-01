@@ -2,7 +2,7 @@
 """look-sheets [ns ...]: pairs tracker/java/shots with tracker/ours/shots into sheets original | ours: tracker/ours/sheets/<mod>/{world,menu}<n>.png (6 blocks each)"""
 import pathlib, sys
 from PIL import Image, ImageDraw
-P = pathlib.Path("$REPO/tracker")
+P = pathlib.Path.home() / "Projects/ATM 10 Rust Port/tracker"
 for u in sorted((P / "ours/shots").iterdir()):
     ns = u.name
     if sys.argv[1:] and ns not in sys.argv[1:]: continue

@@ -1,16 +1,16 @@
 # 03: Porting workflow (the procedure)
 
-This is Horizon's official porting skill (`REFS/horizon/.claude/skills/port-mod-to-horizon/SKILL.md`), adapted to
+This is Horizon's official porting skill (`REFS/horizon/.agent/skills/port-mod-to-horizon/SKILL.md`), adapted to
 this project's trackers and multi-model setup. **If you are a strong model, also read the skill itself and its
 `references/*.md`.** Where this page and the skill disagree on Horizon facts, the skill (and then the SDK) wins.
 
 ```
  0 Pick      choose the mod from the ROADMAP / tracker                         (lead or human)
  1 Intake    existing port? licence? size? → scope                             (lead)        GATE: human OK if real choice
- 2 Behaviour PORT.md: every behaviour with evidence                            (lead + Qwen/DeepSeek for lookups)
+ 2 Behaviour PORT.md: every behaviour with evidence                            (lead + agent/agent for lookups)
  3 Map       every row gets a Horizon home found in the pinned SDK              (lead)        GATE: no unnamed homes
  4 Cards     split rows into task cards in TASKS.md                             (lead)
- 5 Build     one card at a time: rule → test → hook → row updated               (DeepSeek / Codex)
+ 5 Build     one card at a time: rule → test → hook → row updated               (agent / Codex)
  6 Verify    tests, clippy, check, check_port.py, independent review, play      (reviewer ≠ builder)
  7 Deliver   README differences, NOTICE, ported_from, tracker + journal          (lead)
 ```
@@ -39,7 +39,7 @@ Answer these **in order**, write answers at the top of `PORT.md`:
      `tracker/DECISIONS.md`.
    - Also check whether Horizon itself already has the feature (e.g. performance, recipe viewer, minimap).
 2. **Licence verdict.** Use `license_verdict` in the tracker as a *first guess* only; confirm with the mod's page and
-   jar metadata (`python REFS/horizon/.claude/skills/port-mod-to-horizon/scripts/inventory.py <mod.jar>`, which reads
+   jar metadata (`python REFS/horizon/.agent/skills/port-mod-to-horizon/scripts/inventory.py <mod.jar>`, which reads
    metadata only, never code). Verdicts: `publishable`, `publishable-same-licence`, `private-only`, `permission-needed`.
    Assets often have a different licence than code. See docs/06.
 3. **Size.** Classify: content only / a few rules / machines and menus / deep (dimensions, entities, renderers,
@@ -52,7 +52,7 @@ ambiguity, existing port, very large scope).
 ## 2. Behaviour
 
 1. Create the mod project (outside OneDrive, see docs/02):
-   `cargo horizon-mod new $HOME/hzn/<mod_id> --template wasm` (or `native` if the scope clearly needs the native
+   `cargo horizon-mod new ~/hzn/<mod_id> --template wasm` (or `native` if the scope clearly needs the native
    route; omit `--template` for a data-only port). Put the path in `PORT.md` and the tracker's `port_dir`.
 2. Fill the **Behaviour table** in `PORT.md`. **One row = one thing a player could notice and a test could check.**
    Write trigger, condition, effect and numbers:
@@ -70,7 +70,7 @@ ambiguity, existing port, very large scope).
 | `assumed:` | Nobody checked; write value chosen and why | **no**, at most `adapted` |
 
    Effect known but numbers unknown → **two rows** (effect `docs:`, numbers `assumed:`).
-4. Use the per-feature checklists in `REFS/horizon/.claude/skills/port-mod-to-horizon/references/behaviour.md`
+4. Use the per-feature checklists in `REFS/horizon/.agent/skills/port-mod-to-horizon/references/behaviour.md`
    (blocks: states, placement, waterlogging, drops, silk touch, redstone, pistons...; machines: slots, shift-click,
    hopper sides, rates, progress after reload, two players in one menu...). These are what ports usually miss.
 
@@ -97,7 +97,7 @@ For each row, choose the **least powerful home** that can express it:
 ## 4. Task cards
 
 Split the mapped rows into cards in `<port_dir>/TASKS.md` using
-[agents/task-card-template.md](older/task-card-template.md). Rules:
+[agents/task-card-template.md](../agents/task-card-template.md). Rules:
 
 - One card ≈ one slice ≈ 1–4 rows ≈ something a workhorse model can finish in one session.
 - Every card names: rows (B-ids), exact Horizon items to use (found in step 3), files to touch, test names, expected
@@ -125,7 +125,7 @@ cargo clippy --all-targets -- -D warnings
 cargo horizon-mod build                     # add --wasm for a wasm mod
 cargo horizon-mod check --uses
 cargo horizon-mod check target/horizon-mod/<id>.hmod
-python REFS/horizon/.claude/skills/port-mod-to-horizon/scripts/check_port.py .
+python REFS/horizon/.agent/skills/port-mod-to-horizon/scripts/check_port.py .
 ```
 
 Then the **review passes** (docs/05): fidelity, safety, cost, upkeep, done by a **different agent** than the builder,

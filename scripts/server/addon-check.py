@@ -19,7 +19,7 @@ shutil.rmtree(root / "mods-src", ignore_errors=True); tree.mkdir(parents=True)
 for link in ("tracker", "scripts"):
     if not (root / link).is_symlink(): (root / link).symlink_to(P / link)
 sdk = next((m / ".horizon/sdk" for m in [mod, *folders.values()] if (m / ".horizon/sdk/api/crates/horizon-mod-api/Cargo.toml").exists()), None) or sys.exit("no SDK: run a horizon-mod command in the folder first")
-own = root / "sdk"  # inside the tree, so that it travels to the rented machine too
+own = root / "sdk"  # inside the tree, so that it travels to a remote builder too
 subprocess.run(["rsync", "-a", "--delete", f"{sdk}/", f"{own}/"], check=True); sdk = own
 done = {}
 def place(i):
@@ -32,14 +32,17 @@ def place(i):
         a = subprocess.Popen(["git", "-C", str(src), "archive", "HEAD"], stdout=subprocess.PIPE); subprocess.run(["tar", "-x", "-C", str(to)], stdin=a.stdout, check=True)
     c = to / "Cargo.toml"; text = c.read_text(); meta = toml(to / "horizon-mod.toml"); have = tomllib.loads(text).get("dependencies", {})
     text = re.sub(r'path = "[^"]*\.horizon/sdk', f'path = "{sdk}', text)
+    optional = []
     for d in meta.get("dependencies", {}):
         parent = place(d); name = tomllib.loads((parent / "Cargo.toml").read_text())["package"]["name"]
         if d in have: text = re.sub(rf'(?m)^({re.escape(d)}\s*=.*path = )"[^"]*"', rf'\1"{parent}"', text)
         else: text += f'\n[dependencies.{d}]\npackage = "{name}"\npath = "{parent}"\n'
+        if d not in have and isinstance(meta["dependencies"][d], dict) and meta["dependencies"][d].get("optional"): text += "optional = true\n"; optional.append(d)
     if i == me and "[workspace]" not in text: text += "\n[workspace]\n"
+    if optional: text += f"\n[features]\ndefault = {optional!r}\n"  # the launcher turns these on for installed mods
     c.write_text(text); return to
 place(me)
 env = dict(os.environ, CARGO_TARGET_DIR=str(root / "target"), PATH=str(pathlib.Path.home() / ".cargo/bin") + ":" + os.environ["PATH"]); env.setdefault("CARGO_BUILD_JOBS", "2")
 print("with", ", ".join(d for d in done if d != me) or "no parents", flush=True)
-rc = pathlib.Path.home() / "horizon/bin/rcargo"  # compiles on the rented machine when there is one, else here
+rc = pathlib.Path.home() / "horizon/bin/rcargo"  # compiles on a remote builder when configured, else here
 sys.exit(subprocess.run([str(rc) if rc.exists() else "cargo", *cargo], cwd=done[me], env=env).returncode)

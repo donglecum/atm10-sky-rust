@@ -1,6 +1,6 @@
 #!/bin/bash
 # prof <name> [seconds]: profile the running game, print where the server tick and the frame go, per mod. Stacks land in tracker/perf/<name>-{server,client}.folded
-export HZ_PIN=fe2aeab; H=~/horizon/bin/hz; P=~/horizon/target-perf/release/horizon-perf; S=${2:-20}; O="$REPO/tracker/perf"; R=~/.local/share/horizon/instances/atm10-next/reports
+export HZ_PIN=fe2aeab; H=~/horizon/bin/hz; P=~/horizon/target-perf/release/horizon-perf; S=${2:-20}; O="${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/tracker/perf"; R=~/.local/share/horizon/instances/atm10-next/reports
 $H profile start --seconds $S >/dev/null; sleep $((S+3)); F=$(ls -t $R/*.hzperf | head -1); T=$((S*20))
 for side in server client; do $P export $F --folded --side $side --out "$O/$1-$side.folded" >/dev/null 2>&1; done
 $P summary $F --budget 900 2>/dev/null | head -${3:-45} | cut -c1-200

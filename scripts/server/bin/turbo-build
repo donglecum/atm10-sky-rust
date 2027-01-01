@@ -1,3 +1,3 @@
 #!/bin/bash
 # turbo-build: put the current atm10_turbo into the pack and build (nothing else changes)
-export HZ_PIN=fe2aeab; python3 "$REPO/scripts/server/pack-mod.py" ~/hzn/atm10_turbo ~/horizon/pending && ~/horizon/bin/install-pending atm10_turbo && ~/horizon/bin/next-build.sh
+export HZ_PIN=fe2aeab; python3 "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts/server/pack-mod.py" ~/hzn/atm10_turbo ~/horizon/pending && ~/horizon/bin/install-pending atm10_turbo && ~/horizon/bin/next-build.sh

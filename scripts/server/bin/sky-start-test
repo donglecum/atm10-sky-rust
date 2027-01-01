@@ -2,7 +2,7 @@
 # sky-start-test: the first minutes on a sky island, in the running game: pebbles from dirt, cobblestone from pebbles, hammer cobble -> gravel, sieve
 export HZ_PIN=4d72ee1; hz="timeout 40 $HOME/horizon/bin/hz"; c(){ $hz command "$1" | cut -c1-${2:-200}; }; q(){ $hz "$@" >/dev/null 2>&1; }
 q close; c "/gamemode creative" >/dev/null; c "/fill -6 120 -6 8 126 8 minecraft:air" >/dev/null; c "/fill -2 119 -4 2 119 -1 minecraft:smooth_stone" >/dev/null; c "/clear" >/dev/null; c "/tp @s 0.5 120 -2.5 0 30" >/dev/null; sleep 1; c "/gamemode survival" >/dev/null; c "/gamerule spawn_mobs false" >/dev/null; c "/kill @e[type=minecraft:item]" >/dev/null; c "/setblock 0 120 0 minecraft:dirt" >/dev/null
-# the driver's own tp only does short hops: from the island the server put the player back and every click was "out of reach" (12-31)
+# the driver's own tp only does short hops: from the island (y 77) the server put the player back and every click was "out of reach" (12-31)
 if ! $hz block 0 120 0 >/dev/null 2>&1 || $hz interact 0 119 -1 2>&1 | grep -q "out of reach"; then echo "INVALID: the player is not at the test place"; exit 1; fi
 count(){ $hz inventory | python3 -c "import json,sys; print({k:v for k,v in json.load(sys.stdin)['counts'].items()})"; }
 ground(){ $hz entities | python3 -c "

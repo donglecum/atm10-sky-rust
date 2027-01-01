@@ -8,7 +8,7 @@ The cause is measured: most of our mods draw home-made menus and simplified bloc
 1. `tracker/looks/<namespace>.md`: per block and picture what differs from the original's files. `python3 -I scripts/looks.py <namespace>` counts again after you pack.
 2. `tracker/java/<namespace>.json`: **measured in the running original**, per block: menu id, place of every slot (`slots` = [x, y] of the machine's own slots in GUI pixels, `player_slots` = first, last, count), energy buffer and what it takes per side, fluid tank sizes per side, item slots per side, all in a freshly placed block. Our numbers and slot places must be the same.
 3. `tracker/java/shots/<namespace>/<block>.menu.png` and `<block>.world.png`: pictures of the original's menu and block (GUI scale 2: two picture pixels are one GUI pixel; the window is centred). Look at them with your image reader, compare with what your code draws. Items and menus the list does not have: ask in your reply, the lead makes the picture.
-4. The jar in `$HOME/.local/share/horizon/instances/atm10-java/mods/`: `assets/*/textures/gui/**` (the menu art itself), `models/**`, `blockstates/**`, `lang/en_us.json`, guide books, `config/`.
+4. The jar in `~/.local/share/horizon/instances/reference-instance/mods/`: `assets/*/textures/gui/**` (the menu art itself), `models/**`, `blockstates/**`, `lang/en_us.json`, guide books, `config/`.
 
 ## State 2026-12-24, 22:15
 - `tracker/java/<mod>.json` now holds, for nearly every machine mod, the **measured slot places** (`menu`, `slots`, `player_slots`): put yours exactly there, add a test that compares, no more guessing from pictures. The pictures (`shots/`) of the first run were shifted by a block and were thrown away; correct ones appear during the night.

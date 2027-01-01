@@ -31,7 +31,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Reported 2026-12-31 on 4d72ee1 by the Excessive Utilities helper (its NOTES.md, "Other mods' behaviour seen"): an ultimate universal cable powered a smelter, but an ultimate energy cube behind the cable got nothing. Generator straight into the cube works. No log or cube direction recorded.
 - Check first which side of the cube touched the cable: the front gives power and may refuse it in the original too. Test all six sides, cable into cube and cube into cable.
 - Same report: a Powah cable works between Powah cells but takes nothing from another mod's block. Compare with the original before calling it a bug.
-- 2026-12-31, full Sky pack, Basic cube at default sides, ultimate universal cable from a power source: side +z got 40,000 FE, top 1,600, sides +x, -x, -z nothing; a Powah nitro cable gave nothing on any side. With the Mekanism helper, who measures the original's sides.
+- 2026-12-31, full Sky pack, Basic cube at default sides, ultimate universal cable from a power source: side +z got 40,000 FE, top 1,600, sides +x, -x, -z nothing; a Powah nitro cable gave nothing on any side (`~/horizon/work/night/star/out/result.txt`). With the Mekanism helper, who measures the original's sides.
 
 ### BUG-0028 (fixed and staged 2026-12-31, close after the next full Sky pack): PneumaticCraft filled buckets never load into tanks and compressors
 - Seen 2026-12-30 on 4d72ee1: a filled bucket did nothing unless an empty bucket already lay in the second slot.
@@ -40,20 +40,20 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - 2026-12-31: f02b905 and 360d650 keep every component on the way in and give the contents back when a wall or the valve is broken; 31 checks played (named, enchanted, damaged sword), nothing lost or doubled.
 
 ### BUG-0027 (closed 2026-12-31: full Sky pack `native-4d72ee1-770ee6df01d6`, new world, no false award at join): New Sky players earn two Mekanism advancements without the gear
-- Observed on 4d72ee1. Tasty Paste and True Dedication appear at join.
+- Observed on 4d72ee1 in ~/horizon/work/atm-startup04/out/game-s1.log lines 667-668. Tasty Paste and True Dedication appear at join.
 - Cause: the game skips item predicates it does not know, so any item passed. Fix: mekanism 9398e93 awards both from code, only for a full paste canteen or the fully upgraded suit and tool.
 - Played 2026-12-30 on 4d72ee1 in a small test game: no award for a fresh join, a book, or a canteen or suit just short; awarded for the real thing. Close after the next full Sky pack shows no award at join.
 - Players who already got the two false awards keep them.
 
 ### BUG-0026: More Red soldering table extra stacks and hidden shift-clicks (fixed in pending)
 - Fixed 2026-12-30 by 6c11453. The empty container list shifted the display by one slot. Shift-click could actually store items in the hidden slot. Size on each load (BUG-0007) and refuse insertion.
-- played: 4d72ee1 isolated More Red, MR-DUP-03. Before 14/31 checks passed. After 39/39 including save and reload, hopper, full inventory and break drops.
+- played: 4d72ee1 isolated More Red, MR-DUP-03. Before 14/31 checks passed. After 39/39 including save and reload, hopper, full inventory and break drops. See ~/horizon/work/sky-morered-ss/out/fix.log.
 - Shift-click now does nothing. Old hidden stacks remain untested after upgrade. Check the full pack and multiplayer separately.
-- Earlier reproduction on fe2aeab in MR-DUP-02.
+- Earlier reproduction on fe2aeab in MR-DUP-02. See ~/horizon/work/sky-morered-dup/compare.png.
 
 ### BUG-0025 (closed 2026-12-31: Allthemodium ore dug by hand in survival in the full Sky pack, one drop, one tool wear): Three Allthemodium ores do not break in Sky survival
-- Found 2026-12-30 on Horizon 4d72ee1. Wrong behaviour, progression blocker.
-- observed: Allthemodium, Vibranium and Unobtainium ores remained after 600 ticks each with tiered picks. Stone broke in 5 ticks. See mods-src/allthemodium/NOTES.md card 04.
+- Found 2026-12-30 on Horizon 4d72ee1 in atm-startup04-12301943. Wrong behaviour, progression blocker.
+- observed: Allthemodium, Vibranium and Unobtainium ores remained after 600 ticks each with tiered picks. Stone broke in 5 ticks. See mods-src/allthemodium/NOTES.md card 04 and ~/horizon/work/atm-startup04/ore.sh.
 - data: the original labels ores player mineable only. Assembly copies hardness -1.0 from final/blocks.json. Measure original player timing and drops before changing the rule.
 - Fix: allthemodium 50ded12. The ores stay unbreakable for machines; players dig them at the speed measured in Java (speed/500 a tick with the right tool, speed/3000 with a wrong one, no drop). Played on 4d72ee1 in a copy of the card 04 Sky profile: five ores, tool levels, Silk Touch, Fortune, Haste, a Create drill, save and reopen.
 - Watch: once, the first ore dug after reopening a world broke without a drop or tool wear. Four repeats dropped normally. Cause unknown.
@@ -75,7 +75,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 
 
 ### BUG-0009: Five registry natives answer other mods' commands
-- Found: 2026-12-20 (audit `mods-src/_relink2/AUDIT.md`); confirmed in game 2026-12-23 by Claude Opus 5.6 on testserver (atm10-native)
+- Found: 2026-12-20 (audit `mods-src/_relink2/AUDIT.md`); confirmed in game 2026-12-23 by agent Opus 5.6 on home server (atm10-native)
 - Component: upstream ports naturesaura, justdirethings, pocketstorage, toolbelt, universalgrid (dimstorage already patched, D-015)
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: wrong behaviour
@@ -84,7 +84,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Status: fixed 2026-12-23 with local patches (D-017).
 
 ### BUG-0008: A mod's blockless menu is not reachable in the call that opens it, nor from a payload handler
-- Found: 2026-12-19 by Claude Opus 5.5 on testserver (port-test), our port rechiseled
+- Found: 2026-12-19 by agent Opus 5.5 on home server (port-test), our port rechiseled
 - Component: horizon (game)
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: wrong behaviour (worked around)
@@ -96,7 +96,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Status: open (not reported upstream).
 
 ### BUG-0007: An empty mod container opens over 0 slots after a reload (hotbar shown twice)
-- Found: 2026-12-19 by Claude Opus 5.5 on testserver (port-test)
+- Found: 2026-12-19 by agent Opus 5.5 on home server (port-test)
 - Component: horizon (game) + our ports mcwfurnitures, handcrafted, cookingforblockheads
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: wrong behaviour
@@ -110,7 +110,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Status: worked around in our ports (engine behaviour not reported upstream).
 
 ### BUG-0006: `Host::recipes_of_type` returns an empty list if any one recipe cannot be converted
-- Found: 2026-12-19 by DeepSeek Flash (cookingforblockheads fix task), confirmed in game by Claude Opus 5.5
+- Found: 2026-12-19 by agent Flash (cookingforblockheads fix task), confirmed in game by agent Opus 5.5
 - Component: horizon (game) mod API
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: wrong behaviour
@@ -124,7 +124,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Status: fixed upstream after 7ec3f5b; re-check when moving the pin.
 
 ### BUG-0005: Single player: player-scoped mod attachments are lost when you quit and reload (FTB Essentials homes vanish)
-- Found: 2026-12-19 by Claude Opus 5.5 (lead) on testserver; root cause by a DeepSeek Flash agent (waystones round 4)
+- Found: 2026-12-19 by agent Opus 5.5 (lead) on home server; root cause by a agent Flash agent (waystones round 4)
 - Component: Horizon engine (single-player owner save path) + our ports that keep per-player state in attachments
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: major (homes, waystone activations, /back history forgotten after every restart)
@@ -134,7 +134,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Status: worked around
 
 ### BUG-0003: ATM10 Community: wasm JEI (jei_horizon 0.4.9) is stopped by the game at load (worked around)
-- Found: 2026-12-18 by Claude Opus 5.5 on testserver
+- Found: 2026-12-18 by agent Opus 5.5 on home server
 - Component: upstream port jei_horizon (wasm) + Horizon's wasm time budget
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: major (no JEI in the pack)
@@ -145,7 +145,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 
 
 ### BUG-0002: ATM10 Community: many items have no hover text and missing textures in the creative menu
-- Found: 2026-12-18 by human (play-test), logged by Claude Opus 5.5
+- Found: 2026-12-18 by human (play-test), logged by agent Opus 5.5
 - Component: upstream ports (many; not yet split per mod)
 - Horizon build: nightly-2026-12-13-7ec3f5b, native build native-7ec3f5b-e1678ae7eee4
 - Severity: cosmetic
@@ -153,17 +153,17 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Expected: textures and item names/descriptions like the Java mods (vanilla: every item has a name tooltip).
 - Actual: some items show the missing texture; hovering shows no description.
 - Cause (2026-12-18, `tracker/ASSET-AUDIT.md`, `scripts/audit_assets.py`): 177 of 5,399 items: 137 in 11 mods use the old 1.21.1 `models/item` layout with no 26.3 `items/<id>.json` (mekanism 100); 10 have no model; 23 broken model/texture refs; 21 missing en_us names. Almost all fixable locally.
-- Fix: resource pack `packs/atm10-community-fixes.zip` (made by `scripts/make_fix_pack.py`; no mod file edited), installed and on in atm10-community on the PC and testserver. Audit with the pack (`audit_assets.py --pack`): 197 -> 11. played:7ec3f5b 2026-12-18 testserver (agent): mekanism circuit/energy cube/cable, refinedstorage 4k disk/16k part, chemical crystallizer, purifier, brown wall mushroom, keypad door all draw real textures and names.
+- Fix: resource pack `packs/atm10-community-fixes.zip` (made by `scripts/make_fix_pack.py`; no mod file edited), installed and on in atm10-community on the PC and home server. Audit with the pack (`audit_assets.py --pack`): 197 -> 11. played:7ec3f5b 2026-12-18 home server (agent): mekanism circuit/energy cube/cable, refinedstorage 4k disk/16k part, chemical crystallizer, purifier, brown wall mushroom, keypad door all draw real textures and names.
 - Left: 5 regions_unexplored textures and 6 chipped pumpkin/lantern models missing even in the ATM10 jars.
 - Status: mostly fixed (11 items left)
 
 ### BUG-0001: ATM10 Community: ~40 vanilla tags fail to load (logs, axes, pickaxes, shovels, mineable/axe, blocks_motion...)
-- Found: 2026-12-18 by Claude Opus 5.5 (reading the play-test log)
+- Found: 2026-12-18 by agent Opus 5.5 (reading the play-test log)
 - Component: horizon (game) tag loading, or upstream ports' packaging (unknown yet)
 - Horizon build: nightly-2026-12-13-7ec3f5b, native build native-7ec3f5b-e1678ae7eee4
 - Severity: wrong behaviour (vanilla gameplay: axes/pickaxes/shovels likely lose their mining speed bonus, tool
   enchanting tags, leaf decay near logs, suffocation/motion-blocking tags)
-- Steps to reproduce: 1. Start a world in ATM10 Community. 2. Read `%APPDATA%\horizon\instancestm10-community\logs\latest.log`.
+- Steps to reproduce: 1. Start a world in ATM10 Community. 2. Read `%APPDATA%\horizon\instances\atm10-community\logs\latest.log`.
 - Expected (vanilla:): vanilla tags load; a mod's extra entries never break them.
 - Actual (exact lines, 200 such errors, 38 distinct tags):
   `[Server data preload/ERROR]: Couldn't load tag minecraft:logs as it is missing following references: #minecraft:logs_that_burn, #regions_unexplored:brimwood_logs, #regions_unexplored:cobalt_logs, ...`
@@ -183,7 +183,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Next steps: (1) reproduce with ONE mod (e.g. regions_unexplored alone in Port Test) to see if it's per-mod or a
   Horizon loader bug; (2) compare native vs content mods; (3) search horizon issues for the error text.
   Workaround if per-mod: turn that mod off, or locally patch its `data/minecraft/tags` entries to `"required": false`.
-- **Update 2026-12-18 (agent, testserver headless):** reproduced with `regions_unexplored` ALONE (46 tag errors). It is
+- **Update 2026-12-18 (agent, home server headless):** reproduced with `regions_unexplored` ALONE (46 tag errors). It is
   **known upstream: horizon-rust/horizon#24797** ("Synced item tags read only data/minecraft, so a vanilla tag that
   references a mod's own tag fails to load"), new in nightly 7ec3f5b, **closed 2026-12-15** (fixed after our build).
   The errors come from the *synced* tag copy (`SyncData::synced_tag_entries`, what LAN guests/clients get), not the
@@ -213,7 +213,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Fixed by 750cf75 on 4d72ee1. Client and server both held four after clicks five and six, save and reload. Tested and staged a47e8103.
 - 2026-12-29, 4d72ee1, bc32282b. Survival, porcelain crucible above torch. Use eight cobblestones and click six times. Four fit.
 - Expected from original 3.12: four remain. Server and save have four. Client shows two even after opening inventory, waiting 20 ticks and saving. World reload restores four on screen.
-- Evidence in ~/horizon/work/sky-deepseek-exdeorum/exdeorum-02-verify/inventory-after-wait20.json. Investigate client prediction.
+- Evidence in ~/horizon/work/sky-agent-exdeorum/exdeorum-02-verify/inventory-after-wait20.json. Investigate client prediction.
 
 
 ### BUG-0019 Sky loads the base ATM10 quest book
@@ -239,7 +239,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Fix: upstream #24882 (2026-12-16), in our new pin fe2aeab.
 
 ### BUG-0010: Every launch recompiles most wasm mods (minutes of loading)
-- Found: 2026-12-23 by Claude Opus 5.6 on testserver. Component: horizon (game) + the size of our pack.
+- Found: 2026-12-23 by agent Opus 5.6 on home server. Component: horizon (game) + the size of our pack.
 - Cause: `horizon-mod-wasm/src/module_cache.rs` trims compiled wasm to 1 GiB at startup; each module is ~34 MB, so ~31 fit and the pack had 86.
 - Fix: our 80 ports are built native (`scripts/server/to_native.py`, `build-native-pack.sh`). Only 5 community wasm mods stay on.
 
@@ -259,7 +259,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
 - Fix: opt-in added to all three. played: spikes kill a cow. The other two are built, not played alone.
 
 ### BUG-0004 (not a bug): A huge orange quad is drawn on the HUD while Health Boost is active and Colorful Hearts is installed
-- Found: 2026-12-19 by Claude Opus 5.5 on testserver (port-test)
+- Found: 2026-12-19 by agent Opus 5.5 on home server (port-test)
 - Component: Horizon (suspected: dynamic textures on the GUI atlas page vs mob-effect icon drawing) + colorfulhearts
 - Horizon build: nightly-2026-12-13-7ec3f5b
 - Severity: cosmetic, but very visible
@@ -267,8 +267,7 @@ port, draft the upstream report in the entry. The human posts it (docs/09).
   orange quad (4 shades of #F87D23, ~90 GUI px) appears (right edge in one run, bottom-left in another).
 - Not seen: same world without colorfulhearts (vanilla rows, no quad); colorfulhearts with max health 24 and no effect.
 - Colorful Hearts' own draws are all 9x9 (agent verified + guard tests). Suspect the Health Boost effect icon is drawn
-  with a wrong size/UV once a mod has created dynamic textures. Evidence: `C:\dev\hzn\colorfulhearts
-eference\`
+  with a wrong size/UV once a mod has created dynamic textures. Evidence: `~/hzn/colorfulhearts/reference/`
   (`giant-quad-health-boost.png`, `vanilla-health-boost.png`, `lead-play-2026-12-19.png`).
 - 2026-12-19 later: NOT reproduced with ftbquests pictures loaded + Speed + Health Boost and no colorfulhearts (atm10-community). So it needs colorfulhearts + the Health Boost effect. Root-cause agent running.
 - Status: open. Colorful Hearts kept OUT of atm10-community until fixed.

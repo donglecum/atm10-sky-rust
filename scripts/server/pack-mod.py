@@ -10,9 +10,19 @@ if _o.exists() and (_n := re.search(_r, m, re.M)) and (_b := re.search(_r, zipfi
 SKIP = {"tools", "research", "examples-addon", "target", ".horizon", ".git", "scripts", "reference"}; NOTES = {"API.md", "RELINK.md", "HZPORT.md", "PORT.md", "TASKS.md", "NOTES.md", "REVIEW.md", "AUDIT.md", ".gitignore", "target_ids.json", "hzm.sh", "check.sh", "content-report.json", "mod.wasm", "build.log", "check.log", "fits.log", "move.log"}
 ROOT = {"Cargo.toml", "Cargo.lock", "icon.png", "README.md", "NOTICE", "NOTICE.md", "LICENSE", "LICENSE.md", "uses.json"}  # the launcher refuses a package with anything it does not know ("unexpected package path")
 files = sorted(p for p in d.rglob("*") if p.is_file() and "target" not in p.relative_to(d).parts[:-1] and not (p.relative_to(d).parts[0] == "src" and (p.suffix == ".json" or p.name == "Cargo.lock")) and (p.relative_to(d).parts[0] in {"assets", "data", "src"} or (p.parent == d and (p.name in ROOT or p.name.upper().startswith(("LICENSE", "LICENCE", "NOTICE", "COPYING", "README", "CREDITS"))))) and p.relative_to(d).parts[0] not in SKIP and not p.relative_to(d).parts[0].startswith(".") and not (p.parent == d and p.name in NOTES | {"horizon-mod.toml"}))
+def brewing(p):
+    """The game's build turns {"item": "x"} of every minecraft: recipe into "x" (recipe_compat.rs), but brewing recipes need the object:
+    "invalid ingredient null". As a list of one the item stays as it is."""
+    if "/recipe/" not in p.as_posix() or p.suffix != ".json" or b'"minecraft:brewing"' not in (raw := p.read_bytes()): return None
+    import json
+    r = json.loads(raw)
+    for k in ("input", "reagent"):
+        v = r.get(k)
+        if isinstance(v, dict) and len(v) == 1 and isinstance(v.get("item"), str) and not v["item"].startswith("#"): v["item"] = [v["item"]]
+    return json.dumps(r, indent=2).encode()
 with zipfile.ZipFile(out / f"{mod_id}.hmod", "w", zipfile.ZIP_DEFLATED) as z:
     z.writestr(zipfile.ZipInfo("horizon-mod.toml"), m, zipfile.ZIP_DEFLATED)
-    for p in files: z.writestr(zipfile.ZipInfo(p.relative_to(d).as_posix()), p.read_bytes(), zipfile.ZIP_DEFLATED)
+    for p in files: z.writestr(zipfile.ZipInfo(p.relative_to(d).as_posix()), brewing(p) or p.read_bytes(), zipfile.ZIP_DEFLATED)
 if b"\n[wasm]" in m:  # an old-form source folder: the pack takes native mods only, so convert (same source)
     import subprocess, tempfile, shutil
     with tempfile.TemporaryDirectory() as t:
@@ -57,3 +67,6 @@ t = subprocess.run([sys.executable, str(pathlib.Path(__file__).parent / "known_k
 if t.returncode: bad.append((t.stdout + t.stderr[-300:]).strip() + "\n(the game refuses a whole package for a field it does not know; is it in the engine's docs? then add it to known_keys.json)")
 if bad: (out / f"{mod_id}.hmod").unlink(); sys.exit(f"NOT PACKED {mod_id}: " + "\n".join(bad))
 print(mod_id, len(files) + 1, "files")
+# small test games take the package as it is: without this the launcher answers "didn't build on this game" (a test-only dependency it cannot find)
+import subprocess as _sp
+_sp.run([sys.executable, str(pathlib.Path(__file__).resolve().parent / "clean-cargo.py"), str(out / f"{mod_id}.hmod")], check=True)

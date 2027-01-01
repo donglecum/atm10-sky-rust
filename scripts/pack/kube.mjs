@@ -71,7 +71,7 @@ class Built { constructor(j, id) { this.j = j; this.n = id ?? `kubejs:${file.rep
   keepIngredient(f) { return this.note("keepIngredient", f) } replaceIngredient(f, w) { return this.note("replaceIngredient", [f, w]) } damageIngredient(f) { return this.note("damageIngredient", f) } modifyResult() { return this.note("modifyResult", "") } note(w, f) { res.notes.push(`${file}: ${this.n}: ${w} ${show(f)}`); return this } getId() { return this.n } noMirror() { return this } noShrink() { return this } }
 const proxy = o => new Proxy(o, { get(t, k) { if (k in t || typeof k === "symbol" || k === "then" || k === "toJSON") return t[k]; return (...a) => t.set(k.replace(/[A-Z]/g, c => "_" + c.toLowerCase()), a.length > 1 ? a : a[0]) } })
 const made = (j, id) => proxy(new Built(j, id))
-// KubeJS names a shaped/shapeless recipe without `.id()` after its output: kubejs:kjs/<ns>_<path> (minecraft/kubejs prefix left out), with _2, _3 ... on collisions.
+// KubeJS names a shaped/shapeless recipe without `.id()` after its output: kubejs:kjs/<ns>_<path></path> (minecraft/kubejs prefix left out), with _2, _3 ... on collisions.
 function kjsId(o) {
   const id = item(o).id, i = id.indexOf(":"), ns = id.slice(0, i), p = id.slice(i + 1)
   const base = "kubejs:kjs/" + (ns === "minecraft" || ns === "kubejs" ? p : ns + "_" + p).replace(/\//g, "_")

@@ -29,7 +29,9 @@ def one(mod, dirs):
     return best
 mods = collections.defaultdict(list)
 for toml in glob.glob(ROOT + "/*/horizon-mod.toml") + glob.glob(ROOT + "/*/*/horizon-mod.toml"):
-    d = os.path.dirname(toml); m = re.search(r'^id\s*=\s*"([^"]+)"', open(toml, encoding="utf-8").read(), re.M)
+    d = os.path.dirname(toml)
+    if os.path.basename(os.path.dirname(d)) not in ("mods-src", "_upstream"): continue  # old copies (_rebuild, _relink2) hid newer commits
+    m = re.search(r'^id\s*=\s*"([^"]+)"', open(toml, encoding="utf-8").read(), re.M)
     if m: mods[m[1]].append(d)
 with cf.ThreadPoolExecutor(6) as ex: rows = sorted(r for r in ex.map(lambda kv: one(*kv), mods.items()) if r)
 print(len(mods), "mods with source,", len(rows), "differ")

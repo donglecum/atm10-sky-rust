@@ -20,7 +20,7 @@ State checked 2026-12-17. Re-check with the commands in **Verify** before trusti
 
 `PROJECT` is under `OneDrive\Desktop`. Rust `target/` folders are gigabytes of small files that OneDrive will try
 to sync, and the path contains spaces. Native build tools prefer simple paths. **Recommended:** keep docs here,
-but create mod source projects in a short path **outside OneDrive**, e.g. `C:\dev\hzn\<mod_id>\`, and record that
+but create mod source projects in a short path **outside OneDrive**, e.g. `~/hzn/<mod_id>/`, and record that
 path in the port's `PORT.md` (`port_dir` column in the tracker). See `tracker/DECISIONS.md` D-003.
 
 ## Step 1: Rust targets
@@ -58,7 +58,7 @@ Without `--rev` you get `main`, which can be ahead of any SDK. The registry's re
 ## Step 3: Reference clones
 
 ```powershell
-python scripts/update_refs.py          # → %USERPROFILE%\horizon-refs  (≈700 MB, shallow clones)
+python scripts/update_refs.py          # → ~/horizon-refs  (≈700 MB, shallow clones)
 python scripts/refresh_tracker.py      # rebuild tracker/atm10-tracker.csv + STATUS.md from the fresh registry
 ```
 
@@ -77,13 +77,13 @@ needs that prepared folder.
 - `horizon-ctl.exe` (in the nightly folder) starts and drives the game from a terminal: launch offscreen/headless,
   send keys/mouse, read `state` and `entities`, take screenshots. Used for `played:` proof without a human.
   See docs/05.
-- `horizon-launcher mcp` serves MCP for AI agents; `horizon-launcher agent-config --client claude-code` (or
+- `horizon-launcher mcp` serves MCP for AI agents; `horizon-launcher agent-config --client agent-code` (or
   `codex`) prints the config to add it. Refused while "No AI" is on (`horizon-launcher no-ai`).
 
 ## Step 6: First smoke test (Phase 0 exit)
 
 ```powershell
-mkdir C:\dev\hzn ; cd C:\dev\hzn
+mkdir ~/hzn ; cd ~/hzn
 cargo horizon-mod new hello_port --template wasm
 cd hello_port
 cargo horizon-mod hooks player logged in        # proves the offline hook search works
@@ -93,9 +93,9 @@ cargo horizon-mod check target/horizon-mod/hello_port.hmod
 ```
 
 Then copy the `.hmod` into an instance's `horizon-mods/` folder, add `mod.hello_port:true` to `horizon-mods.txt`,
-start a throwaway world, and see it work. Record the result in the issue.
+start a throwaway world, and see it work. Record the result in `tracker/JOURNAL.md`.
 
-**Done 2026-12-17:** `C:\dev\hzn\hello_port` built (first wasm build ≈4 min; later builds are fast). The standard
+**Done 2026-12-17:** `~/hzn/hello_port` built (first wasm build ≈4 min; later builds are fast). The standard
 test instance is **Port Test** (`horizon-launcher instance create "Port Test"`), game folder
 `%APPDATA%\horizon\instances\port-test\`. Agents install test mods there (`horizon-mods\<id>.hmod` + a
 `mod.<id>:true` line in `horizon-mods.txt`), **never** in the main `Horizon` instance with the human's real worlds.

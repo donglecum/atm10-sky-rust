@@ -1,10 +1,10 @@
 #!/bin/bash
 # full-check: build the packed pack on the server, start it, frame rate, every quest thing, every quest structure. Stops at the first failure.
-cd "$REPO"; set -o pipefail
+cd "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}"; set -o pipefail
 ~/horizon/bin/slim-build > ~/horizon/work/sb.log 2>&1 || { tail -14 ~/horizon/work/sb.log | cut -c1-400; exit 1; }; tail -4 ~/horizon/work/sb.log | cut -c1-200
 ~/horizon/bin/slim-start ${1:-SLIM2} 420 | head -3 | cut -c1-300 || exit 1
 grep "could not open" $(ls -td ~/.local/share/horizon-launcher/run-records/*/ | head -1)/stderr.log | cut -c1-200
 ~/horizon/bin/hz bench 20 > ~/horizon/work/sb.json; python3 -c "
-import json;d=json.load(open('$HOME/horizon/work/sb.json'));print('server: avg',round(d['avg_fps']),'slowest',round(d['max_ms'],1),'ms p99',round(d['p99_ms'],2))"
+import json,os;d=json.load(open(os.path.expanduser('~/horizon/work/sb.json')));print('server: avg',round(d['avg_fps']),'slowest',round(d['max_ms'],1),'ms p99',round(d['p99_ms'],2))"
 [ "$2" = quick ] && exit 0
 python3 scripts/quest_check.py ~/horizon/work/quests/needs.json ~/horizon/work/quests/res5.json > /dev/null && python3 scripts/quest_report.py ~/horizon/work/quests/needs.json ~/horizon/work/quests/res5.json | cut -c1-900; python3 ~/horizon/work/structs.py | cut -c1-1500

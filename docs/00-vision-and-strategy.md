@@ -18,7 +18,7 @@ This is a multi-year campaign. It's achievable in pieces because:
 | Horizon's ATM10 porting design | `REFS/horizon/docs/modpacks.md` | The official plan: import → inventory → dependency order → carry-over → one agent per mod → Java oracle harness → coverage report. **Read it once.** |
 | ATM10 inventory | `REFS/horizon/docs/modpacks/atm10-mods.csv` | 495 jars, each classified (content/library/...) and tiered (data/logic/machines/deep/client/none). Our tracker is built from it. |
 | `horizon-port-pack` | `REFS/horizon/crates/horizon-port-pack*`, launcher "Import modpack" | Imports a pack, inventories it, fetches jars, **carries data/assets to 26.3 automatically**, writes a coverage report. Data-tier work is mostly this tool. |
-| Official porting skill | `REFS/horizon/.claude/skills/port-mod-to-horizon/` | The per-mod workflow (intake → behaviour → map → build → verify → deliver) with `inventory.py` and `check_port.py`. Our workflow wraps it. |
+| Official porting skill | `REFS/horizon/.agent/skills/port-mod-to-horizon/` | The per-mod workflow (intake → behaviour → map → build → verify → deliver) with `inventory.py` and `check_port.py`. Our workflow wraps it. |
 | Registry | `REFS/horizon-mods/mods/*.toml`, playhorizon.dev/mods | 405 published projects, ~158 matching ATM10 mods (mostly partial slices, updated daily). |
 | Java oracle + harness | `REFS/horizon/tools/neoforge_oracle.py`, `tools/mod_port_harness.py` | Runs the Java mod headless on NeoForge 21.1.259 and compares block/item/recipe/loot/tag facts with the Horizon port. Dev-only. |
 
@@ -39,7 +39,9 @@ deep tier and have the most dependents.
    and tested. Ship the smallest useful first version.
 5. **Organised for cheap models.** The lead (strongest model) does intake, behaviour research, mapping and task
    cards. Workhorse models implement one card at a time. A separate agent reviews. See `agents/roles.md`.
-6. **Shared, without others' files (D-022).** No original assets, data or scripts are distributed.
+6. **Private use only (D-008).** Every port is for the human's own machine; nothing is published. Horizon's own
+   pipeline works the same way (local ports of the player's own jars stay local). Licences still matter for what
+   we may *copy* (see docs/06), but the publishing rules don't apply unless the human someday decides to share.
 7. **The human isn't a programmer (D-010).** Agents make the technical calls; the human approves, runs given
    commands, and play-tests.
 

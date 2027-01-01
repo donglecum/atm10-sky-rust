@@ -7,7 +7,7 @@ the original game shows when run. **Never** open, decompile, read or search clas
 unknown in the port's own gap list and leave that part out.
 
 **Where things are**
-- Missing ids: `tracker/sky-gaps/<mod>.md` (asked of the running game on 2026-12-30 at 10:17 PST). **Check the current source first:** later commits on 2026-12-30 added many ids, so an id listed here may already exist; do not re-add it. Missing machine recipes: `tracker/sky-gaps/machine-missing.json` (recipe id -> type, jar).
+- Missing ids: `tracker/sky-gaps/<mod>.md` (asked of the running game on 2026-12-30). Missing machine recipes: `tracker/sky-gaps/machine-missing.json` (recipe id -> type, jar).
   An id that only exists in the jar's lang file but in no recipe, loot table, tab or guide page may be a leftover: say so instead of building it.
 - Original jars: `~/horizon/work/sky-combined/org/sky/` (read with `unzip -p`, unpack only into your own empty folder).
 - Everything the running game knows (items, blocks): `tracker/sky-gaps/known-game.json`.
@@ -20,7 +20,7 @@ Existing saves must keep working: never rename or remove an id, saved field or c
 
 **Prove it:** `. ~/.cargo/env`; `cargo test`, `cargo clippy --all-targets -- -D warnings` (or no new warnings where the mod already has some), `cargo horizon-mod build` and `check`,
 then play it once in the game. Use your own disposable instance and world, never `atm10`, `atm10-next`, `atm10-to-the-sky`, `sky-combined` or `sky-combined-test`.
-One game per machine: server lock `~/horizon/work/sky-deepseek-game.lock`, PC lock `~/horizon/work/pc-game.lock` (docs/11). Wait for a lock with `flock -x -o <lock> bash driver.sh`; never hold it while you
+One game per machine: server lock `~/horizon/work/sky-agent-game.lock`, PC lock `~/horizon/work/pc-game.lock` (docs/11). Wait for a lock with `flock -x -o <lock> bash driver.sh`; never hold it while you
 write code, and hold it at most 10 minutes. Builds with `nice -n 10`; other helpers share the machine.
 
 **Do not** touch other mods, `~/horizon/pending`, the trackers, `mods-src/skypack` or the root repository. Commit only in the mod's own git repository

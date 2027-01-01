@@ -1,13 +1,13 @@
 #!/bin/bash
 # slim-build: take what is waiting in ~/horizon/pending into the full pack (atm10-next), repair its data, pack it into `atm10`, build that on 4d72ee1
 # add-ons are written against AE2's newest commit: whenever anything is waiting, take AE2 as last committed along (22:26 and 22:55 failed without)
-[ -n "$(ls ~/horizon/pending/*.hmod 2>/dev/null)" ] && ~/horizon/bin/pack-head "$(dirname "$(ls -d "$REPO/mods-src/"{,_upstream/}ae2_horizon/.git 2>/dev/null | head -1)")"
+[ -n "$(ls ~/horizon/pending/*.hmod 2>/dev/null)" ] && ~/horizon/bin/pack-head "$(dirname "$(ls -d "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/mods-src/"{,_upstream/}ae2_horizon/.git 2>/dev/null | head -1)")"
 [ "${NOINSTALL:-0}" = 1 ] || ~/horizon/bin/install-pending 2>/dev/null; CHANGED=1 ~/horizon/bin/repair-data > ~/horizon/work/repair.log 2>&1; tail -2 ~/horizon/work/repair.log; I=~/.local/share/horizon/instances
-python3 "$REPO/scripts/pack/overlay.py" | tail -1 # Sky's own files for other mods
-python3 "$REPO/scripts/check_templates.py" --fix $I/atm10-next/horizon-*mods/*.hmod | tail -5
+python3 "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts/pack/overlay.py" | tail -1 # Sky's own files for other mods
+python3 "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts/check_templates.py" --fix $I/atm10-next/horizon-*mods/*.hmod | tail -5
 python3 ~/horizon/bin/precheck.py > ~/horizon/work/precheck.log 2>&1; grep -E "LOOT names nothing|NAMESPACE used by several|NO SUCH BLOCK|NO SUCH TEMPLATE|BAD DEFAULT|CLASH with|NOT JSON|BAD TAB" ~/horizon/work/precheck.log && { echo "STOPPED: these stop the game at the start"; exit 1; }
-python3 "$REPO/scripts/server/check_loot.py" | grep "LOOT STOPS" && { echo "STOPPED: such a loot table stops every world"; exit 1; }
-python3 "$REPO/scripts/server/slim.py" $I/atm10-next $I/atm10 && cp $I/atm10-next/horizon-mods.txt $I/atm10/
+python3 "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts/server/check_loot.py" | grep "LOOT STOPS" && { echo "STOPPED: such a loot table stops every world"; exit 1; }
+python3 "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts/server/slim.py" $I/atm10-next $I/atm10 && cp $I/atm10-next/horizon-mods.txt $I/atm10/
 ~/horizon/launcher/horizon-launcher native-build --instance atm10 --trust-native-code --version nightly-2026-12-23-4d72ee1 > ~/horizon/nb-atm10.log 2>&1; R=$?; echo "build exit $R"
 OUT=$(grep -oE "^[a-z0-9_]+ didn't build" ~/horizon/nb-atm10.log | cut -d' ' -f1 | tr '\n' ' '); [ -n "$OUT" ] && { echo "STOPPED: not in the game, the build left out: $OUT(why: grep 'build failed too' ~/.local/share/horizon-launcher/native/build.log)"; R=1; }
 grep -E '^error|left out|were built|are built|selected for' ~/horizon/nb-atm10.log | cut -c1-300 | head -20; grep -A12 -E '^error' ~/horizon/nb-atm10.log | head -40

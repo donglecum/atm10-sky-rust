@@ -1,5 +1,5 @@
 # A mod of ATM10 To the Sky that we do not have yet, built from nothing (2026-12-25)
-**[AGENTS.md](../../../AGENTS.md) comes first and wins where this file differs.** Then `ONE-TO-ONE.md` and `LOOKS.md` here.
+Read in this order: `agents/briefs/full/ONE-TO-ONE.md` (rules, never bent; mistakes already made), `agents/briefs/full/ONE-MOD.md` (order of work: SPEC.md first, then build, then prove), `agents/briefs/new-port-native.md` (how a new package is made), `agents/briefs/full/LOOKS.md`.
 - Your folder: `mods-src/<mod id>` (new; `git init` there, first commit = empty package that builds; `.gitignore` with `target/` and `.horizon/`). Copy the skeleton (`Cargo.toml`, `horizon-mod.toml`, `Cargo.lock`) from `mods-src/ironfurnaces` or its `_upstream` folder and change ids. Pin and SDK stay as there.
 - The original's pictures, models, names, recipes, loot, tags: `mods-src/_jars/<mod id>/{assets,data}` (that is all you get of the jar; never fetch the jar or its source code). Copy assets and data into the package and convert what Horizon wants differently (as the other mods do).
 - What ATM10 To the Sky changes: `~/horizon/work/sky/{config,defaultconfigs,kubejs}`: `grep -rl <mod id>` there. **For this mod the Sky pack's numbers and recipes are the right ones.**

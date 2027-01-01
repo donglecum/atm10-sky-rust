@@ -52,7 +52,7 @@ class Ours:
                     elif m := re.fullmatch(r"assets/([^/]+)/blockstates/(.+)\.json", n): self.looks[f"{m[1]}:{m[2]}"] = p, n
         self.other_filters = [f for f in filters if set(f) != {"id", "remove"}]; ids = {f["id"] for f in filters if set(f) == {"id", "remove"}}
         stars = [f for f in ids if "*" in f]; self.filtered = {i for i in self.rec if i in ids or any(fnmatch.fnmatchcase(i, s) for s in stars)}
-        for i in self.filtered: del self.rec[i]
+        self.taken = {i: self.rec.pop(i) for i in self.filtered}; self.lifted = set()
         self.memo = {}
     def has(self, block, prop):
         """whether our block's look depends on this property (then it has it)"""
@@ -73,6 +73,27 @@ class Ours:
                 elif kind != "item" or y in self.items: r[y] = 1
         if not seen: self.memo[k] = list(r)
         return list(r)
+
+def wrongly_out(rec, taken, org):
+    """recipes a filter of ours takes out although the running original has them (its scripts' removals were worked out from texts, the original's own list is
+    the proof), unless the same recipe stands here under another name"""
+    named = lambda i: i.split(":", 1)[1].replace("/", ":", 1) if i.startswith("skypack:") and "/" in i else i
+    def sorts(d):
+        r = {json.dumps(ms.canon(d), sort_keys=True)}
+        if rc.norm(d): r.add(json.dumps(rc.norm(d), sort_keys=True))
+        return r
+    here = {named(i) for i in rec}; bodies = set().union(*(sorts(d) for d in rec.values())) if rec else set()
+    return {i for i, d in taken.items() if i in org and i not in here and not (sorts(d) | sorts(org[i])) & bodies}
+
+def doubles(rec, org):
+    """recipes that stand here twice, word for word, once under the original's name and once under a name the original does not have: the second ones"""
+    def plain(v):
+        if isinstance(v, dict): return {k: plain(x) for k, x in v.items() if not (k == "count" and x == 1)}
+        return [plain(x) for x in v] if isinstance(v, list) else v
+    by = collections.defaultdict(list)
+    for i, d in rec.items():
+        t = q(d.get("type", "")); by[json.dumps([t, plain({k: v for k, v in d.items() if k not in ("type", "category", "group", "show_notification")})], sort_keys=True)].append(i)
+    return {i for l in by.values() if len(l) > 1 and any(x in org for x in l) for i in l if i not in org}
 
 def own_jar(inst):
     """the archive of our own earlier result"""
@@ -120,6 +141,8 @@ def main():
     for f in glob.glob(f"{src}/recipes_[0-9]*.json"): org.update(json.load(open(f, encoding="utf-8")))
     bad = set(json.load(open(f"{src}/recipes_bad.json", encoding="utf-8"))); otags = json.load(open(f"{src}/tags.json", encoding="utf-8")); oids = {k: set(v) for k, v in json.load(open(f"{src}/ids.json", encoding="utf-8")).items()}
     our = Ours(inst, json.load(open(opt["--items"])) if "--items" in opt else []); vrec, vtags, vloot = vanilla("1.21.1"); n = collections.Counter(); left = collections.defaultdict(list); new = {}; gone = set()
+    our.lifted = wrongly_out(our.rec, our.taken, org); our.rec.update({i: our.taken[i] for i in our.lifted}); our.filtered -= our.lifted
+    n["recipes a filter took out though the original has them"] = len(our.lifted); left["put back: the original has it"] = sorted(our.lifted)
     # ---- groups
     old = Ours.__new__(Ours); old.tags, old.memo, old.items = vtags, {}, oids["item"]; final = {}
     for kind in ("item", "block", "fluid"):
@@ -258,6 +281,8 @@ def main():
         if bad_names: per[t]["names not here"] += 1; left[f"machine: names not here, {'missing' if b is None else 'ours stays'}"].append([i, t, bad_names]); continue
         per[t]["added" if b is None else "corrected"] += 1; new[i] = o; gone.update(x for x in ids if x != i); left["machine added" if b is None else "machine corrected"].append([i, t, b, o])
     for c in per.values(): n.update({"machine recipes " + k: v for k, v in c.items()})
+    twice = {i for i in doubles({**{i: d for i, d in our.rec.items() if i not in gone}, **new}, org) if our.where.get(i) != "game"}
+    gone |= twice; n["doubles taken out"] = len(twice); left["double, taken out"] = sorted(twice)
     # ---- recipes the original has taken out: only when what they make is still made as in the original, or not made there either
     main_out = lambda d: {result(d)["id"]} if q(d.get("type", "")) in KINDS and "result" in d else ms.outs(d)
     typ = lambda d: {**SAME_AS, **NAMED}.get(q(d.get("type", "")), q(d.get("type", "")))
@@ -286,7 +311,7 @@ def main():
             if burn: put("data/neoforge/data_maps/block/flammable.json", {"values": burn})
             put(f"data/{ID}/recipe_filter/replaced.json", {"filters": [{"id": i, "remove": True} for i in sorted(gone)]})
             for f, l in sorted(our.ffiles.items()):  # an older filter must not take out what stands under the same name now
-                k = [x for x in l if x.get("id") not in new]
+                k = [x for x in l if x.get("id") not in new and x.get("id") not in our.lifted]
                 if len(k) != len(l): ns, p = f.split(":", 1); put(f"data/{ns}/recipe_filter/{p}.json", {"filters": k}); n["older filter entries lifted"] += len(l) - len(k)
             for (kind, t), l in sorted(final.items()): ns, p = t.split(":", 1); put(f"data/{ns}/tags/{kind}/{p}.json", {"replace": True, "values": [{"id": x, "required": False} for x in l]})
         old = own_jar(inst); sha = hashlib.sha512(buf.getvalue()).hexdigest(); toml = f'''# The original's final recipes and groups where ours differed; made by scripts/server/align_final.py. PRIVATE: from All Rights Reserved files.

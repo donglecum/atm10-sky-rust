@@ -12,6 +12,7 @@
 "collision_shapes.property",
 "collision_shapes.values",
 "components",
+"components.!minecraft:attribute_modifiers",
 "components.!minecraft:compostable",
 "components.!minecraft:cooking_fuel",
 "components.minecraft:attribute_modifiers",
@@ -35,6 +36,7 @@
 "growing_plant.body",
 "growing_plant.direction",
 "growing_plant.head",
+"growing_plant.kelp",
 "interaction_shapes",
 "interaction_shapes.default",
 "item",
@@ -79,6 +81,8 @@
 "wood_type"
 ],
 "creative_tab": [
+"after",
+"before",
 "icon",
 "icon.components",
 "icon.id",
@@ -86,6 +90,7 @@
 "title"
 ],
 "entity_type": [
+"allowed_in_peaceful",
 "attributes",
 "attributes.minecraft:armor",
 "attributes.minecraft:armor_toughness",
@@ -109,6 +114,7 @@
 "width"
 ],
 "fluid": [
+"light_level",
 "sprite",
 "tint",
 "world",

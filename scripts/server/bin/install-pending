@@ -3,5 +3,5 @@
 T=~/.local/share/horizon/instances/atm10-next; mkdir -p ~/horizon/replaced/$(date +%m%d-%H%M); R=~/horizon/replaced/$(date +%m%d-%H%M); cd ~/horizon/pending
 for f in $([ $# -gt 0 ] && printf '%s.hmod ' "$@" || ls *.hmod); do m=${f%.hmod}; [ -f $f ] || { echo "$m not pending"; continue; }
   D=horizon-mods; unzip -p $f horizon-mod.toml | grep -q '^\[native\]' && D=horizon-native-mods; for o in horizon-mods horizon-native-mods; do [ -f $T/$o/$f ] && mv $T/$o/$f $R/; done
-  python3 "$REPO/scripts/server/clean-cargo.py" ~/horizon/pending/$f
+  python3 "${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts/server/clean-cargo.py" ~/horizon/pending/$f
   mv $f $T/$D/; grep -q "^mod.$m:" $T/horizon-mods.txt || echo "mod.$m:true" >> $T/horizon-mods.txt; echo "$m -> $D"; done

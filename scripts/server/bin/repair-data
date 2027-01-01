@@ -1,6 +1,6 @@
 #!/bin/bash
 # repair-data: run every data repair over all installed atm10-next packages (today's file shapes, feature order, light shapes, start-up checks)
-P="$REPO/scripts"; T=~/.local/share/horizon/instances/atm10-next; A=($T/horizon-*mods/*.hmod); ALL=("${A[@]}")
+P="${ATM10_PROJECT:-$HOME/Projects/ATM 10 Rust Port}/scripts"; T=~/.local/share/horizon/instances/atm10-next; A=($T/horizon-*mods/*.hmod); ALL=("${A[@]}")
 # CHANGED=1: the per-package repairs only for packages newer than the last run (install-pending keeps the time of the file)
 if [ "${CHANGED:-0}" = 1 ] && [ -f ~/horizon/work/repaired.stamp ]; then A=(); for p in "${ALL[@]}"; do [ "$p" -nt ~/horizon/work/repaired.stamp ] && A+=("$p"); done; echo "${#A[@]} changed packages"; fi
 [ ${#A[@]} = 0 ] && A=("${ALL[0]}")

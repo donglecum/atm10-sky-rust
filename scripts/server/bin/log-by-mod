@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """log-by-mod [mod]: what the engine itself complained about at the last start of `atm10`, by mod (recipes, models, windows); tracker/ours/log/<mod>.md. The first thing to repair: no test sees these."""
 import collections, pathlib, re, sys
-P = pathlib.Path("$REPO/tracker/ours/log"); P.mkdir(parents=True, exist_ok=True)
+P = pathlib.Path.home() / "Projects/ATM 10 Rust Port/tracker/ours/log"; P.mkdir(parents=True, exist_ok=True)
 L = (pathlib.Path.home() / ".local/share/horizon/instances/atm10/logs/latest.log").read_text(errors="replace").splitlines()
 D = collections.defaultdict(set)
 for l in L:

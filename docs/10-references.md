@@ -1,6 +1,6 @@
 # 10: References
 
-`REFS` = `$REFS` (made by `scripts/update_refs.py`; exact commits in `REFS/REFS-VERSIONS.md`).
+`REFS` = `~/horizon-refs` (made by `scripts/update_refs.py`; exact commits in `REFS/REFS-VERSIONS.md`).
 Prefer the local copy (fast, offline, pinned); use URLs for things not cloned.
 
 ## Official Horizon
@@ -22,11 +22,11 @@ Prefer the local copy (fast, offline, pinned); use URLs for things not cloned.
 
 | Path | What |
 |---|---|
-| `.claude/skills/port-mod-to-horizon/SKILL.md` | **Official porting skill.** Our workflow is based on it |
-| `.claude/skills/port-mod-to-horizon/references/{behaviour,mapping,libraries,verify,licences-and-publishing}.md` | Its detailed guides |
-| `.claude/skills/port-mod-to-horizon/scripts/inventory.py` | Reads a jar's metadata + file census (never code) |
-| `.claude/skills/port-mod-to-horizon/scripts/check_port.py` | Checks a port's `PORT.md` against its tests; `--release` for publishing |
-| `.claude/skills/port-mod-to-horizon/assets/{PORT.md,NOTICE}` | Templates (ours in `ports/_template/` are extended copies) |
+| `.agent/skills/port-mod-to-horizon/SKILL.md` | **Official porting skill.** Our workflow is based on it |
+| `.agent/skills/port-mod-to-horizon/references/{behaviour,mapping,libraries,verify,licences-and-publishing}.md` | Its detailed guides |
+| `.agent/skills/port-mod-to-horizon/scripts/inventory.py` | Reads a jar's metadata + file census (never code) |
+| `.agent/skills/port-mod-to-horizon/scripts/check_port.py` | Checks a port's `PORT.md` against its tests; `--release` for publishing |
+| `.agent/skills/port-mod-to-horizon/assets/{PORT.md,NOTICE}` | Templates (ours in `ports/_template/` are extended copies) |
 | `docs/modpacks.md` | **Porting packs; ATM10 measured.** Pipeline, oracle, harness, coverage, licences |
 | `docs/modpacks/atm10-mods.csv` | ATM10 inventory (source of our tracker) |
 | `docs/modding/src/SUMMARY.md` | Table of contents of the modding book |
@@ -79,5 +79,5 @@ Prefer the local copy (fast, offline, pinned); use URLs for things not cloned.
 | Tool | Path |
 |---|---|
 | Launcher CLI | `%LOCALAPPDATA%\Programs\Horizon Launcher\horizon-launcher.exe` (`--help`) |
-| Installed builds | `$HOME/.local/share/horizon-launcher/versions/nightly-*/` (`horizon-ctl.exe`, `horizon-prepare.exe`, `horizon-client.exe`, `horizon-server.exe`) |
-| Game folder | `$HOME/.local/share/horizon/` (`ports\` = modpack work dirs) |
+| Installed builds | `~/.local/share/horizon-launcher/versions/nightly-*/` (`horizon-ctl.exe`, `horizon-prepare.exe`, `horizon-client.exe`, `horizon-server.exe`) |
+| Game folder | `~/.local/share/horizon/` (`ports\` = modpack work dirs) |
